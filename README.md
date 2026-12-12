@@ -1,3 +1,11 @@
+**Official Zenodo DOI:** `10.5281/zenodo.25136440` (https://doi.org/10.5281/zenodo.25136440) | **HAL Preprint:** `hal-05906685v1` (https://hal.science/hal-05906685v1) | **License:** MIT
+
+
+> **Commercial Licensing, Custom R&D Integration & Enterprise Support:**  
+> Looking to deploy **Neural Zero Finder PRO** on proprietary nonconvex optimization, optimal power flow, inverse design, or high-dimensional control pipelines (or interested in upcoming **v18.0 ODE/BVP & GPU-accelerated** modules)?  
+> **Contact the author (Asher Israel):** `israelasher2801@gmail.com`
+
+
 # Neural Zero Finder PRO (v17) — Moteur Hybride & Cockpit Modulaire
 
 ## 1. Nouvelles Modalités Industrielles (v17)
