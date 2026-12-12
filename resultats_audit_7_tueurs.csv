@@ -1,0 +1,11 @@
+ID,Famille,Test,Référence,f*_Théorique,f*_NZF,Écart,Temps_ms,Statut
+T01,1. Dim 10D (Malédiction),Schwefel 10D Contraint,Schwefel (1981),0.0,1765.8931330919204,1765.8931330919204,2875.5,⚠️ PIÉGÉ EN LOCAL (écart=1.77e+03)
+T02,1. Dim 15D (Sphère S^2),Thomson 5 Électrons (15D),Thomson (1904) / Smale #7,6.474691,6.474691491634389,4.916343891991914e-07,76928.4,✅ SURVIT (Optimum exact)
+T03,2. Échec Slater (Cusp),Kuhn-Tucker Cuspide,Kuhn & Tucker (1951),-1.0,-1.0001570650194553,0.00015706501945533802,2331.8,✅ SURVIT (Optimum exact)
+T04,2. Complémentarité MPCC,MPEC / MPCC (x1*x2 = 0),"Luo, Pang & Ralph (1996)",1.0,0.9999999952669154,4.7330845909243635e-09,1345.9,✅ SURVIT (Optimum exact)
+T05,3. Plateau Plat 99.99%,"Easom 2D sur [-100, 100]^2",Easom (1990),-1.0,-1.0,0.0,416.3,✅ SURVIT (Optimum exact)
+T06,3. Aiguille Oscillante,Drop-Wave 2D Contraint,Jamil & Yang (2013),-1.0,-0.999999999964,3.5999980774192863e-11,292.6,✅ SURVIT (Optimum exact)
+T07,4. Non-Lisse (L1 / Kink),Steuer L1 Non-Dérivable,Clarke (1983),0.15,0.150000173205119,1.732051189973216e-07,1221.9,✅ SURVIT (Optimum exact)
+T08,5. Conditionnement 10^16,Échelles Extrêmes (10^8 vs 10^-8),Hock & Schittkowski (1981),0.0,1.2194363343554755e-18,1.2194363343554755e-18,210.8,✅ SURVIT (Optimum exact)
+T09,6. Îlot Minuscule (<10^-5),CEC 2006 G10 (Échangeur),Liang et al. (2006) — CEC G10,7049.248,7049.248020558497,2.0558497453748714e-05,23175.2,✅ SURVIT (Optimum exact)
+T10,7. Multi-Pics 4D,Griewank 4D Haute Fréquence,Griewank (1981),0.0,0.0,0.0,2921.3,✅ SURVIT (Optimum exact)

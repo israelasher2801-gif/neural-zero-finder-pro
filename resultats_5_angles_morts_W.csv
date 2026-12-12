@@ -1,0 +1,6 @@
+ID,Module,Test,Status,Time_s,Detail
+W01,Inverse,"Métasurface 6 anneaux phases [-pi, pi]",PASS,13.88,f=3.1407 | Viol=7.04e-09
+W02,Inverse,Micro-MEMS multi-échelle 10^-3 vs 10^3,PASS,2.783,f=25.0002 | Viol=2.44e-15
+W03,Inverse,Bifurcation Fourche singulière 3D,PASS,2.287,x=[1.4601 2.1318 0.1182] | Viol=8.88e-16
+W04,Nash,Nash Bang-Bang linéaire sur sommets (4D),PASS,0.09,x=[1. 1. 1. 1.] | res=5.55e-16
+W05,Inverse,Mixte cubique + sphère saturée 7D,PASS,15.401,f=2.3104 | Viol=9.72e-16

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neural-zero-finder-pro"
+version = "17.6.0"
+description = "Solveur global hybride neuronal-numérique (Zéros F(x)=0, Optimisation KKT, Nash & Design Inverse)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "sympy>=1.12",
+    "torch>=2.0.0",
+    "mpmath>=1.3.0",
+    "pandas>=2.0.0",
+    "streamlit>=1.30.0",
+    "python-docx>=1.1.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["nzf*"]

@@ -1,0 +1,11 @@
+ID,Outil,Domaine,Référence,Nb_Solutions,Optimum_x,Résidu,Temps_ms,Statut
+N01,nzf.nash,Énergie Smart Grid : Enchères Duopole Non Linéaire,"Hobbs et al. (2000), IEEE Trans. Power Systems",14,[18.  4.],0.0,478.6,✅ 14 équilibre(s) Nash
+N02,nzf.nash,Télécoms 5G : Guerre de Puissance & Interférences,"Scutari et al. (2008), IEEE Trans. Signal Proc.",15,[0. 4.],6.483702463810914e-14,305.8,✅ 15 équilibre(s) Nash
+N03,nzf.nash,Économie : Duopole Bertrand Différencié Non Linéaire,"Vives (1999), Oligopoly Pricing",21,[7.5085 6.4915],4.009237386526365e-12,397.1,✅ 21 équilibre(s) Nash
+N04,nzf.nash,Environnement : Tragédie des Communs & Quota CO2,Ostrom (1990) / Dockner et al. (2000),1,[1.8495 2.6853],8.881784197001252e-15,252.5,✅ 1 équilibre(s) Nash
+N05,nzf.nash,Oligopole 3 Joueurs : Cournot Cubique Symétrique,"Murphy, Sherali & Soyster (1982), Math. Prog.",1,[4.4007 4.1649 3.9292],4.440892098500626e-15,853.0,✅ 1 équilibre(s) Nash
+N06,nzf.nash,DeFi / Liquidité : Compétition de Frais AMM,"Angeris et al. (2021), Algorithmic Game Theory",1,[0.4632 0.4632],3.552713678800501e-15,309.4,✅ 1 équilibre(s) Nash
+N07,nzf.nash,Transport & Péage : Congestion Routière (Wardrop/Nash),"Roughgarden (2005), Selfish Routing",15,[1.0809 0.9191],1.2212453270876722e-14,325.9,✅ 15 équilibre(s) Nash
+N08,nzf.nash,Publicité & Enchères : Enchère Généralisée (GSP),"Edelman, Ostrovsky & Schwarz (2007), AER",1,[1.5193 1.3384],4.440892098500626e-16,283.7,✅ 1 équilibre(s) Nash
+N09,nzf.nash,R&D & Brevets : Course à l'Innovation Non Convexe,"Dasgupta & Stiglitz (1980), Economic Journal",1,[2.1307 1.9465],7.993605777301127e-15,1019.7,✅ 1 équilibre(s) Nash
+N10,nzf.nash,Jeu Multi-Équilibres : Coordination Oscillante,"Harsanyi & Selten (1988), Equilibrium Selection",10,[1.5708 1.5708],1.509903313490213e-14,432.5,✅ 10 équilibre(s) Nash

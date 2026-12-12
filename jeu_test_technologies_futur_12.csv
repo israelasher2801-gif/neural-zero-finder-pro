@@ -1,0 +1,13 @@
+id,secteur,nom,equations,bornes,reference
+FUTUR_01_MAJORANA_QUBIT,Informatique Quantique Topologique,Modes Zero de Majorana Fils Supraconducteurs,['cos(3*x) - 0.5*tanh(2*x) + 0.15*x'],"[-3.5, 3.5]","Kitaev (2001), Phys.-Usp. 44 ; Mourik et al. (2012), Science 336"
+FUTUR_02_LASER_FUSION_IGNITION,Fusion Inertielle par Laser (NIF),Critere d'Ignition Thermonucleaire Lawson-NIF,['0.85*x**4 + 1.2*x - 4.5*exp(-0.8/x)'],"[0.1, 5.0]","Lawson (1957) ; Abu-Shawareb et al. (2022), Phys. Rev. Lett. 129"
+FUTUR_03_PHOTONIC_NEURAL_CHIP,Processeurs IA Photoniques,Interferometres Mach-Zehnder Couples (2D),"['sin(2.5*x1)**2 + 0.4*x2 - 0.75', 'sin(2.5*x2)**2 + 0.4*x1 - 0.75']","[-2, 2]","Shen et al. (2017), Nature Photonics 11, pp. 441-446"
+FUTUR_04_SOLAR_SAIL_ORBIT,Propulsion Voile Solaire,Points de Lagrange Artificiels Pression Photonique,['x - (1 - 0.01215)/(x + 0.01215)**2 - 0.01215/(x - 0.98785)**2 + 0.15'],"[1.01, 2.5]","McInnes (1999), Solar Sailing: Technology & Dynamics (Springer)"
+FUTUR_05_ACOUSTIC_CLOAK_C,Metamateriaux Acoustiques (C),Diffusion Complexe Cape d'Invisibilite Acoustique,['z**2 * cos(z) - 1.2 + 0.35*I*z'],"[-4, 4]","Cummer & Schurig (2007), New Journal of Physics 9(3), p. 45"
+FUTUR_06_DNA_COMPUTING_3D,Bio-Ordinateurs a ADN,Porte Logique Moleculaire AND Deplacement Brins (3D),"['2.0*x1*x2 - 0.5*x3', 'x1 + x3 - 1.5', 'x2 + x3 - 1.2']","[0, 2]","Seelig et al. (2006), Science 314, pp. 1585-1588"
+FUTUR_07_SPACE_ELEVATOR_TETHER,Infrastructures Orbitales,Equilibre Tension-Gravite Ascenseur Spatial,['x - 1/(x**2) - 0.08*(x - 1)'],"[0.5, 3.0]","Pearson (1975), Acta Astronautica 2 ; Pugno (2006)"
+FUTUR_08_SUPERCRITICAL_GEOTHERMAL,Geothermie Supercritique,Transition Fluide Supercritique Eau-Magma,['x**3 - 2.1*x**2 + 1.45*x - 0.33'],"[0.2, 1.5]","Tester et al. (2006), MIT ; Scott et al. (2015), Nature Commun."
+FUTUR_09_QUANTUM_ENTANGLEMENT_C3,Reseaux Quantiques (C^3),Amplitudes Complexes Etats Intriques 3 Qubits (C^3),"['z1**2 + z2**2 + z3**2 - 1', 'z1 + I*z2 - z3', 'z1*z2*z3 - 0.25']","[-2, 2]","Greenberger, Horne & Zeilinger (1989) ; Dur et al. (2000), Phys. Rev. A"
+FUTUR_10_SWARM_SATELLITE_6G,Constellations Satellites 6G,Formation de Faisceaux Interferometriques LEO (2D),"['sin(x1) + cos(x2) - 0.8', 'cos(x1) - sin(x2) + 0.4']","[-3.1416, 3.1416]","Giordani et al. (2020), IEEE Communications Magazine 58(3)"
+FUTUR_11_ARTIFICIAL_PHOTOSYNTHESIS,Carburants Solaires,Rendement Quantique Photosysteme II Artificiel,['0.5*x**2 * exp(-1.2*x) - 0.04'],"[0.05, 8.0]","Barber (2009), Chemical Society Reviews 38(1), pp. 185-196"
+FUTUR_12_CLIMATE_TIPPING_POINTS,Sciences du Climat (AMOC),Points de Bascule Thermohaline Modele de Stommel,['x**3 - 1.5*x + 0.35'],"[-2, 2]","Stommel (1961), Tellus 13(2) ; Lenton et al. (2008), PNAS 105(6)"

@@ -1,0 +1,21 @@
+ID,Module,Test,Status,Time_s,Detail
+Z01,Nash,Jeu de Levy multi-crêtes 3 joueurs,PASS,0.244,NE=25 | x=[0.9916 0.4541 0.9958] | res=5.83e-16
+Z02,Nash,Enchères Smart Grid quartiques 6 joueurs,PASS,0.262,Sum=38.145 | res=4.26e-14
+Z03,Nash,Dissuasion asymétrique raide (4 joueurs),PASS,0.104,x=[0.8139 0.8981 0.7444 1.0027] | res=5.00e-15
+Z04,Nash,Hotelling spatial 2D (3 firmes = 6D),PASS,1.639,NE=1 | res=6.97e-14
+Z05,Nash,Jeu de Griewank haute fréquence 4 joueurs,PASS,0.443,NE=25 | x=[-10.      9.997 -10.     10.   ] | res=4.66e-08
+Z06,Nash,GNEP Contrainte hyperbolique 5 joueurs,PASS,0.331,Prod=2.000 | res=5.51e-14
+Z07,Nash,Oligopole massif 15 joueurs,PASS,4.204,x_moy=18.393 | res=1.85e-07
+Z08,Nash,Jeu de Zakharov quartique global 5D,PASS,0.193,Norm=4.94e-17 | res=7.40e-32
+Z09,Nash,Partage QoS réseau 4 joueurs,PASS,0.203,Sum=5.373 | res=1.78e-15
+Z10,Nash,Styblinski-Tang 16 puits asymétriques (4D),PASS,0.096,NE=49 | x=[-2.935  2.786 -2.935  2.786] | res=9.77e-15
+Z11,Inverse,Plateforme parallèle 6-DOF pose cible,PASS,12.401,Energie=3.3675 | KKT=1.33e-15
+Z12,Inverse,Réacteur CSTR Arrhenius 5D (faisable),PASS,14.516,Cout=15.0416 | KKT=5.55e-15
+Z13,Inverse,Essaim 4 drones 8D formation géométrique,PASS,23.365,Carburant=4.0000 | KKT=3.47e-08
+Z14,Inverse,Lentille métasurface 6 anneaux,ERROR,14.985,'NoneType' object is not subscriptable
+Z15,Inverse,Hypersurface de Fermat degré 6 (6D),PASS,13.248,f=0.0203 | KKT=7.77e-15
+Z16,Inverse,Équilibrage rotor 8D statique + dynamique,PASS,15.697,Masse2=2.0000 | KKT=4.44e-16
+Z17,Inverse,Balistique non-linéaire cible exacte 5D,PASS,8.448,Energie=44.6704 | KKT=1.03e-14
+Z18,Inverse,Synthèse filtre RC 6D (3 pôles exacts),PASS,10.366,Cout=8.2925 | KKT=3.83e-15
+Z19,Inverse,Variété orthogonale SO(3) 9D (6 eq),PASS,35.363,Dist_Id=0.0000 | KKT=1.98e-15
+Z20,Inverse,Super-Crash-Test 14D (5 eq + 5 ineq),PASS,108.428,f=1.1446 | KKT=2.89e-15

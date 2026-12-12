@@ -1,0 +1,11 @@
+ID,Domaine,Référence,f*_NZF,Optima,Temps_ms,f*_SciPy,Verdict
+91,Cybersécurité : Cryptanalyse Multivariée (MQ),"Courtois & Pieprzyk (2002), ASIACRYPT",-0.11566711191611138,7,227.8,0.19638627766521197,🏆 NZF GAGNE (-3.12e-01)
+92,Microélectronique VLSI : Dimensionnement CMOS,"Boyd et al. (2005), IEEE Trans. CAD",102.2847427510132,1,560.1,,🏆 NZF GAGNE (SciPy échoue)
+93,Macroéconomie : Équilibre DSGE Banque Centrale,"Smets & Wouters (2007), American Economic Review",-0.1863706931100253,1,579.3,-0.18637069310979748,✅ Égalité certifiée
+94,Biologie des Systèmes : Switch Bistable Cellulaire,"Gardner et al. (2000), Nature (Toggle Switch)",1.3923394977150857e-29,1,330.6,4.435312775245595e-17,✅ Égalité certifiée
+95,Fusion Nucléaire : Confinement Magnétique Tokamak,"Wesson (2011), Tokamaks (Oxford Univ. Press)",17.61210702644758,1,264.9,17.612107026447624,✅ Égalité certifiée
+96,Mobilité Électrique : Recharge Flotte & Réseau (V2G),"Sortomme & El-Sharkawi (2011), IEEE Trans. Smart Grid",-0.11204566985871123,1,128.2,-0.11204566985871023,✅ Égalité certifiée
+97,Médecine HIFU : Focalisation Ultrasons Tumeur,"ter Haar (2007), Progress in Biophysics",-16.503359106520087,1,886.6,-16.50335910652008,✅ Égalité certifiée
+98,Calcul Quantique Photonique : Interféromètre Boson,"Aaronson & Arkhipov (2011), STOC",5.053640174072107e-31,16,514.7,3.8568809309087085e-13,✅ Égalité certifiée
+99,Assurance Catastrophe : Risque Climatique Extrême,"Embrechts et al. (1997), Modelling Extremal Events",4.61697331402999,3,202.2,4.616973314030457,✅ Égalité certifiée
+100,Défense Aérospatiale : Poursuite Hypersonique,"Bryson & Ho (1975), Applied Optimal Control",0.07455053581513083,18,661.9,0.07455053581517523,✅ Égalité certifiée

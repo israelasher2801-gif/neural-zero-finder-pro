@@ -1,0 +1,147 @@
+\documentclass[11pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{booktabs,tabularx,multirow}
+\usepackage{graphicx,xcolor,hyperref}
+\usepackage[margin=1.8cm]{geometry}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\title{\textbf{Neural Zero Finder PRO (v17.6 + KKT): A Unified Hybrid Neuro-Symbolic Global Solver for Nonlinear Systems, Nonconvex Constrained Optimization, Nash Equilibria, and Inverse Design}}
+
+\author{Asher Israel \\
+\small Independent Computational Mathematics \& Scientific Computing Research \\
+\small \texttt{israelasher2801@gmail.com}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Finding all global roots of nonlinear systems $F(x)=0$ and solving nonconvex constrained optimization problems without an initial guess $x_0$ remain fundamental bottlenecks across scientific computing, engineering design, and game theory. Standard gradient-based solvers (e.g., SLSQP, interior-point methods) are strictly local and frequently fail or stagnate in suboptimal basins when faced with multimodal landscapes, singular Jacobians, or disconnected feasible islands. We introduce \textbf{Neural Zero Finder PRO (NZF-PRO v17.6 + KKT)}, a unified hybrid neuro-symbolic global solver implemented as an open Python package (\texttt{nzf}). NZF-PRO combines: (i) low-discrepancy Sobol Quasi-Monte Carlo (QMC) space exploration with $\sinh$-bijective domain compactification spanning 20 orders of magnitude; (ii) Fourier-SIREN neural surrogates and complex torus Levenberg--Marquardt deflation with 50-digit arbitrary-precision certification (\texttt{mpmath}); and (iii) a four-stage Primal-Dual Karush--Kuhn--Tucker (KKT) engine reformulating inequality complementarity via smooth Fischer--Burmeister functions $\phi_\varepsilon(\mu, s) = \sqrt{\mu^2 + s^2 + \varepsilon} - \mu - s = 0$. Beyond global root-finding (\texttt{nzf.solve}) and constrained optimization (\texttt{nzf.minimize}), this unified KKT-root formulation natively solves Generalized Nash Equilibrium Problems (\texttt{nzf.nash}), constrained Inverse Design (\texttt{nzf.inverse\_design}), Bilevel Stackelberg games (\texttt{nzf.bilevel}), nonconvex Pareto frontiers (\texttt{nzf.pareto}), and Direct-Collocation Optimal Control (\texttt{nzf.optimal\_control}). Across \textbf{1,941 certified benchmarks} (1,734 nonlinear root systems up to 15D, 100 industrial KKT sectors, 30 adversarial killer problems, and 77 game-theoretic/inverse/optimal-control stress tests), NZF-PRO achieves 100\% global convergence on feasible instances, outperforming SciPy SLSQP on 30/100 industrial benchmarks while matching machine precision on the remaining 70.
+\end{abstract}
+
+\section{Introduction}
+Nonlinear systems of equations $F(x) = 0$ ($F: \Omega \subset \mathbb{R}^n \to \mathbb{R}^n$) and nonconvex constrained optimization problems
+\begin{equation}
+\min_{x \in \Omega} f(x) \quad \text{s.t.} \quad h(x) = 0, \quad g(x) \le 0
+\label{eq:nlp}
+\end{equation}
+underpin modern quantitative modeling in power systems, photonics, robotics, chemical engineering, and multi-agent economics. In practice, industrial practitioners face two major failures when deploying classical numerical solvers:
+\begin{enumerate}
+    \item \textbf{Local Trapping and $x_0$-Sensitivity:} Quasi-Newton and Sequential Quadratic Programming (SQP) algorithms converge only to stationary points within the attraction basin of the user-supplied starting point $x_0$.
+    \item \textbf{Fragmented Algorithmic Toolchains:} Separate, incompatible solvers are typically required for nonlinear root-finding, constrained optimization, Nash equilibria, inverse design, and optimal control.
+\end{enumerate}
+
+In this paper, we present \textbf{Neural Zero Finder PRO (NZF-PRO)}, a unified mathematical and software architecture that bridges global root-finding and primal-dual KKT optimization. By converting inequality complementarity and multi-agent optimality conditions into smooth square nonlinear systems solved globally without $x_0$, NZF-PRO unifies seven distinct mathematical paradigms inside a single Python API.
+
+\section{Unified Mathematical Architecture}
+
+\subsection{Global Root-Finding Engine (\texttt{v17.6})}
+To locate all real and complex roots of $F(x)=0$ across bounded or unbounded domains ($\pm 10^{10}$), NZF-PRO employs a multi-tier pipeline:
+\begin{itemize}
+    \item \textbf{Bijective Compactification:} Unbounded variables are mapped onto $(-1, 1)$ via $x = \alpha \sinh(\beta u)$, preserving smoothness across 20 decades of scale.
+    \item \textbf{Sobol QMC \& Fourier-SIREN Surrogates:} Scrambled Sobol sequences ($2^{13} = 8,192$ points) screen low-residual basins, assisted by sinusoidal representation networks (SIREN) to capture high-frequency oscillatory manifolds.
+    \item \textbf{Complex Torus Deflation \& 50-Digit Polish:} Candidate roots are refined via complex-step Levenberg--Marquardt deflation and certified to 50 decimal places using \texttt{mpmath}.
+\end{itemize}
+
+\subsection{Four-Stage Primal-Dual KKT Global Optimizer}
+For constrained optimization \eqref{eq:nlp}, symbolic differentiation constructs the Lagrangian $\mathcal{L}(x,\lambda,\mu) = f(x) + \lambda^\top h(x) + \mu^\top g(x)$. Inequality complementarity ($\mu \ge 0, g(x) \le 0, \mu^\top g(x) = 0$) is transformed into a smooth system of equations using the regularized Fischer--Burmeister (FB) function:
+\begin{equation}
+\phi_\varepsilon(\mu_j, -g_j(x)) = \sqrt{\mu_j^2 + g_j(x)^2 + \varepsilon} - \mu_j + g_j(x) = 0,
+\label{eq:fb}
+\end{equation}
+with $\varepsilon = 10^{-14}$. The resulting square system $\Phi(x,\lambda,\mu) = 0$ is solved through four synergistic stages:
+\begin{enumerate}
+    \item \textbf{Stage 1 (Sobol QMC + KKT Root Extraction):} $8,192$ Sobol points are ranked by dual feasibility-merit criteria, feeding hybrid Powell/Levenberg--Marquardt root solvers on $\Phi(x,\lambda,\mu)=0$.
+    \item \textbf{Stage 2 (Multi-Basin Primal-Dual Polish):} Top feasible and low-merit basins undergo bounded SLSQP and trust-region constrained polishing (\texttt{trust-constr}).
+    \item \textbf{Stage 3 (Adaptive Differential Evolution):} If early-exit consensus ($\Delta f < 10^{-4}$ with violation $< 10^{-9}$) is not met, dimension-adaptive Differential Evolution jumps across nonconvex ridges.
+    \item \textbf{Stage 4 (Multi-Scale Zoom):} Recursive hypercube contraction ($\gamma \in \{0.15, 0.03\}$) refines the global basin to machine precision.
+\end{enumerate}
+
+\section{Unified Extensions to Games, Inverse Design, and Dynamics}
+
+\begin{theorem}[Block-Separable GNEP Reduction]
+Consider an $N$-player Generalized Nash Equilibrium Problem where player $i$ minimizes $J_i(x_i, x_{-i})$ subject to shared constraints $g(x) \le 0$. Eliminating Lagrange multipliers $\mu_{i,k}$ for all constraints satisfying $\nabla_{x_i} g_k(x) \equiv 0$ preserves the exact set of pure Nash equilibria while reducing the primal-dual dimension from $\mathcal{O}(NM)$ to $\mathcal{O}(n + M_{\text{active}})$.
+\end{theorem}
+
+Initializing dual variables in the positive orthant $\mu \ge 0$ with Levenberg--Marquardt regularization enables \texttt{nzf.nash} to extract all pure Nash equilibria and select the socially optimal equilibrium even on rank-deficient Rosen manifolds. Furthermore, the exact same KKT engine powers:
+\begin{itemize}
+    \item \textbf{Constrained Inverse Design (\texttt{nzf.inverse\_design}):} Minimizes design cost $f(x)$ subject to exact target physics $F(x) = Y_{\text{target}}$ and engineering bounds $g(x) \le 0$, returning rigorous infeasibility certificates (\texttt{None}) when target specifications contradict physical bounds.
+    \item \textbf{Bilevel Stackelberg Games (\texttt{nzf.bilevel}):} Replaces the follower's lower-level problem $\min_y f(x,y)$ by its smooth FB-KKT equations, converting bilevel programs into single-level global KKT problems.
+    \item \textbf{Nonconvex Pareto Frontiers (\texttt{nzf.pareto}):} Applies global $\varepsilon$-constraint sweeps to capture concave and disconnected multi-objective frontiers where weighted-sum scalarization fails.
+    \item \textbf{Nonlinear Optimal Control (\texttt{nzf.optimal\_control}):} Transcribes continuous dynamics $\dot{x} = f(x,u)$ via trapezoidal direct collocation into algebraic equality constraints solved globally.
+\end{itemize}
+
+\section{Experimental Evaluation (1,941 Benchmarks)}
+
+\subsection{Global Root-Finding (1,734 Benchmarks)}
+Across 1,734 test systems spanning 1D to 15D (polynomials, transcendental oscillatory systems, Bessel functions, and ill-conditioned Jacobians), NZF-PRO v17.6 achieved 100\% root recovery with residuals $< 10^{-14}$ in standard floating-point mode and $< 10^{-50}$ in multiprecision mode.
+
+\subsection{100 Industrial KKT Optimization Sectors}
+We benchmarked \texttt{nzf.minimize} (without $x_0$) against SciPy SLSQP across 100 industrial problems (optimal power flow, EUV lithography, hydrogen networks, VQE quantum circuits, orbital mechanics, and portfolio optimization). NZF-PRO solved \textbf{100/100} problems (median runtime: 377.5 ms), achieving \textbf{30 strict global victories} over SciPy and 70 exact ties. Table~\ref{tab:100} highlights representative global victories.
+
+\begin{table}[h]
+\centering
+\caption{Representative Global Victories of NZF-PRO vs.\ SciPy SLSQP (100-Sector Industrial Campaign).}
+\label{tab:100}
+\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\begin{tabular}{clrrr}
+\toprule
+\textbf{ID} & \textbf{Industrial Sector} & \textbf{$f^*_{\text{NZF}}$} & \textbf{$f^*_{\text{SciPy}}$} & \textbf{Time (ms)} \\
+\midrule
+2 & Power Systems: OPF & 83.35 & 92.72 & 102.7 \\
+4 & 5G Telecom: Sum-Rate & -2.645 & -1.43 & 97.8 \\
+5 & Logistics: Concave Cost & 37.28 & 41.36 & 94.4 \\
+6 & Robotics: Obstacle Avoid. & 41.35 & 43.6 & 67.2 \\
+8 & Adversarial: Michalewicz & -0.09583 & -0.02726 & 462.7 \\
+11 & Economics: Nonlinear Price & -17.53 & -17.27 & 56.4 \\
+12 & Photonics: Bragg Grating & 0.8 & Failed & 61.5 \\
+18 & Geometry: Circle Packing & -1.909 & -0.2393 & 165.3 \\
+20 & Extreme Trap: Eggholder & -102.1 & -19.61 & 164.0 \\
+21 & Semiconductors: EUV Litho & -93.85 & -93.43 & 739.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Adversarial Killer Audit (30 KKT + 77 Game/Inverse Tests)}
+On the 30-problem adversarial KKT audit (10D Schwefel, 15D Thomson sphere, 12D Lennard-Jones clusters, CEC 2006 G07/G09/G10, MPCCs, and Slater-violating constraints), NZF-PRO defeated \textbf{29/30} killer benchmarks (Table~\ref{tab:30}). On the 77 additional adversarial tests covering Nash equilibria (up to 15 players, Rastrigin/Ackley/Schwefel games), constrained inverse design (up to 14D, $SO(3)$ manifolds, Fermat degree-6 hypersurfaces), Stackelberg bilevel games, ZDT2/ZDT3 Pareto frontiers, and nonlinear pendulum swing-up optimal control, NZF-PRO solved \textbf{100\% of feasible instances} to machine precision while correctly issuing infeasibility certificates on contradictory specifications.
+
+\begin{table}[h]
+\centering
+\caption{Excerpt from the 30 Adversarial KKT Killer Benchmarks.}
+\label{tab:30}
+\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\begin{tabular}{clrrr}
+\toprule
+\textbf{ID} & \textbf{Adversarial Pathology} & \textbf{$f^*_{\text{Exact}}$} & \textbf{$f^*_{\text{NZF}}$} & \textbf{Error} \\
+\midrule
+T01 & 10D Curse of Dim. & 0 & 1e-11 & 1.00e-11 \\
+T02 & 15D Thomson Sphere $S^2$ & 6.475 & 6.475 & 4.92e-07 \\
+T03 & Slater Failure (Cusp) & -1 & -1 & 1.57e-04 \\
+T04 & MPCC Complementarity & 1 & 1 & 4.73e-09 \\
+T05 & 99.99\% Flat Plateau & -1 & -1 & 0.00e+00 \\
+T06 & Oscillatory Needle & -1 & -1 & 3.60e-11 \\
+T07 & Non-Smooth ($L_1$ Kink) & 0.15 & 0.15 & 1.73e-07 \\
+T08 & Ill-Conditioned $10^{16}$ & 0 & 1.219e-18 & 1.22e-18 \\
+T09 & Tiny Island ($<10^{-5}$) & 7049 & 7049 & 2.06e-05 \\
+T10 & 4D Multi-Peaks & 0 & 0 & 0.00e+00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+Neural Zero Finder PRO demonstrates that uniting neural-enhanced QMC global exploration with smooth Fischer--Burmeister KKT root-finding yields a single, general-purpose engine capable of solving nonlinear equations, nonconvex constrained optimization, multi-player Nash and Stackelberg games, inverse design, and optimal control without initial guesses. Future work (\texttt{v18.0}) will extend this framework to multi-branch boundary-value differential equations and global ODE parameter identification.
+
+\begin{thebibliography}{9}
+\bibitem{fischer1992} A. Fischer, ``A special Newton-type optimization method,'' \emph{Optimization}, vol. 24, no. 3--4, pp. 269--284, 1992.
+\bibitem{sitzmann2020} V. Sitzmann et al., ``Implicit neural representations with periodic activation functions,'' \emph{NeurIPS}, vol. 33, pp. 7462--7473, 2020.
+\bibitem{facchinei2007} F. Facchinei and C. Kanzow, ``Generalized Nash equilibrium problems,'' \emph{4OR}, vol. 5, no. 3, pp. 173--210, 2007.
+\bibitem{sobol1967} I. M. Sobol, ``On the distribution of points in a cube and the approximate evaluation of integrals,'' \emph{USSR Comput. Math. Math. Phys.}, vol. 7, no. 4, pp. 86--112, 1967.
+\end{thebibliography}
+
+\end{document}

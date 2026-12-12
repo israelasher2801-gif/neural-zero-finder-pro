@@ -1,0 +1,2 @@
+﻿x,f_at_x,fprime_residual,fsecond,classification,stability,grid_support,accepted_numerically,fprime_left,fprime_right
+-1.259923011746625,-1.889883272360495,8.22409456e-09,-2.38110297e+00,Maximum local,Stable sur les 3 grilles,3,True,4.39329497e-04,-4.39570537e-04

@@ -1,0 +1,21 @@
+ID,Module,Test,Status,Time_s,Detail
+X01,Nash,Jeu Rastrigin couplé (200+ minima locaux),PASS,0.063,NE=86 | x=[-0.0013  0.995 ] | res=8.88e-15
+X02,Nash,Duopole Ackley entonnoir plat,PASS,0.076,NE=87 | x=[-0.0023  0.6258] | res=1.78e-15
+X03,Nash,GNEP Anneau non-convexe couplé,PASS,0.701,r2=1.2000 | res=4.44e-16
+X04,Nash,Vallée de Rosenbrock 4 joueurs,PASS,0.174,x=[1. 1. 1. 1.] | res=5.83e-13
+X05,Nash,Multi-échelle 10^6 asymétrique,PASS,0.096,x=[9.800000e-04 4.995118e+01] | res=7.45e-07
+X06,Nash,6 Joueurs contrainte cubique non-convexe,PASS,1.321,Sum_x3=4.0000 | res=4.31e-09
+X07,Nash,Jeu de Schwefel trompeur 3 joueurs,PASS,0.321,x=[106.1 -40.7 -40.7] | res=8.40e-15
+X08,Nash,Oligopole isoélastique 12 joueurs,PASS,0.298,x_moy=9.122 | res=1.63e-14
+X09,Nash,Pierre-Feuille-Ciseaux continu 3D,PASS,0.075,x=[-0. -0. -0.] | res=2.22e-16
+X10,Nash,Congestion routière 4 joueurs x 2 routes (8D),PASS,0.396,Flux_tot=4.000 | res=2.83e-15
+X11,Inverse,Variété torique 3D non-convexe,PASS,3.149,f=0.6377 | KKT=1.33e-15
+X12,Inverse,Robot spatial 6-DOF pose exacte,PASS,21.662,Energie=1.7660 | KKT=4.00e-15
+X13,Inverse,Coût Rastrigin sur sphère 5D,PASS,6.148,f=-6.0000 | KKT=5.64e-09
+X14,Inverse,Réacteur chimique CSTR Arrhenius 5D,ERROR,17.958,'NoneType' object is not subscriptable
+X15,Inverse,Filtre optique 7D double réjection,FAIL,16.42,Epaisseur=2.7167 | KKT=2.72e+00
+X16,Inverse,Inversion BVP non-linéaire 8D,PASS,19.866,Norm2=4.0000 | KKT=8.88e-16
+X17,Inverse,Contrôle optimal non-linéaire 6 pas,PASS,14.349,Energie=3.2448 | KKT=1.78e-15
+X18,Inverse,Îlots admissibles disjoints 4D,FAIL,3.588,sin*sin=0.700 | KKT=2.90e-01
+X19,Inverse,Problème inverse des moments 9D,PASS,28.214,f=1.9802 | KKT=3.03e-08
+X20,Inverse,Crash-test 12D couplé (4 eq + 4 ineq),PASS,65.121,f=0.3846 | KKT=9.55e-15

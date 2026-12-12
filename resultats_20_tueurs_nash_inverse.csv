@@ -1,0 +1,21 @@
+ID,Module,Test,Status,Time_s,Detail
+T01,Nash,Cournot non-convexe multi-optima,PASS,0.078,NE=5 | x=[34.027 23.913] | res=7.11e-14
+T02,Nash,GNEP Contrainte partagée Rosen,PASS,0.073,NE=38 | x=[0.685 0.315] | res=4.44e-16
+T03,Nash,Bataille des Sexes continue (3 NE),PASS,0.055,NE=9 | x=[-2.  2.] | res=7.11e-15
+T04,Nash,Smart Grid 5 joueurs saturé,PASS,0.123,Somme=90.000 | res=1.42e-14
+T05,Nash,Spectre 5G Shannon SINR (3 joueurs),PASS,0.088,P=[2.45 2.45 2.45] | res=7.49e-16
+T06,Nash,Paradoxe de Braess continu (2x2D),PASS,0.248,Flux=[0.5 0.5 0.5 0.5] | res=4.00e-15
+T07,Nash,Minimax Point-Selle Non-Convexe,PASS,0.063,Selle=[2. 2.] | res=8.88e-16
+T08,Nash,Jeu 8D avec complémentarité MPCC,PASS,1.198,x0*x1=5.65e-07 | res=6.95e-07
+T09,Nash,Biens Publics seuil critique (4 joueurs),PASS,0.14,NE=3 | Contrib=[0.717 0.717 0.717 0.717] | res=6.66e-16
+T10,Nash,Bertrand 10 joueurs haute courbure,PASS,9.082,Prix_moy=3.000 | res=5.07e-08
+T11,Inverse,Robot redondant 4-DOF énergie min,PASS,10.828,f=2.6386 | KKT=1.55e-15
+T12,Inverse,Photonique Bragg 5D réflectivité 0.98,PASS,25.476,Epaisseur=1.5109 | KKT=2.86e-09
+T13,Inverse,Inversion non-linéaire multi-branches 6D,PASS,17.41,f=0.7584 | KKT=3.47e-15
+T14,Inverse,Variété singulière / Cusp,PASS,7.831,x=[1. 1. 0.] | f=1.9999 | KKT=2.00e+00
+T15,Inverse,Poutre composite 5D masse min + flèche,PASS,11.345,Masse=25.0000 | KKT=2.96e-08
+T16,Inverse,Batterie Li-ion 6D multi-physique,PASS,18.876,Cout=21.1943 | KKT=1.66e-08
+T17,Inverse,Inversion couche neuronale tanh 6D->2D,PASS,13.386,Norm2=1.2500 | KKT=9.33e-15
+T18,Inverse,Métamatériau acoustique 8D,PASS,29.28,Densite=8.0000 | KKT=2.27e-08
+T19,Inverse,Variété de Stiefel orthonormée 10D,PASS,25.998,Ortho=1.62e-10 | KKT=1.94e-08
+T20,Inverse,Frontière stricte atteignabilité 6D,PASS,15.187,Err_pi2=1.88e-05 | KKT=1.48e+01

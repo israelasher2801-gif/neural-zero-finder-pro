@@ -1,0 +1,11 @@
+id,secteur,nom,equations,bornes,reference
+ULTRA_01_SKYRMION_SPINTRONICS,Spintronique & Memoires,Rayons d'Equilibre Chiraux Skyrmion Magnetique,['sin(x) - 0.35*x + 0.25*sin(2*x)'],"[-3.5, 3.5]","Bogdanov & Yablonskii (1989) ; Fert et al. (2017), Nature Rev. Mater. 2"
+ULTRA_02_JOSEPHSON_SQUID_2D,Ordinateurs Quantiques,Etats de Flux Interferometre Supraconducteur SQUID (2D),"['sin(x) + 0.4*(x - y) - 0.65', 'sin(y) + 0.4*(y - x) - 0.65']","[-4, 4]","Josephson (1962), Phys. Lett. ; Clarke & Braginski (2004), SQUID Handbook"
+ULTRA_03_KERR_SOLITON_COMB,Peignes de Frequences Optiques,Bistabilite Lugiato-Lefever Solitons Kerr,['x**3 - 4.2*x**2 + 5.1*x - 1.85'],"[0, 3]","Lugiato & Lefever (1987), Phys. Rev. Lett. ; Kippenberg et al. (2018), Science"
+ULTRA_04_ION_THRUSTER_PLASMA,Propulsion Spatiale Ionique,Critere de Bohm & Gaine Plasma Propulseur Hall,['exp(x) - 1 - 12.5*sqrt(x + 0.01)'],"[0, 10]","Bohm (1949) ; Goebel & Katz (2008), Electric Propulsion (NASA/JPL)"
+ULTRA_05_SHANNON_WATERFILLING_3D,Telecoms 6G MIMO,Allocation Spectrale KKT Water-Filling de Shannon (3D),"['1/(0.2 + x1) - x3', '1/(0.8 + x2) - x3', 'x1 + x2 - 2.5']","[0.01, 4.0]","Shannon (1949), Proc. IRE ; Cover & Thomas (2006), Information Theory"
+ULTRA_06_BLACKHOLE_HAWKING_TEMP,Astrophysique Relativiste,Transition de Phase Thermodynamique Hawking-Page,['x**4 - 3.0*x**2 + 0.85'],"[0.05, 3.0]","Hawking & Page (1983), Commun. Math. Phys. 87, pp. 577-588"
+ULTRA_07_NEUROMORPHIC_MEMRISTOR,Puces IA Neuromorphiques,Commutation Resistive Memristor Strukov-HP (2D),"['sinh(3.5*x) - 2.2*y', 'x + 0.8*y - 1.4']","[-2, 2]","Chua (1971), IEEE Trans. Circuit Theory ; Strukov et al. (2008), Nature 453"
+ULTRA_08_CHIRAL_PLASMON_COMPLEX,Nanophotonique Chirale (C),Dispersion Plasmonique Complexe avec Poles z*tan(z),['z*tan(z) - 1.5 + 0.6*I'],"[-4, 4]","Maier (2007), Plasmonics: Fundamentals and Applications (Springer)"
+ULTRA_09_TOPO_INSULATOR_EDGE,Materiaux Topologiques,Etats de Bord Proteges Isolant Topologique BHZ,['tanh(2*x) - 0.45*x'],"[-3, 3]","Bernevig, Hughes & Zhang (2006), Science 314, pp. 1757-1761"
+ULTRA_10_TURING_MORPHOGENESIS_2D,Biophysique & Morphogenese,Instabilite de Turing Systeme de Schnakenberg (2D),"['0.1 - x + (x**2)*y', '0.9 - (x**2)*y']","[0, 3]","Turing (1952), Phil. Trans. R. Soc. B ; Schnakenberg (1979), J. Theor. Biol."

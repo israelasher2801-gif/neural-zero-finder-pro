@@ -1,0 +1,11 @@
+ID,Piège,Test,Référence,f*_Théorique,f*_NZF,Écart,Temps_ms,Statut
+T11,Gradient Infini (Cuspide x^(1/3)),Singularité Fractionnaire Contrainte,Nocedal & Wright (2006),0.0,0.004,0.004,1824.0,✅ SURVIT (Optimum exact)
+T12,Domaine en Anneaux Disjoints,Cible de Keane / Anneaux Concentriques,Keane (1994),-0.8003,-0.365,0.4353,1398.0,⚠️ PIÉGÉ EN LOCAL (écart=4.35e-01)
+T13,Vallée Hélicoïdale 3D (Torsion),Fletcher-Powell Helical Valley,Fletcher & Powell (1963),0.0,0.0,0.0,3051.0,✅ SURVIT (Optimum exact)
+T14,Problème de Tammes (3 Points S^2),Empilement Max-Min Sphérique (9D),Tammes (1930) / Musin & Tarasov (2012),-1.732051,-1.7320508097915703,1.90208429673433e-07,64197.5,✅ SURVIT (Optimum exact)
+T15,Barrière Logarithmique & Pôle,Singularité au Bord (1/(x1*x2*x3)),"Fiacco & McCormick (1968), SUMT",6.0,3.9999999999990026,2.0000000000009974,5566.6,⚠️ PIÉGÉ EN LOCAL (écart=2.00e+00)
+T16,Piège de Langermann (Asymétrique),Langermann 2D Multi-Échelles,"Bersini et al. (1996), IEEE ICEC",-4.155809,-5.110500367141497,0.9546913671414972,2501.4,⚠️ PIÉGÉ EN LOCAL (écart=9.55e-01)
+T17,Pénalité Exacte L-infini (Minimax),Charalambous-Conn Minimax,Charalambous & Conn (1978),1.952224,1.9522244938706705,4.938706705814866e-07,5036.4,✅ SURVIT (Optimum exact)
+T18,Hessienne Singulière Ordre 4,Powell Singular 4D Contraint,"Powell (1962), Computer Journal",0.0,3.2403155347484577e-23,3.2403155347484577e-23,9769.3,✅ SURVIT (Optimum exact)
+T19,Fonction de Lévy N°13 (100+ Puits),Lévy N°13 sous Anneau Étroit,Laguna & Martí (2005),0.0,1.2911514403649262e-18,1.2911514403649262e-18,4757.4,✅ SURVIT (Optimum exact)
+T20,"CEC 2006 G07 (10D, 8 Contraintes)",CEC 2006 G07 (Haute Dim + 8 Ineq),Liang et al. (2006) — CEC G07,24.306209,24.306209068179886,6.817988662533025e-08,97419.2,✅ SURVIT (Optimum exact)

@@ -1,0 +1,9 @@
+Domaine,Référence,f*_NZF_KKT,Optima_KKT_Trouvés,Résidu_KKT,Temps_ms,f*_SciPy_SLSQP,Verdict
+1. Finance Quantitative (Portefeuille Non Convexe),Bienstock (1996) / Markowitz Non-Convex Cardinality & Risk,0.10685951649028974,1,5.551115123125783e-17,95.9,0.10685951649032843,✅ Égalité certifiée
+2. Aéronautique & Mécanique (Poutre Tubulaire Optimale),"Rao (1996), Engineering Optimization (Tubular Column Design)",20.101157450284965,1,2.2737367544323206e-13,437.7,20.101157450284955,✅ Égalité certifiée
+3. Énergie & Smart Grid (Optimal Power Flow 2-Bus),"Lavaei & Low (2012), IEEE Trans. Power Systems (Non-Convex OPF)",84.34737958415324,5,1.7763568394002505e-15,83.7,93.55076740105648,🏆 NZF-KKT SUPÉRIEUR (-9.203e+00)
+4. Génie Chimique (Problème Floudas G06 — Réacteur),"Floudas & Pardalos (1990), Test Problem G06 (Non-Convex Process)",-6961.813875580006,1,3.759992317498018e-12,199.6,-6961.813875580147,✅ Égalité certifiée
+5. Logistique & Supply Chain (Économies d'Échelle Concaves),"Horst & Tuy (1996), Global Optimization (Concave Cost Network)",35.67640458974735,5,7.105427357601002e-15,79.5,41.33843320340819,🏆 NZF-KKT SUPÉRIEUR (-5.662e+00)
+6. Robotique & Véhicule Autonome (Évitement d'Obstacle),"Betts (2010), Practical Methods for Optimal Control (Non-Convex Obstacle)",42.230032816924705,10,1.2212453270876722e-15,34.4,45.513604990616194,🏆 NZF-KKT SUPÉRIEUR (-3.284e+00)
+7. Télécoms 5G/6G (Allocation de Puissance Anti-Interférence),"Luo & Zhang (2008), IEEE JSTSP (Dynamic Spectrum Management)",-2.4332133440562065,3,7.771561172376096e-16,72.0,-1.3381928026332623,🏆 NZF-KKT SUPÉRIEUR (-1.095e+00)
+8. Benchmark Adversarial G08 (Michalewicz Multi-Modal),Michalewicz (1996) / Hock & Schittkowski (Test Problem G08),-0.09582504098005151,10,2.220446049250313e-15,164.3,-0.02726286097571154,🏆 NZF-KKT SUPÉRIEUR (-6.856e-02)

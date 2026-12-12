@@ -1,0 +1,13 @@
+ID,Module,Test,Status,Time_s,Detail
+BP01,Bilevel,Stackelberg non-convexe sinusoïdal,PASS,10.395,x=[1.36] | y=[1.514] | Viol=2.78e-13
+BP02,Bilevel,Stackelberg contrainte active Suiveur,PASS,53.207,f=-20.5000 | sum_y=3.000
+BP03,Bilevel,Vallée de Rosenbrock Bi-Niveau,PASS,16.837,x=1.0000 | y=1.0000
+BP04,Bilevel,Smart Grid 1 Leader / 2 Suiveurs,PASS,52.387,p*=6.136 | q*=[5.519 1.725]
+BP05,Bilevel,Taxe Pigouvienne optimale non-linéaire,FAIL,11.822,t*=2.689 | q*=2.314
+BP06,Bilevel,Bi-Niveau 5D contraintes couplées,PASS,106.685,f*=2.3750 | Viol=8.31e-14
+BP07,Pareto,ZDT2 Front concave non-convexe,PASS,12.709,"Pts=[(1.0, 0.0), (-0.0, 1.64), (-0.0, 3.03), (-0.0, 3.85), (-0.0, 3.46)]"
+BP08,Pareto,ZDT3 Front discontinu multi-îlots,FAIL,1.922,Pts=[]
+BP09,Pareto,Front Pareto sur anneau non-convexe,PASS,15.12,"Pts=[(8.0, 0.0), (2.0, 2.0), (0.69, 4.0), (0.14, 6.0), (0.0, 8.0)]"
+BP10,Pareto,Masse vs Déformation sur variété 4D,PASS,41.538,"Pts=[(6.67, 0.22), (5.2, 0.4), (4.49, 0.58), (3.99, 0.77), (3.2, 0.95)]"
+BP11,Pareto,Front Pareto multimodal oscillant 3D,PASS,16.64,"Pts=[(3.25, 0.0), (0.91, 0.37), (0.64, 1.51), (0.0, 2.26), (0.0, 2.5)]"
+BP12,Pareto,Finance non-convexe Rendement/Risque 5D,PASS,42.848,"Pts=[(0.075, 0.025), (0.136, 0.243), (0.144, 0.462), (0.147, 0.681), (0.15, 0.9)]"

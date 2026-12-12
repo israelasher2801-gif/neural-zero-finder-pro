@@ -1,0 +1,9 @@
+id,secteur,nom,equations,bornes,reference
+GD_01_MULTISCALE_1D,Analyse Numerique,Multi-echelles 8 decades (1e-4 a 8500),['(x - 1e-4) * (x - 1.5) * (x - 8500)'],"[-10000, 10000]","Wilkinson (1963), Rounding Errors in Algebraic Processes"
+GD_02_CHIMIE_ACIDE_BASE,Genie Chimique,Equilibre Ionique Acide-Base (13 decades),['x**3 + 1e-5*x**2 - 1e-14*x - 1e-19'],"[1e-12, 10.0]","Butler (1998), Ionic Equilibrium"
+GD_03_ASTRO_LAGRANGE_L1_L3,Aerospatial,"Points de Lagrange L1, L2, L3 Soleil-Terre (JWST)",['x - (1 - 3e-6)*(x + 3e-6)/abs(x + 3e-6)**3 - 3e-6*(x - 1 + 3e-6)/abs(x - 1 + 3e-6)**3'],"[-1000, 1000]","Szebehely (1967), Theory of Orbits"
+GD_04_SEMICONDUCTEUR_DIODE,Microelectronique,Jonction PN Shockley Haute Tension (500V),['1e-12*(exp(38.6*x) - 1) + 100*x - 500'],"[-500, 500]","Shockley (1949), Bell System Tech. J."
+GD_05_POWELL_EXTENDED_2D,Benchmark Litterature,Powell Badly Scaled sur Grand Domaine,"['1e4*x*y - 1', 'exp(-x) + exp(-y) - 1.0001']","[0, 1000]","More, Garbow & Hillstrom (1981), ACM TOMS"
+GD_06_ROBO_WORKSPACE_2D,Robotique Parallele,Espace de Travail Robotique (4m x 4m en mm),"['x**2 + y**2 - 250000', '(x - 300)**2 + (y - 400)**2 - 160000']","[-2000, 2000]","Merlet (2006), Parallel Robots (Springer)"
+GD_07_COMPLEX_POLY_LARGE,Traitement du Signal,Poles Complexes Grande Amplitude,['z**4 - 1000*z**2 + 90000'],"[-1000, 1000]","Oppenheim & Schafer (2009), Discrete-Time Signal Processing"
+GD_08_PLANCK_RAYONNEMENT,Astrophysique,Loi de Planck Spectre Large (nm au m),['x**5 * (exp(14388 / (5778 * x)) - 1) - 1e-16'],"[1e-8, 1.0]","Planck (1901), Annalen der Physik 309(3)"

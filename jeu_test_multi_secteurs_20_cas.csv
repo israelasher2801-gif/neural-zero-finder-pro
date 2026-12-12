@@ -1,0 +1,21 @@
+id;nom;equations;bornes
+IND_01;Robotique_Cinematique_2R_2D;2.4*cos(x) + 1.6*cos(x + y) - 1.5 | 2.4*sin(x) + 1.6*sin(x + y) - 2.0;-3.1416,;  3.1416
+IND_02;Robotique_Singularite_Coude_2D;x**2 + y**2 - 4.0 | (x - 2.0)**2 + y**2 - 4.0;-3.0,;  3.0
+IND_03;Robotique_Plateforme_3D;x**2 + y**2 + z**2 - 9.0 | (x - 2.0)**2 + y**2 + z**2 - 5.0 | x + 2.0*y - z - 1.2;-4.0,;  4.0
+IND_04;Robotique_Stewart_Planaire_4D;x1**2 + x2**2 - 1.0 | x3**2 + x4**2 - 1.0 | (x1 - x3 + 1.2)**2 + (x2 - x4 + 0.5)**2 - 2.5 | x1 + x3 - 0.4;-1.5,;  1.5
+IND_05;Robotique_Manipulateur_6D;cos(x1) + cos(x2) + cos(x3) - 1.4 | sin(x1) + sin(x2) + sin(x3) - 1.1 | cos(x4) + cos(x5) + cos(x6) - 1.3 | sin(x4) + sin(x5) + sin(x6) - 0.9 | x1 - x4 + 0.3 | x2 - x5 - 0.2;-3.1416,;  3.1416
+IND_06;Thermo_VanDerWaals_3Phases_1D;(x + 3.0/(x**2 + 1e-12))*(x - 0.333333) - 0.85*0.35;0.38,;  3.5
+IND_07;Thermo_Point_Critique_Ordre3_1D;(x - 1.0)**3 + 0.0001*(x - 1.0);0.0,;  2.0
+IND_08;Chimie_Azeotrope_Binaire_2D;x*exp(1.4*(1 - x)**2) - y*exp(0.9*(1 - y)**2) | x + y - 1.1;0.05,;  1.2
+IND_09;Chimie_Equilibre_Dissociation_3D;x + 2*y - 2.0 | y + z - 1.5 | z - 0.25*x*y**2;0.01,;  2.5
+IND_10;Combustion_Haute_Temp_5D;x1 + x2 + x4 - 2.5 | 2*x1 + x2 + 2*x3 + x5 - 8.0 | x1*x3 - 0.04*x2**2 | x4*x5 - 1e-5*x1 | x1 + x2 + x3 + x4 + x5 - 6.5;0.0,;  6.5
+IND_11;Elec_Diode_Tunnel_Multi_1D;x**3 - 6*x**2 + 11*x - 5.8 - 0.2*sin(4*x);0.0,;  4.5
+IND_12;Elec_LoadFlow_2Noeuds_2D;x*sin(y) - 0.45 | x**2 - x*cos(y) - 0.25;0.1,;  1.8;  -1.5;  1.5
+IND_13;Elec_Bifurcation_Tension_3D;x**2 + y**2 - 1.2*z | x*y - 0.35 | z - 1.1*cos(x) - 0.5;-2.0,;  2.0
+IND_14;Elec_Circuits_Couples_4D;tanh(5*x1) + 0.4*x2 - 0.3 | tanh(5*x2) + 0.4*x3 + 0.2 | tanh(5*x3) + 0.4*x4 - 0.1 | tanh(5*x4) + 0.4*x1 - 0.2;-2.0,;  2.0
+IND_15;Elec_Oscillateur_NonLineaire_3D;x - x**3 - 0.3*y + 0.2*z | y - y**3 - 0.3*z + 0.2*x | z - z**3 - 0.3*x + 0.2*y;-1.8,;  1.8
+IND_16;Finance_TRI_Multiples_1D;-100 + 360/(1 + x) - 431/(1 + x)**2 + 171.6/(1 + x)**3;-0.5,;  1.5
+IND_17;Finance_Option_Barriere_Raide_1D;0.5*(1 + tanh(40*(x - 1.05))) + 0.3*x - 0.85;0.0,;  2.0
+IND_18;Finance_Calibration_Smile_2D;exp(-0.5*(x - 0.15)**2) + tanh(6*y) - 1.05 | x**2 + 0.6*y**2 - 1.1*x*y - 0.35;-2.5,;  2.5
+IND_19;Finance_Portefeuille_NonConvexe_3D;x**3 - 2*x + y - 0.2 | y**3 - 2*y + z + 0.1 | x + y + z - 1.0;-2.0,;  2.0
+IND_20;Energie_Reseau_Hybride_3D;x*exp(-0.3*x) + 0.4*sin(3*y) - 0.5 | y**2 + z**2 - 2.5 | x + y - z - 0.4;-2.5,;  2.5

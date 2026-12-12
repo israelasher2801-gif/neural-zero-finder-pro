@@ -1,0 +1,11 @@
+ID,Outil,Domaine,Référence,Nb_Solutions,Optimum_x,Résidu,Temps_ms,Statut
+I01,nzf.inverse_design,Photonique : Coupleur Silicium 50/50 Coût Min,"Reed (2008), Silicon Photonics",5,[1.1109 0.4713],3.3325525297182486,3448.1,✅ 5 design(s) exact(s)
+I02,nzf.inverse_design,Robotique 3-DDL : Bras Articulaire Énergie Min,"Siciliano et al. (2009), Robotics",7,[-0.3466  1.3438  0.54  ],3.4118600393173906,7038.4,✅ 7 design(s) exact(s)
+I03,nzf.inverse_design,Aérodynamique : Portance Cible & Traînée Min,"Anderson (2010), Fundamentals of Aerodynamics",4,[1.0733 5.    ],0.11310964041395258,2304.7,✅ 4 design(s) exact(s)
+I04,nzf.inverse_design,Génie Chimique : Conversion CSTR 85% & Volume Min,"Fogler (2016), Elements of Chemical Reaction Eng.",0,N/A,,4196.4,⚠️ Non trouvé
+I05,nzf.inverse_design,Électronique : Filtre RLC Résonance Exacte & Masse Min,"Sedra & Smith (2015), Microelectronic Circuits",4,[0.1667 0.06   0.5   ],2.0666666667613787,6678.2,✅ 4 design(s) exact(s)
+I06,nzf.inverse_design,Batteries Li-Ion : Capacité Cible & Échauffement Min,"Plett (2015), Battery Management Systems",2,[3.52 2.88],20.07039998864129,592.4,✅ 2 design(s) exact(s)
+I07,nzf.inverse_design,Optique : Lentille Doublet Achromatique Focale Cible,"Born & Wolf (1999), Principles of Optics",1,[-0.6     0.9167],2.3504166666666455,734.9,✅ 1 design(s) exact(s)
+I08,nzf.inverse_design,Spatial : Orbite Héliosynchrone & Carburant Min,"Vallado (2013), Fundamentals of Astrodynamics",4,[500.       1.6127],5.141907512130564,2677.6,✅ 4 design(s) exact(s)
+I09,nzf.inverse_design,Acoustique : Absorbeur Helmholtz Fréquence Cible,"Kinsler et al. (2000), Fundamentals of Acoustics",4,[0.01   0.0349 0.02  ],0.13442944891970984,7488.4,✅ 4 design(s) exact(s)
+I10,nzf.inverse_design,Finance : Portefeuille Rendement Exact 18% & Risque Min,Markowitz (1952) / Bienstock (1996),1,[0.262  0.4387 0.2994],0.11849922839506172,2579.0,✅ 1 design(s) exact(s)

@@ -1,0 +1,41 @@
+ID,Domaine,Référence,f*_NZF,Optima,Temps_ms,f*_SciPy,Verdict
+1,Finance : Portefeuille Non Convexe,Bienstock (1996),0.1014624871450194,1,129.0,0.10146248714504576,✅ Égalité certifiée
+2,Énergie : Optimal Power Flow (OPF),Lavaei & Low (2012),83.34741653915823,5,102.7,92.7154562589621,🏆 NZF GAGNE (-9.37e+00)
+3,Génie Chimique : Floudas G06,Floudas & Pardalos (1990),-6961.813875580096,1,299.7,-6961.813875580147,✅ Égalité certifiée
+4,Télécoms 5G : Sum-Rate Interférence,Luo & Zhang (2008),-2.6445224377234138,3,97.8,-1.4296407888722378,🏆 NZF GAGNE (-1.21e+00)
+5,Logistique : Coûts Concaves,Horst & Tuy (1996),37.2764045897475,5,94.4,41.36097449264045,🏆 NZF GAGNE (-4.08e+00)
+6,Robotique : Évitement Obstacle,Betts (2010),41.34504922538706,10,67.2,43.600230145285785,🏆 NZF GAGNE (-2.26e+00)
+7,Aéronautique : Poutre Tubulaire,Rao (1996),20.101157450284973,1,537.4,20.101157450284955,✅ Égalité certifiée
+8,Adversarial : Michalewicz G08,Michalewicz (1996),-0.09582504098005151,10,462.7,-0.02726286097571154,🏆 NZF GAGNE (-6.86e-02)
+9,Raffinage : Pooling Bilinéaire,Haverly (1978),,0,280.6,-1649.9999955906537,⚠️ Non trouvé
+10,Mécanique : Ressort Compression,Arora (1989),0.012665232788329414,1,808.5,0.012665232788529317,✅ Égalité certifiée
+11,Économie : Tarification Non Linéaire,Tirole (1988),-17.525808427490883,3,56.4,-17.270556823216047,🏆 NZF GAGNE (-2.55e-01)
+12,Optique : Réseau de Bragg,Macleod (2010),0.8,24,61.5,,🏆 NZF GAGNE (SciPy échoue)
+13,Calibration IA : Rastrigin Contraint,Rastrigin (1974),1.9899181187112802,59,141.9,1.9899181187113015,✅ Égalité certifiée
+14,Biotech : Dosage Optimal (Hill),Goutelle et al. (2008),-8.158814079563914,6,99.4,-8.158814079563914,✅ Égalité certifiée
+15,Hydroélectrique : Valve-Point,Walters & Sheble (1993),132.46291688925677,2,27.3,132.46291688925737,✅ Égalité certifiée
+16,DeFi / Crypto : Arbitrage AMM,Angeris et al. (2020),14.758714510640619,1,57.1,14.758714510640619,✅ Égalité certifiée
+17,Aérospatial : Transfert Orbital,Vallado (2013),,0,194.4,0.18621233691250005,⚠️ Non trouvé
+18,Géométrie : Empilement Cercles,Szabo et al. (2007),-1.9093129111764044,6,165.3,-0.2393136749274759,🏆 NZF GAGNE (-1.67e+00)
+19,Vallée Étroite : Rosenbrock Cercle,Rosenbrock (1960),0.00861565065991338,6,129.6,0.008615650659911576,✅ Égalité certifiée
+20,Piège Extrême : Eggholder Contraint,Whitley et al. (1996),-102.11551784089579,149,164.0,-19.61245301188593,🏆 NZF GAGNE (-8.25e+01)
+21,Semi-conducteurs : Lithographie EUV & Rendement,"Mack (2007), Fundamental Principles of Optical Lithography",-93.84967942146011,3,739.0,-93.43406498028924,🏆 NZF GAGNE (-4.16e-01)
+22,Hydrogène Vert : Électrolyseur PEM & Courant,"Carmo et al. (2013), Int. J. Hydrogen Energy",-0.04550949285691264,1,2183.0,-0.045509492856926195,✅ Égalité certifiée
+23,Batteries Lithium-Ion : Charge Rapide & Vieillissement,"Plett (2015), Battery Management Systems",18.243359880658296,1,313.3,18.2433598806583,✅ Égalité certifiée
+24,Radar & Défense : Synthèse de Faisceau (Beamforming),"Van Trees (2002), Optimum Array Processing",0.3341252618247436,5,984.9,0.8256741617764486,🏆 NZF GAGNE (-4.92e-01)
+25,Assurance & Actuariat : Réassurance & Ruine (Cramér),"Asmussen & Albrecher (2010), Ruin Probabilities",0.7575545366429781,1,161.3,0.7575545366429818,✅ Égalité certifiée
+26,Dessalement Osmose Inverse : Pression & Récupération,"Elimelech & Phillip (2011), Science",-6.6187030607204465,1,1165.3,-6.618703060720531,✅ Égalité certifiée
+27,IA Quantique : Angle de Circuit Variationnel (VQE),"Peruzzo et al. (2014), Nature Communications",-3.3342264865595728,15,356.4,-1.8,🏆 NZF GAGNE (-1.53e+00)
+28,Éolien Offshore : Espacement Turbines & Effet de Sillage,"Jensen (1983) / Kusiak & Song (2010), Renewable Energy",-11.130864197530865,1,114.6,-11.130864197530864,✅ Égalité certifiée
+29,Agro-Industrie : Formulation Nutritionnelle Non Linéaire,Dantzig (1990) / Nonlinear Diet & Synergies,21.119263508765165,1,2161.9,21.119263508765577,✅ Égalité certifiée
+30,Aérodynamique : Profil d'Aile & Traînée Induite,"Anderson (2010), Fundamentals of Aerodynamics",-0.3884973501504629,1,2279.3,-0.3884973501504731,✅ Égalité certifiée
+31,Captage Carbone (CCS) : Absorption Amine & Régénération,"Rochelle (2009), Science (Amine Scrubbing)",102.82066420009943,5,805.2,,🏆 NZF GAGNE (SciPy échoue)
+32,Data Centers : Refroidissement Liquide & PUE Minimal,"Dayarathna et al. (2016), IEEE Comm. Surveys",7.509052981972499,1,523.2,7.5090529819725,✅ Égalité certifiée
+33,Traitement d'Image / Vision : Débruitage Non Convexe (TV-Lp),"Chan & Esedoglu (2005), SIAM J. Appl. Math.",7.225055379757568,5,417.6,9.221555021269582,🏆 NZF GAGNE (-2.00e+00)
+34,Acoustique & Automobile : Réduction Bruit Habitacle,"Nelson & Elliott (1992), Active Control of Sound",0.9688075088673467,1,346.2,0.9688075088673472,✅ Égalité certifiée
+35,Métallurgie & Alliages : Trempe Thermique & Dureté,"Bhadeshia (2001), Bainite in Steels",-41.800250001147894,5,1244.9,-41.80025000114784,✅ Égalité certifiée
+36,Ferroviaire & Fret : Régulation Vitesse & Énergie,"Howlett (2000), Automatica (Optimal Train Control)",536.0766371692986,1,432.6,536.0766371692888,✅ Égalité certifiée
+37,Géothermie Profonde : Doublet & Pompage (COP),"Tester et al. (2006), MIT Geothermal Report",2.315993783081056,1,346.1,2.3159937830810557,✅ Égalité certifiée
+38,Imagerie Médicale IRM : Optimisation Séquence RF,"Bernstein et al. (2004), Handbook of MRI Pulse Sequences",-1.2879668959085593,3,394.4,-1.2879668959085626,✅ Égalité certifiée
+39,Solaire Photovoltaïque : MPPT Multi-Pics (Ombrage Partiel),"Esram & Chapman (2007), IEEE Trans. Energy Conversion",-190.0596127728353,1,624.3,-190.05961277283524,✅ Égalité certifiée
+40,Spatial : Rendez-vous Orbital & Impulsion Bi-Impulsive,"Prussing & Conway (2012), Orbital Mechanics",-7.097502964142567,29,2829.7,,🏆 NZF GAGNE (SciPy échoue)

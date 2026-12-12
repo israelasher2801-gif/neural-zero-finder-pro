@@ -1,0 +1,11 @@
+id;nom;equations;bornes
+PHOT_01;Guide_Ondes_Planaire_TE_1D;tan(x) - sqrt(25 - x**2)/(x + 1e-12);0.05, 4.95
+PHOT_02;Guide_Ondes_Planaire_TM_1D;tan(x) - 2.25*sqrt(36 - x**2)/(x + 1e-12);0.05, 5.95
+PHOT_03;Fibre_Saut_Indice_Couplage_2D;x*tan(x) - y | x**2 + y**2 - 36;0.05, 5.95
+PHOT_04;Microring_Resonator_Finesse_1D;1/(1 + 400*sin(3*x)**2) - 0.15;-4.0, 4.0
+PHOT_05;Plasmon_Surface_Interface_1D;exp(-2*x) + 0.35*x - 0.85;-1.0, 4.0
+PHOT_06;Reseau_Bragg_Fibre_FBG_1D;sinh(sqrt(4 - x**2)) - 0.5*sqrt(4 - x**2)*cosh(sqrt(4 - x**2)) - 0.1*x;-1.95, 1.95
+PHOT_07;Coupleur_Directionnel_2D;sin(4*x)*cosh(y) - 0.4*x | cos(4*y)*sinh(x) - 0.4*y;-3.0, 3.0
+PHOT_08;Cavite_Fabry_Perot_Bistable_1D;x*(1 + 15*(x - 1.2)**2) - 2.5;0.0, 3.0
+PHOT_09;Guide_HyperFrequence_3D;x**2 + y**2 - z**2 | sin(2*x) - 0.5*y | cos(2*y) - 0.5*x;-3.5, 3.5
+PHOT_10;Metamateriau_Dispersion_3D;x*tan(x) - z | y*tanh(y) - z | x**2 + y**2 - 12;0.1, 3.4
