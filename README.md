@@ -1,3 +1,13 @@
+> **New Release Announcement — Neural Zero Finder PRO v18.0 (December 2026)**
+> The sequel framework **NZF-PRO v18.0**—introducing global multi-branch boundary value solvers (`nzf.bvp_multi`), nonlinear Sturm–Liouville eigenvalue quantization, and initialization-free ODE / hidden-state dynamical system identification (`nzf.fit_ode`, `nzf.fit_ode_hidden_state`) validated across **37 certified benchmarks** and **3 real-world demonstrators**—is now officially published as a research preprint:
+> - **Zenodo Official DOI:** `10.5281/zenodo.25148315` (https://doi.org/10.5281/zenodo.25148315)
+> - **HAL Open Archive:** `hal-05906848v1` (https://hal.science/hal-05906848v1)
+
+> - *Licensing & Access Notice:* While **v17.6.0** remains available here for verification and academic citation (`DOI: 10.5281/zenodo.25136440` | `hal-05906685v1`), the **v18.0 source code is currently maintained under private/proprietary copyright**. For academic collaborations, benchmark evaluations, or industrial licensing inquiries, please contact `israelasher2801@gmail.com`.
+
+---
+
+
 **Official Zenodo DOI:** `10.5281/zenodo.25136440` (https://doi.org/10.5281/zenodo.25136440) | **HAL Preprint:** `hal-05906685v1` (https://hal.science/hal-05906685v1) | **License:** MIT
 
 
