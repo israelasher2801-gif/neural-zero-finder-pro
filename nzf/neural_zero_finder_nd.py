@@ -59,7 +59,7 @@ def construire_systeme_nd(expressions_str, noms_vars=None):
     symboles = [sp.Symbol(nom, real=True) for nom in noms_vars]
     autorises = {
         "sin": sp.sin, "cos": sp.cos, "tan": sp.tan,
-        "asin": sp.asin, "acos": sp.acos, "atan": sp.atan,
+        "asin": sp.asin, "acos": sp.acos, "atan": sp.atan, "asinh": sp.asinh, "acosh": sp.acosh, "atanh": sp.atanh, "atan2": sp.atan2,
         "sinh": sp.sinh, "cosh": sp.cosh, "tanh": sp.tanh,
         "exp": sp.exp, "log": sp.log, "sqrt": sp.sqrt,
         "abs": sp.Abs, "Abs": sp.Abs, "sign": sp.sign,
@@ -74,9 +74,9 @@ def construire_systeme_nd(expressions_str, noms_vars=None):
     if extra:
         raise ValueError(f"Variables non autorisees : {extra}. Attendues : {noms_vars}")
 
-    f_raws = [sp.lambdify(symboles, e, modules=["numpy"]) for e in exprs]
+    f_raws = [sp.lambdify(symboles, e, modules=["numpy", "scipy"]) for e in exprs]
     j_raws = [
-        [sp.lambdify(symboles, _nettoyer_derivees_nd(sp.diff(e, s)), modules=["numpy"]) for s in symboles]
+        [sp.lambdify(symboles, _nettoyer_derivees_nd(sp.diff(e, s)), modules=["numpy", "scipy"]) for s in symboles]
         for e in exprs
     ]
 
@@ -114,7 +114,7 @@ def analyser_symetries_nd(symboles, exprs, mins, maxs):
     use_sym = [False] * d
 
     try:
-        f_num = sp.lambdify(symboles, exprs, modules=["numpy"])
+        f_num = sp.lambdify(symboles, exprs, modules=["numpy", "scipy"])
         rng = np.random.default_rng(12345)
         u = rng.uniform(0.05, 0.98, size=(256, d))
         mins_a, maxs_a = np.asarray(mins, dtype=float), np.asarray(maxs, dtype=float)
@@ -287,7 +287,7 @@ class GestionnaireSirenND:
         self.mins = np.asarray(mins, dtype=float)
         self.maxs = np.asarray(maxs, dtype=float)
         y_scale = float(np.quantile(pot_vals, 0.90))
-        if not math.isfinite(y_scale) or y_scale < 1e-12:
+        if not math.isfinite(y_scale) or y_scale < 1e-18:
             y_scale = max(float(np.max(pot_vals)), 1e-6)
         self.y_scale = y_scale
 
@@ -334,7 +334,7 @@ def choisir_points_actifs_nd(modele, mins, maxs, deja_pris, n_new, n_cand=4096, 
     d = len(mins)
     cand = echantillonner_sobol_nd(mins, maxs, n_cand, seed=seed)
     moy, inc = modele.predire(cand)
-    echelle = max(modele.y_scale, 1e-12)
+    echelle = max(modele.y_scale, 1e-18)
     score = 1.0 / (moy / echelle + 0.03) + 2.0 * (inc / echelle)
 
     diag = float(np.linalg.norm(np.asarray(maxs) - np.asarray(mins)))
@@ -368,11 +368,11 @@ def newton_raphson_vectorise_nd(eval_F, eval_J, germes, mins, maxs, tol=1e-11, m
     marge = 1e-6 * (maxs_a - mins_a)
     eye_d = np.eye(d, dtype=float)
 
-    # 1. Calcul de l'echelle typique de chaque equation (gere 1e-15 comme 1e15)
+    # 1. Calcul de l'echelle typique robuste (mediane) de chaque equation
     F_init = eval_F(pts)
     valides_init = np.all(np.isfinite(F_init), axis=1)
     if np.any(valides_init):
-        f_scale = np.quantile(np.abs(F_init[valides_init]), 0.90, axis=0)
+        f_scale = np.quantile(np.abs(F_init[valides_init]), 0.50, axis=0)
         f_scale = np.where((~np.isfinite(f_scale)) | (f_scale <= 0.0), 1.0, f_scale)
     else:
         f_scale = np.ones(d, dtype=float)
@@ -385,10 +385,11 @@ def newton_raphson_vectorise_nd(eval_F, eval_J, germes, mins, maxs, tol=1e-11, m
             break
         cur = pts[actifs]
         F = eval_F(cur)
-        # 2. Norme normalisee par l'echelle de chaque composante
+        # 2. Double critere : norme normalisee <= tol ET residu brut <= 1e-5
         normes = np.linalg.norm(F / f_scale, axis=1)
+        res_brut = np.max(np.abs(F), axis=1)
 
-        ok_mask = np.isfinite(normes) & (normes <= tol)
+        ok_mask = np.isfinite(normes) & (normes <= tol) & (res_brut <= 1e-5)
         if np.any(ok_mask):
             for p_ok in cur[ok_mask]:
                 if np.all(p_ok >= mins_a - marge) and np.all(p_ok <= maxs_a + marge):
@@ -405,7 +406,7 @@ def newton_raphson_vectorise_nd(eval_F, eval_J, germes, mins, maxs, tol=1e-11, m
 
         J_norm = J / f_scale[None, :, None]
         dets = np.abs(np.linalg.det(J_norm))
-        reg = np.where((~np.isfinite(dets)) | (dets < 1e-12), 1e-6, 0.0)
+        reg = np.where((~np.isfinite(dets)) | (dets < 1e-18), 1e-6, 0.0)
         J_reg = J + (reg[:, None, None] * f_scale[None, :, None]) * eye_d[None, :, :]
 
         try:
@@ -439,10 +440,11 @@ def newton_raphson_vectorise_nd(eval_F, eval_J, germes, mins, maxs, tol=1e-11, m
         return np.empty((0, d))
 
     sol_arr = np.asarray(solutions, dtype=float)
-    # 3. Verification finale avec la norme normalisee par composante
+    # 3. Verification finale stricte (normalisee ET brute)
     F_verif = eval_F(sol_arr)
     n_verif = np.linalg.norm(F_verif / f_scale, axis=1)
-    sol_arr = sol_arr[np.isfinite(n_verif) & (n_verif <= tol * 10)]
+    r_verif = np.max(np.abs(F_verif), axis=1)
+    sol_arr = sol_arr[np.isfinite(n_verif) & (n_verif <= tol * 10) & (r_verif <= 1e-5)]
     if len(sol_arr) == 0:
         return np.empty((0, d))
 

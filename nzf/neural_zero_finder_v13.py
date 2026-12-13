@@ -21,6 +21,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import sympy as sp
+import scipy.special as sp_spec
 import tensorflow as tf
 from scipy.optimize import brentq, minimize_scalar
 
@@ -43,6 +44,8 @@ def construire_fonctions(source):
         "exp": sp.exp, "log": sp.log, "sqrt": sp.sqrt,
         "abs": sp.Abs, "Abs": sp.Abs, "sign": sp.sign,
         "pi": sp.pi, "E": sp.E,
+        "besselj": sp.besselj, "bessely": sp.bessely,
+        "besseli": sp.besseli, "besselk": sp.besselk,
     }
     expr = sp.sympify(source, locals=autorises)
     extra = expr.free_symbols - {X}
@@ -51,9 +54,10 @@ def construire_fonctions(source):
 
     d1_expr = _nettoyer_derivees_singulieres(sp.diff(expr, X))
     d2_expr = _nettoyer_derivees_singulieres(sp.diff(d1_expr, X))
-    f_raw = sp.lambdify(X, expr, modules=["numpy"])
-    df_raw = sp.lambdify(X, d1_expr, modules=["numpy"])
-    d2f_raw = sp.lambdify(X, d2_expr, modules=["numpy"])
+    _mods_np = [{"exp": lambda z: np.exp(np.clip(z, -650.0, 650.0)), "cosh": lambda z: np.cosh(np.clip(z, -650.0, 650.0)), "sinh": lambda z: np.sinh(np.clip(z, -650.0, 650.0))}, "numpy", {"besselj": sp_spec.jv, "bessely": sp_spec.yv, "besseli": sp_spec.iv, "besselk": sp_spec.kv}]
+    f_raw = sp.lambdify(X, expr, modules=_mods_np)
+    df_raw = sp.lambdify(X, d1_expr, modules=_mods_np)
+    d2f_raw = sp.lambdify(X, d2_expr, modules=_mods_np)
 
     cache_f, cache_df, cache_d2f = {}, {}, {}
 
@@ -101,7 +105,7 @@ def construire_fonctions(source):
     )
 
 def analyse_symbolique(expr, gauche=-10.0, droite=10.0):
-    f_tmp = sp.lambdify(X, expr, modules=["numpy"])
+    f_tmp = sp.lambdify(X, expr, modules=["numpy", {"besselj": sp_spec.jv, "bessely": sp_spec.yv, "besseli": sp_spec.iv, "besselk": sp_spec.kv}])
     max_abs = max(abs(float(gauche)), abs(float(droite)), 1.0)
     pts_base = np.array([0.137, 0.419, 0.873, 1.531, 2.719, 4.123, 7.891, 13.457])
     pts_dom = np.linspace(1e-5 * max_abs, max_abs, 32769)

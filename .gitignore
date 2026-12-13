@@ -1,7 +1,8 @@
 __pycache__/
 *.py[cod]
+*.log
 *.bak
-*.egg-info/
-dist/
-build/
-.ipynb_checkpoints/
+*~
+tmp_*.png
+.venv/
+venv/
