@@ -12,14 +12,17 @@ Solveur hybride neuro-symbolique et spectral pour la **recherche globale de raci
 
 L'article scientifique présentant l'évolution **Neural Zero Finder PRO v19.0** (résolution d'EDP elliptiques 2D multi-branches, Navier-Stokes stationnaire jusqu'à $Re = 1\,000$ et systèmes complexes $\mathbb{C}^n$) est finalisé.
 
-* 📄 **Article scientifique v19.0 (PDF) :** *[Insérer le lien Zenodo v19.0]* | *[Insérer le lien HAL v19.0]*
+* 📄 **Article scientifique v19.0 (PDF) :** DOI Zenodo `10.5281/zenodo.25179872` | HAL `hal-05907472v1`
+
+
 
 | Domaine de Benchmark | Neural Zero Finder PRO v19.0 | SciPy (`scipy.optimize.root`) | Avantage NZF PRO v19.0 |
 | :--- | :---: | :---: | :---: |
-| **50 Duels Cruels EDP 2D (5D–6D modales)** | **506 branches certifiées** *(38/50 victoires)* | 290 branches *(50 départs Sobol)* | **+74,5 %** *(jusqu'à +295,2 % sur Hénon radial)* |
+| **50 Duels Cruels EDP 2D (5D–6D modales)** | **510 branches certifiées** *(5/5 familles gagnées)* | 287 branches *(50 départs Sobol)* | **+77,7 %** *(jusqu'à +295,2 % sur Hénon radial)* |
 | **Navier-Stokes 2D Stationnaire ($Re = 1\,000$)** | **Converge ($6,43 \times 10^{-13}$)** en **801,5 ms** | **Diverge** ($2,67 \times 10^{-1}$) en 9 596,9 ms | **Seul à converger** + **12× plus rapide** |
 | **20 Benchmarks Pathologiques (Littérature)** | **1 129 solutions certifiées** | 184 solutions *(0/64 sur Powell singulier)* | **6,1× plus de solutions** certifiées |
 | **Systèmes Complexes ($\mathbb{C}^n$)** | **48 racines certifiées** | 45 racines *(64 départs Sobol)* | **100 % des racines** complexes localisées |
+
 
 > **🔒 Note sur la Propriété Intellectuelle :** Ce dépôt GitHub est figé sur le socle open-source **v17.6.0** (licence MIT). Les moteurs spectraux et complexes avancés **v19.0+** font l'objet d'une distribution propriétaire fermée et ne sont pas publiés ici.
 
