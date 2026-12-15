@@ -4,28 +4,27 @@ Solveur hybride neuro-symbolique et spectral pour la **recherche globale de raci
 
 * **Licence :** MIT
 * **Socle Open-Source :** v17.6.0 (Dépôt figé)
-* **DOI Zenodo (v17.6.0) :** `10.5281/zenodo.25136440`
-* **Référence HAL (v17.6.0) :** `hal-05906685v1`
+* **DOI Zenodo (v17.6.0) :** [`10.5281/zenodo.25136440`](https://doi.org)
 ---
 
 ## 🚀 Nouveauté Scientifique : Noyau Souverain v20.0 (Décembre 2026)
 
 L'article scientifique présentant **Neural Zero Finder PRO v20.0** (noyau neuro-spectral **100 % souverain sans dépendance à SciPy**, EDP non linéaires 3D multi-branches, continuation complexe $\mathbb{R} \to \mathrm{Fold} \to \mathbb{C}$, équilibres MHD Tokamak et tourbillons quantifiés 3D) est publié :
 
-* 📄 **Article scientifique v20.0 (PDF)** : DOI Zenodo `10.5281/zenodo.25227412` | HAL `hal-05909619v1`
+* 📄 **Article scientifique v20.0 (PDF)** : DOI Zenodo [`10.5281/zenodo.25227412`](https://doi.org)
 
 | Campagne Souveraine (Zéro SciPy) | NZF PRO v20.0 | SciPy-64 Sobol | Avantage NZF PRO v20.0 |
 | :--- | :--- | :--- | :--- |
 | **124 Duels Souverains (18 familles)** | **4 856 solutions certifiées** | 1 813 solutions | **+167,8 %** (0 dépendance SciPy) |
 | **Continuation 3D ($\mathbb{R} \to \mathrm{Fold} \to \mathbb{C}$)** | Fold $\lambda_c = 9{,}875338 \to \mathbb{C}$ ($\sim 10^{-13}$) | Échec au point de retournement | **Seul à franchir le mur complexe** |
 | **Turing 3D Couplé ($1\,458 \times 1\,458$)** | **25 motifs 3D** ($4\text{V}/0\text{E}/0\text{D}$) | 13 motifs | **+92,3 %** (double bloc Kronecker) |
+---
 
-## 📢 Nouveauté Scientifique : Benchmarks v19.0 (Décembre 2026)
+## 🚀 Nouveauté Scientifique : Benchmarks v19.0 (Décembre 2026)
 
-L'article scientifique présentant l'évolution **Neural Zero Finder PRO v19.0** (résolution d'EDP elliptiques 2D multi-branches, Navier-Stokes stationnaire jusqu'à $Re = 1\,000$ et systèmes complexes $\mathbb{C}^n$) est finalisé.
+L'article scientifique présentant l'évolution **Neural Zero Finder PRO v19.0** (résolution d'EDP elliptiques 2D multi-branches, Navier–Stokes stationnaire jusqu'à $Re = 1\,000$ et systèmes complexes $\mathbb{C}^n$) est finalisé :
 
-* 📄 **Article scientifique v19.0 (PDF) :** DOI Zenodo `10.5281/zenodo.25179872` | HAL `hal-05907472v1`
-
+* 📄 **Article scientifique v19.0 (PDF)** : DOI Zenodo [`10.5281/zenodo.25179872`](https://doi.org)
 
 | Domaine de Benchmark | Neural Zero Finder PRO v19.0 | SciPy (`scipy.optimize.root`) | Avantage NZF PRO v19.0 |
 | :--- | :---: | :---: | :---: |
