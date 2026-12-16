@@ -1,5 +1,10 @@
 # Neural Zero Finder PRO
 
+> **🏢 Édition Commerciale & Industrielle (v22.2.0 — Binaires Windows & Linux)**
+> Vous recherchez le moteur binaire souverain haute performance (zéro dépendance SciPy, **99,58 % de convergence** sur 4 420 benchmarks) pour les **Batteries Li-Ion I(V)**, la **Calibration Inverse Adjointe**, la **MHD 3D**, la **Photonique / Vortex Quantiques** ou la **Finance Quantitative** ?
+> 👉 **[Accéder à la vitrine officielle NZF PRO Enterprise, aux 5 démonstrations métiers et au Défi Gratuit 48h](https://github.com/israelasher2801-gif/neural-zero-finder-pro-enterprise)**
+
+
 Solveur hybride neuro-symbolique et spectral pour la **recherche globale de racines de systèmes non linéaires N-D** et l'**optimisation sous contraintes (KKT)** sans initialisation manuelle.
 
 * **Licence :** MIT
