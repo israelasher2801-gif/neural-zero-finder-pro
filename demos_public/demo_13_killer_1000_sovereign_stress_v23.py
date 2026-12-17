@@ -3,7 +3,7 @@ import json, subprocess, sys, time, numpy as np
 assert 'scipy' not in sys.modules, "VIOLATION SOUVERAINETE : SciPy detecte !"
 import neural_zero_finder_pro as nzf
 from demos_public.killer_100_hardcore_series2_v23 import extract_sol
-from demos_public.killer_100_series3_v23 import v23_equilibrated_fallback
+from nzf_v24_core import v24_smart_route
 
 def generate_1000_killer_suite(seed=2026):
     rng = np.random.default_rng(seed)
@@ -195,9 +195,7 @@ if __name__ == '__main__':
             stats[sec] = {'s_ok': 0, 'n_ok': 0, 's_ms': 0.0, 'n_ms': 0.0}
         F, x0 = fn()
         t0 = time.perf_counter()
-        sol = extract_sol(router.solve_auto(F, x0.copy()), x0.copy())
-        if not (np.all(np.isfinite(sol)) and np.linalg.norm(F(sol)) < 1e-6):
-            sol = v23_equilibrated_fallback(F, x0.copy())
+        sol = v24_smart_route(router, F, x0.copy())
         dt = (time.perf_counter() - t0) * 1000.0
         r_n = float(np.linalg.norm(F(sol))) if np.all(np.isfinite(sol)) else float('inf')
         ok_n = bool(np.isfinite(r_n) and r_n < 1e-6)

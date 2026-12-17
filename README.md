@@ -8,17 +8,17 @@
 
 | Industrial Sector (100 cases each) | SciPy (`hybr`+`lm`+`trf`) | NZF PRO v23.0 (Sovereign) | Mean Time (NZF) |
 | :--- | :---: | :---: | :---: |
-| **01. Semiconductors TCAD (PN Junction)** | 100 / 100 | **100 / 100** | 22.1 ms |
-| **02. Li-Ion Batteries (-20 °C Fast Charge)** | 5 / 100 | **100 / 100** | **8.7 ms** |
-| **03. Smart Grids (AC OPF IEEE-30)** | 94 / 100 | **94 / 100** | 74.1 ms |
-| **04. Plasma Physics (Troesch Stiff)** | 100 / 100 | **100 / 100** | 9.1 ms |
-| **05. Combustion & Thermal Runaway (Bratu)** | 100 / 100 | **100 / 100** | 1.3 ms |
-| **06. Chemical Engineering (Powell Scale)** | 100 / 100 | **99 / 100** | 3.7 ms |
-| **07. Nuclear & Radiative Transfer (H-Eq)** | 100 / 100 | **100 / 100** | 1.7 ms |
-| **08. Nonlinear Mechanics (Buckling)** | 100 / 100 | **100 / 100** | **1.1 ms** |
-| **09. Hydrodynamics (Forchheimer Turbulent)** | 100 / 100 | **100 / 100** | 5.5 ms |
-| **10. Quantitative Finance (Leland PDE)** | 100 / 100 | **100 / 100** | 0.9 ms |
-| **TOTAL (1,000 Industrial Benchmarks)** | **899 / 1000 (89.9%)** | **993 / 1000 (99.3%)** | — |
+| **01. Semiconductors TCAD (PN Junction)** | 100 / 100 | **100 / 100** | **8.8 ms** |
+| **02. Li-Ion Batteries (-20 °C Fast Charge)** | 5 / 100 | **100 / 100** | **4.8 ms** |
+| **03. Smart Grids (AC OPF IEEE-30)** | 94 / 100 | **94 / 100** | **23.2 ms** |
+| **04. Plasma Physics (Troesch Stiff)** | 100 / 100 | **100 / 100** | **3.4 ms** |
+| **05. Combustion & Thermal Runaway (Bratu)** | 100 / 100 | **100 / 100** | **0.5 ms** |
+| **06. Chemical Engineering (Powell Scale)** | 100 / 100 | **100 / 100** | **2.6 ms** |
+| **07. Nuclear & Radiative Transfer (H-Eq)** | 100 / 100 | **100 / 100** | **0.6 ms** |
+| **08. Nonlinear Mechanics (Buckling)** | 100 / 100 | **100 / 100** | **0.5 ms** |
+| **09. Hydrodynamics (Forchheimer Turbulent)** | 100 / 100 | **100 / 100** | **0.5 ms** |
+| **10. Quantitative Finance (Leland PDE)** | 100 / 100 | **100 / 100** | **0.5 ms** |
+| **TOTAL (1,000 Industrial Benchmarks)** | **899 / 1000 (89.9%)** | **994 / 1000 (99.4%)** | — |
 
 ### New Industrial ROI Demos (`demos_public/`)
 * [`demo_8_battery_fast_charge_roi.py`](demos_public/demo_8_battery_fast_charge_roi.py) — Li-Ion P2D Butler-Volmer fast charging (1.5C–6.0C at -20 °C).
