@@ -3,7 +3,7 @@ import numpy as np
 
 assert 'scipy' not in sys.modules, "VIOLATION SOUVERAINETE : SciPy detecte !"
 
-def v24_fast_equilibrated_solver(F, x0, tol=1e-9, max_iter=150):
+def v24_fast_equilibrated_solver(F, x0, tol=1e-9, max_iter=260):
     """
     Solveur souverain v24.0 : Newton-Levenberg doublement equilibre (Sinkhorn-Ruiz).
     Resout directement Js @ dy = -fs (evite J^T J et preserve le conditionnement kappa(J)).
@@ -44,6 +44,9 @@ def v24_fast_equilibrated_solver(F, x0, tol=1e-9, max_iter=150):
                 dy = -np.linalg.solve(Js, fs)
             else:
                 dy = -np.linalg.solve(Js.T @ Js + lam * np.eye(n), Js.T @ fs)
+            max_dy = float(np.max(np.abs(dy)))
+            if max_dy > 4.0:
+                dy = dy * (4.0 / max_dy)
             dx = dy / col_scale
         except np.linalg.LinAlgError:
             lam = max(lam * 100.0, 1e-6)
@@ -67,7 +70,7 @@ def v24_fast_equilibrated_solver(F, x0, tol=1e-9, max_iter=150):
                     lam = max(lam * 0.1, 1e-13)
                     improved = True
                     denom = float(np.dot(step, step))
-                    if broyden_age < 3 and denom > 1e-28 and alpha == 1.0:
+                    if broyden_age < 2 and denom > 1e-28 and alpha == 1.0 and norm_try < 1e-2:
                         J = J + np.outer(df - J @ step, step) / denom
                         broyden_age += 1
                     else:
@@ -90,7 +93,7 @@ def v24_fast_equilibrated_solver(F, x0, tol=1e-9, max_iter=150):
 def v24_smart_route(router, F, x0):
     x0_arr = np.asarray(x0, dtype=float)
     if len(x0_arr) >= 25:
-        sol = v24_fast_equilibrated_solver(F, x0_arr, tol=1e-9, max_iter=150)
+        sol = v24_fast_equilibrated_solver(F, x0_arr, tol=1e-9, max_iter=260)
         if (np.all(np.isfinite(sol)) and np.linalg.norm(F(sol)) < 1e-6) or len(x0_arr) >= 45:
             return sol
     from demos_public.killer_100_hardcore_series2_v23 import extract_sol
