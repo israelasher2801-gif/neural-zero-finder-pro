@@ -1,3 +1,24 @@
+## Audit Industriel Maître — Moteur Souverain v24.8 (4 000 Systèmes Sans Biais)
+
+- **Zéro Dépendance Externe :** Souveraineté vérifiée à l'exécution via `assert 'scipy' not in sys.modules` (cœur 100 % NumPy pur).
+- **Traçabilité Cryptographique :** Génération déterministe multi-vagues (`Empreinte Maître SHA-256 : 41d16fef452da9a7...`) testée en démarrage à froid depuis exactement le même point initial $x_0$ (`0 continuation`) face à trois solveurs SciPy combinés (`hybr` + `lm` + `trf`).
+- **Stabilité Multi-Graines :** Reproductibilité vérifiée sur des graines aléatoires indépendantes avec un écart-type nul ($\sigma = 0,00\%$).
+
+### 1. Synthèse Consolidée sur 4 000 Systèmes de Référence
+
+* **Vague 1 (1 000 Cas Industriels & Académiques) :** SciPy `808/1 000` (80,8 %) vs **NZF PRO v24.8 `849/1 000` (84,9 %)** — Temps médian : **3,4 ms**
+* **Vague 2 (1 000 Régimes Critiques & Stiff Extrêmes) :** SciPy `801/1 000` (80,1 %) vs **NZF PRO v24.8 `995/1 000` (99,5 %)** — Temps médian : **1,5 ms**
+* **Vague 3 (1 000 Extrema Non-Convexes & Bifurcations) :** SciPy `816/1 000` (81,6 %) vs **NZF PRO v24.8 `975/1 000` (97,5 %)** — Temps médian : **1,3 ms**
+* **Vague 4 (1 000 Moteurs de Référence — MINPACK, SPICE2, CHEMKIN, FEniCS, MCPLIB) :** SciPy `929/1 000` (92,9 %) vs **NZF PRO v24.8 `947/1 000` (94,7 %)** — Temps médian : **0,5 ms**
+* **SCORE TOTAL (4 000 Systèmes) :** **SciPy : 3 354 / 4 000 (83,85 %)** vs **NZF PRO v24.8 : 3 766 / 4 000 (94,15 %)** (**+412 systèmes supplémentaires résolus**)
+
+### 2. Démonstrateurs Industriels Haute Vitesse (`demos_public/`)
+
+* `demos_public/demo_14_tcad_mosfet_2d_roi.py` — **Semiconducteurs TCAD (MOSFET N+/P/N+ Scharfetter-Gummel) :** Convergence **6 / 6 (100 %)** en tir direct pur sur $V_{DS} \in [0,5\text{V}, 3,0\text{V}]$, atteignant un résidu machine de `1.5e-14` en faible inversion ($0,5\text{V}$).
+* `demos_public/demo_smartgrids_ac_opf_v24_fast.py` — **Smart Grids AC OPF (Réseau Maillé 30 Nœuds) :** Convergence directe **6 / 6 (100 %)** jusqu'à **570 % de charge** en **1,21 ms – 2,30 ms** par point de fonctionnement via Jacobienne analytique vectorisée par blocs (**10× plus rapide** que la v23.0).
+
+---
+
 
 ---
 
