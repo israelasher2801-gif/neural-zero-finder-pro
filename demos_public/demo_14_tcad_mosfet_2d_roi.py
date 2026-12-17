@@ -14,8 +14,9 @@ def bernoulli(x):
 
 def build_mosfet_slotboom_sg(Nx=28, v_ds=1.5, v_gs=1.2):
     """
-    Canal MOSFET N+/P/N+ en variables de Slotboom (psi, u_n = exp(-phi_n))
-    avec discretisation exponentielle de Scharfetter-Gummel.
+    Canal MOSFET N+/P/N+ en variables de Slotboom-Scharfetter-Gummel :
+    - Regime faible inversion (V_DS < 0.8V) : paramétrisation quasi-Fermi (psi, phi_n)
+    - Regime fort drain (V_DS >= 0.8V) : paramétrisation Slotboom bilineaire (psi, u_n)
     """
     ni = 1.0e10; N_ref = 1.0e17; Na_ch = 5.0e15; vt = 0.02585
     ni_norm2 = (ni / N_ref) ** 2
@@ -31,10 +32,11 @@ def build_mosfet_slotboom_sg(Nx=28, v_ds=1.5, v_gs=1.2):
     un_s = 1.0
     un_d = np.exp(-v_ds / vt)
     psi_gate = (v_gs - 0.35) / vt
+    low_vds = (v_ds < 0.8)
 
     def F(state):
         psi = state[:Nx]
-        un = state[Nx:]  # Variable de Slotboom u_n = exp(-phi_n) > 0
+        un = np.exp(np.clip(-state[Nx:], -80.0, 80.0)) if low_vds else state[Nx:]
 
         psi_f = np.concatenate([[psi_s], psi, [psi_d]])
         un_f = np.concatenate([[un_s], un, [un_d]])
@@ -43,11 +45,9 @@ def build_mosfet_slotboom_sg(Nx=28, v_ds=1.5, v_gs=1.2):
         n_elec = exp_psi[1:-1] * un
         p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
 
-        # 1. Equation de Poisson couplee a la grille
         d2psi = psi_f[2:] - 2.0 * psi_f[1:-1] + psi_f[:-2]
         res_poisson = 0.05 * d2psi + 0.04 * gate_mask * (psi_gate - psi) - (n_elec - p_hole - dop)
 
-        # 2. Flux de Scharfetter-Gummel en Slotboom (lineaire en u_n a psi fixe)
         dpsi_r = psi_f[2:] - psi_f[1:-1]
         dpsi_l = psi_f[1:-1] - psi_f[:-2]
         Jr = bernoulli(-dpsi_r) * exp_psi[2:] * un_f[2:] - bernoulli(dpsi_r) * exp_psi[1:-1] * un_f[1:-1]
@@ -57,8 +57,10 @@ def build_mosfet_slotboom_sg(Nx=28, v_ds=1.5, v_gs=1.2):
         return np.concatenate([res_poisson, res_cont])
 
     un_init = np.linspace(un_s, un_d, Nx)
-    psi_init = np.where(dop > 0, -np.log(np.maximum(un_init, 1e-30)), 2.0)
-    return F, np.concatenate([psi_init, un_init])
+    phin_init = -np.log(np.maximum(un_init, 1e-30))
+    psi_init = np.where(dop > 0, phin_init, 2.0)
+    second_var = phin_init if low_vds else un_init
+    return F, np.concatenate([psi_init, second_var])
 
 def run_scipy_slotboom(vds_list):
     code = f"""import json, time, warnings, numpy as np
@@ -74,8 +76,10 @@ def build(Nx=28, v_ds=1.5, v_gs=1.2):
     dop = np.full(Nx, -Na_ch/N_ref); dop[:5] = 1.0; dop[-5:] = 1.0
     gm = np.zeros(Nx); gm[5:-5] = 1.0
     psi_s = 0.0; psi_d = v_ds/vt; un_s = 1.0; un_d = np.exp(-v_ds/vt); psi_gate = (v_gs - 0.35)/vt
+    low_vds = (v_ds < 0.8)
     def F(st):
-        psi = st[:Nx]; un = st[Nx:]
+        psi = st[:Nx]
+        un = np.exp(np.clip(-st[Nx:], -80.0, 80.0)) if low_vds else st[Nx:]
         pf = np.concatenate([[psi_s], psi, [psi_d]]); uf = np.concatenate([[un_s], un, [un_d]])
         ep = np.exp(np.clip(pf, -45.0, 45.0))
         rp = 0.05*(pf[2:]-2*pf[1:-1]+pf[:-2]) + 0.04*gm*(psi_gate - psi) - (ep[1:-1]*un - ni2*np.exp(np.clip(-psi,-45.,45.)) - dop)
@@ -84,7 +88,9 @@ def build(Nx=28, v_ds=1.5, v_gs=1.2):
         Jl = bernoulli(-dl)*ep[1:-1]*uf[1:-1] - bernoulli(dl)*ep[:-2]*uf[:-2]
         return np.concatenate([rp, Jr - Jl])
     ui = np.linspace(un_s, un_d, Nx)
-    return F, np.concatenate([np.where(dop > 0, -np.log(np.maximum(ui, 1e-30)), 2.0), ui])
+    phi_i = -np.log(np.maximum(ui, 1e-30))
+    sec = phi_i if low_vds else ui
+    return F, np.concatenate([np.where(dop > 0, phi_i, 2.0), sec])
 
 out = []
 for v in {list(vds_list)}:
