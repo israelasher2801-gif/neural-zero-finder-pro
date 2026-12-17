@@ -94,7 +94,7 @@ def v24_smart_route(router, F, x0):
     x0_arr = np.asarray(x0, dtype=float)
     if len(x0_arr) >= 25:
         sol = v24_fast_equilibrated_solver(F, x0_arr, tol=1e-9, max_iter=260)
-        if (np.all(np.isfinite(sol)) and np.linalg.norm(F(sol)) < 1e-6) or len(x0_arr) >= 45:
+        if (np.all(np.isfinite(sol)) and np.linalg.norm(F(sol)) < 1e-6) or len(x0_arr) >= 60:
             return sol
     from demos_public.killer_100_hardcore_series2_v23 import extract_sol
     sol = extract_sol(router.solve_auto(F, x0_arr.copy()), x0_arr.copy())
