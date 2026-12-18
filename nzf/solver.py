@@ -127,8 +127,8 @@ def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
                 dy = -np.linalg.solve(Js.T @ Js + lam * np.eye(n), Js.T @ fs)
 
             md = float(np.max(np.abs(dy)))
-            if md > 6.0:
-                dy *= (6.0 / md)
+            if md > 50.0:
+                dy *= (50.0 / md)
             dx = dy / cs
 
             alpha = 1.0
@@ -137,7 +137,7 @@ def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
                 ft = np.asarray(F(xt), dtype=float)
                 if np.all(np.isfinite(ft)) and (float(np.linalg.norm(ft / rs)) < merit_c or float(np.linalg.norm(ft)) < nr):
                     x, fx = xt, ft
-                    lam = max(lam * 0.15, 1e-13)
+                    lam = max(lam * 0.1, 1e-15)
                     accepted = True
                     break
                 alpha *= 0.5
@@ -213,6 +213,15 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
     else:
         iters = 350 if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_dense_v24(F, x0_arr, jac=jac, tol=tol, max_iter=iters)
+        if not ok and jac is None:
+            # Relais multi-echelles deterministe (echappement de vallees stiff 1e7)
+            for sc in (1e-2, 1e-4, 1e-6):
+                xt, fxt, okt, nrt, nitt = _solve_dense_v24(F, x0_arr * sc, jac=None, tol=tol, max_iter=iters)
+                nit += nitt
+                if np.isfinite(nrt) and nrt < nr:
+                    x, fx, ok, nr = xt, fxt, okt, nrt
+                if ok:
+                    break
         backend = "nzf-v24.8-sinkhorn-trust"
 
     dt_ms = (time.perf_counter() - t0) * 1000.0
