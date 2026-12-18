@@ -151,11 +151,12 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         res_cont = (Jx_r - Jx_l) + 0.25 * (Jy_d - Jy_u)
         return np.concatenate([res_poisson.ravel(), res_cont.ravel()])
 
-    ui_1d = np.linspace(un_s, un_d, Nx)
-    ui = np.tile(ui_1d, (Ny, 1))
-    phi_i = -np.log(np.maximum(ui, 1e-30))
-    psi_i = np.where(dop > 0, phi_i, 2.0)
-    sec_i = phi_i if low_vds else ui
+    depth_decay = np.exp(-0.6 * np.arange(Ny))[:, None]
+    phi_1d = np.linspace(0.0, v_ds / vt, Nx)[None, :]
+    phi_2d = phi_1d * depth_decay
+    ui = np.exp(-phi_2d)
+    psi_i = np.where(dop > 0, phi_2d, 1.5 * depth_decay)
+    sec_i = phi_2d if low_vds else ui
     return F, np.concatenate([psi_i.ravel(), sec_i.ravel()])
 
 if __name__ == "__main__":
