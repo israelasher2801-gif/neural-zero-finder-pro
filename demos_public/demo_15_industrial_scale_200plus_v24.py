@@ -107,14 +107,14 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     gate_mask = np.zeros(Nx); gate_mask[5:-5] = 1.0
 
     psi_s = 0.0; psi_d = v_ds / vt
+    phin_s = 0.0; phin_d = v_ds / vt
     un_s = 1.0; un_d = np.exp(-v_ds / vt)
     psi_gate = (v_gs - 0.35) / vt
-    low_vds = (v_ds < 0.8)
 
     def F(state):
         psi = state[:N_tot].reshape((Ny, Nx))
-        sec = state[N_tot:].reshape((Ny, Nx))
-        un = np.exp(np.clip(-sec, -80.0, 80.0)) if low_vds else sec
+        phin = state[N_tot:].reshape((Ny, Nx))
+        un = np.exp(np.clip(-phin, -65.0, 65.0))
 
         psi_x = np.zeros((Ny, Nx + 2))
         psi_x[:, 1:-1] = psi
@@ -148,23 +148,21 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         Jy_d = bernoulli(-dy_d) * ep_y[2:, :] * un_y[2:, :] - bernoulli(dy_d) * ep_y[1:-1, :] * un
         Jy_u = bernoulli(-dy_u) * ep_y[1:-1, :] * un - bernoulli(dy_u) * ep_y[:-2, :] * un_y[:-2, :]
 
-        res_cont = (Jx_r - Jx_l) + 0.25 * (Jy_d - Jy_u)
+        # Normalisation locale de flux en quasi-Fermi pour homogeneiser l'echelle 2D
+        scale_j = np.maximum(ep_x[:, 1:-1] * un, 1e-8)
+        res_cont = ((Jx_r - Jx_l) + 0.25 * (Jy_d - Jy_u)) / scale_j
         return np.concatenate([res_poisson.ravel(), res_cont.ravel()])
 
-    depth_decay = np.exp(-0.6 * np.arange(Ny))[:, None]
-    phi_1d = np.linspace(0.0, v_ds / vt, Nx)[None, :]
-    phi_2d = phi_1d * depth_decay
-    ui = np.exp(-phi_2d)
-    psi_i = np.where(dop > 0, phi_2d, 1.5 * depth_decay)
-    sec_i = phi_2d if low_vds else ui
-    return F, np.concatenate([psi_i.ravel(), sec_i.ravel()])
+    phi_1d = np.linspace(phin_s, phin_d, Nx)[None, :]
+    phi_2d = np.tile(phi_1d, (Ny, 1))
+    psi_i = np.where(dop > 0, phi_2d, 1.5)
+    return F, np.concatenate([psi_i.ravel(), phi_2d.ravel()])
 
 if __name__ == "__main__":
     print("=" * 104)
     print("TEST DE SCALABILITE INDUSTRIELLE NZF PRO v24.8 (> 200 INCONNUES, 100% NUMPY SOUVERAIN)")
     print("=" * 104)
 
-    # Warm-up BLAS
     FJ_w, x0_w = build_ieee118_analytic(118, 1.0)
     solve_ieee118_block(FJ_w, x0_w)
 
@@ -185,7 +183,7 @@ if __name__ == "__main__":
     for v_ds in [0.5, 1.5, 2.5]:
         F2d, x0_2d = build_tcad_2d_grid(28, 5, v_ds=v_ds, v_gs=1.2)
         t0 = time.perf_counter()
-        sol2d = v24_fast_equilibrated_solver(F2d, x0_2d, tol=1e-7, max_iter=450)
+        sol2d = v24_fast_equilibrated_solver(F2d, x0_2d, tol=1e-7, max_iter=500)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F2d(sol2d)))
         st = "CONVERGE" if nr < 1e-5 else "ECHEC"
