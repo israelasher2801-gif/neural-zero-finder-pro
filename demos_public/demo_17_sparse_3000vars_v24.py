@@ -3,22 +3,47 @@ import json, subprocess, sys, time, numpy as np
 assert 'scipy' not in sys.modules, "VIOLATION SOUVERAINETE : SciPy detecte !"
 
 # ==============================================================================
-# MOTEUR KRYLOV BiCGSTAB PRECONDITIONNE 100% NUMPY SOUVERAIN (0% SCIPY)
+# SOLVEURS LINEAIRES CREUX SOUVERAINS 100% NUMPY (THOMAS O(N) + ADI 2D + BiCGSTAB)
 # ==============================================================================
-def bicgstab_sovereign(matvec, b, precond, x0=None, tol=1e-7, max_iter=250):
+def thomas_solve(a, b, c, d):
+    """Resolution tridiagonale exacte O(N) en NumPy pur (sans SciPy)."""
+    n = len(d)
+    ac, bc, cc, dc = a.copy(), b.copy(), c.copy(), d.copy()
+    for i in range(1, n):
+        m = ac[i - 1] / bc[i - 1]
+        bc[i] -= m * cc[i - 1]
+        dc[i] -= m * dc[i - 1]
+    x = np.empty(n, dtype=float)
+    x[-1] = dc[-1] / bc[-1]
+    for i in range(n - 2, -1, -1):
+        x[i] = (dc[i] - cc[i] * x[i + 1]) / bc[i]
+    return x
+
+def thomas_batch_rows(sub_d, main_d, sup_d, rhs_2d):
+    """Balayage tridiagonal vectorise sur toutes les lignes/colonnes d'une grille 2D."""
+    m_rows, k_cols = rhs_2d.shape
+    bc = np.broadcast_to(main_d, (m_rows, k_cols)).copy()
+    dc = rhs_2d.copy()
+    for j in range(1, k_cols):
+        w = sub_d / bc[:, j - 1]
+        bc[:, j] -= w * sup_d
+        dc[:, j] -= w * dc[:, j - 1]
+    out = np.empty_like(dc)
+    out[:, -1] = dc[:, -1] / bc[:, -1]
+    for j in range(k_cols - 2, -1, -1):
+        out[:, j] = (dc[:, j] - sup_d * out[:, j + 1]) / bc[:, j]
+    return out
+
+def bicgstab_sovereign(matvec, b, precond, x0=None, tol=1e-7, max_iter=160):
     n = len(b)
     x = np.zeros(n, dtype=float) if x0 is None else x0.copy()
     r = b - matvec(x)
     r_hat = r.copy()
     bnorm = float(np.linalg.norm(b))
-    if bnorm == 0.0:
-        return x
-    if float(np.linalg.norm(r)) / bnorm < tol:
+    if bnorm == 0.0 or float(np.linalg.norm(r)) / bnorm < tol:
         return x
 
-    rho_old = 1.0
-    alpha = 1.0
-    omega = 1.0
+    rho_old = alpha = omega = 1.0
     v = np.zeros(n, dtype=float)
     p = np.zeros(n, dtype=float)
 
@@ -46,14 +71,12 @@ def bicgstab_sovereign(matvec, b, precond, x0=None, tol=1e-7, max_iter=250):
         omega = float(np.dot(t, s)) / tt
         x = x + alpha * p_hat + omega * s_hat
         r = s - omega * t
-        if float(np.linalg.norm(r)) / bnorm < tol:
-            break
-        if abs(omega) < 1e-30:
+        if float(np.linalg.norm(r)) / bnorm < tol or abs(omega) < 1e-30:
             break
         rho_old = rho
     return x
 
-def newton_krylov_nzf_v24(F, x0, diag_precond_fn, tol=1e-7, max_newton=45):
+def newton_krylov_nzf_v24(F, x0, precond_builder, tol=1e-7, max_newton=35):
     x = x0.copy()
     n = len(x)
     fx = F(x)
@@ -61,8 +84,7 @@ def newton_krylov_nzf_v24(F, x0, diag_precond_fn, tol=1e-7, max_newton=45):
         nr = float(np.linalg.norm(fx))
         if nr < tol:
             break
-        # Equilibrage diagonal local + produit Jacobienne-vecteur sans matrice dense
-        inv_d = diag_precond_fn(x)
+        precond = precond_builder(x)
         def jv(v):
             nv = float(np.linalg.norm(v))
             if nv < 1e-30:
@@ -70,10 +92,10 @@ def newton_krylov_nzf_v24(F, x0, diag_precond_fn, tol=1e-7, max_newton=45):
             eps = 1.49e-8 * max(1.0, float(np.linalg.norm(x))) / nv
             return (F(x + eps * v) - fx) / eps
 
-        dx = bicgstab_sovereign(jv, -fx, lambda r: inv_d * r, tol=min(1e-3, 0.05 * nr), max_iter=180)
+        dx = bicgstab_sovereign(jv, -fx, precond, tol=min(1e-4, 0.02 * nr), max_iter=150)
         md = float(np.max(np.abs(dx)))
-        if md > 2.5:
-            dx *= (2.5 / md)
+        if md > 3.0:
+            dx *= (3.0 / md)
 
         alpha = 1.0
         accepted = False
@@ -95,7 +117,7 @@ def newton_krylov_nzf_v24(F, x0, diag_precond_fn, tol=1e-7, max_newton=45):
 # ==============================================================================
 def build_pde_2d_3200vars(Nx=40, Ny=40, stiffness=4.2):
     N_tot = Nx * Ny
-    h2 = 1.0 / ((Nx + 1) ** 2)
+    inv_h2 = float((Nx + 1) ** 2)
     x_c = np.linspace(0.0, 1.0, Nx)[None, :]
     y_c = np.linspace(0.0, 1.0, Ny)[:, None]
     source_term = 1.5 * np.sin(np.pi * x_c) * np.sin(np.pi * y_c)
@@ -107,10 +129,9 @@ def build_pde_2d_3200vars(Nx=40, Ny=40, stiffness=4.2):
         u_pad = np.pad(u, 1, mode='constant', constant_values=0.0)
         v_pad = np.pad(v, 1, mode='constant', constant_values=0.0)
 
-        lap_u = (u_pad[1:-1, 2:] + u_pad[1:-1, :-2] + u_pad[2:, 1:-1] + u_pad[:-2, 1:-1] - 4.0 * u) / h2
-        lap_v = (v_pad[1:-1, 2:] + v_pad[1:-1, :-2] + v_pad[2:, 1:-1] + v_pad[:-2, 1:-1] - 4.0 * v) / h2
+        lap_u = (u_pad[1:-1, 2:] + u_pad[1:-1, :-2] + u_pad[2:, 1:-1] + u_pad[:-2, 1:-1] - 4.0 * u) * inv_h2
+        lap_v = (v_pad[1:-1, 2:] + v_pad[1:-1, :-2] + v_pad[2:, 1:-1] + v_pad[:-2, 1:-1] - 4.0 * v) * inv_h2
 
-        # Couplage exponentiel raide + advection non lineaire
         exp_u = np.exp(np.clip(stiffness * u - 0.8 * v, -25.0, 25.0))
         conv_v = v * (v_pad[1:-1, 2:] - v_pad[1:-1, :-2]) * (Nx + 1) * 0.5
 
@@ -118,23 +139,33 @@ def build_pde_2d_3200vars(Nx=40, Ny=40, stiffness=4.2):
         res_v = -lap_v + conv_v + 3.5 * (v ** 3) - 2.0 * u
         return np.concatenate([res_u.ravel(), res_v.ravel()])
 
-    def diag_precond(state):
-        u = state[:N_tot]
-        v = state[N_tot:]
-        d_u = 4.0 / h2 - 6.0 * stiffness * np.exp(np.clip(stiffness * u - 0.8 * v, -25.0, 25.0))
-        d_v = 4.0 / h2 + 10.5 * (v ** 2)
-        d_u = np.where(np.abs(d_u) < 1.0, np.sign(d_u + 1e-9) * 1.0, d_u)
-        return 1.0 / np.concatenate([d_u, d_v])
+    # Preconditionneur ADI 2D (Peaceman-Rachford tridiagonal vectorise O(N))
+    def precond_builder(state):
+        u = state[:N_tot].reshape((Ny, Nx))
+        v = state[N_tot:].reshape((Ny, Nx))
+        react_u = -6.0 * stiffness * np.exp(np.clip(stiffness * u - 0.8 * v, -25.0, 25.0))
+        react_v = 10.5 * (v ** 2)
+        diag_u = np.maximum(2.0 * inv_h2 + 0.5 * react_u, 0.2 * inv_h2)
+        diag_v = 2.0 * inv_h2 + 0.5 * react_v
 
-    x0 = np.zeros(2 * N_tot, dtype=float)
-    return F, diag_precond, x0
+        def apply_adi(vec):
+            ru = vec[:N_tot].reshape((Ny, Nx))
+            rv = vec[N_tot:].reshape((Ny, Nx))
+            # Balayage X puis balayage Y
+            zu = thomas_batch_rows(-inv_h2, diag_u, -inv_h2, ru * inv_h2)
+            zu = thomas_batch_rows(-inv_h2, diag_u.T, -inv_h2, zu.T).T
+            zv = thomas_batch_rows(-inv_h2, diag_v, -inv_h2, rv * inv_h2)
+            zv = thomas_batch_rows(-inv_h2, diag_v.T, -inv_h2, zv.T).T
+            return np.concatenate([zu.ravel(), zv.ravel()])
+        return apply_adi
+
+    return F, precond_builder, np.zeros(2 * N_tot, dtype=float)
 
 # ==============================================================================
 # BENCHMARK 2 : RESEAU TRANSPORT TSO 1 500-BUS (N = 2 998 EQUATIONS AC OPF)
 # ==============================================================================
 def build_tso_1500bus_sparse(N=1500, lf=1.0):
     n = N - 1
-    # Topologie creuse ultra-rapide O(N) : dorsale + 450 liaisons transversales
     diag_G = np.full(N, 36.0)
     diag_B = np.full(N, -130.0)
     diag_G[0] = 18.0; diag_G[-1] = 18.0
@@ -179,14 +210,21 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
         np.add.at(Qc, all_u, contrib_Q)
         return np.concatenate([Pc[1:] - P_sp, Qc[1:] - Q_sp])
 
-    def diag_precond(x):
+    # Preconditionneur tridiagonal Thomas sur la dorsale du reseau TSO 1500-bus
+    def precond_builder(x):
         V = x[n:]
-        # Preconditionneur diagonal analytique dP/dtheta ~ -B*V^2, dQ/dV ~ -2*B*V
-        d1 = -diag_B[1:] * (V ** 2)
-        d2 = -2.0 * diag_B[1:] * V
-        return 1.0 / np.concatenate([d1, d2])
+        d_th = -diag_B[1:] * (V ** 2)
+        off_th = -65.0 * V[:-1] * V[1:]
+        d_v = -2.0 * diag_B[1:] * V
+        off_v = -65.0 * np.ones(n - 1)
 
-    return F, diag_precond, np.concatenate([np.zeros(n), np.ones(n)])
+        def apply_tso_precond(vec):
+            z_th = thomas_solve(off_th, d_th, off_th, vec[:n])
+            z_v = thomas_solve(off_v, d_v, off_v, vec[n:])
+            return np.concatenate([z_th, z_v])
+        return apply_tso_precond
+
+    return F, precond_builder, np.concatenate([np.zeros(n), np.ones(n)])
 
 def eval_scipy_krylov(stiff_list, lf_list):
     code = f"""import warnings, json, sys, time, numpy as np
@@ -230,19 +268,19 @@ if __name__ == "__main__":
     for st, sr in zip(stiff_list, sci["pde"]):
         F, pre, x0 = build_pde_2d_3200vars(40, 40, stiffness=st)
         t0 = time.perf_counter()
-        sol = newton_krylov_nzf_v24(F, x0, pre, tol=1e-7, max_newton=45)
+        sol = newton_krylov_nzf_v24(F, x0, pre, tol=1e-7, max_newton=35)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F(sol)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
         st_n = f"CONVERGE ({nr:.1e}, {dt:.1f}ms)" if nr < 1e-6 else f"ECHEC ({nr:.1e})"
-        print(f"  EDP 2D (3 200 vars) | Raideur={st:3.1f} | SciPy Krylov: {st_s:<18s} | NZF PRO v24.8: {st_n}")
+        print(f"  EDP 2D (3 200 vars)   | Raideur={st:3.1f}  | SciPy Krylov: {st_s:<18s} | NZF PRO v24.8: {st_n}")
 
     print("-" * 114)
     print("[2] RESEAU TRANSPORT TSO 1 500-BUS (N = 2 998 EQUATIONS AC OPF COUPLEES)")
     for lf, sr in zip(lf_list, sci["tso"]):
         F, pre, x0 = build_tso_1500bus_sparse(1500, lf=lf)
         t0 = time.perf_counter()
-        sol = newton_krylov_nzf_v24(F, x0, pre, tol=1e-7, max_newton=45)
+        sol = newton_krylov_nzf_v24(F, x0, pre, tol=1e-7, max_newton=35)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F(sol)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
