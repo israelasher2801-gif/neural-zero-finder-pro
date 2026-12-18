@@ -216,7 +216,7 @@ def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=650):
 def eval_scipy_symmetric(lfs_118, vds_list, lfs_300):
     code = f"""import warnings, json, time, numpy as np
 warnings.filterwarnings('ignore')
-import demo_15_industrial_scale_200plus_v24 as d15
+import sys; sys.path.insert(0, 'demos_public'); import demo_15_industrial_scale_200plus_v24 as d15
 from scipy.optimize import root
 
 out_118 = []
