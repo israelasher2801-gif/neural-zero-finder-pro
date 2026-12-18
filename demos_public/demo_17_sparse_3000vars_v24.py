@@ -206,11 +206,11 @@ def build_tso_3040vars_mesh(Nx=39, Ny=39, lf=1.0):
             r_th = np.concatenate([[0.0], vec[:n]]).reshape((Ny, Nx))
             r_v = np.concatenate([[0.0], vec[n:]]).reshape((Ny, Nx))
 
-            z_th = thomas_batch_rows(b_line, 0.5 * diag_th, b_line, r_th * (0.5 * diag_th))
+            z_th = thomas_batch_rows(b_line, 0.5 * diag_th, b_line, r_th)
             z_th = thomas_batch_rows(b_line, 0.5 * diag_th.T, b_line, z_th.T).T
             z_th[0, 0] = 0.0
 
-            z_v = thomas_batch_rows(b_line, 0.5 * diag_th, b_line, r_v * (0.5 * diag_th))
+            z_v = thomas_batch_rows(b_line, 0.5 * diag_th, b_line, r_v)
             z_v = thomas_batch_rows(b_line, 0.5 * diag_th.T, b_line, z_v.T).T
             z_v[0, 0] = 0.0
 
