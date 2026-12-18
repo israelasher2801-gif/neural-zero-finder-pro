@@ -172,7 +172,7 @@ def _solve_krylov_v24(F, x0, precond=None, tol=1e-7, max_iter=60):
         else:
             pre_fn = precond(x) if callable(precond) else precond
 
-        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-4, 0.02 * nr), max_iter=450)
+        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-5, 0.005 * nr), max_iter=450)
         md = float(np.max(np.abs(dx)))
         if md > 3.0:
             dx *= (3.0 / md)
@@ -238,7 +238,7 @@ def _solve_multigrid_2d_v24(F, x0, tol=1e-6, max_iter=25):
             ev = 1.49e-8 * max(1.0, float(np.linalg.norm(x))) / nv
             return (np.asarray(F(x + ev * v), dtype=float) - fx) / ev
         pre_fn = lambda r: _mg_vcycle_2d_auto(r.reshape((side, side)), diag_nl, inv_h2, levels=5).ravel()
-        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-4, 0.02 * nr), max_iter=45)
+        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-5, 0.005 * nr), max_iter=45)
         alpha = 1.0
         accepted = False
         while alpha > 1e-4:
