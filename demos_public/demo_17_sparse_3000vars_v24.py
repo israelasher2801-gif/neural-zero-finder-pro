@@ -240,7 +240,7 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
             dP = 2.0 * V * diag_G * dV
             dQ = -2.0 * V * diag_B * dV
             term_P = (dV[all_u] * V[all_v] + V[all_u] * dV[all_v]) * gb_c + V[all_u] * V[all_v] * gb_s * ddt
-            term_Q = (dV[all_u] * V[all_v] + V[all_u] * dV[all_v]) * gb_s - V[all_u] * V[all_v] * gb_c * ddt
+            term_Q = (dV[all_u] * V[all_v] + V[all_u] * dV[all_v]) * gb_s + V[all_u] * V[all_v] * gb_c * ddt
             np.add.at(dP, all_u, term_P)
             np.add.at(dQ, all_u, term_Q)
             return np.concatenate([dP[1:], dQ[1:]])
