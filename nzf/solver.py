@@ -1,6 +1,5 @@
 import sys, time, numpy as np
 from dataclasses import dataclass
-from nzf_v24_core import v24_fast_equilibrated_solver
 
 assert 'scipy' not in sys.modules, "VIOLATION SOUVERAINETE : SciPy detecte dans nzf.solver !"
 
@@ -14,7 +13,21 @@ class NZFResult:
     time_ms: float
     backend: str
 
-def _bicgstab_pure_numpy(matvec, b, precond, tol=1e-7, max_iter=200):
+def _thomas_1d(sub_d, main_d, sup_d, rhs):
+    n = len(rhs)
+    bc = main_d.copy()
+    dc = rhs.copy()
+    for i in range(1, n):
+        m = sub_d[i - 1] / bc[i - 1]
+        bc[i] -= m * sup_d[i - 1]
+        dc[i] -= m * dc[i - 1]
+    out = np.empty(n, dtype=float)
+    out[-1] = dc[-1] / bc[-1]
+    for i in range(n - 2, -1, -1):
+        out[i] = (dc[i] - sup_d[i] * out[i + 1]) / bc[i]
+    return out
+
+def _bicgstab_pure_numpy(matvec, b, precond, tol=1e-7, max_iter=300):
     n = len(b)
     x = np.zeros(n, dtype=float)
     r = b.copy()
@@ -54,6 +67,27 @@ def _bicgstab_pure_numpy(matvec, b, precond, tol=1e-7, max_iter=200):
         rho_old = rho
     return x
 
+def _build_auto_tridiag_precond(jv, n):
+    """Extrait automatiquement les 3 diagonales principales par coloration (3 appels jv)."""
+    d0 = np.zeros(n, dtype=float)
+    dm1 = np.zeros(n - 1, dtype=float)
+    dp1 = np.zeros(n - 1, dtype=float)
+    for mod in range(3):
+        e = np.zeros(n, dtype=float)
+        e[mod::3] = 1.0
+        col = jv(e)
+        d0[mod::3] = col[mod::3]
+        for i in range(mod, n, 3):
+            if i + 1 < n:
+                dm1[i] = col[i + 1]
+            if i - 1 >= 0:
+                dp1[i - 1] = col[i - 1]
+
+    # Regularisation diagonale dominante douce pour garantir la stabilite de Thomas
+    row_sum = np.abs(np.concatenate([[0.0], dm1])) + np.abs(np.concatenate([dp1, [0.0]]))
+    safe_d0 = np.where(np.abs(d0) < 1.05 * row_sum + 1.0, np.sign(d0 + 1e-12) * (1.05 * row_sum + 1.0), d0)
+    return lambda r: _thomas_1d(dm1, safe_d0, dp1, r)
+
 def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
     x = np.asarray(x0, dtype=float).copy()
     n = len(x)
@@ -75,7 +109,6 @@ def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
                 xp[j] += eps
                 J[:, j] = (np.asarray(F(xp), dtype=float) - fx) / eps
 
-        # Equilibrage Sinkhorn-Ruiz double (lignes + colonnes)
         rs = np.maximum(np.max(np.abs(J), axis=1), 1e-15)
         cs = np.maximum(np.max(np.abs(J), axis=0), 1e-15)
         Js = (J / rs[:, None]) / cs[None, :]
@@ -135,15 +168,11 @@ def _solve_krylov_v24(F, x0, precond=None, tol=1e-7, max_iter=60):
             return (np.asarray(F(x + eps * v), dtype=float) - fx) / eps
 
         if precond is None:
-            # Preconditionneur diagonal de sondage rapide
-            probe = np.ones(n, dtype=float)
-            diag_est = np.abs(jv(probe))
-            inv_d = 1.0 / np.maximum(diag_est, 1.0)
-            pre_fn = lambda r: inv_d * r
+            pre_fn = _build_auto_tridiag_precond(jv, n)
         else:
             pre_fn = precond(x) if callable(precond) else precond
 
-        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-4, 0.02 * nr), max_iter=200)
+        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-4, 0.02 * nr), max_iter=300)
         md = float(np.max(np.abs(dx)))
         if md > 3.0:
             dx *= (3.0 / md)
@@ -180,15 +209,7 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
     if use_krylov:
         iters = 60 if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_krylov_v24(F, x0_arr, precond=precond, tol=tol, max_iter=iters)
-        backend = "nzf-v24.8-krylov-bicgstab"
-    elif jac is None and n < 60:
-        iters = 450 if max_iter is None else max_iter
-        x = v24_fast_equilibrated_solver(F, x0_arr, tol=tol, max_iter=iters)
-        fx = np.asarray(F(x), dtype=float)
-        nr = float(np.linalg.norm(fx))
-        ok = bool(np.isfinite(nr) and nr < max(tol * 100.0, 1e-6))
-        nit = iters
-        backend = "nzf-v24.8-core-master"
+        backend = "nzf-v24.8-krylov-auto-tridiag"
     else:
         iters = 350 if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_dense_v24(F, x0_arr, jac=jac, tol=tol, max_iter=iters)
