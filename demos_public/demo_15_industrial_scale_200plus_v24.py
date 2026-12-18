@@ -98,13 +98,13 @@ def solve_ieee118_block(F_and_J, x0, tol=1e-9, max_iter=40):
 # ==============================================================================
 # 2. GRILLE TCAD 2D MOSFET (Nx=20 x Ny=7 -> 280 INCONNUES COUPLEES)
 # ==============================================================================
-def build_tcad_2d_grid(Nx=20, Ny=7, v_ds=1.5, v_gs=1.2):
+def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     vt = 0.02585; ni_norm2 = 1e-14
     N_tot = Nx * Ny
     dop = np.full((Ny, Nx), -0.05)
-    dop[:3, :4] = 1.0    # Source N+ (en surface)
-    dop[:3, -4:] = 1.0   # Drain N+ (en surface)
-    gate_mask = np.zeros(Nx); gate_mask[4:-4] = 1.0
+    dop[:2, :5] = 1.0    # Source N+ (2 couches superieures)
+    dop[:2, -5:] = 1.0   # Drain N+ (2 couches superieures)
+    gate_mask = np.zeros(Nx); gate_mask[5:-5] = 1.0
 
     psi_s = 0.0; psi_d = v_ds / vt
     un_s = 1.0; un_d = np.exp(-v_ds / vt)
@@ -116,16 +116,15 @@ def build_tcad_2d_grid(Nx=20, Ny=7, v_ds=1.5, v_gs=1.2):
         sec = state[N_tot:].reshape((Ny, Nx))
         un = np.exp(np.clip(-sec, -80.0, 80.0)) if low_vds else sec
 
-        # Conditions aux limites Source/Drain sur les 3 couches superieures, Neumann en profondeur
         psi_x = np.zeros((Ny, Nx + 2))
         psi_x[:, 1:-1] = psi
-        psi_x[:3, 0] = psi_s; psi_x[3:, 0] = psi[3:, 0]
-        psi_x[:3, -1] = psi_d; psi_x[3:, -1] = psi[3:, -1]
+        psi_x[:2, 0] = psi_s; psi_x[2:, 0] = psi[2:, 0]
+        psi_x[:2, -1] = psi_d; psi_x[2:, -1] = psi[2:, -1]
 
         un_x = np.zeros((Ny, Nx + 2))
         un_x[:, 1:-1] = un
-        un_x[:3, 0] = un_s; un_x[3:, 0] = un[3:, 0]
-        un_x[:3, -1] = un_d; un_x[3:, -1] = un[3:, -1]
+        un_x[:2, 0] = un_s; un_x[2:, 0] = un[2:, 0]
+        un_x[:2, -1] = un_d; un_x[2:, -1] = un[2:, -1]
 
         psi_y = np.vstack([psi[0:1, :], psi, psi[-1:, :]])
         un_y = np.vstack([un[0:1, :], un, un[-1:, :]])
@@ -135,14 +134,12 @@ def build_tcad_2d_grid(Nx=20, Ny=7, v_ds=1.5, v_gs=1.2):
         n_elec = ep_x[:, 1:-1] * un
         p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
 
-        # 1. Equation de Poisson 2D + couplage grille en y=0
         lap_x = psi_x[:, 2:] - 2.0 * psi + psi_x[:, :-2]
         lap_y = psi_y[2:, :] - 2.0 * psi + psi_y[:-2, :]
         gate_term = np.zeros((Ny, Nx))
-        gate_term[0, :] = 0.08 * gate_mask * (psi_gate - psi[0, :])
-        res_poisson = 0.05 * (lap_x + lap_y) + gate_term - (n_elec - p_hole - dop)
+        gate_term[0, :] = 0.06 * gate_mask * (psi_gate - psi[0, :])
+        res_poisson = 0.05 * (lap_x + 0.4 * lap_y) + gate_term - (n_elec - p_hole - dop)
 
-        # 2. Continuite 2D Scharfetter-Gummel (flux x + flux y)
         dx_r = psi_x[:, 2:] - psi; dx_l = psi - psi_x[:, :-2]
         Jx_r = bernoulli(-dx_r) * ep_x[:, 2:] * un_x[:, 2:] - bernoulli(dx_r) * ep_x[:, 1:-1] * un
         Jx_l = bernoulli(-dx_l) * ep_x[:, 1:-1] * un - bernoulli(dx_l) * ep_x[:, :-2] * un_x[:, :-2]
@@ -151,13 +148,13 @@ def build_tcad_2d_grid(Nx=20, Ny=7, v_ds=1.5, v_gs=1.2):
         Jy_d = bernoulli(-dy_d) * ep_y[2:, :] * un_y[2:, :] - bernoulli(dy_d) * ep_y[1:-1, :] * un
         Jy_u = bernoulli(-dy_u) * ep_y[1:-1, :] * un - bernoulli(dy_u) * ep_y[:-2, :] * un_y[:-2, :]
 
-        res_cont = (Jx_r - Jx_l) + 0.5 * (Jy_d - Jy_u)
+        res_cont = (Jx_r - Jx_l) + 0.25 * (Jy_d - Jy_u)
         return np.concatenate([res_poisson.ravel(), res_cont.ravel()])
 
     ui_1d = np.linspace(un_s, un_d, Nx)
     ui = np.tile(ui_1d, (Ny, 1))
     phi_i = -np.log(np.maximum(ui, 1e-30))
-    psi_i = np.where(dop > 0, phi_i, 1.5)
+    psi_i = np.where(dop > 0, phi_i, 2.0)
     sec_i = phi_i if low_vds else ui
     return F, np.concatenate([psi_i.ravel(), sec_i.ravel()])
 
@@ -183,11 +180,11 @@ if __name__ == "__main__":
         print(f"  IEEE 118-Bus | Charge {lf*100:5.1f}% | {st} | Residu={nr:.2e} | Vmin={vmin:.3f} pu | Temps={dt:5.2f} ms")
 
     print("-" * 104)
-    print("[2] GRILLE TCAD 2D MOSFET N+/P/N+ (20x7 = 280 INCONNUES POISSON + SCHARFETTER-GUMMEL 2D)")
+    print("[2] GRILLE TCAD 2D MOSFET N+/P/N+ (28x5 = 280 INCONNUES POISSON + SCHARFETTER-GUMMEL 2D)")
     for v_ds in [0.5, 1.5, 2.5]:
-        F2d, x0_2d = build_tcad_2d_grid(20, 7, v_ds=v_ds, v_gs=1.2)
+        F2d, x0_2d = build_tcad_2d_grid(28, 5, v_ds=v_ds, v_gs=1.2)
         t0 = time.perf_counter()
-        sol2d = v24_fast_equilibrated_solver(F2d, x0_2d, tol=1e-7, max_iter=250)
+        sol2d = v24_fast_equilibrated_solver(F2d, x0_2d, tol=1e-7, max_iter=450)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F2d(sol2d)))
         st = "CONVERGE" if nr < 1e-5 else "ECHEC"
