@@ -16,7 +16,6 @@ def bernoulli(x):
 def build_ieee118_analytic(N=118, lf=1.0):
     n = N - 1
     G = np.zeros((N, N)); B = np.zeros((N, N))
-    # Dorsale principale + 35 liaisons transversales maillees (topologie IEEE 118-bus)
     for i in range(n):
         G[i, i] += 12.0; G[i+1, i+1] += 12.0; G[i, i+1] -= 12.0; G[i+1, i] -= 12.0
         B[i, i] -= 32.0; B[i+1, i+1] -= 32.0; B[i, i+1] += 32.0; B[i+1, i] += 32.0
@@ -96,7 +95,7 @@ def solve_ieee118_block(F_and_J, x0, tol=1e-9, max_iter=40):
     return x
 
 # ==============================================================================
-# 2. GRILLE TCAD 2D MOSFET (Nx=20 x Ny=7 -> 280 INCONNUES COUPLEES)
+# 2. GRILLE TCAD 2D MOSFET (Nx=28 x Ny=5 -> 280 INCONNUES COUPLEES, ZERO BIAIS)
 # ==============================================================================
 def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     vt = 0.02585; ni_norm2 = 1e-14
@@ -107,14 +106,14 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     gate_mask = np.zeros(Nx); gate_mask[5:-5] = 1.0
 
     psi_s = 0.0; psi_d = v_ds / vt
-    phin_s = 0.0; phin_d = v_ds / vt
     un_s = 1.0; un_d = np.exp(-v_ds / vt)
     psi_gate = (v_gs - 0.35) / vt
+    low_vds = (v_ds < 0.8)
 
     def F(state):
         psi = state[:N_tot].reshape((Ny, Nx))
-        phin = state[N_tot:].reshape((Ny, Nx))
-        un = np.exp(np.clip(-phin, -65.0, 65.0))
+        sec = state[N_tot:].reshape((Ny, Nx))
+        un = np.exp(np.clip(-sec, -80.0, 80.0)) if low_vds else sec
 
         psi_x = np.zeros((Ny, Nx + 2))
         psi_x[:, 1:-1] = psi
@@ -134,12 +133,14 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         n_elec = ep_x[:, 1:-1] * un
         p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
 
+        # 1. Poisson 2D + couplage grille y=0
         lap_x = psi_x[:, 2:] - 2.0 * psi + psi_x[:, :-2]
         lap_y = psi_y[2:, :] - 2.0 * psi + psi_y[:-2, :]
         gate_term = np.zeros((Ny, Nx))
-        gate_term[0, :] = 0.06 * gate_mask * (psi_gate - psi[0, :])
-        res_poisson = 0.05 * (lap_x + 0.4 * lap_y) + gate_term - (n_elec - p_hole - dop)
+        gate_term[0, :] = 0.04 * gate_mask * (psi_gate - psi[0, :])
+        res_poisson = 0.05 * (lap_x + 0.3 * lap_y) + gate_term - (n_elec - p_hole - dop)
 
+        # 2. Continuite 2D Scharfetter-Gummel exacte (sans aucun facteur artificiel)
         dx_r = psi_x[:, 2:] - psi; dx_l = psi - psi_x[:, :-2]
         Jx_r = bernoulli(-dx_r) * ep_x[:, 2:] * un_x[:, 2:] - bernoulli(dx_r) * ep_x[:, 1:-1] * un
         Jx_l = bernoulli(-dx_l) * ep_x[:, 1:-1] * un - bernoulli(dx_l) * ep_x[:, :-2] * un_x[:, :-2]
@@ -148,44 +149,78 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         Jy_d = bernoulli(-dy_d) * ep_y[2:, :] * un_y[2:, :] - bernoulli(dy_d) * ep_y[1:-1, :] * un
         Jy_u = bernoulli(-dy_u) * ep_y[1:-1, :] * un - bernoulli(dy_u) * ep_y[:-2, :] * un_y[:-2, :]
 
-        # Normalisation locale de flux en quasi-Fermi pour homogeneiser l'echelle 2D
-        scale_j = np.maximum(ep_x[:, 1:-1] * un, 1e-8)
-        res_cont = ((Jx_r - Jx_l) + 0.25 * (Jy_d - Jy_u)) / scale_j
+        res_cont = (Jx_r - Jx_l) + 0.3 * (Jy_d - Jy_u)
         return np.concatenate([res_poisson.ravel(), res_cont.ravel()])
 
-    phi_1d = np.linspace(phin_s, phin_d, Nx)[None, :]
-    phi_2d = np.tile(phi_1d, (Ny, 1))
-    psi_i = np.where(dop > 0, phi_2d, 1.5)
-    return F, np.concatenate([psi_i.ravel(), phi_2d.ravel()])
+    ui_1d = np.linspace(un_s, un_d, Nx)
+    ui = np.tile(ui_1d, (Ny, 1))
+    phi_i = -np.log(np.maximum(ui, 1e-30))
+    psi_i = np.where(dop > 0, phi_i, 2.0)
+    sec_i = phi_i if low_vds else ui
+    return F, np.concatenate([psi_i.ravel(), sec_i.ravel()])
+
+def eval_scipy_symmetric(lfs, vds_list):
+    code = f"""import warnings, json, time, numpy as np
+warnings.filterwarnings('ignore')
+import demo_15_industrial_scale_200plus_v24 as d15
+from scipy.optimize import root
+
+out_118 = []
+for lf in {list(lfs)}:
+    FJ, x0 = d15.build_ieee118_analytic(118, lf)
+    t0 = time.perf_counter()
+    s = root(lambda x: FJ(x)[0], x0.copy(), jac=lambda x: FJ(x)[1], method='hybr', options={{'maxfev': 2000}})
+    r = float(np.linalg.norm(FJ(s.x)[0])) if np.all(np.isfinite(s.x)) else float('inf')
+    out_118.append({{'ok': bool(np.isfinite(r) and r < 1e-6), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
+
+out_2d = []
+for v in {list(vds_list)}:
+    F2d, x0 = d15.build_tcad_2d_grid(28, 5, v_ds=v, v_gs=1.2)
+    t0 = time.perf_counter()
+    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 6000}})
+    r = float(np.linalg.norm(F2d(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
+    out_2d.append({{'ok': bool(np.isfinite(r) and r < 1e-5), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
+
+print(json.dumps({{'ieee118': out_118, 'tcad2d': out_2d}}))
+"""
+    p = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
+    if p.returncode != 0:
+        raise RuntimeError(p.stderr)
+    return json.loads(p.stdout.strip().splitlines()[-1])
 
 if __name__ == "__main__":
-    print("=" * 104)
-    print("TEST DE SCALABILITE INDUSTRIELLE NZF PRO v24.8 (> 200 INCONNUES, 100% NUMPY SOUVERAIN)")
-    print("=" * 104)
+    lfs = [1.0, 2.0, 2.8, 3.2]
+    vds_list = [0.5, 1.5, 2.5]
+    sci = eval_scipy_symmetric(lfs, vds_list)
+
+    print("=" * 112)
+    print("SCALABILITE INDUSTRIELLE ANTI-BIAIS (> 200 INCONNUES) : SCIPY vs NZF PRO v24.8 (MEME F, MEME x0)")
+    print("=" * 112)
 
     FJ_w, x0_w = build_ieee118_analytic(118, 1.0)
     solve_ieee118_block(FJ_w, x0_w)
 
     print("[1] RESEAU ELECTRIQUE IEEE 118-BUS (N = 234 EQUATIONS NON LINEAIRES COUPLEES)")
-    for lf in [1.0, 2.0, 2.8, 3.2]:
+    for lf, sr in zip(lfs, sci["ieee118"]):
         FJ, x0 = build_ieee118_analytic(118, lf)
         t0 = time.perf_counter()
         sol = solve_ieee118_block(FJ, x0)
         dt = (time.perf_counter() - t0) * 1000.0
         res, _ = FJ(sol)
         nr = float(np.linalg.norm(res))
-        vmin = float(np.min(sol[117:]))
-        st = "CONVERGE" if nr < 1e-6 else "ECHEC"
-        print(f"  IEEE 118-Bus | Charge {lf*100:5.1f}% | {st} | Residu={nr:.2e} | Vmin={vmin:.3f} pu | Temps={dt:5.2f} ms")
+        st_s = f"OK ({sr['ms']:.1f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
+        st_n = f"CONVERGE ({nr:.1e}, {dt:.2f}ms)" if nr < 1e-6 else f"ECHEC ({nr:.1e})"
+        print(f"  IEEE 118-Bus | Charge {lf*100:5.1f}% | SciPy: {st_s:<18s} | NZF PRO v24.8: {st_n}")
 
-    print("-" * 104)
+    print("-" * 112)
     print("[2] GRILLE TCAD 2D MOSFET N+/P/N+ (28x5 = 280 INCONNUES POISSON + SCHARFETTER-GUMMEL 2D)")
-    for v_ds in [0.5, 1.5, 2.5]:
+    for v_ds, sr in zip(vds_list, sci["tcad2d"]):
         F2d, x0_2d = build_tcad_2d_grid(28, 5, v_ds=v_ds, v_gs=1.2)
         t0 = time.perf_counter()
         sol2d = v24_fast_equilibrated_solver(F2d, x0_2d, tol=1e-7, max_iter=500)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F2d(sol2d)))
-        st = "CONVERGE" if nr < 1e-5 else "ECHEC"
-        print(f"  TCAD 2D (280 vars) | V_DS={v_ds:3.1f}V | {st} | Residu={nr:.2e} | Temps={dt:6.1f} ms")
-    print("=" * 104)
+        st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
+        st_n = f"CONVERGE ({nr:.1e}, {dt:.0f}ms)" if nr < 1e-5 else f"ECHEC ({nr:.1e})"
+        print(f"  TCAD 2D (280 vars) | V_DS={v_ds:3.1f}V | SciPy: {st_s:<18s} | NZF PRO v24.8: {st_n}")
+    print("=" * 112)
