@@ -108,7 +108,7 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     psi_s = 0.0; psi_d = v_ds / vt
     un_s = 1.0; un_d = np.exp(-v_ds / vt)
     psi_gate = (v_gs - 0.35) / vt
-    low_vds = (v_ds < 0.8)
+    low_vds = True
 
     def F(state):
         psi = state[:N_tot].reshape((Ny, Nx))
