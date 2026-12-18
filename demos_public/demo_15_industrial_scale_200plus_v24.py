@@ -171,7 +171,7 @@ out_2d = []
 for v in {list(vds_list)}:
     F2d, x0 = d15.build_tcad_2d_grid(28, 5, v_ds=v, v_gs=1.2)
     t0 = time.perf_counter()
-    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 6000}})
+    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 120000}})
     r = float(np.linalg.norm(F2d(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
     out_2d.append({{'ok': bool(np.isfinite(r) and r < 1e-5), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
 
