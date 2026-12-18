@@ -168,7 +168,7 @@ def compute_jac_2d(F, x, fx):
         J[:, j] = (F(xp) - fx) / eps
     return J
 
-def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=150):
+def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=350):
     x = x0.copy()
     fx = F(x)
     lam = 1e-10
