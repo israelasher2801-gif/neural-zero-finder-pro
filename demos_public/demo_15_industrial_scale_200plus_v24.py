@@ -168,9 +168,10 @@ def compute_jac_2d(F, x, fx):
         J[:, j] = (F(xp) - fx) / eps
     return J
 
-def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=180):
+def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=150):
     x = x0.copy()
     fx = F(x)
+    lam = 1e-10
     for _ in range(max_iter):
         nr = float(np.linalg.norm(fx))
         if nr < tol:
@@ -181,26 +182,36 @@ def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=180):
         Js = (J / rs[:, None]) / cs[None, :]
         fs = fx / rs
         merit_c = float(np.linalg.norm(fs))
-        try:
-            dy = -np.linalg.solve(Js, fs)
-        except np.linalg.LinAlgError:
-            dy = -np.linalg.solve(Js.T @ Js + 1e-8 * np.eye(len(x)), Js.T @ fs)
-        md = float(np.max(np.abs(dy)))
-        if md > 6.0:
-            dy *= (6.0 / md)
-        dx = dy / cs
-        alpha = 1.0
-        while alpha > 1e-6:
-            xt = x + alpha * dx
-            ft = F(xt)
-            if np.all(np.isfinite(ft)) and (float(np.linalg.norm(ft / rs)) < merit_c or float(np.linalg.norm(ft)) < nr):
-                x = xt
-                fx = ft
+        accepted = False
+        for _ in range(12):
+            if lam <= 1e-10:
+                try:
+                    dy = -np.linalg.solve(Js, fs)
+                except np.linalg.LinAlgError:
+                    lam = 1e-6
+                    continue
+            else:
+                dy = -np.linalg.solve(Js.T @ Js + lam * np.eye(len(x)), Js.T @ fs)
+            md = float(np.max(np.abs(dy)))
+            if md > 5.0:
+                dy *= (5.0 / md)
+            dx = dy / cs
+            alpha = 1.0
+            while alpha > 1e-5:
+                xt = x + alpha * dx
+                ft = F(xt)
+                if np.all(np.isfinite(ft)) and (float(np.linalg.norm(ft / rs)) < merit_c or float(np.linalg.norm(ft)) < nr):
+                    x = xt
+                    fx = ft
+                    lam = max(lam * 0.2, 1e-12)
+                    accepted = True
+                    break
+                alpha *= 0.5
+            if accepted:
                 break
-            alpha *= 0.5
-        else:
-            x = x + 0.05 * dx
-            fx = F(x)
+            lam *= 10.0
+        if not accepted:
+            break
     return x
 
 def eval_scipy_symmetric(lfs, vds_list):
