@@ -177,12 +177,13 @@ def _solve_krylov_v24(F, x0, precond=None, tol=1e-7, max_iter=60):
         if md > 3.0:
             dx *= (3.0 / md)
 
+        merit_p = float(np.linalg.norm(pre_fn(fx)))
         alpha = 1.0
         accepted = False
         while alpha > 1e-5:
             xt = x + alpha * dx
             ft = np.asarray(F(xt), dtype=float)
-            if np.all(np.isfinite(ft)) and float(np.linalg.norm(ft)) < nr:
+            if np.all(np.isfinite(ft)) and (float(np.linalg.norm(ft)) < nr or float(np.linalg.norm(pre_fn(ft))) < merit_p):
                 x, fx = xt, ft
                 accepted = True
                 break
