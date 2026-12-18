@@ -9,15 +9,19 @@ import nzf
 # Appel unifie : res = nzf.solve(F, x0) vs scipy.optimize.root (meme F, meme x0)
 # ==============================================================================
 
+def _smooth_exp(u, limit=35.0):
+    u_lo = np.minimum(u, limit)
+    over = np.maximum(u - limit, 0.0)
+    return np.exp(np.maximum(u_lo, -50.0)) * (1.0 + over)
+
 def t1_tcad_pn_chain_20v():
     vt = 0.02585
     N = 20
     v_bias = 14.5
     def F(V):
-        Vc = np.clip(V, -35.0, 35.0)
-        V_ext = np.concatenate([[0.0], Vc, [v_bias]])
+        V_ext = np.concatenate([[0.0], V, [v_bias]])
         dV = V_ext[1:] - V_ext[:-1]
-        I_diode = 1e-14 * (np.exp(np.clip(dV / vt, -40.0, 40.0)) - 1.0) + 1e-3 * dV
+        I_diode = 1e-14 * (_smooth_exp(dV / vt, 35.0) - 1.0) + 1e-3 * dV
         return I_diode[1:] - I_diode[:-1]
     return F, np.zeros(N)
 

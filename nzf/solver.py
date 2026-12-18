@@ -27,7 +27,7 @@ def _thomas_1d(sub_d, main_d, sup_d, rhs):
         out[i] = (dc[i] - sup_d[i] * out[i + 1]) / bc[i]
     return out
 
-def _bicgstab_pure_numpy(matvec, b, precond, tol=1e-7, max_iter=300):
+def _bicgstab_pure_numpy(matvec, b, precond, tol=1e-7, max_iter=450):
     n = len(b)
     x = np.zeros(n, dtype=float)
     r = b.copy()
@@ -172,7 +172,7 @@ def _solve_krylov_v24(F, x0, precond=None, tol=1e-7, max_iter=60):
         else:
             pre_fn = precond(x) if callable(precond) else precond
 
-        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-4, 0.02 * nr), max_iter=300)
+        dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-4, 0.02 * nr), max_iter=450)
         md = float(np.max(np.abs(dx)))
         if md > 3.0:
             dx *= (3.0 / md)
@@ -275,7 +275,7 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
         x, fx, ok, nr, nit = _solve_multigrid_2d_v24(F, x0_arr, tol=tol, max_iter=iters)
         backend = "nzf-v24.8-multigrid-vcycle"
     elif use_krylov:
-        iters = 60 if max_iter is None else max_iter
+        iters = 85 if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_krylov_v24(F, x0_arr, precond=precond, tol=tol, max_iter=iters)
         backend = "nzf-v24.8-krylov-auto-tridiag"
     else:
