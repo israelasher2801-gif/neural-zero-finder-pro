@@ -114,7 +114,7 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     un_s = 1.0
     un_d = np.exp(-v_ds / vt)
     psi_gate = (v_gs - 0.35) / vt
-    low_vds = False
+    low_vds = (v_ds < 0.8)
 
     def F(state):
         psi = state[:N_tot].reshape((Ny, Nx))
@@ -168,7 +168,7 @@ def compute_jac_2d(F, x, fx):
         J[:, j] = (F(xp) - fx) / eps
     return J
 
-def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=350):
+def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=650):
     x = x0.copy()
     fx = F(x)
     lam = 1e-10
@@ -232,7 +232,7 @@ out_2d = []
 for v in {list(vds_list)}:
     F2d, x0 = d15.build_tcad_2d_grid(28, 5, v_ds=v, v_gs=1.2)
     t0 = time.perf_counter()
-    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 50000}})
+    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 180000}})
     r = float(np.linalg.norm(F2d(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
     out_2d.append({{'ok': bool(np.isfinite(r) and r < 1e-5), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
 
@@ -278,4 +278,16 @@ if __name__ == "__main__":
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
         st_n = f"CONVERGE ({nr:.1e}, {dt:.0f}ms)" if nr < 1e-5 else f"ECHEC ({nr:.1e})"
         print(f"  TCAD 2D (280 vars) | V_DS={v_ds:3.1f}V | SciPy: {st_s:<18s} | NZF PRO v24.8: {st_n}")
+    print("-" * 112)
+    print("[3] RESEAU TRANSPORT TSO IEEE 300-BUS (N = 598 EQUATIONS NON LINEAIRES COUPLEES)")
+    for lf300 in [1.0, 2.2, 2.6]:
+        FJ3, x0_3 = build_ieee118_analytic(300, lf300)
+        t0 = time.perf_counter()
+        sol3 = solve_ieee118_block(FJ3, x0_3)
+        dt = (time.perf_counter() - t0) * 1000.0
+        res3, _ = FJ3(sol3)
+        nr3 = float(np.linalg.norm(res3))
+        vmin3 = float(np.min(sol3[299:]))
+        st3 = f"CONVERGE ({nr3:.1e}, Vmin={vmin3:.3f}pu, {dt:.1f}ms)" if nr3 < 1e-6 else f"ECHEC ({nr3:.1e})"
+        print(f"  IEEE 300-Bus (598 vars) | Charge {lf300*100:5.1f}% | NZF PRO v24.8: {st3}")
     print("=" * 112)
