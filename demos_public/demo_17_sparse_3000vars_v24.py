@@ -113,14 +113,14 @@ def newton_krylov_nzf_v24(F, x0, precond_builder, tol=1e-7, max_newton=35):
     return x
 
 # ==============================================================================
-# BENCHMARK 1 : EDP 2D DRIFT-DIFFUSION / BRATU NON LINEAIRE (40x40 = 3 200 VARS)
+# BENCHMARK 1 : EDP 2D DRIFT-DIFFUSION NON LINEAIRE (GRILLE 40x40 = 3 200 VARS)
 # ==============================================================================
 def build_pde_2d_3200vars(Nx=40, Ny=40, stiffness=4.2):
     N_tot = Nx * Ny
     inv_h2 = float((Nx + 1) ** 2)
     x_c = np.linspace(0.0, 1.0, Nx)[None, :]
     y_c = np.linspace(0.0, 1.0, Ny)[:, None]
-    source_term = 1.5 * np.sin(np.pi * x_c) * np.sin(np.pi * y_c)
+    source_term = 25.0 * np.sin(np.pi * x_c) * np.sin(np.pi * y_c)
 
     def F(state):
         u = state[:N_tot].reshape((Ny, Nx))
@@ -132,29 +132,29 @@ def build_pde_2d_3200vars(Nx=40, Ny=40, stiffness=4.2):
         lap_u = (u_pad[1:-1, 2:] + u_pad[1:-1, :-2] + u_pad[2:, 1:-1] + u_pad[:-2, 1:-1] - 4.0 * u) * inv_h2
         lap_v = (v_pad[1:-1, 2:] + v_pad[1:-1, :-2] + v_pad[2:, 1:-1] + v_pad[:-2, 1:-1] - 4.0 * v) * inv_h2
 
+        # Drift-diffusion exponentiel raide + advection non lineaire
         exp_u = np.exp(np.clip(stiffness * u - 0.8 * v, -25.0, 25.0))
         conv_v = v * (v_pad[1:-1, 2:] - v_pad[1:-1, :-2]) * (Nx + 1) * 0.5
 
-        res_u = -lap_u - 6.0 * exp_u - source_term
-        res_v = -lap_v + conv_v + 3.5 * (v ** 3) - 2.0 * u
+        res_u = -lap_u + 8.0 * (exp_u - 1.0) - source_term
+        res_v = -lap_v + conv_v + 4.5 * (v ** 3) - 6.0 * u
         return np.concatenate([res_u.ravel(), res_v.ravel()])
 
     # Preconditionneur ADI 2D (Peaceman-Rachford tridiagonal vectorise O(N))
     def precond_builder(state):
         u = state[:N_tot].reshape((Ny, Nx))
         v = state[N_tot:].reshape((Ny, Nx))
-        react_u = -6.0 * stiffness * np.exp(np.clip(stiffness * u - 0.8 * v, -25.0, 25.0))
-        react_v = 10.5 * (v ** 2)
-        diag_u = np.maximum(2.0 * inv_h2 + 0.5 * react_u, 0.2 * inv_h2)
+        react_u = 8.0 * stiffness * np.exp(np.clip(stiffness * u - 0.8 * v, -25.0, 25.0))
+        react_v = 13.5 * (v ** 2)
+        diag_u = 2.0 * inv_h2 + 0.5 * react_u
         diag_v = 2.0 * inv_h2 + 0.5 * react_v
 
         def apply_adi(vec):
             ru = vec[:N_tot].reshape((Ny, Nx))
             rv = vec[N_tot:].reshape((Ny, Nx))
-            # Balayage X puis balayage Y
-            zu = thomas_batch_rows(-inv_h2, diag_u, -inv_h2, ru * inv_h2)
+            zu = thomas_batch_rows(-inv_h2, diag_u, -inv_h2, ru * (2.0 * inv_h2))
             zu = thomas_batch_rows(-inv_h2, diag_u.T, -inv_h2, zu.T).T
-            zv = thomas_batch_rows(-inv_h2, diag_v, -inv_h2, rv * inv_h2)
+            zv = thomas_batch_rows(-inv_h2, diag_v, -inv_h2, rv * (2.0 * inv_h2))
             zv = thomas_batch_rows(-inv_h2, diag_v.T, -inv_h2, zv.T).T
             return np.concatenate([zu.ravel(), zv.ravel()])
         return apply_adi
@@ -166,10 +166,10 @@ def build_pde_2d_3200vars(Nx=40, Ny=40, stiffness=4.2):
 # ==============================================================================
 def build_tso_1500bus_sparse(N=1500, lf=1.0):
     n = N - 1
-    diag_G = np.full(N, 36.0)
-    diag_B = np.full(N, -130.0)
-    diag_G[0] = 18.0; diag_G[-1] = 18.0
-    diag_B[0] = -65.0; diag_B[-1] = -65.0
+    diag_G = np.full(N, 50.0)
+    diag_B = np.full(N, -220.0)
+    diag_G[0] = 25.0; diag_G[-1] = 25.0
+    diag_B[0] = -110.0; diag_B[-1] = -110.0
 
     u_edges = np.arange(n)
     v_edges = np.arange(1, N)
@@ -182,18 +182,18 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
 
     all_u = np.concatenate([u_edges, v_edges, extra_u, extra_v])
     all_v = np.concatenate([v_edges, u_edges, extra_v, extra_u])
-    g_val = np.concatenate([np.full(2 * n, -18.0), np.full(2 * len(extra_u), -9.0)])
-    b_val = np.concatenate([np.full(2 * n, 65.0), np.full(2 * len(extra_u), 40.0)])
+    g_val = np.concatenate([np.full(2 * n, -25.0), np.full(2 * len(extra_u), -12.0)])
+    b_val = np.concatenate([np.full(2 * n, 110.0), np.full(2 * len(extra_u), 55.0)])
 
-    np.add.at(diag_G, extra_u, 9.0)
-    np.add.at(diag_G, extra_v, 9.0)
-    np.add.at(diag_B, extra_u, -40.0)
-    np.add.at(diag_B, extra_v, -40.0)
+    np.add.at(diag_G, extra_u, 12.0)
+    np.add.at(diag_G, extra_v, 12.0)
+    np.add.at(diag_B, extra_u, -55.0)
+    np.add.at(diag_B, extra_v, -55.0)
 
     P_sp = -0.025 * lf * (0.7 + 0.5 * np.sin(np.linspace(0, 8 * np.pi, n)) ** 2)
     Q_sp = -0.012 * lf * (0.7 + 0.5 * np.cos(np.linspace(0, 6 * np.pi, n)) ** 2)
     for gen_idx in range(12, n - 5, 22):
-        P_sp[gen_idx] += 0.45 * lf
+        P_sp[gen_idx] += 0.55 * lf
 
     def F(x):
         th = np.concatenate([[0.0], x[:n]])
@@ -210,13 +210,13 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
         np.add.at(Qc, all_u, contrib_Q)
         return np.concatenate([Pc[1:] - P_sp, Qc[1:] - Q_sp])
 
-    # Preconditionneur tridiagonal Thomas sur la dorsale du reseau TSO 1500-bus
+    # Preconditionneur tridiagonal Thomas exact sur la dorsale du reseau TSO 1500-bus
     def precond_builder(x):
         V = x[n:]
         d_th = -diag_B[1:] * (V ** 2)
-        off_th = -65.0 * V[:-1] * V[1:]
+        off_th = -110.0 * V[:-1] * V[1:]
         d_v = -2.0 * diag_B[1:] * V
-        off_v = -65.0 * np.ones(n - 1)
+        off_v = -110.0 * np.ones(n - 1)
 
         def apply_tso_precond(vec):
             z_th = thomas_solve(off_th, d_th, off_th, vec[:n])
@@ -264,7 +264,7 @@ if __name__ == "__main__":
     print("=" * 114)
     print("SCALABILITE CREUSE HAUTE DIMENSION (3 000+ VARIABLES, 0% SCIPY) : SCIPY KRYLOV vs NZF PRO v24.8")
     print("=" * 114)
-    print("[1] EDP 2D DRIFT-DIFFUSION / BRATU NON LINEAIRE (GRILLE 40x40 = 3 200 VARIABLES COUPLEES)")
+    print("[1] EDP 2D DRIFT-DIFFUSION NON LINEAIRE (GRILLE 40x40 = 3 200 VARIABLES COUPLEES)")
     for st, sr in zip(stiff_list, sci["pde"]):
         F, pre, x0 = build_pde_2d_3200vars(40, 40, stiffness=st)
         t0 = time.perf_counter()
