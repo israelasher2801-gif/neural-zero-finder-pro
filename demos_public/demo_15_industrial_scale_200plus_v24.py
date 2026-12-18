@@ -29,7 +29,7 @@ def build_ieee118_analytic(N=118, lf=1.0):
 
     P_sp = -0.032 * lf * (0.7 + 0.6 * np.sin(np.linspace(0, 4 * np.pi, n)) ** 2)
     Q_sp = -0.015 * lf * (0.7 + 0.5 * np.cos(np.linspace(0, 3 * np.pi, n)) ** 2)
-    for gen_idx in [9, 24, 45, 68, 88, 105]:
+    for gen_idx in range(9, n - 5, 18):
         P_sp[gen_idx] += 0.42 * lf
 
     idx = np.arange(1, N)
