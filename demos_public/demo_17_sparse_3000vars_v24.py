@@ -308,7 +308,7 @@ if __name__ == "__main__":
             nr = float(np.linalg.norm(fx))
             if nr < 1e-7:
                 break
-            dx = bicgstab_sovereign(jv_b(sol), -fx, pre(sol), tol=min(1e-5, 0.01 * nr), max_iter=150)
+            dx = bicgstab_sovereign(jv_b(sol), -fx, pre(sol), tol=min(1e-6, 0.005 * nr), max_iter=500)
             ms = float(np.max(np.abs(dx)))
             if ms > 0.4:
                 dx *= (0.4 / ms)
