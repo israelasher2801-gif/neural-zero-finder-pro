@@ -127,10 +127,10 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         psi_y = np.vstack([psi[0:1, :], psi, psi[-1:, :]])
         un_y = np.vstack([un[0:1, :], un, un[-1:, :]])
 
-        ep_x = np.exp(np.clip(psi_x, -45.0, 45.0))
-        ep_y = np.exp(np.clip(psi_y, -45.0, 45.0))
+        ep_x = np.exp(np.clip(psi_x, -120.0, 120.0))
+        ep_y = np.exp(np.clip(psi_y, -120.0, 120.0))
         n_elec = ep_x[:, 1:-1] * un
-        p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
+        p_hole = ni_norm2 * np.exp(np.clip(-psi, -120.0, 120.0))
 
         # 1. Poisson 2D (couplage grille pondere en profondeur exp(-0.4*y))
         lap_x = psi_x[:, 2:] - 2.0 * psi + psi_x[:, :-2]
@@ -168,7 +168,7 @@ def compute_jac_2d(F, x, fx):
         J[:, j] = (F(xp) - fx) / eps
     return J
 
-def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=80):
+def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=180):
     x = x0.copy()
     fx = F(x)
     for _ in range(max_iter):
@@ -221,7 +221,7 @@ out_2d = []
 for v in {list(vds_list)}:
     F2d, x0 = d15.build_tcad_2d_grid(28, 5, v_ds=v, v_gs=1.2)
     t0 = time.perf_counter()
-    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 25000}})
+    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 50000}})
     r = float(np.linalg.norm(F2d(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
     out_2d.append({{'ok': bool(np.isfinite(r) and r < 1e-5), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
 
@@ -261,7 +261,7 @@ if __name__ == "__main__":
     for v_ds, sr in zip(vds_list, sci["tcad2d"]):
         F2d, x0_2d = build_tcad_2d_grid(28, 5, v_ds=v_ds, v_gs=1.2)
         t0 = time.perf_counter()
-        sol2d = solve_tcad_2d_sovereign(F2d, x0_2d, tol=1e-8, max_iter=80)
+        sol2d = solve_tcad_2d_sovereign(F2d, x0_2d, tol=1e-8, max_iter=180)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F2d(sol2d)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
