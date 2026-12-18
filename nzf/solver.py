@@ -164,7 +164,7 @@ def _solve_krylov_v24(F, x0, precond=None, tol=1e-7, max_iter=60):
             nv = float(np.linalg.norm(v))
             if nv < 1e-30:
                 return np.zeros(n)
-            eps = 1.49e-8 * max(1.0, float(np.linalg.norm(x))) / nv
+            eps = 1.49e-8 * max(1.0, float(np.max(np.abs(x)))) / nv
             return (np.asarray(F(x + eps * v), dtype=float) - fx) / eps
 
         if precond is None:
@@ -235,7 +235,7 @@ def _solve_multigrid_2d_v24(F, x0, tol=1e-6, max_iter=25):
             nv = float(np.linalg.norm(v))
             if nv < 1e-30:
                 return np.zeros(n)
-            ev = 1.49e-8 * max(1.0, float(np.linalg.norm(x))) / nv
+            ev = 1.49e-8 * max(1.0, float(np.max(np.abs(x)))) / nv
             return (np.asarray(F(x + ev * v), dtype=float) - fx) / ev
         pre_fn = lambda r: _mg_vcycle_2d_auto(r.reshape((side, side)), diag_nl, inv_h2, levels=5).ravel()
         dx = _bicgstab_pure_numpy(jv, -fx, pre_fn, tol=min(1e-5, 0.005 * nr), max_iter=45)
