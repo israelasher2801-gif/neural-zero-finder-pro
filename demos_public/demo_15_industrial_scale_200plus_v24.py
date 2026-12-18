@@ -119,13 +119,13 @@ def build_tcad_2d_grid(Nx=20, Ny=7, v_ds=1.5, v_gs=1.2):
         # Conditions aux limites Source/Drain sur les 3 couches superieures, Neumann en profondeur
         psi_x = np.zeros((Ny, Nx + 2))
         psi_x[:, 1:-1] = psi
-        psi_x[:3, 0] = psi_s; psi_x[3:, 0] = psi[:, 0]
-        psi_x[:3, -1] = psi_d; psi_x[3:, -1] = psi[:, -1]
+        psi_x[:3, 0] = psi_s; psi_x[3:, 0] = psi[3:, 0]
+        psi_x[:3, -1] = psi_d; psi_x[3:, -1] = psi[3:, -1]
 
         un_x = np.zeros((Ny, Nx + 2))
         un_x[:, 1:-1] = un
-        un_x[:3, 0] = un_s; un_x[3:, 0] = un[:, 0]
-        un_x[:3, -1] = un_d; un_x[3:, -1] = un[:, -1]
+        un_x[:3, 0] = un_s; un_x[3:, 0] = un[3:, 0]
+        un_x[:3, -1] = un_d; un_x[3:, -1] = un[3:, -1]
 
         psi_y = np.vstack([psi[0:1, :], psi, np.zeros((1, Nx))])
         un_y = np.vstack([un[0:1, :], un, un[-1:, :]])
