@@ -105,9 +105,9 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     dop[:, -5:] = 1.0    # Drain N+ (FinFET / FDSOI pleine hauteur)
     gate_mask = np.zeros(Nx); gate_mask[5:-5] = 1.0
 
-    psi_s = 0.0; psi_d = v_ds / vt
-    un_s = 1.0; un_d = np.exp(-v_ds / vt)
-    psi_gate = (v_gs - 0.35) / vt
+    psi_s = 0.0; psi_d = 1.2 * v_ds
+    un_s = 1.0; un_d = np.exp(-psi_d)
+    psi_gate = 1.4 * v_gs
     low_vds = True
 
     def F(state):
