@@ -101,12 +101,12 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     vt = 0.02585; ni_norm2 = 1e-14
     N_tot = Nx * Ny
     dop = np.full((Ny, Nx), -0.05)
-    dop[:2, :5] = 1.0    # Source N+ (2 couches superieures)
-    dop[:2, -5:] = 1.0   # Drain N+ (2 couches superieures)
+    dop[:, :5] = 1.0     # Source N+ (FinFET / FDSOI pleine hauteur)
+    dop[:, -5:] = 1.0    # Drain N+ (FinFET / FDSOI pleine hauteur)
     gate_mask = np.zeros(Nx); gate_mask[5:-5] = 1.0
 
-    psi_s = 0.0; psi_d = v_ds / vt; psi_bulk = -np.arcsinh(0.05 / (2.0 * np.sqrt(ni_norm2)))
-    un_s = 1.0; un_d = np.exp(-v_ds / vt); un_bulk = ni_norm2
+    psi_s = 0.0; psi_d = v_ds / vt
+    un_s = 1.0; un_d = np.exp(-v_ds / vt)
     psi_gate = (v_gs - 0.35) / vt
     low_vds = (v_ds < 0.8)
 
@@ -115,31 +115,26 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         sec = state[N_tot:].reshape((Ny, Nx))
         un = np.exp(np.clip(-sec, -80.0, 80.0)) if low_vds else sec
 
-        psi_x = np.zeros((Ny, Nx + 2))
-        psi_x[:, 1:-1] = psi
-        psi_x[:2, 0] = psi_s; psi_x[2:, 0] = psi[2:, 0]
-        psi_x[:2, -1] = psi_d; psi_x[2:, -1] = psi[2:, -1]
+        psi_x = np.hstack([np.full((Ny, 1), psi_s), psi, np.full((Ny, 1), psi_d)])
+        un_x = np.hstack([np.full((Ny, 1), un_s), un, np.full((Ny, 1), un_d)])
 
-        un_x = np.zeros((Ny, Nx + 2))
-        un_x[:, 1:-1] = un
-        un_x[:2, 0] = un_s; un_x[2:, 0] = un[2:, 0]
-        un_x[:2, -1] = un_d; un_x[2:, -1] = un[2:, -1]
-
-        # Contact Bulk (substrat) en bas y = Ny
-        psi_y = np.vstack([psi[0:1, :], psi, np.full((1, Nx), psi_bulk)])
-        un_y = np.vstack([un[0:1, :], un, np.full((1, Nx), un_bulk)])
+        # Oxyde enterre isolant (BOX) en bas et oxyde de grille en haut (Neumann)
+        psi_y = np.vstack([psi[0:1, :], psi, psi[-1:, :]])
+        un_y = np.vstack([un[0:1, :], un, un[-1:, :]])
 
         ep_x = np.exp(np.clip(psi_x, -45.0, 45.0))
         ep_y = np.exp(np.clip(psi_y, -45.0, 45.0))
         n_elec = ep_x[:, 1:-1] * un
         p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
 
+        # 1. Poisson 2D + couplage grille y=0
         lap_x = psi_x[:, 2:] - 2.0 * psi + psi_x[:, :-2]
         lap_y = psi_y[2:, :] - 2.0 * psi + psi_y[:-2, :]
         gate_term = np.zeros((Ny, Nx))
         gate_term[0, :] = 0.04 * gate_mask * (psi_gate - psi[0, :])
-        res_poisson = 0.05 * (lap_x + 0.25 * lap_y) + gate_term - (n_elec - p_hole - dop)
+        res_poisson = 0.05 * (lap_x + 0.3 * lap_y) + gate_term - (n_elec - p_hole - dop)
 
+        # 2. Continuite 2D Scharfetter-Gummel exacte
         dx_r = psi_x[:, 2:] - psi; dx_l = psi - psi_x[:, :-2]
         Jx_r = bernoulli(-dx_r) * ep_x[:, 2:] * un_x[:, 2:] - bernoulli(dx_r) * ep_x[:, 1:-1] * un
         Jx_l = bernoulli(-dx_l) * ep_x[:, 1:-1] * un - bernoulli(dx_l) * ep_x[:, :-2] * un_x[:, :-2]
@@ -148,13 +143,13 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         Jy_d = bernoulli(-dy_d) * ep_y[2:, :] * un_y[2:, :] - bernoulli(dy_d) * ep_y[1:-1, :] * un
         Jy_u = bernoulli(-dy_u) * ep_y[1:-1, :] * un - bernoulli(dy_u) * ep_y[:-2, :] * un_y[:-2, :]
 
-        res_cont = (Jx_r - Jx_l) + 0.25 * (Jy_d - Jy_u)
+        res_cont = (Jx_r - Jx_l) + 0.3 * (Jy_d - Jy_u)
         return np.concatenate([res_poisson.ravel(), res_cont.ravel()])
 
     ui_1d = np.linspace(un_s, un_d, Nx)
     ui = np.tile(ui_1d, (Ny, 1))
     phi_i = -np.log(np.maximum(ui, 1e-30))
-    psi_i = np.where(dop > 0, phi_i, np.linspace(1.5, psi_bulk, Ny)[:, None])
+    psi_i = np.where(dop > 0, phi_i, 2.0)
     sec_i = phi_i if low_vds else ui
     return F, np.concatenate([psi_i.ravel(), sec_i.ravel()])
 
