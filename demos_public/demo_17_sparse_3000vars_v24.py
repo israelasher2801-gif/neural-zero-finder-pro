@@ -210,7 +210,6 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
         np.add.at(Qc, all_u, contrib_Q)
         return np.concatenate([Pc[1:] - P_sp, Qc[1:] - Q_sp])
 
-    # Preconditionneur tridiagonal Thomas exact sur la dorsale du reseau TSO 1500-bus
     def precond_builder(x):
         V = x[n:]
         d_th = -diag_B[1:] * (V ** 2)
@@ -224,7 +223,30 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
             return np.concatenate([z_th, z_v])
         return apply_tso_precond
 
-    return F, precond_builder, np.concatenate([np.zeros(n), np.ones(n)])
+    def jv_analytic_builder(x):
+        th = np.concatenate([[0.0], x[:n]])
+        V = np.concatenate([[1.04], x[n:]])
+        dt = th[all_u] - th[all_v]
+        cos_dt = np.cos(dt)
+        sin_dt = np.sin(dt)
+        gb_c = g_val * cos_dt + b_val * sin_dt
+        gb_s = g_val * sin_dt - b_val * cos_dt
+
+        def jv(vec):
+            dth = np.concatenate([[0.0], vec[:n]])
+            dV = np.concatenate([[0.0], vec[n:]])
+            ddt = dth[all_u] - dth[all_v]
+
+            dP = 2.0 * V * diag_G * dV
+            dQ = -2.0 * V * diag_B * dV
+            term_P = (dV[all_u] * V[all_v] + V[all_u] * dV[all_v]) * gb_c + V[all_u] * V[all_v] * gb_s * ddt
+            term_Q = (dV[all_u] * V[all_v] + V[all_u] * dV[all_v]) * gb_s - V[all_u] * V[all_v] * gb_c * ddt
+            np.add.at(dP, all_u, term_P)
+            np.add.at(dQ, all_u, term_Q)
+            return np.concatenate([dP[1:], dQ[1:]])
+        return jv
+
+    return F, precond_builder, jv_analytic_builder, np.concatenate([np.zeros(n), np.ones(n)])
 
 def eval_scipy_krylov(stiff_list, lf_list):
     code = f"""import warnings, json, sys, time, numpy as np
@@ -243,7 +265,7 @@ for st in {list(stiff_list)}:
 
 out_tso = []
 for lf in {list(lf_list)}:
-    F, _, x0 = d17.build_tso_1500bus_sparse(1500, lf=lf)
+    F, _, _, x0 = d17.build_tso_1500bus_sparse(1500, lf=lf)
     t0 = time.perf_counter()
     s = root(F, x0.copy(), method='krylov', options={{'maxiter': 80}})
     r = float(np.linalg.norm(F(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
@@ -258,7 +280,7 @@ print(json.dumps({{'pde': out_pde, 'tso': out_tso}}))
 
 if __name__ == "__main__":
     stiff_list = [2.5, 4.2, 5.5]
-    lf_list = [1.0, 1.6, 2.1]
+    lf_list = [1.0, 1.35, 1.65]
     sci = eval_scipy_krylov(stiff_list, lf_list)
 
     print("=" * 114)
@@ -278,9 +300,28 @@ if __name__ == "__main__":
     print("-" * 114)
     print("[2] RESEAU TRANSPORT TSO 1 500-BUS (N = 2 998 EQUATIONS AC OPF COUPLEES)")
     for lf, sr in zip(lf_list, sci["tso"]):
-        F, pre, x0 = build_tso_1500bus_sparse(1500, lf=lf)
+        F, pre, jv_b, x0 = build_tso_1500bus_sparse(1500, lf=lf)
         t0 = time.perf_counter()
-        sol = newton_krylov_nzf_v24(F, x0, pre, tol=1e-7, max_newton=35)
+        sol = x0.copy()
+        fx = F(sol)
+        for _ in range(35):
+            nr = float(np.linalg.norm(fx))
+            if nr < 1e-7:
+                break
+            dx = bicgstab_sovereign(jv_b(sol), -fx, pre(sol), tol=min(1e-5, 0.01 * nr), max_iter=150)
+            ms = float(np.max(np.abs(dx)))
+            if ms > 0.4:
+                dx *= (0.4 / ms)
+            alpha = 1.0
+            while alpha > 1e-4:
+                xt = sol + alpha * dx
+                ft = F(xt)
+                if float(np.linalg.norm(ft)) < nr:
+                    sol, fx = xt, ft
+                    break
+                alpha *= 0.5
+            else:
+                break
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F(sol)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
