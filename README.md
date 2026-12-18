@@ -1,6 +1,7 @@
 ## Unified Drop-In API & High-Dimensional Scalability (v24.8.0 — 4,000 Coupled Variables)
 
 * **One-Line Sovereign Drop-In Replacement (`nzf.solve`):** `res = nzf.solve(F, x0)` (100% pure NumPy, automatic Dense Sinkhorn-Trust / Matrix-Free Krylov-Tridiagonal routing).
+* **`demos_public/demo_21_killer_battery_res_vs_scipy.py` (10-Domain Killer Battery, 3 -> 1,000,000 Coupled Variables via `res = nzf.solve(F, x0)`):** **SciPy: 3 / 10 (30.0%)** vs **NZF PRO v24.8: 10 / 10 (100.0%)** (automatic routing across Sinkhorn-Trust, Krylov-Tridiagonal 2,000v, and V-Cycle Multigrid 102,400v & 1,000,000v).
 * **`demos_public/demo_20_megascale_1million_vars_v24.py` (102,400 -> 1,000,000 Coupled Variables, Sovereign V-Cycle Multigrid):** 102,400 vars -> SciPy `FAIL (2.3e+02)` vs **NZF PRO v24.8 `CONVERGED (2.4e-09, 0.40s)`**; **1,000,000 vars (1000x1000)** -> **NZF PRO v24.8 `CONVERGED (7.1e-08, 18.19s)`**.
 * **`demos_public/demo_19_auto_precond_4000vars.py` (4,000 Coupled Nonlinear Variables, Zero Manual Preconditioner):** Stiff Tubular Reactor (4,000 vars) -> SciPy Krylov `FAIL (1.5e-01)` vs **NZF PRO v24.8 `CONVERGED (7.0e-12)`**; Josephson Array (4,000 vars) -> **NZF PRO v24.8 `CONVERGED (4.2e-12, 87.0 ms)`**.
 * **`demos_public/demo_15_industrial_scale_200plus_v24.py` (234 -> 598 Coupled Variables):** IEEE 300-Bus TSO Grid (598 vars) in **52.4-57.8 ms** (**3.7x faster than SciPy**); 2D MOSFET TCAD Grid (280 vars) **2/3** direct shooting vs **0/3** SciPy.
