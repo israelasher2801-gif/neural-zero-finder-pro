@@ -214,7 +214,7 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
         V = x[n:]
         d_th = -diag_B[1:] * (V ** 2)
         off_th = -110.0 * V[:-1] * V[1:]
-        d_v = -2.0 * diag_B[1:] * V
+        d_v = -diag_B[1:] * V
         off_v = -110.0 * np.ones(n - 1)
 
         def apply_tso_precond(vec):
