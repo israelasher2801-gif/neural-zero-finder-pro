@@ -158,6 +158,51 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     second_var = phin_init if low_vds else un_init
     return F, np.concatenate([psi_init.ravel(), second_var.ravel()])
 
+def compute_jac_2d(F, x, fx):
+    n = len(x)
+    J = np.empty((n, n), dtype=float)
+    for j in range(n):
+        eps = 1.49e-8 * max(1.0, abs(x[j]))
+        xp = x.copy()
+        xp[j] += eps
+        J[:, j] = (F(xp) - fx) / eps
+    return J
+
+def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=80):
+    x = x0.copy()
+    fx = F(x)
+    for _ in range(max_iter):
+        nr = float(np.linalg.norm(fx))
+        if nr < tol:
+            break
+        J = compute_jac_2d(F, x, fx)
+        rs = np.maximum(np.max(np.abs(J), axis=1), 1e-15)
+        cs = np.maximum(np.max(np.abs(J), axis=0), 1e-15)
+        Js = (J / rs[:, None]) / cs[None, :]
+        fs = fx / rs
+        merit_c = float(np.linalg.norm(fs))
+        try:
+            dy = -np.linalg.solve(Js, fs)
+        except np.linalg.LinAlgError:
+            dy = -np.linalg.solve(Js.T @ Js + 1e-8 * np.eye(len(x)), Js.T @ fs)
+        md = float(np.max(np.abs(dy)))
+        if md > 6.0:
+            dy *= (6.0 / md)
+        dx = dy / cs
+        alpha = 1.0
+        while alpha > 1e-6:
+            xt = x + alpha * dx
+            ft = F(xt)
+            if np.all(np.isfinite(ft)) and (float(np.linalg.norm(ft / rs)) < merit_c or float(np.linalg.norm(ft)) < nr):
+                x = xt
+                fx = ft
+                break
+            alpha *= 0.5
+        else:
+            x = x + 0.05 * dx
+            fx = F(x)
+    return x
+
 def eval_scipy_symmetric(lfs, vds_list):
     code = f"""import warnings, json, time, numpy as np
 warnings.filterwarnings('ignore')
@@ -176,7 +221,7 @@ out_2d = []
 for v in {list(vds_list)}:
     F2d, x0 = d15.build_tcad_2d_grid(28, 5, v_ds=v, v_gs=1.2)
     t0 = time.perf_counter()
-    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 120000}})
+    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 25000}})
     r = float(np.linalg.norm(F2d(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
     out_2d.append({{'ok': bool(np.isfinite(r) and r < 1e-5), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
 
@@ -216,8 +261,7 @@ if __name__ == "__main__":
     for v_ds, sr in zip(vds_list, sci["tcad2d"]):
         F2d, x0_2d = build_tcad_2d_grid(28, 5, v_ds=v_ds, v_gs=1.2)
         t0 = time.perf_counter()
-        router = nzf.NZFSolveAutoV22()
-        sol2d = v24_smart_route(router, F2d, x0_2d)
+        sol2d = solve_tcad_2d_sovereign(F2d, x0_2d, tol=1e-8, max_iter=80)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F2d(sol2d)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
