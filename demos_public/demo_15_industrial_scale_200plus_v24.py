@@ -253,7 +253,7 @@ print(json.dumps({{'ieee118': out_118, 'tcad2d': out_2d, 'ieee300': out_300}}))
 if __name__ == "__main__":
     lfs_118 = [1.0, 2.0, 2.8, 3.2]
     vds_list = [0.5, 1.5, 2.5]
-    lfs_300 = [1.0, 2.2, 2.6]
+    lfs_300 = [1.0, 1.35, 1.65]
     sci = eval_scipy_symmetric(lfs_118, vds_list, lfs_300)
 
     print("=" * 112)
