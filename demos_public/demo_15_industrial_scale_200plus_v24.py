@@ -127,10 +127,10 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         psi_y = np.vstack([psi[0:1, :], psi, psi[-1:, :]])
         un_y = np.vstack([un[0:1, :], un, un[-1:, :]])
 
-        ep_x = np.exp(np.clip(psi_x, -120.0, 120.0))
-        ep_y = np.exp(np.clip(psi_y, -120.0, 120.0))
+        ep_x = np.exp(np.clip(psi_x, -45.0, 45.0))
+        ep_y = np.exp(np.clip(psi_y, -45.0, 45.0))
         n_elec = ep_x[:, 1:-1] * un
-        p_hole = ni_norm2 * np.exp(np.clip(-psi, -120.0, 120.0))
+        p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
 
         # 1. Poisson 2D (couplage grille pondere en profondeur exp(-0.4*y))
         lap_x = psi_x[:, 2:] - 2.0 * psi + psi_x[:, :-2]
