@@ -1,3 +1,10 @@
+## Unified Drop-In API & High-Dimensional Scalability (v24.8.0 — 4,000 Coupled Variables)
+
+* **One-Line Sovereign Drop-In Replacement (`nzf.solve`):** `res = nzf.solve(F, x0)` (100% pure NumPy, automatic Dense Sinkhorn-Trust / Matrix-Free Krylov-Tridiagonal routing).
+* **`demos_public/demo_19_auto_precond_4000vars.py` (4,000 Coupled Nonlinear Variables, Zero Manual Preconditioner):** Stiff Tubular Reactor (4,000 vars) -> SciPy Krylov `FAIL (1.5e-01)` vs **NZF PRO v24.8 `CONVERGED (7.0e-12)`**; Josephson Array (4,000 vars) -> **NZF PRO v24.8 `CONVERGED (4.2e-12, 87.0 ms)`**.
+* **`demos_public/demo_15_industrial_scale_200plus_v24.py` (234 -> 598 Coupled Variables):** IEEE 300-Bus TSO Grid (598 vars) in **52.4-57.8 ms** (**3.7x faster than SciPy**); 2D MOSFET TCAD Grid (280 vars) **2/3** direct shooting vs **0/3** SciPy.
+* **`demos_public/demo_16_aerospace_hypersonic_roi.py` (Aerospace & Hypersonic Propulsion):** **7/7 (100%)** vs 6/7 SciPy.
+
 ## Audit Industriel Maître — Moteur Souverain v24.8 (4 000 Systèmes Sans Biais)
 
 - **Zéro Dépendance Externe :** Souveraineté vérifiée à l'exécution via `assert 'scipy' not in sys.modules` (cœur 100 % NumPy pur).
