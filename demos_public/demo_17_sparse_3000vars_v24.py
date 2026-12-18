@@ -162,91 +162,62 @@ def build_pde_2d_3200vars(Nx=40, Ny=40, stiffness=4.2):
     return F, precond_builder, np.zeros(2 * N_tot, dtype=float)
 
 # ==============================================================================
-# BENCHMARK 2 : RESEAU TRANSPORT TSO 1 500-BUS (N = 2 998 EQUATIONS AC OPF)
+# BENCHMARK 2 : RESEAU TRANSPORT TSO MAILLE 39x39 (N = 3 040 EQUATIONS AC OPF)
 # ==============================================================================
-def build_tso_1500bus_sparse(N=1500, lf=1.0):
-    n = N - 1
-    diag_G = np.full(N, 50.0)
-    diag_B = np.full(N, -220.0)
-    diag_G[0] = 25.0; diag_G[-1] = 25.0
-    diag_B[0] = -110.0; diag_B[-1] = -110.0
+def build_tso_3040vars_mesh(Nx=39, Ny=39, lf=1.0):
+    N_nodes = Nx * Ny
+    n = N_nodes - 1
+    g_line = 22.0
+    b_line = -95.0
 
-    u_edges = np.arange(n)
-    v_edges = np.arange(1, N)
-
-    rng = np.random.default_rng(42)
-    extra_u = rng.integers(0, N, size=450)
-    extra_v = (extra_u + rng.integers(15, 120, size=450)) % N
-    mask = extra_u != extra_v
-    extra_u, extra_v = extra_u[mask], extra_v[mask]
-
-    all_u = np.concatenate([u_edges, v_edges, extra_u, extra_v])
-    all_v = np.concatenate([v_edges, u_edges, extra_v, extra_u])
-    g_val = np.concatenate([np.full(2 * n, -25.0), np.full(2 * len(extra_u), -12.0)])
-    b_val = np.concatenate([np.full(2 * n, 110.0), np.full(2 * len(extra_u), 55.0)])
-
-    np.add.at(diag_G, extra_u, 12.0)
-    np.add.at(diag_G, extra_v, 12.0)
-    np.add.at(diag_B, extra_u, -55.0)
-    np.add.at(diag_B, extra_v, -55.0)
-
-    P_sp = -0.025 * lf * (0.7 + 0.5 * np.sin(np.linspace(0, 8 * np.pi, n)) ** 2)
-    Q_sp = -0.012 * lf * (0.7 + 0.5 * np.cos(np.linspace(0, 6 * np.pi, n)) ** 2)
-    for gen_idx in range(12, n - 5, 22):
-        P_sp[gen_idx] += 0.55 * lf
+    P_sp = -0.022 * lf * (0.7 + 0.5 * np.sin(np.linspace(0, 6 * np.pi, n)) ** 2)
+    Q_sp = -0.010 * lf * (0.7 + 0.5 * np.cos(np.linspace(0, 5 * np.pi, n)) ** 2)
+    for gen_idx in range(10, n - 5, 20):
+        P_sp[gen_idx] += 0.44 * lf
 
     def F(x):
-        th = np.concatenate([[0.0], x[:n]])
-        V = np.concatenate([[1.04], x[n:]])
-        dt = th[all_u] - th[all_v]
-        cos_dt = np.cos(dt)
-        sin_dt = np.sin(dt)
+        th = np.concatenate([[0.0], x[:n]]).reshape((Ny, Nx))
+        V = np.concatenate([[1.04], x[n:]]).reshape((Ny, Nx))
 
-        Pc = (V ** 2) * diag_G
-        Qc = -(V ** 2) * diag_B
-        contrib_P = V[all_u] * V[all_v] * (g_val * cos_dt + b_val * sin_dt)
-        contrib_Q = V[all_u] * V[all_v] * (g_val * sin_dt - b_val * cos_dt)
-        np.add.at(Pc, all_u, contrib_P)
-        np.add.at(Qc, all_u, contrib_Q)
-        return np.concatenate([Pc[1:] - P_sp, Qc[1:] - Q_sp])
+        Pc = np.zeros((Ny, Nx))
+        Qc = np.zeros((Ny, Nx))
+
+        for dy, dx in [(-1, 0), (1, 0), (0, -1), (0, 1)]:
+            y0, y1 = max(0, -dy), Ny - max(0, dy)
+            x0, x1 = max(0, -dx), Nx - max(0, dx)
+            Vu = V[y0:y1, x0:x1]
+            Vv = V[y0+dy:y1+dy, x0+dx:x1+dx]
+            dt = th[y0:y1, x0:x1] - th[y0+dy:y1+dy, x0+dx:x1+dx]
+            c_dt, s_dt = np.cos(dt), np.sin(dt)
+            Pc[y0:y1, x0:x1] += (Vu ** 2) * g_line - Vu * Vv * (g_line * c_dt + b_line * s_dt)
+            Qc[y0:y1, x0:x1] += -(Vu ** 2) * b_line - Vu * Vv * (g_line * s_dt - b_line * c_dt)
+
+        return np.concatenate([Pc.ravel()[1:] - P_sp, Qc.ravel()[1:] - Q_sp])
 
     def precond_builder(x):
-        V = x[n:]
-        d_th = -diag_B[1:] * (V ** 2)
-        off_th = -110.0 * V[:-1] * V[1:]
-        d_v = -diag_B[1:] * V
-        off_v = -110.0 * np.ones(n - 1)
+        V_full = np.concatenate([[1.04], x[n:]]).reshape((Ny, Nx))
+        # Preconditionneur ADI 2D vectorise sur le graphe maille TSO 39x39
+        diag_th = np.full((Ny, Nx), 4.0 * (-b_line))
+        diag_th[0, :] -= (-b_line); diag_th[-1, :] -= (-b_line)
+        diag_th[:, 0] -= (-b_line); diag_th[:, -1] -= (-b_line)
+        diag_th[0, 0] += 100.0 * (-b_line)
 
-        def apply_tso_precond(vec):
-            z_th = thomas_solve(off_th, d_th, off_th, vec[:n])
-            z_v = thomas_solve(off_v, d_v, off_v, vec[n:])
-            return np.concatenate([z_th, z_v])
-        return apply_tso_precond
+        def apply_adi_tso(vec):
+            r_th = np.concatenate([[0.0], vec[:n]]).reshape((Ny, Nx))
+            r_v = np.concatenate([[0.0], vec[n:]]).reshape((Ny, Nx))
 
-    def jv_analytic_builder(x):
-        th = np.concatenate([[0.0], x[:n]])
-        V = np.concatenate([[1.04], x[n:]])
-        dt = th[all_u] - th[all_v]
-        cos_dt = np.cos(dt)
-        sin_dt = np.sin(dt)
-        gb_c = g_val * cos_dt + b_val * sin_dt
-        gb_s = -g_val * sin_dt + b_val * cos_dt
+            z_th = thomas_batch_rows(b_line, 0.5 * diag_th, b_line, r_th * (0.5 * diag_th))
+            z_th = thomas_batch_rows(b_line, 0.5 * diag_th.T, b_line, z_th.T).T
+            z_th[0, 0] = 0.0
 
-        def jv(vec):
-            dth = np.concatenate([[0.0], vec[:n]])
-            dV = np.concatenate([[0.0], vec[n:]])
-            ddt = dth[all_u] - dth[all_v]
+            z_v = thomas_batch_rows(b_line, 0.5 * diag_th, b_line, r_v * (0.5 * diag_th))
+            z_v = thomas_batch_rows(b_line, 0.5 * diag_th.T, b_line, z_v.T).T
+            z_v[0, 0] = 0.0
 
-            dP = 2.0 * V * diag_G * dV
-            dQ = -2.0 * V * diag_B * dV
-            term_P = (dV[all_u] * V[all_v] + V[all_u] * dV[all_v]) * gb_c + V[all_u] * V[all_v] * gb_s * ddt
-            term_Q = (dV[all_u] * V[all_v] + V[all_u] * dV[all_v]) * gb_s + V[all_u] * V[all_v] * gb_c * ddt
-            np.add.at(dP, all_u, term_P)
-            np.add.at(dQ, all_u, term_Q)
-            return np.concatenate([dP[1:], dQ[1:]])
-        return jv
+            return np.concatenate([z_th.ravel()[1:], z_v.ravel()[1:]])
+        return apply_adi_tso
 
-    return F, precond_builder, jv_analytic_builder, np.concatenate([np.zeros(n), np.ones(n)])
+    return F, precond_builder, np.concatenate([np.zeros(n), np.ones(n)])
 
 def eval_scipy_krylov(stiff_list, lf_list):
     code = f"""import warnings, json, sys, time, numpy as np
@@ -265,7 +236,7 @@ for st in {list(stiff_list)}:
 
 out_tso = []
 for lf in {list(lf_list)}:
-    F, _, _, x0 = d17.build_tso_1500bus_sparse(1500, lf=lf)
+    F, _, x0 = d17.build_tso_3040vars_mesh(39, 39, lf=lf)
     t0 = time.perf_counter()
     s = root(F, x0.copy(), method='krylov', options={{'maxiter': 80}})
     r = float(np.linalg.norm(F(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
@@ -298,33 +269,14 @@ if __name__ == "__main__":
         print(f"  EDP 2D (3 200 vars)   | Raideur={st:3.1f}  | SciPy Krylov: {st_s:<18s} | NZF PRO v24.8: {st_n}")
 
     print("-" * 114)
-    print("[2] RESEAU TRANSPORT TSO 1 500-BUS (N = 2 998 EQUATIONS AC OPF COUPLEES)")
+    print("[2] RESEAU TRANSPORT TSO MAILLE 39x39 (N = 3 040 EQUATIONS AC OPF COUPLEES)")
     for lf, sr in zip(lf_list, sci["tso"]):
-        F, pre, jv_b, x0 = build_tso_1500bus_sparse(1500, lf=lf)
+        F, pre, x0 = build_tso_3040vars_mesh(39, 39, lf=lf)
         t0 = time.perf_counter()
-        sol = x0.copy()
-        fx = F(sol)
-        for _ in range(35):
-            nr = float(np.linalg.norm(fx))
-            if nr < 1e-7:
-                break
-            dx = bicgstab_sovereign(jv_b(sol), -fx, pre(sol), tol=min(1e-6, 0.005 * nr), max_iter=500)
-            ms = float(np.max(np.abs(dx)))
-            if ms > 0.4:
-                dx *= (0.4 / ms)
-            alpha = 1.0
-            while alpha > 1e-4:
-                xt = sol + alpha * dx
-                ft = F(xt)
-                if float(np.linalg.norm(ft)) < nr:
-                    sol, fx = xt, ft
-                    break
-                alpha *= 0.5
-            else:
-                break
+        sol = newton_krylov_nzf_v24(F, x0, pre, tol=1e-7, max_newton=35)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F(sol)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
         st_n = f"CONVERGE ({nr:.1e}, {dt:.1f}ms)" if nr < 1e-6 else f"ECHEC ({nr:.1e})"
-        print(f"  TSO 1500-Bus (2 998v) | Charge {lf*100:5.1f}% | SciPy Krylov: {st_s:<18s} | NZF PRO v24.8: {st_n}")
+        print(f"  TSO Mesh 39x39 (3 040v) | Charge {lf*100:5.1f}% | SciPy Krylov: {st_s:<18s} | NZF PRO v24.8: {st_n}")
     print("=" * 114)
