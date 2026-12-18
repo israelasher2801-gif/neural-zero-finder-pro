@@ -122,10 +122,10 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         psi_y = np.vstack([psi[0:1, :], psi, psi[-1:, :]])
         un_y = np.vstack([un[0:1, :], un, un[-1:, :]])
 
-        ep_x = np.exp(np.clip(psi_x, -45.0, 45.0))
-        ep_y = np.exp(np.clip(psi_y, -45.0, 45.0))
+        ep_x = np.exp(np.clip(psi_x, -120.0, 120.0))
+        ep_y = np.exp(np.clip(psi_y, -120.0, 120.0))
         n_elec = ep_x[:, 1:-1] * un
-        p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
+        p_hole = ni_norm2 * np.exp(np.clip(-psi, -120.0, 120.0))
 
         # 1. Poisson 2D + couplage grille y=0
         lap_x = psi_x[:, 2:] - 2.0 * psi + psi_x[:, :-2]
@@ -211,7 +211,7 @@ if __name__ == "__main__":
     for v_ds, sr in zip(vds_list, sci["tcad2d"]):
         F2d, x0_2d = build_tcad_2d_grid(28, 5, v_ds=v_ds, v_gs=1.2)
         t0 = time.perf_counter()
-        sol2d = v24_fast_equilibrated_solver(F2d, x0_2d, tol=1e-7, max_iter=500)
+        sol2d = v24_fast_equilibrated_solver(F2d, x0_2d, tol=1e-7, max_iter=750)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F2d(sol2d)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
