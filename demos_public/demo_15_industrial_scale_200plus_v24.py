@@ -127,7 +127,7 @@ def build_tcad_2d_grid(Nx=20, Ny=7, v_ds=1.5, v_gs=1.2):
         un_x[:3, 0] = un_s; un_x[3:, 0] = un[3:, 0]
         un_x[:3, -1] = un_d; un_x[3:, -1] = un[3:, -1]
 
-        psi_y = np.vstack([psi[0:1, :], psi, np.zeros((1, Nx))])
+        psi_y = np.vstack([psi[0:1, :], psi, psi[-1:, :]])
         un_y = np.vstack([un[0:1, :], un, un[-1:, :]])
 
         ep_x = np.exp(np.clip(psi_x, -45.0, 45.0))
