@@ -105,7 +105,7 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     dop[:2, -5:] = 1.0   # Drain N+ (2 couches superieures)
     gate_mask = np.zeros(Nx); gate_mask[5:-5] = 1.0
 
-    psi_s = 0.0; psi_d = v_ds / vt; psi_bulk = -1.5
+    psi_s = 0.0; psi_d = v_ds / vt; psi_bulk = -np.arcsinh(0.05 / (2.0 * np.sqrt(ni_norm2)))
     un_s = 1.0; un_d = np.exp(-v_ds / vt); un_bulk = 1.0
     psi_gate = (v_gs - 0.35) / vt
     low_vds = (v_ds < 0.8)
@@ -154,7 +154,7 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     ui_1d = np.linspace(un_s, un_d, Nx)
     ui = np.tile(ui_1d, (Ny, 1))
     phi_i = -np.log(np.maximum(ui, 1e-30))
-    psi_i = np.where(dop > 0, phi_i, 1.5)
+    psi_i = np.where(dop > 0, phi_i, np.linspace(1.5, psi_bulk, Ny)[:, None])
     sec_i = phi_i if low_vds else ui
     return F, np.concatenate([psi_i.ravel(), sec_i.ravel()])
 
