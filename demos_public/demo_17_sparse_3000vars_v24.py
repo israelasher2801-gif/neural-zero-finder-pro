@@ -230,7 +230,7 @@ def build_tso_1500bus_sparse(N=1500, lf=1.0):
         cos_dt = np.cos(dt)
         sin_dt = np.sin(dt)
         gb_c = g_val * cos_dt + b_val * sin_dt
-        gb_s = g_val * sin_dt - b_val * cos_dt
+        gb_s = g_val * sin_dt + b_val * cos_dt
 
         def jv(vec):
             dth = np.concatenate([[0.0], vec[:n]])
