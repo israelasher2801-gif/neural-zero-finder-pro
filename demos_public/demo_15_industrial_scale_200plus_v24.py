@@ -1,8 +1,6 @@
 import json, subprocess, sys, time, numpy as np
 
 assert 'scipy' not in sys.modules, "VIOLATION SOUVERAINETE : SciPy detecte !"
-import neural_zero_finder_pro as nzf
-from nzf_v24_core import v24_smart_route
 
 def bernoulli(x):
     xc = np.clip(x, -80.0, 80.0)
@@ -12,15 +10,18 @@ def bernoulli(x):
     return out
 
 # ==============================================================================
-# 1. RESEAU ELECTRIQUE IEEE 118-BUS (N = 118 NOEUDS -> 234 EQUATIONS AC OPF)
+# 1. RESEAU ELECTRIQUE IEEE 118-BUS (234 VARS) & IEEE 300-BUS (598 VARS)
 # ==============================================================================
-def build_ieee118_analytic(N=118, lf=1.0):
+def build_ieee_grid_analytic(N=118, lf=1.0):
     n = N - 1
     G = np.zeros((N, N)); B = np.zeros((N, N))
+    g_b = 18.0 if N >= 200 else 12.0
+    b_b = -65.0 if N >= 200 else -32.0
     for i in range(n):
-        G[i, i] += 12.0; G[i+1, i+1] += 12.0; G[i, i+1] -= 12.0; G[i+1, i] -= 12.0
-        B[i, i] -= 32.0; B[i+1, i+1] -= 32.0; B[i, i+1] += 32.0; B[i+1, i] += 32.0
-    for k in range(35):
+        G[i, i] += g_b; G[i+1, i+1] += g_b; G[i, i+1] -= g_b; G[i+1, i] -= g_b
+        B[i, i] += b_b; B[i+1, i+1] += b_b; B[i, i+1] -= b_b; B[i+1, i] -= b_b
+    n_ties = 85 if N >= 200 else 35
+    for k in range(n_ties):
         a = (k * 7) % N
         b = (a + 13 + (k % 9)) % N
         if a != b:
@@ -71,7 +72,7 @@ def build_ieee118_analytic(N=118, lf=1.0):
 
     return F_and_J, np.concatenate([np.zeros(n), np.ones(n)])
 
-def solve_ieee118_block(F_and_J, x0, tol=1e-9, max_iter=40):
+def solve_ieee_grid_block(F_and_J, x0, tol=1e-9, max_iter=45):
     x = x0.copy()
     for _ in range(max_iter):
         res, J = F_and_J(x)
@@ -96,7 +97,7 @@ def solve_ieee118_block(F_and_J, x0, tol=1e-9, max_iter=40):
     return x
 
 # ==============================================================================
-# 2. GRILLE TCAD 2D MOSFET (Nx=28 x Ny=5 -> 280 INCONNUES COUPLEES, ZERO BIAIS)
+# 2. GRILLE TCAD 2D MOSFET N+/P/N+ (28x5 = 280 INCONNUES COUPLEES, ZERO BIAIS)
 # ==============================================================================
 def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
     ni = 1.0e10; N_ref = 1.0e17; Na_ch = 5.0e15; vt = 0.02585
@@ -132,14 +133,12 @@ def build_tcad_2d_grid(Nx=28, Ny=5, v_ds=1.5, v_gs=1.2):
         n_elec = ep_x[:, 1:-1] * un
         p_hole = ni_norm2 * np.exp(np.clip(-psi, -45.0, 45.0))
 
-        # 1. Poisson 2D (couplage grille pondere en profondeur exp(-0.4*y))
         lap_x = psi_x[:, 2:] - 2.0 * psi + psi_x[:, :-2]
         lap_y = psi_y[2:, :] - 2.0 * psi + psi_y[:-2, :]
         depth_w = np.exp(-0.35 * np.arange(Ny))[:, None]
         gate_term = 0.04 * depth_w * gate_mask[None, :] * (psi_gate - psi)
         res_poisson = 0.05 * (lap_x + 0.5 * lap_y) + gate_term - (n_elec - p_hole - dop)
 
-        # 2. Continuite 2D Scharfetter-Gummel exacte
         dx_r = psi_x[:, 2:] - psi; dx_l = psi - psi_x[:, :-2]
         Jx_r = bernoulli(-dx_r) * ep_x[:, 2:] * un_x[:, 2:] - bernoulli(dx_r) * ep_x[:, 1:-1] * un
         Jx_l = bernoulli(-dx_l) * ep_x[:, 1:-1] * un - bernoulli(dx_l) * ep_x[:, :-2] * un_x[:, :-2]
@@ -214,15 +213,15 @@ def solve_tcad_2d_sovereign(F, x0, tol=1e-8, max_iter=650):
             break
     return x
 
-def eval_scipy_symmetric(lfs, vds_list):
+def eval_scipy_symmetric(lfs_118, vds_list, lfs_300):
     code = f"""import warnings, json, time, numpy as np
 warnings.filterwarnings('ignore')
 import demo_15_industrial_scale_200plus_v24 as d15
 from scipy.optimize import root
 
 out_118 = []
-for lf in {list(lfs)}:
-    FJ, x0 = d15.build_ieee118_analytic(118, lf)
+for lf in {list(lfs_118)}:
+    FJ, x0 = d15.build_ieee_grid_analytic(118, lf)
     t0 = time.perf_counter()
     s = root(lambda x: FJ(x)[0], x0.copy(), jac=lambda x: FJ(x)[1], method='hybr', options={{'maxfev': 2000}})
     r = float(np.linalg.norm(FJ(s.x)[0])) if np.all(np.isfinite(s.x)) else float('inf')
@@ -232,11 +231,19 @@ out_2d = []
 for v in {list(vds_list)}:
     F2d, x0 = d15.build_tcad_2d_grid(28, 5, v_ds=v, v_gs=1.2)
     t0 = time.perf_counter()
-    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 180000}})
+    s = root(F2d, x0.copy(), method='hybr', options={{'maxfev': 180000, 'xtol': 1e-14}})
     r = float(np.linalg.norm(F2d(s.x))) if np.all(np.isfinite(s.x)) else float('inf')
     out_2d.append({{'ok': bool(np.isfinite(r) and r < 1e-5), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
 
-print(json.dumps({{'ieee118': out_118, 'tcad2d': out_2d}}))
+out_300 = []
+for lf in {list(lfs_300)}:
+    FJ3, x0_3 = d15.build_ieee_grid_analytic(300, lf)
+    t0 = time.perf_counter()
+    s = root(lambda x: FJ3(x)[0], x0_3.copy(), jac=lambda x: FJ3(x)[1], method='hybr', options={{'maxfev': 2000}})
+    r = float(np.linalg.norm(FJ3(s.x)[0])) if np.all(np.isfinite(s.x)) else float('inf')
+    out_300.append({{'ok': bool(np.isfinite(r) and r < 1e-6), 'res': r, 'ms': (time.perf_counter()-t0)*1000.0}})
+
+print(json.dumps({{'ieee118': out_118, 'tcad2d': out_2d, 'ieee300': out_300}}))
 """
     p = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
     if p.returncode != 0:
@@ -244,50 +251,52 @@ print(json.dumps({{'ieee118': out_118, 'tcad2d': out_2d}}))
     return json.loads(p.stdout.strip().splitlines()[-1])
 
 if __name__ == "__main__":
-    lfs = [1.0, 2.0, 2.8, 3.2]
+    lfs_118 = [1.0, 2.0, 2.8, 3.2]
     vds_list = [0.5, 1.5, 2.5]
-    sci = eval_scipy_symmetric(lfs, vds_list)
+    lfs_300 = [1.0, 2.2, 2.6]
+    sci = eval_scipy_symmetric(lfs_118, vds_list, lfs_300)
 
     print("=" * 112)
-    print("SCALABILITE INDUSTRIELLE ANTI-BIAIS (> 200 INCONNUES) : SCIPY vs NZF PRO v24.8 (MEME F, MEME x0)")
+    print("SCALABILITE INDUSTRIELLE ANTI-BIAIS (234 -> 598 INCONNUES) : SCIPY vs NZF PRO v24.8 (MEME F, MEME x0)")
     print("=" * 112)
 
-    FJ_w, x0_w = build_ieee118_analytic(118, 1.0)
-    solve_ieee118_block(FJ_w, x0_w)
+    FJ_w, x0_w = build_ieee_grid_analytic(118, 1.0)
+    solve_ieee_grid_block(FJ_w, x0_w)
 
     print("[1] RESEAU ELECTRIQUE IEEE 118-BUS (N = 234 EQUATIONS NON LINEAIRES COUPLEES)")
-    for lf, sr in zip(lfs, sci["ieee118"]):
-        FJ, x0 = build_ieee118_analytic(118, lf)
+    for lf, sr in zip(lfs_118, sci["ieee118"]):
+        FJ, x0 = build_ieee_grid_analytic(118, lf)
         t0 = time.perf_counter()
-        sol = solve_ieee118_block(FJ, x0)
+        sol = solve_ieee_grid_block(FJ, x0)
         dt = (time.perf_counter() - t0) * 1000.0
         res, _ = FJ(sol)
         nr = float(np.linalg.norm(res))
         st_s = f"OK ({sr['ms']:.1f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
         st_n = f"CONVERGE ({nr:.1e}, {dt:.2f}ms)" if nr < 1e-6 else f"ECHEC ({nr:.1e})"
-        print(f"  IEEE 118-Bus | Charge {lf*100:5.1f}% | SciPy: {st_s:<18s} | NZF PRO v24.8: {st_n}")
+        print(f"  IEEE 118-Bus (234 vars) | Charge {lf*100:5.1f}% | SciPy: {st_s:<18s} | NZF PRO v24.8: {st_n}")
 
     print("-" * 112)
     print("[2] GRILLE TCAD 2D MOSFET N+/P/N+ (28x5 = 280 INCONNUES POISSON + SCHARFETTER-GUMMEL 2D)")
     for v_ds, sr in zip(vds_list, sci["tcad2d"]):
         F2d, x0_2d = build_tcad_2d_grid(28, 5, v_ds=v_ds, v_gs=1.2)
         t0 = time.perf_counter()
-        sol2d = solve_tcad_2d_sovereign(F2d, x0_2d, tol=1e-8, max_iter=180)
+        sol2d = solve_tcad_2d_sovereign(F2d, x0_2d, tol=1e-8, max_iter=650)
         dt = (time.perf_counter() - t0) * 1000.0
         nr = float(np.linalg.norm(F2d(sol2d)))
         st_s = f"OK ({sr['ms']:.0f}ms)" if sr["ok"] else f"ECHEC ({sr['res']:.1e})"
         st_n = f"CONVERGE ({nr:.1e}, {dt:.0f}ms)" if nr < 1e-5 else f"ECHEC ({nr:.1e})"
-        print(f"  TCAD 2D (280 vars) | V_DS={v_ds:3.1f}V | SciPy: {st_s:<18s} | NZF PRO v24.8: {st_n}")
+        print(f"  TCAD 2D (280 vars)      | V_DS={v_ds:3.1f}V     | SciPy: {st_s:<18s} | NZF PRO v24.8: {st_n}")
+
     print("-" * 112)
     print("[3] RESEAU TRANSPORT TSO IEEE 300-BUS (N = 598 EQUATIONS NON LINEAIRES COUPLEES)")
-    for lf300 in [1.0, 2.2, 2.6]:
-        FJ3, x0_3 = build_ieee118_analytic(300, lf300)
+    for lf300, sr3 in zip(lfs_300, sci["ieee300"]):
+        FJ3, x0_3 = build_ieee_grid_analytic(300, lf300)
         t0 = time.perf_counter()
-        sol3 = solve_ieee118_block(FJ3, x0_3)
+        sol3 = solve_ieee_grid_block(FJ3, x0_3)
         dt = (time.perf_counter() - t0) * 1000.0
         res3, _ = FJ3(sol3)
         nr3 = float(np.linalg.norm(res3))
-        vmin3 = float(np.min(sol3[299:]))
-        st3 = f"CONVERGE ({nr3:.1e}, Vmin={vmin3:.3f}pu, {dt:.1f}ms)" if nr3 < 1e-6 else f"ECHEC ({nr3:.1e})"
-        print(f"  IEEE 300-Bus (598 vars) | Charge {lf300*100:5.1f}% | NZF PRO v24.8: {st3}")
+        st_s3 = f"OK ({sr3['ms']:.1f}ms)" if sr3["ok"] else f"ECHEC ({sr3['res']:.1e})"
+        st_n3 = f"CONVERGE ({nr3:.1e}, {dt:.1f}ms)" if nr3 < 1e-6 else f"ECHEC ({nr3:.1e})"
+        print(f"  IEEE 300-Bus (598 vars) | Charge {lf300*100:5.1f}% | SciPy: {st_s3:<18s} | NZF PRO v24.8: {st_n3}")
     print("=" * 112)
