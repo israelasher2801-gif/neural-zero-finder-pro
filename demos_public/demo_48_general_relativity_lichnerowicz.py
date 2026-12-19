@@ -27,8 +27,8 @@ def build_binary_black_hole_lichnerowicz(nx=48, ny=48):
     n = nx * ny
 
     # Deux trous noirs en orbite serree a (-1.8, 0) et (+1.8, 0) avec moment lineaire P et spin S
-    r1 = np.sqrt((X + 1.8)**2 + Y**2 + 0.18**2)
-    r2 = np.sqrt((X - 1.8)**2 + Y**2 + 0.18**2)
+    r1 = np.sqrt((X + 1.8)**2 + Y**2 + 0.45**2)
+    r2 = np.sqrt((X - 1.8)**2 + Y**2 + 0.45**2)
 
     # Courbure extrinseque de Bowen-York (A_ij A^ij ~ P^2 / r^4 + S^2 / r^6)
     P_mom = 2.4
