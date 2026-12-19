@@ -30,7 +30,7 @@ def build_jpda_clutter_case(idx, base_seed=20261231):
         rng.uniform(-10.0, 10.0, size=(n_meas - n_tracks, 2))
     ])
     d2 = np.sum((tracks_pos[:, None, :] - meas_pos[None, :, :])**2, axis=2)
-    log_L = np.clip(-sharpness * d2, -32.0, 0.0)
+    log_L = np.clip(-sharpness * d2, -16.0, 0.0)
 
     # Potentiels duaux de reference exacts (u_ref, v_ref) garantissant les marginales exactes r_target, c_target
     u_ref = rng.uniform(-1.5, 1.5, size=n_tracks)
