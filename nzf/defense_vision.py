@@ -197,17 +197,9 @@ def solve_robust_mestimator(residual_fn, x0, outlier_scale=1.5, tol=1e-8):
 
     if outlier_scale < 100.0 and m_res >= n_p + 2:
         for _ in range(45):
-            sub_idx = rng.choice(m_res, size=min(m_res, max(n_p + 1, 3)), replace=False)
+            sub_idx = rng.choice(m_res, size=n_p, replace=False)
             def F_sub(p):
-                r_all = np.asarray(residual_fn(p), dtype=np.float64).ravel()
-                r_s = r_all[sub_idx]
-                eps = 1e-5
-                J_s = np.zeros((len(sub_idx), n_p))
-                for j in range(n_p):
-                    pp = p.copy()
-                    pp[j] += eps
-                    J_s[:, j] = (np.asarray(residual_fn(pp), dtype=np.float64).ravel()[sub_idx] - r_s) / eps
-                return J_s.T @ r_s
+                return np.asarray(residual_fn(p), dtype=np.float64).ravel()[sub_idx]
             r_cand = solve(F_sub, x_base, tol=1e-6, max_iter=35)
             if np.all(np.isfinite(r_cand.x)):
                 med_val = float(np.percentile(np.abs(residual_fn(r_cand.x)), 45))
