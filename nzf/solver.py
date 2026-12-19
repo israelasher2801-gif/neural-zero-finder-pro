@@ -152,7 +152,14 @@ def _run_dense_core(F, x0, jac=None, tol=1e-9, max_iter=350):
             else:
                 if n <= 450:
                     if svd_cache is None:
-                        U_s, s_vals, Vt_s = np.linalg.svd(Js, full_matrices=False)
+                        try:
+                            U_s, s_vals, Vt_s = np.linalg.svd(np.nan_to_num(Js, nan=0.0, posinf=1e12, neginf=-1e12), full_matrices=False)
+                        except np.linalg.LinAlgError:
+                            Js_reg = np.nan_to_num(Js, nan=0.0, posinf=1e12, neginf=-1e12)
+                            w_ev, V_ev = np.linalg.eigh(Js_reg.T @ Js_reg + 1e-8 * np.eye(n))
+                            s_vals = np.sqrt(np.maximum(w_ev[::-1], 0.0))
+                            Vt_s = V_ev[:, ::-1].T
+                            U_s = (Js_reg @ Vt_s.T) / np.maximum(s_vals[None, :], 1e-15)
                         utf = U_s.T @ fs
                         svd_cache = (s_vals, Vt_s, utf)
                     s_vals, Vt_s, utf = svd_cache
