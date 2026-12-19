@@ -76,10 +76,10 @@ def build_realtime_nmpc_contact(N=25):
                 dt * lam_next[0] + (1.0 - 0.30 * dt * abs(vx_k)) * lam_next[2],
                 dt * lam_next[1] + (1.0 - 0.30 * dt * abs(vy_k)) * lam_next[3],
             ])
-            adj_res[k] = grad_cost + grad_obs + Lam[k] - Jt_lam
+            adj_res[k] = grad_cost + grad_obs - Lam[k] + Jt_lam
 
         # 3. Optimalite des commandes U_k (0.2 * u_k - dt * lam_v_k = 0)
-        ctrl_res = 0.25 * U - dt * Lam[:, 2:4]
+        ctrl_res = 0.25 * U + dt * Lam[:, 2:4]
 
         # 4. Complementarite de contact / evitement d'obstacle : fb(Mu_k, dist^2 - r^2) = 0
         dist2 = (X[:, 0] - obs_c[0])**2 + (X[:, 1] - obs_c[1])**2
