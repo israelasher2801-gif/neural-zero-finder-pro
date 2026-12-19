@@ -31,8 +31,8 @@ def build_binary_black_hole_lichnerowicz(nx=48, ny=48):
     r2 = np.sqrt((X - 1.8)**2 + Y**2 + 0.45**2)
 
     # Courbure extrinseque de Bowen-York (A_ij A^ij ~ P^2 / r^4 + S^2 / r^6)
-    P_mom = 2.4
-    S_spin = 1.8
+    P_mom = 1.2
+    S_spin = 0.9
     K2 = (P_mom**2) * (1.0 / (r1**4) + 1.0 / (r2**4)) + (S_spin**2) * (1.0 / (r1**6) + 1.0 / (r2**6))
 
     # Densite de matiere / rayonnement d'accretion autour des horizons
