@@ -1,0 +1,501 @@
+case_id,family,n_vars,scipy_ok,scipy_rel_err,scipy_ms,nzf_ok,nzf_rel_err,nzf_ms
+D000_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,25.19,True,1.73e-18,1296.37
+D001_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,2.56,True,0.00e+00,1579.41
+D002_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,4.02,True,5.91e-12,1440.84
+D003_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,18.18,True,8.62e-12,2146.41
+D004_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,4.10,True,7.66e-11,1611.51
+D005_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,5.08,True,1.90e-13,1749.85
+D006_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,7.80,True,0.00e+00,2342.78
+D007_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,2.39,True,2.17e-19,2001.11
+D008_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,12.94,True,1.73e-18,2009.43
+D009_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,15.30,True,7.46e-12,2233.84
+D010_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,15.31,True,1.47e-10,1336.81
+D011_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,11.05,True,0.00e+00,106.25
+D012_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,89.04,True,0.00e+00,1633.86
+D013_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,11.76,True,0.00e+00,1390.47
+D014_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,16.33,True,2.40e-12,1317.83
+D015_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,8.74,True,6.22e-15,1646.13
+D016_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,10.88,True,0.00e+00,1603.94
+D017_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,6.11,True,4.34e-19,1463.55
+D018_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,16.64,True,8.98e-10,1425.56
+D019_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,14.58,True,0.00e+00,1512.26
+D020_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,18.59,True,4.34e-19,1548.87
+D021_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,12.45,True,0.00e+00,1262.13
+D022_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,11.80,True,8.67e-19,2196.04
+D023_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.25e+00,2.55,True,1.59e-11,1667.32
+D024_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,2.59,True,1.03e-11,1657.79
+D025_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,5.64,True,5.76e-10,1605.40
+D026_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,4.24,True,1.19e-13,1609.43
+D027_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,3.77,True,4.80e-12,1948.59
+D028_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,8.49,True,1.01e-14,1920.90
+D029_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,4.15,True,8.67e-19,1648.67
+D030_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,5.11,True,5.55e-17,1405.75
+D031_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,23.11,True,0.00e+00,1255.59
+D032_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,3.38,True,5.61e-13,1337.92
+D033_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,9.54,True,1.41e-12,1330.20
+D034_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,5.55,True,1.11e-16,2185.41
+D035_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,200.43,True,0.00e+00,1932.61
+D036_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.25e+00,15.36,True,8.67e-19,1662.29
+D037_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,3.46,True,1.23e-12,1723.06
+D038_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,4.47,True,4.34e-19,1281.70
+D039_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,13.38,True,1.88e-12,1548.95
+D040_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,3.79,True,5.55e-17,1194.00
+D041_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,4.28,True,4.04e-12,1415.22
+D042_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,4.44,True,8.07e-12,1420.77
+D043_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,12.89,True,2.16e-11,1410.03
+D044_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.26e+00,9.72,True,0.00e+00,1317.22
+D045_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,2.51,True,8.67e-19,1262.94
+D046_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,2.41,True,5.55e-17,1764.22
+D047_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,12.73,True,1.69e-11,1379.71
+D048_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,9.29,True,0.00e+00,1472.27
+D049_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,4.03,True,8.67e-19,1667.69
+D050_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,29.73,True,4.34e-19,1480.22
+D051_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,11.10,True,4.00e-15,1508.29
+D052_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,4.83,True,2.32e-11,1483.44
+D053_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,18.23,True,4.06e-13,1204.55
+D054_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.23e+00,22.54,True,0.00e+00,1598.13
+D055_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,2.42,True,1.33e-13,1544.77
+D056_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.26e+00,6.99,True,0.00e+00,2040.70
+D057_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,3.55,True,1.06e-09,1535.67
+D058_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,3.94,True,4.44e-16,1767.33
+D059_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,2.51,True,2.44e-19,2041.92
+D060_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,6.23,True,2.37e-10,1492.37
+D061_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,13.92,True,0.00e+00,1300.06
+D062_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,6.83,True,4.93e-13,1854.07
+D063_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,5.66,True,7.33e-14,1293.92
+D064_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,15.43,True,0.00e+00,1498.93
+D065_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,6.92,True,7.12e-12,2289.78
+D066_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,3.49,True,4.44e-16,159.01
+D067_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,10.99,True,1.65e-10,1712.02
+D068_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,4.81,True,8.67e-19,1424.44
+D069_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,5.67,True,0.00e+00,1702.92
+D070_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,4.43,True,4.34e-19,1360.63
+D071_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,4.33,True,0.00e+00,1532.87
+D072_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,25.85,True,5.55e-17,1687.95
+D073_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,14.69,True,3.33e-16,1286.96
+D074_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,6.68,True,9.66e-11,1548.25
+D075_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,4.23,True,6.55e-12,1159.76
+D076_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,3.52,True,1.42e-13,1528.38
+D077_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,9.96,True,2.22e-14,1469.26
+D078_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,15.47,True,1.11e-16,1687.95
+D079_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,2.48,True,1.62e-10,1627.09
+D080_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,3.70,True,1.13e-13,1304.74
+D081_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,3.35,True,1.73e-18,1465.07
+D082_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,30.26,True,3.06e-13,1584.15
+D083_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,2.46,True,1.11e-16,1304.19
+D084_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,4.83,True,3.57e-12,1466.16
+D085_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,22.95,True,0.00e+00,1431.22
+D086_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.28e+00,2.50,True,0.00e+00,1379.75
+D087_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,5.84,True,1.89e-15,104.44
+D088_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,23.03,True,3.03e-12,1591.28
+D089_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,6.81,True,4.18e-11,1432.72
+D090_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.26e+00,3.82,True,8.67e-19,1536.54
+D091_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,2.41,True,1.73e-18,1244.09
+D092_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,8.71,True,2.46e-10,1497.11
+D093_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,10.40,True,3.03e-12,1393.23
+D094_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,9.68,True,1.11e-16,1519.73
+D095_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.29e+00,2.49,True,8.67e-19,1583.86
+D096_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,4.76,True,8.67e-19,1474.47
+D097_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.01e+00,3.22,True,0.00e+00,1821.57
+D098_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.27e+00,4.79,True,0.00e+00,2223.85
+D099_DoubleExp,01. Double-Exp Ultra-Raide (35v),35,False,1.30e+00,4.23,True,3.08e-13,1684.53
+D100_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.22e+10,7.20,True,1.72e-12,1712.00
+D101_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,4.63e+10,16.09,True,0.00e+00,2509.07
+D102_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,3.46,True,3.00e-16,2030.54
+D103_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.59e+03,6.76,True,4.15e-15,1374.34
+D104_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,11.11,True,3.36e-15,2084.36
+D105_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,3.00,True,0.00e+00,2285.50
+D106_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.54e+03,46.54,True,1.03e-12,2343.25
+D107_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,6.55e+07,46.80,True,0.00e+00,1535.13
+D108_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.37e+07,8.93,True,6.53e-16,1944.48
+D109_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,7.02e+07,17.37,True,6.49e-16,1805.22
+D110_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,5.65e+06,7.80,True,4.45e-16,1600.38
+D111_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.23e+00,51.91,True,2.21e-12,1222.41
+D112_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+07,63.79,True,0.00e+00,1814.96
+D113_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.58e+10,80.77,True,2.95e-12,1728.46
+D114_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,3.55e+10,33.32,True,1.40e-13,1393.74
+D115_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,41.79,True,0.00e+00,1288.19
+D116_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,4.63e+06,14.26,True,0.00e+00,2081.44
+D117_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.80e+07,8.91,True,0.00e+00,2222.63
+D118_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,5.88e+07,13.64,True,1.42e-14,2253.14
+D119_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,7.54e+10,20.95,True,1.45e-12,1372.59
+D120_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,6.82e+09,13.96,True,8.61e-13,1753.41
+D121_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,3.64e+07,3.61,True,1.01e-16,1699.98
+D122_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,7.00e+02,5.84,True,0.00e+00,1324.45
+D123_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.21e+00,46.10,True,1.26e-14,1534.90
+D124_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,7.16e+10,15.82,True,0.00e+00,1339.63
+D125_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,3.24,True,0.00e+00,1490.20
+D126_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.18e+00,5.00,True,9.51e-11,1556.55
+D127_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.21e+00,2.13,True,1.45e-16,1715.96
+D128_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,1.94,True,0.00e+00,2260.85
+D129_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,4.43e+09,8.61,True,1.54e-15,2114.58
+D130_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.13e+01,8.92,True,0.00e+00,2239.84
+D131_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.78e+10,6.94,True,2.49e-16,1824.80
+D132_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.84e+02,4.67,True,1.69e-15,2069.52
+D133_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,8.12,True,7.47e-16,2285.34
+D134_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.12e+02,1.90,True,2.58e-14,1379.61
+D135_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.22e+00,1.48,True,0.00e+00,2279.06
+D136_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.76e+07,7.07,True,0.00e+00,1310.49
+D137_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,7.12e+03,4.48,True,0.00e+00,2732.27
+D138_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.04e+05,45.94,True,2.61e-16,2323.66
+D139_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,8.80,True,1.02e-16,2081.14
+D140_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,34.14,True,8.22e-15,24.91
+D141_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,3.86e+08,64.41,True,0.00e+00,2425.31
+D142_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,4.04e+09,13.82,True,0.00e+00,1508.96
+D143_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.85e+06,19.24,True,1.47e-15,2853.61
+D144_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,3.41e+00,5.47,True,0.00e+00,1353.93
+D145_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.94e+09,29.98,True,0.00e+00,2389.68
+D146_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.18e+00,1.76,True,1.90e-13,1506.21
+D147_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.32e+08,21.11,True,2.35e-15,495.44
+D148_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,49.11,True,1.07e-14,1364.77
+D149_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,4.96e+01,3.37,True,0.00e+00,2192.79
+D150_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.18e+00,30.78,True,1.02e-11,1882.22
+D151_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,8.71e+06,47.84,True,2.56e-12,1393.94
+D152_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,5.49,True,0.00e+00,2132.03
+D153_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+08,13.38,True,6.01e-13,1002.78
+D154_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.64e+10,7.96,True,0.00e+00,959.20
+D155_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.18e+00,10.22,True,0.00e+00,2955.68
+D156_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.49e+10,9.61,True,5.07e-13,1536.35
+D157_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.17e+00,3.64,False,5.61e+10,2599.88
+D158_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.91e+04,10.12,True,3.77e-13,1685.27
+D159_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,42.20,False,4.36e+04,3483.52
+D160_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.22e+00,5.96,True,1.63e-13,1243.48
+D161_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.94e+07,5.94,True,0.00e+00,1533.43
+D162_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,8.54e+08,12.42,False,5.91e+12,3372.58
+D163_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.26e+08,45.51,True,0.00e+00,1752.55
+D164_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,6.21e+00,2.81,True,0.00e+00,1347.41
+D165_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.22e+00,35.52,True,1.19e-16,1464.18
+D166_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,5.49e+00,1.86,True,5.78e-16,2032.72
+D167_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.06e+11,7.89,True,3.95e-14,1290.74
+D168_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.18e+00,13.29,False,1.74e+10,3043.98
+D169_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.78e+10,8.65,True,0.00e+00,1507.01
+D170_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,9.97e+09,4.95,True,2.49e-16,1603.61
+D171_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,5.68e+08,8.68,True,0.00e+00,1736.85
+D172_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.21e+00,1.87,True,2.13e-14,1573.43
+D173_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.37e+07,11.35,False,2.26e+04,3496.99
+D174_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.23e+00,41.81,True,2.65e-15,1274.54
+D175_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.70e+01,3.93,True,0.00e+00,2004.03
+D176_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.97e+08,14.73,True,0.00e+00,3001.86
+D177_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.23e+00,41.82,True,0.00e+00,1852.23
+D178_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.23e+00,3.85,False,3.13e+01,2822.64
+D179_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.68e+02,4.61,True,0.00e+00,18.76
+D180_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,6.99e+09,7.40,True,5.07e-13,1853.79
+D181_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,5.95,True,2.77e-16,2022.57
+D182_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,3.19e+07,6.96,True,1.07e-14,1348.43
+D183_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.11e+08,5.07,True,0.00e+00,1568.66
+D184_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.19e+00,2.46,True,6.05e-13,2286.19
+D185_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.23e+00,3.01,True,8.11e-14,2309.56
+D186_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.22e+00,9.27,True,0.00e+00,1935.43
+D187_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.23e+00,2.16,True,0.00e+00,2373.90
+D188_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,6.95e+07,12.90,True,2.49e-15,1707.27
+D189_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,3.03e+07,3.91,True,3.33e-13,2092.11
+D190_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,3.05e+08,17.50,True,0.00e+00,1377.50
+D191_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.80e+09,67.75,True,1.22e-12,1774.33
+D192_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.10e+00,56.09,True,0.00e+00,936.32
+D193_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+00,7.85,True,3.54e-15,1370.10
+D194_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.19e+07,6.94,True,1.72e-14,1150.98
+D195_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,4.94e+03,42.14,True,0.00e+00,880.86
+D196_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,41.90,True,0.00e+00,1456.72
+D197_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.57e+08,36.07,True,2.37e-14,2623.03
+D198_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,1.20e+00,20.19,False,3.79e+11,3333.07
+D199_Scale16Osc,02. Choc 10^16 + Piege Oscillatoire,12,False,2.16e+09,4.07,True,0.00e+00,2739.90
+D200_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.22e+00,4.66,True,4.34e-13,191.01
+D201_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.10e+02,12.55,True,7.44e-15,180.63
+D202_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.12,True,2.44e-13,1126.75
+D203_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.00e+00,5.75,True,1.36e-13,1052.19
+D204_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.22e+00,3.09,True,3.37e-13,173.88
+D205_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.66,True,4.50e-14,1193.81
+D206_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.21e+00,35.25,True,3.38e-13,1165.61
+D207_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,1.63e-19,19.60,True,1.80e-14,1512.00
+D208_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,9.11e-01,6.66,True,3.09e-13,1191.69
+D209_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,10.81,True,7.01e-14,1831.58
+D210_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,6.68e+02,11.90,True,3.83e-15,813.44
+D211_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,9.55,True,1.34e-14,1069.12
+D212_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.02,True,6.20e-14,1192.60
+D213_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,8.67e-19,20.55,True,1.39e-13,1079.79
+D214_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.65,True,2.15e-13,984.95
+D215_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,7.23,True,2.78e-16,190.81
+D216_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.22e+00,6.15,True,4.51e-13,192.75
+D217_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,4.11e+08,7.49,True,0.00e+00,286.50
+D218_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,10.14,True,1.67e-14,1027.41
+D219_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,1.73e-18,19.93,True,1.91e-13,1293.01
+D220_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,8.23,True,1.34e-13,1048.40
+D221_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,4.18e+09,11.43,True,3.33e-16,186.43
+D222_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,7.14,True,3.04e-13,991.69
+D223_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,8.86e-01,8.11,True,8.13e-14,1264.18
+D224_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,10.32,True,1.87e-13,1431.86
+D225_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.21e+00,17.58,True,8.28e-14,1124.85
+D226_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,8.75,True,1.44e-13,1684.31
+D227_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,1.08e-19,20.85,True,7.20e-14,1108.94
+D228_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.02,True,1.57e-13,1740.99
+D229_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,3.19,True,2.17e-19,287.68
+D230_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,15.63,True,1.48e-13,1633.69
+D231_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,6.59e+07,24.24,True,2.96e-12,176.06
+D232_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.04e+00,3.35,True,2.38e-14,1069.76
+D233_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.21e+00,8.02,True,3.28e-14,1114.67
+D234_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,13.21,True,6.45e-14,1096.55
+D235_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,15.99,True,1.10e-14,969.46
+D236_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,5.65,True,1.76e-13,1021.20
+D237_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.56,True,5.86e-14,1001.12
+D238_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,4.43,True,2.02e-13,952.55
+D239_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,8.85,True,3.13e-13,1158.55
+D240_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,15.76,True,3.19e-14,1100.89
+D241_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.01e+00,3.50,True,3.40e-14,1007.33
+D242_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,5.63e+00,13.08,True,1.36e-13,195.63
+D243_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,5.50,True,2.91e-10,180.00
+D244_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,6.77,True,4.09e-14,1164.41
+D245_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,7.76,True,5.49e-14,1061.15
+D246_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.22e+00,11.13,True,2.37e-14,1024.18
+D247_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,19.70,True,1.42e-13,1176.65
+D248_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,9.82,True,5.19e-14,1496.80
+D249_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.21e+00,4.46,True,1.02e-14,1113.73
+D250_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.69,True,1.42e-13,1112.72
+D251_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,7.25,True,9.80e-12,174.76
+D252_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,8.63,True,4.19e-10,179.92
+D253_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.22e+00,12.33,True,9.29e-14,1200.36
+D254_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,3.92,True,2.86e-12,205.19
+D255_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,24.73,True,8.77e-15,1016.70
+D256_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,23.43,True,2.65e-14,893.95
+D257_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,6.94e-18,25.92,True,2.22e-16,190.58
+D258_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.06e+00,10.38,True,0.00e+00,185.54
+D259_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.10e+00,9.60,True,1.57e-13,891.30
+D260_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,5.55,True,9.39e-12,179.71
+D261_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,5.67,True,1.46e-13,1034.69
+D262_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,13.54,True,7.95e-14,1080.80
+D263_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,22.26,True,2.71e-14,923.22
+D264_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,6.57,True,1.80e-12,184.24
+D265_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,6.28,True,4.28e-10,232.05
+D266_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.75,True,1.71e-14,1100.20
+D267_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,17.87,True,6.44e-15,849.14
+D268_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.03e+00,8.83,True,4.45e-14,1202.51
+D269_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,2.28e+07,5.31,True,3.04e-11,191.07
+D270_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,28.29,True,6.42e-14,1218.72
+D271_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,3.16,True,1.14e-10,185.09
+D272_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,8.41,True,4.90e-14,1080.00
+D273_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,29.78,True,1.52e-11,181.59
+D274_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,7.39,True,7.76e-14,1074.35
+D275_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,8.26e-01,11.72,True,2.49e-13,1363.12
+D276_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,31.22,True,1.19e-13,1138.87
+D277_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,22.46,True,1.49e-14,1118.47
+D278_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.22e+00,6.41,True,0.00e+00,181.61
+D279_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,7.92,True,2.53e-13,1047.51
+D280_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.11e+00,6.67,True,1.38e-13,1547.06
+D281_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,9.18e-01,5.64,True,1.04e-13,1250.40
+D282_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,6.73e-01,9.20,True,3.04e-13,1225.81
+D283_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,21.77,True,1.68e-13,1384.41
+D284_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,2.59,True,5.94e-15,1251.36
+D285_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,19.87,True,1.70e-13,1440.96
+D286_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.06e+00,5.60,True,3.92e-10,213.33
+D287_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,4.49,True,3.46e-10,279.16
+D288_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,9.94,True,5.82e-14,1200.68
+D289_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,24.76,True,3.44e-14,1479.77
+D290_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,8.34,True,5.47e-15,1560.12
+D291_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,7.41e+01,6.39,True,1.39e-13,1716.18
+D292_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,11.84,True,1.19e-13,1134.56
+D293_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.05e+00,8.51,True,8.05e-14,1037.73
+D294_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.24e+00,18.16,True,7.41e-11,174.87
+D295_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.23e+00,7.53,True,4.80e-14,1269.12
+D296_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,1.25e+00,4.27,True,1.73e-18,283.24
+D297_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,8.67e-19,24.95,True,5.92e-14,1493.33
+D298_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,20.41,True,7.60e-14,1107.92
+D299_PEM_Arrh,03. Hydrogene PEM Arrhenius Diphasique,30,False,8.48e+02,8.88,True,4.09e-10,212.70
+D300_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,96.12,True,1.64e-09,2911.92
+D301_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,9.07,True,1.32e-09,477.16
+D302_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,5.71,True,1.04e-09,639.57
+D303_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,8.38,True,2.61e-09,2481.04
+D304_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,17.88,True,1.93e-09,2244.33
+D305_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,4.21,True,1.62e-09,2688.81
+D306_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,4.89,True,1.12e-09,690.90
+D307_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,81.52,True,1.95e-09,1551.30
+D308_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,8.38,True,1.48e-09,1858.08
+D309_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,14.99,True,3.73e-09,1832.46
+D310_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,13.44,True,1.67e-09,2374.46
+D311_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.97,True,1.21e-09,3642.98
+D312_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.16e+00,4.45,True,8.63e-10,3083.83
+D313_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,5.09,True,1.09e-09,2901.22
+D314_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,8.25,True,1.45e-09,2390.60
+D315_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,139.33,True,1.24e-09,521.71
+D316_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,6.81,True,1.57e-09,1781.63
+D317_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,6.62,True,9.59e-10,1706.12
+D318_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,6.13,True,8.06e-10,1182.34
+D319_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,2.36,True,2.51e-09,300.53
+D320_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,3.61,True,1.51e-09,2727.11
+D321_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,78.34,True,1.58e-09,2519.37
+D322_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,5.26,True,1.38e-09,599.47
+D323_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,7.10,True,1.89e-09,2625.13
+D324_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,13.09,True,2.44e-09,311.53
+D325_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,8.12,True,1.65e-09,667.04
+D326_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,8.32,True,3.43e-09,784.35
+D327_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.04,True,1.45e-09,2223.31
+D328_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,2.17,True,1.10e-09,1711.57
+D329_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,88.15,True,1.49e-09,1804.75
+D330_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,25.66,True,9.91e-10,641.12
+D331_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,6.25,True,1.50e-09,2916.96
+D332_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,9.93,True,8.04e-10,2657.52
+D333_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,14.96,True,9.88e-10,745.17
+D334_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,16.32,True,1.66e-09,616.06
+D335_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.23,True,1.62e-09,1904.51
+D336_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,4.27,True,3.91e-09,602.40
+D337_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,50.16,True,1.50e-09,720.12
+D338_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,3.55,True,1.88e-09,1954.44
+D339_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,6.34,True,1.47e-09,2022.65
+D340_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.16e+00,8.67,True,1.23e-09,3552.26
+D341_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,34.20,True,3.00e-09,464.42
+D342_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,8.37,True,8.99e-10,1908.81
+D343_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.15e+00,8.16,True,7.12e-10,2105.22
+D344_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,30.69,True,9.59e-10,658.50
+D345_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,10.40,True,9.94e-10,2120.21
+D346_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,11.44,True,2.54e-09,2249.08
+D347_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,5.68,True,1.07e-09,499.63
+D348_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.14e+00,2.20,True,2.07e-09,1171.46
+D349_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,2.50,True,6.12e-10,1909.77
+D350_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,6.46,True,7.36e-10,763.74
+D351_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,88.24,True,6.98e-10,512.91
+D352_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.15e+00,24.66,True,8.00e-10,1837.15
+D353_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,6.19,True,9.18e-10,2676.42
+D354_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,10.30,True,3.28e-09,689.42
+D355_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,5.47,True,2.56e-09,3081.18
+D356_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,60.91,True,1.95e-09,442.06
+D357_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,11.52,True,1.44e-09,2400.28
+D358_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.83,True,1.81e-09,1630.42
+D359_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.16e+00,2.44,True,2.81e-09,1839.89
+D360_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.41,True,1.02e-09,2920.49
+D361_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.30,True,1.90e-09,2286.82
+D362_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,4.26,True,8.98e-10,635.04
+D363_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.13,True,1.15e-09,1973.09
+D364_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,26.19,True,3.26e-09,448.61
+D365_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,3.57,True,3.23e-09,2350.11
+D366_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,5.63,True,8.26e-10,304.54
+D367_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,4.24,True,2.33e-09,1874.30
+D368_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,5.57,True,7.78e-10,1347.15
+D369_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,5.69,True,1.04e-09,319.87
+D370_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,85.11,True,1.38e-09,2323.42
+D371_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,5.69,True,6.53e-10,2915.06
+D372_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.14e+00,4.21,True,1.57e-09,613.08
+D373_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,8.54,True,3.22e-09,512.22
+D374_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,64.27,True,1.87e-09,1749.31
+D375_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,2.02,True,2.16e-09,492.48
+D376_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,2.87,True,2.79e-09,544.52
+D377_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.16e+00,1.98,True,1.22e-09,456.26
+D378_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,24.41,True,1.57e-09,1776.08
+D379_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,2.48,True,3.36e-09,1393.76
+D380_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,5.00,True,8.15e-10,2354.99
+D381_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,8.76,True,3.52e-09,648.68
+D382_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,15.60,True,2.50e-09,2992.57
+D383_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,80.97,True,1.51e-09,661.94
+D384_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,2.86,True,8.80e-10,1955.17
+D385_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,3.32,True,1.64e-09,1727.62
+D386_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,36.55,True,1.23e-09,1660.72
+D387_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,4.16,True,6.31e-10,1198.14
+D388_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,12.00,True,3.53e-09,1033.63
+D389_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,2.97,True,7.93e-10,971.72
+D390_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,38.18,True,3.12e-09,1046.72
+D391_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,24.53,True,2.68e-09,3359.94
+D392_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,6.17,True,1.36e-09,2888.18
+D393_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.20e+00,7.77,True,1.83e-09,420.84
+D394_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,84.05,True,1.49e-09,2514.07
+D395_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,5.04,True,2.00e-09,1884.14
+D396_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.17e+00,3.93,True,1.10e-09,1020.65
+D397_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,15.13,True,1.95e-09,224.93
+D398_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.19e+00,4.97,True,9.64e-10,1046.97
+D399_LelandCrash,04. Finance Leland Krach Non Lisse,35,False,1.18e+00,1.87,True,1.09e-09,1056.04
+D400_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,6.45e-11,0.88,True,4.71e-11,4.41
+D401_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.26e-14,0.91,True,3.11e-12,4.28
+D402_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.34e-10,0.82,True,1.68e-08,3.54
+D403_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.90e-11,0.86,True,2.01e-11,4.13
+D404_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.24e-09,0.86,True,3.20e-11,4.37
+D405_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.86e-10,0.89,True,1.92e-08,3.67
+D406_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,7.99e-15,0.98,True,1.10e-08,3.65
+D407_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.84e-10,0.88,True,2.52e-08,3.56
+D408_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.05e-09,0.83,True,2.60e-08,3.59
+D409_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.76e-11,0.80,True,2.66e-11,4.11
+D410_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.99e-10,0.83,True,1.79e-08,3.58
+D411_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.10e-10,0.82,True,1.99e-11,4.23
+D412_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.19e-12,0.84,True,1.86e-11,4.36
+D413_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,9.88e-10,0.84,True,2.11e-11,4.27
+D414_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,5.02e-10,0.81,True,1.20e-11,4.17
+D415_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,9.50e-10,0.78,True,2.06e-11,4.09
+D416_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.37e-09,0.84,True,4.88e-12,4.23
+D417_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.57e-09,0.75,True,2.98e-08,3.54
+D418_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.33e-12,0.80,True,1.67e-11,4.22
+D419_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.49e-10,0.83,True,2.28e-08,3.47
+D420_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.94e-10,0.83,True,2.04e-08,5.34
+D421_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.73e-14,1.05,True,1.15e-08,5.00
+D422_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.16e-10,0.87,True,1.52e-11,5.86
+D423_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.70e-10,0.82,True,2.51e-11,5.97
+D424_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.64e-11,0.82,True,2.05e-08,4.96
+D425_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.42e-09,0.79,True,9.58e-12,5.79
+D426_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.81e-10,0.81,True,2.51e-11,5.99
+D427_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.44e-10,1.08,True,8.87e-12,6.08
+D428_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.19e-12,1.01,True,2.22e-08,4.94
+D429_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.35e-14,1.00,True,1.40e-08,4.99
+D430_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.47e-14,1.02,True,7.81e-12,4.33
+D431_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.91e-09,2.65,True,2.22e-08,3.49
+D432_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.51e-13,1.05,True,2.59e-11,4.32
+D433_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.24e-09,0.79,True,2.11e-08,3.68
+D434_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,5.06e-10,0.77,True,1.73e-08,3.61
+D435_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.17e-13,0.96,True,1.03e-11,4.24
+D436_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.02e-09,0.79,True,4.76e-11,4.14
+D437_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,7.66e-15,0.98,True,1.78e-08,3.57
+D438_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.64e-10,0.88,True,1.01e-11,4.23
+D439_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.00e-10,0.79,True,2.11e-11,4.22
+D440_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.72e-09,0.91,True,7.65e-12,4.37
+D441_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.11e-10,0.81,True,2.27e-08,3.57
+D442_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.02e-09,0.76,True,2.04e-08,3.54
+D443_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.02e-09,0.81,True,1.06e-11,4.23
+D444_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.67e-10,2.60,True,2.37e-08,3.47
+D445_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.01e-14,0.96,True,2.08e-08,3.54
+D446_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.15e-12,0.94,True,1.12e-11,4.27
+D447_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.78e-10,0.82,True,2.51e-11,4.20
+D448_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.57e-09,0.84,True,2.88e-11,4.17
+D449_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.07e-11,0.85,True,1.37e-11,4.30
+D450_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.39e-09,0.85,True,2.81e-08,4.96
+D451_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.97e-12,0.86,True,1.38e-11,5.98
+D452_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.53e-11,0.86,True,2.31e-08,4.96
+D453_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.66e-09,0.80,True,2.83e-08,4.93
+D454_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.42e-09,0.78,True,1.90e-08,4.82
+D455_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.93e-12,0.80,True,1.95e-11,5.93
+D456_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,8.51e-10,0.79,True,5.43e-12,6.27
+D457_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.26e-13,0.98,True,2.11e-08,4.85
+D458_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,5.77e-11,0.83,True,1.58e-08,4.93
+D459_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,7.87e-10,0.82,True,2.03e-08,5.46
+D460_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.29e-09,0.92,True,1.33e-08,3.72
+D461_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.08e-10,0.83,True,1.54e-11,4.38
+D462_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,8.07e-10,0.83,True,2.18e-11,4.18
+D463_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.18e-12,0.99,True,1.77e-11,4.14
+D464_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.71e-11,0.86,True,1.71e-11,4.31
+D465_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.93e-10,0.85,True,9.69e-12,4.60
+D466_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.28e-09,0.86,True,2.27e-08,3.65
+D467_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.37e-09,0.81,True,1.82e-08,3.52
+D468_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.14e-10,0.94,True,1.54e-08,3.51
+D469_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.11e-14,1.05,True,1.95e-08,3.71
+D470_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,5.73e-10,0.87,True,1.04e-11,6.02
+D471_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,7.92e-10,0.85,True,2.32e-08,5.16
+D472_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.35e-09,0.86,True,1.32e-11,6.43
+D473_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,8.97e-10,0.83,True,3.96e-11,6.82
+D474_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,8.68e-12,0.87,True,2.21e-08,4.92
+D475_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,5.67e-11,0.86,True,1.28e-11,5.85
+D476_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.20e-09,0.84,True,1.26e-08,4.54
+D477_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.91e-09,0.78,True,2.78e-08,5.13
+D478_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.96e-10,0.92,True,3.42e-11,4.19
+D479_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.40e-11,0.82,True,3.82e-11,4.51
+D480_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.12e-09,0.86,True,2.17e-08,3.61
+D481_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,5.37e-10,0.83,True,6.27e-12,4.27
+D482_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.54e-09,0.84,True,5.85e-12,4.34
+D483_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.60e-09,0.78,True,1.37e-11,4.65
+D484_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.00e-09,0.81,True,1.92e-11,5.91
+D485_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.50e-10,0.78,True,5.22e-12,4.31
+D486_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.67e-09,0.77,True,2.51e-11,4.11
+D487_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.61e-09,0.81,True,2.74e-08,3.65
+D488_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.14e-12,0.95,True,2.43e-08,3.81
+D489_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.81e-09,0.81,True,1.08e-11,4.42
+D490_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.37e-09,1.15,True,3.48e-11,4.38
+D491_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,2.95e-11,1.12,True,2.30e-11,5.32
+D492_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.38e-09,1.20,True,2.32e-08,4.78
+D493_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.78e-10,1.06,True,3.00e-08,5.00
+D494_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,8.36e-11,1.11,True,3.24e-08,4.76
+D495_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,4.14e-11,1.07,True,9.55e-12,5.94
+D496_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,3.74e-10,1.05,True,2.00e-08,4.86
+D497_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.08e-08,1.00,True,2.12e-11,5.26
+D498_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,1.69e-10,1.06,True,3.20e-12,6.15
+D499_NashKKT,05. Nash Multi-Agents KKT (24v),12,True,5.40e-13,1.26,True,2.04e-11,6.28
