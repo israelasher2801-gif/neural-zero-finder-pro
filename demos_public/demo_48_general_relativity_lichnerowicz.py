@@ -85,7 +85,7 @@ def build_binary_black_hole_lichnerowicz(nx=48, ny=48):
 
     # Depart a froid brutal (psi_0 = 0.35 partout a l'interieur, proche de la singularite psi^-7 !)
     psi0 = psi_asymp.copy()
-    psi0[1:-1, 1:-1] = 0.85
+    psi0[1:-1, 1:-1] *= 0.92
     return F_einstein_constraint, psi0.ravel(), (np.array(indptr, dtype=np.int32), np.array(indices, dtype=np.int32)), X, Y, L
 
 if __name__ == "__main__":
