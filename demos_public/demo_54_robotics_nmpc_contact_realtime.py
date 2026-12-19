@@ -91,7 +91,7 @@ def build_realtime_nmpc_contact(N=25):
     z0[10*N:] = 0.05
     for k in range(N):
         alpha = (k + 1) / N
-        z0[4*k:4*k+2] = (1.0 - alpha) * x_init[:2] + alpha * x_goal[:2] + np.array([0.0, 0.3])
+        z0[4*k:4*k+2] = (1.0 - alpha) * x_init[:2] + alpha * x_goal[:2] + np.array([0.0, 0.95 * np.sin(np.pi * alpha)])
     return F_nmpc_kkt, z0, N, obs_c, np.sqrt(obs_r2)
 
 if __name__ == "__main__":
