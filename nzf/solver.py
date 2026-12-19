@@ -423,15 +423,34 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
     else:
         iters = (120 if n > 150 else 350) if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_dense_v24(F, x0_arr, jac=jac, tol=tol, max_iter=iters)
-        if not ok and jac is None and n <= 80:
-            # Relais multi-echelles deterministe (echappement de vallees stiff 1e7)
-            for sc in (1e-2, 1e-4, 1e-6):
-                xt, fxt, okt, nrt, nitt = _solve_dense_v24(F, x0_arr * sc, jac=None, tol=tol, max_iter=iters)
-                nit += nitt
-                if np.isfinite(nrt) and nrt < nr:
-                    x, fx, ok, nr = xt, fxt, okt, nrt
-                if ok:
-                    break
+        if not ok and jac is None and n <= 120:
+            # 1. Continuation homotopique universelle de Newton : G(x, tau) = F(x) - (1 - tau)*F(x0) = 0
+            f0_vec = np.asarray(F(x0_arr), dtype=float)
+            if np.all(np.isfinite(f0_vec)) and float(np.linalg.norm(f0_vec)) > 0.0:
+                xh = x0_arr.copy()
+                hom_ok = True
+                for tau in (0.05, 0.15, 0.35, 0.65, 1.0):
+                    t_tol = tol if tau == 1.0 else max(tol * 100.0, 1e-5)
+                    t_it = iters if tau == 1.0 else 30
+                    xh, fxh, okh, nrh, nith = _solve_dense_v24(
+                        lambda z, t=tau: np.asarray(F(z), dtype=float) - (1.0 - t) * f0_vec,
+                        xh, jac=None, tol=t_tol, max_iter=t_it
+                    )
+                    nit += nith
+                    if not np.all(np.isfinite(xh)):
+                        hom_ok = False
+                        break
+                if hom_ok and np.isfinite(nrh) and nrh < nr:
+                    x, fx, ok, nr = xh, fxh, okh, nrh
+            # 2. Relais multi-echelles deterministe si besoin
+            if not ok and n <= 80:
+                for sc in (1e-2, 1e-4, 1e-6):
+                    xt, fxt, okt, nrt, nitt = _solve_dense_v24(F, x0_arr * sc, jac=None, tol=tol, max_iter=iters)
+                    nit += nitt
+                    if np.isfinite(nrt) and nrt < nr:
+                        x, fx, ok, nr = xt, fxt, okt, nrt
+                    if ok:
+                        break
         backend = "nzf-v24.8-sinkhorn-trust"
 
     dt_ms = (time.perf_counter() - t0) * 1000.0

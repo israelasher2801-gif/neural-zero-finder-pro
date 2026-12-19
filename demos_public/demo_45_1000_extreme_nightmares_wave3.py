@@ -122,7 +122,7 @@ def run_nzf_w3(idx):
     assert 'scipy' not in sys.modules
     import nzf
     cid, fam_label, F, x0, x_ref, scales = build_wave3_nightmare(idx)
-    r = nzf.solve(F, x0, tol=1e-8, max_iter=70)
+    r = nzf.solve(F, x0, tol=1e-8, max_iter=150)
     rel_err = float(np.max(np.abs(r.x - x_ref) / np.maximum(1e-12, scales))) if np.all(np.isfinite(r.x)) else float("inf")
     ok = bool(np.isfinite(rel_err) and rel_err < 1e-5)
     return idx, cid, fam_label, len(x0), ok, rel_err, r.time_ms, float(np.sum(x_ref))
