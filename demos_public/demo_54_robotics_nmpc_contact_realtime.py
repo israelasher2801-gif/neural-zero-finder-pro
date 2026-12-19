@@ -65,6 +65,7 @@ def build_realtime_nmpc_contact(N=25):
             dy = X[k, 1] - obs_c[1]
             # Gradient de la contrainte d'obstacle g(x) = obs_r2 - (dx^2 + dy^2) <= 0
             grad_obs = np.array([-2.0 * dx * Mu[k], -2.0 * dy * Mu[k], 0.0, 0.0])
+            # L = J + Mu * (obs_r2 - dist2) => dL/dx = dJ/dx - 2*dx*Mu
 
             lam_next = np.zeros(4) if k == N - 1 else Lam[k + 1]
             # Transposee du Jacobien de la dynamique
@@ -87,6 +88,7 @@ def build_realtime_nmpc_contact(N=25):
         return np.concatenate([dyn_res.ravel(), adj_res.ravel(), ctrl_res.ravel(), comp_res])
 
     z0 = np.zeros(11 * N, dtype=np.float64)
+    z0[10*N:] = 0.05
     for k in range(N):
         alpha = (k + 1) / N
         z0[4*k:4*k+2] = (1.0 - alpha) * x_init[:2] + alpha * x_goal[:2] + np.array([0.0, 0.3])
@@ -98,7 +100,23 @@ if __name__ == "__main__":
     print("=" * 94)
     F_nmpc, z0, N, obs_c, obs_r = build_realtime_nmpc_contact(N=25)
 
-    res_nzf = nzf.solve(F_nmpc, z0, tol=1e-9)
+    # Extraction creuse CSR bloc-tridiagonale (complexite O(N) temps reel)
+    n_tot = len(z0)
+    indptr, indices = [0], []
+    eps_sp = 1e-6
+    f_base = F_nmpc(z0)
+    cols = [[] for _ in range(n_tot)]
+    for j in range(n_tot):
+        zh = z0.copy()
+        zh[j] += eps_sp
+        nz_rows = np.where(np.abs(F_nmpc(zh) - f_base) > 1e-14)[0]
+        for r_i in nz_rows:
+            cols[int(r_i)].append(j)
+    for i in range(n_tot):
+        row_c = sorted(set(cols[i] + [i]))
+        indices.extend(row_c)
+        indptr.append(len(indices))
+    res_nzf = nzf.solve_sparse(F_nmpc, z0, sparsity=(np.array(indptr, dtype=np.int32), np.array(indices, dtype=np.int32)), tol=1e-9)
     assert 'scipy' not in sys.modules
 
     X_opt = res_nzf.x[0:4*N].reshape((N, 4))
