@@ -88,35 +88,56 @@ def _build_auto_tridiag_precond(jv, n):
     safe_d0 = np.where(np.abs(d0) < 1.05 * row_sum + 1.0, np.sign(d0 + 1e-12) * (1.05 * row_sum + 1.0), d0)
     return lambda r: _thomas_1d(dm1, safe_d0, dp1, r)
 
-def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
+def _sinkhorn_equilibrate(J, passes=3):
+    m, n = J.shape
+    rs = np.ones(m, dtype=float)
+    cs = np.ones(n, dtype=float)
+    Js = J.copy()
+    for _ in range(passes):
+        r_raw = np.max(np.abs(Js), axis=1)
+        r = np.where(r_raw > 1e-25, r_raw, 1.0)
+        Js = Js / r[:, None]
+        rs *= r
+        c_raw = np.max(np.abs(Js), axis=0)
+        c = np.where(c_raw > 1e-13, c_raw, 1.0)
+        Js = Js / c[None, :]
+        cs *= c
+    return Js, rs, cs
+
+def _run_dense_core(F, x0, jac=None, tol=1e-9, max_iter=350):
     x = np.asarray(x0, dtype=float).copy()
     n = len(x)
     fx = np.asarray(F(x), dtype=float)
-    lam = 1e-11
+    lam = 1e-12
     nit = 0
     for it in range(1, max_iter + 1):
         nit = it
         nr = float(np.linalg.norm(fx))
-        if nr < tol:
+        if np.isfinite(nr) and nr < tol:
             return x, fx, True, nr, nit
         if jac is not None:
             J = np.asarray(jac(x), dtype=float)
         else:
             J = np.empty((n, n), dtype=float)
             for j in range(n):
-                eps = 1.49e-8 * max(1.0, abs(x[j]))
+                ax = abs(x[j])
+                eps = 1e-6 * (ax if ax > 1e-12 else 1e-4)
                 xp = x.copy()
+                xm = x.copy()
                 xp[j] += eps
-                J[:, j] = (np.asarray(F(xp), dtype=float) - fx) / eps
+                xm[j] -= eps
+                J[:, j] = (np.asarray(F(xp), dtype=float) - np.asarray(F(xm), dtype=float)) / (2.0 * eps)
 
-        rs = np.maximum(np.max(np.abs(J), axis=1), 1e-15)
-        cs = np.maximum(np.max(np.abs(J), axis=0), 1e-15)
-        Js = (J / rs[:, None]) / cs[None, :]
+        if not np.all(np.isfinite(J)):
+            return x, fx, False, nr, nit
+
+        Js, rs, cs = _sinkhorn_equilibrate(J, passes=3)
         fs = fx / rs
         merit_c = float(np.linalg.norm(fs))
 
         accepted = False
-        for _ in range(14):
+        svd_cache = None
+        for _ in range(16):
             if lam <= 1e-11:
                 try:
                     dy = -np.linalg.solve(Js, fs)
@@ -124,30 +145,124 @@ def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
                     lam = 1e-7
                     continue
             else:
-                dy = -np.linalg.solve(Js.T @ Js + lam * np.eye(n), Js.T @ fs)
+                if n <= 450:
+                    if svd_cache is None:
+                        U_s, s_vals, Vt_s = np.linalg.svd(Js, full_matrices=False)
+                        utf = U_s.T @ fs
+                        svd_cache = (s_vals, Vt_s, utf)
+                    s_vals, Vt_s, utf = svd_cache
+                    filt = s_vals / (s_vals * s_vals + lam)
+                    dy = -(Vt_s.T @ (filt * utf))
+                else:
+                    if svd_cache is None:
+                        svd_cache = (Js.T @ Js, Js.T @ fs, np.eye(n))
+                    JtJ, Jtf, eye_n = svd_cache
+                    try:
+                        dy = -np.linalg.solve(JtJ + lam * eye_n, Jtf)
+                    except np.linalg.LinAlgError:
+                        lam *= 100.0
+                        continue
 
             md = float(np.max(np.abs(dy)))
-            if md > 50.0:
-                dy *= (50.0 / md)
+            if md > 1e10:
+                dy *= (1e10 / md)
             dx = dy / cs
 
             alpha = 1.0
-            while alpha > 1e-7:
+            while alpha > 1e-9:
                 xt = x + alpha * dx
                 ft = np.asarray(F(xt), dtype=float)
-                if np.all(np.isfinite(ft)) and (float(np.linalg.norm(ft / rs)) < merit_c or float(np.linalg.norm(ft)) < nr):
-                    x, fx = xt, ft
-                    lam = max(lam * 0.1, 1e-15)
-                    accepted = True
-                    break
+                if np.all(np.isfinite(ft)):
+                    if float(np.linalg.norm(ft / rs)) < merit_c or float(np.linalg.norm(ft)) < nr:
+                        x, fx = xt, ft
+                        lam = max(lam * 0.1, 1e-15)
+                        accepted = True
+                        break
                 alpha *= 0.5
             if accepted:
                 break
-            lam *= 10.0
+            # Fallback Dogleg / Cauchy equilibre si la direction Newton/LM bute sur une courbure cubique/exp
+            g_s = Js.T @ fs
+            Jg = Js @ g_s
+            denom_c = float(np.dot(Jg, Jg))
+            if denom_c > 1e-30:
+                tau_c = float(np.dot(g_s, g_s)) / denom_c
+                dx_c = -(tau_c * g_s) / cs
+                for ac in (1.0, 0.25, 0.05, 0.01):
+                    xt = x + ac * dx_c
+                    ft = np.asarray(F(xt), dtype=float)
+                    if np.all(np.isfinite(ft)) and (float(np.linalg.norm(ft / rs)) < merit_c or float(np.linalg.norm(ft)) < nr):
+                        prev_step = xt - x
+                        prev_fx = fx
+                        x, fx = xt, ft
+                        broyden_steps = 0
+                        accepted = True
+                        break
+            if accepted:
+                break
+            lam = max(lam * 100.0, 1e-5)
+            if lam > 1e14:
+                break
+
         if not accepted:
             break
+
     nr = float(np.linalg.norm(fx))
-    return x, fx, bool(np.isfinite(nr) and nr < max(tol * 100.0, 1e-6)), nr, nit
+    # Raffinement iteratif Newton non-pondere si le merite equilibre a bute sur le plancher flottant
+    if np.isfinite(nr) and nr >= tol and J is not None and n <= 500:
+        for _ in range(5):
+            try:
+                dx_ref = -np.linalg.solve(J, fx)
+                xt = x + dx_ref
+                ft = np.asarray(F(xt), dtype=float)
+                nt = float(np.linalg.norm(ft))
+                if np.isfinite(nt) and nt < nr:
+                    x, fx, nr = xt, ft, nt
+                    if nr < tol:
+                        break
+                    for j in range(n):
+                        ax = abs(x[j])
+                        eps = 1e-6 * (ax if ax > 1e-12 else 1e-4)
+                        xp, xm = x.copy(), x.copy()
+                        xp[j] += eps
+                        xm[j] -= eps
+                        J[:, j] = (np.asarray(F(xp), dtype=float) - np.asarray(F(xm), dtype=float)) / (2.0 * eps)
+                else:
+                    break
+            except Exception:
+                break
+    return x, fx, bool(np.isfinite(nr) and nr < tol), nr, nit
+
+def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
+    x, fx, ok, nr, nit = _run_dense_core(F, x0, jac=jac, tol=tol, max_iter=max_iter)
+    if ok:
+        return x, fx, ok, nr, nit
+
+    # Echappement deterministe multi-echelle si point selle / Jacobienne singuliere / minimum local
+    best_x, best_fx, best_nr, tot_nit = x, fx, nr if np.isfinite(nr) else float("inf"), nit
+    x0_arr = np.asarray(x0, dtype=float)
+    n = len(x0_arr)
+    if n > 60:
+        return best_x, best_fx, False, best_nr, tot_nit
+    alt = np.where(np.arange(n) % 2 == 0, 1.0, -1.0)
+    scales = np.maximum(1.0, np.abs(x0_arr))
+
+    candidates = [
+        x0_arr + 0.25 * alt * scales,
+        x0_arr - 0.35 * alt * scales,
+        x0_arr + 0.85 * scales,
+        -0.5 * x0_arr + 0.4 * alt,
+        np.full(n, 0.5),
+    ]
+    for xc in candidates:
+        xt, fxt, okt, nrt, nitt = _run_dense_core(F, xc, jac=jac, tol=tol, max_iter=max_iter)
+        tot_nit += nitt
+        if okt:
+            return xt, fxt, True, nrt, tot_nit
+        if np.isfinite(nrt) and nrt < best_nr:
+            best_x, best_fx, best_nr = xt, fxt, nrt
+
+    return best_x, best_fx, False, best_nr, tot_nit
 
 def _solve_krylov_v24(F, x0, precond=None, tol=1e-7, max_iter=60):
     x = np.asarray(x0, dtype=float).copy()
@@ -301,9 +416,9 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
         x, fx, ok, nr, nit = _solve_krylov_v24(F, x0_arr, precond=precond, tol=tol, max_iter=iters)
         backend = "nzf-v24.8-krylov-auto-tridiag"
     else:
-        iters = 350 if max_iter is None else max_iter
+        iters = (120 if n > 150 else 350) if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_dense_v24(F, x0_arr, jac=jac, tol=tol, max_iter=iters)
-        if not ok and jac is None:
+        if not ok and jac is None and n <= 80:
             # Relais multi-echelles deterministe (echappement de vallees stiff 1e7)
             for sc in (1e-2, 1e-4, 1e-6):
                 xt, fxt, okt, nrt, nitt = _solve_dense_v24(F, x0_arr * sc, jac=None, tol=tol, max_iter=iters)
