@@ -193,10 +193,10 @@ def solve_robust_mestimator(residual_fn, x0, outlier_scale=1.5, tol=1e-8):
     # Phase 1 : Consensus rapide sur sous-ensembles aleatoires (immunite contre >35 % de leurres)
     rng = np.random.default_rng(2026)
     best_x = x_base.copy()
-    best_med = float(np.median(np.abs(residual_fn(x_base))))
+    best_med = float(np.percentile(np.abs(residual_fn(x_base)), 45))
 
     if outlier_scale < 100.0 and m_res >= n_p + 2:
-        for _ in range(18):
+        for _ in range(45):
             sub_idx = rng.choice(m_res, size=min(m_res, max(n_p + 1, 3)), replace=False)
             def F_sub(p):
                 r_all = np.asarray(residual_fn(p), dtype=np.float64).ravel()
@@ -210,7 +210,7 @@ def solve_robust_mestimator(residual_fn, x0, outlier_scale=1.5, tol=1e-8):
                 return J_s.T @ r_s
             r_cand = solve(F_sub, x_base, tol=1e-6, max_iter=35)
             if np.all(np.isfinite(r_cand.x)):
-                med_val = float(np.median(np.abs(residual_fn(r_cand.x))))
+                med_val = float(np.percentile(np.abs(residual_fn(r_cand.x)), 45))
                 if med_val < best_med:
                     best_med = med_val
                     best_x = r_cand.x.copy()
