@@ -97,7 +97,7 @@ if __name__ == "__main__":
     F_ein, psi0, sparsity, X, Y, L = build_binary_black_hole_lichnerowicz(nx=nx, ny=ny)
 
     # Phase 1 : Execution 100 % Souveraine NZF PRO (0 % SciPy)
-    res_nzf = nzf.solve_sparse(F_ein, psi0, sparsity=sparsity, tol=1e-10, max_iter=40)
+    res_nzf = nzf.solve_sparse(F_ein, psi0, sparsity=sparsity, tol=1e-10, max_iter=80, max_step=2.5)
     assert 'scipy' not in sys.modules, "Violation de souverainete : SciPy charge !"
 
     psi_eq = res_nzf.x.reshape((nx, ny))
