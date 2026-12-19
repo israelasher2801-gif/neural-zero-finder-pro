@@ -61,8 +61,8 @@ def build_nonlinear_optical_flow_tv(nx=36, ny=36):
 
         ru = np.zeros((nx, ny))
         rv = np.zeros((nx, ny))
-        ru[1:-1, 1:-1] = psi_prime[1:-1, 1:-1] * Ix[1:-1, 1:-1] + tv_w * lap_u
-        rv[1:-1, 1:-1] = psi_prime[1:-1, 1:-1] * Iy[1:-1, 1:-1] + tv_w * lap_v
+        ru[1:-1, 1:-1] = psi_prime[1:-1, 1:-1] * Ix[1:-1, 1:-1] + tv_w * lap_u + 1e-2 * u[1:-1, 1:-1]
+        rv[1:-1, 1:-1] = psi_prime[1:-1, 1:-1] * Iy[1:-1, 1:-1] + tv_w * lap_v + 1e-2 * v[1:-1, 1:-1]
 
         # Bords fixes nuls (arriere-plan immobile)
         ru[0,:]=u[0,:]; ru[-1,:]=u[-1,:]; ru[:,0]=u[:,0]; ru[:,-1]=u[:,-1]
