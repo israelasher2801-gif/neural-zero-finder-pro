@@ -38,7 +38,7 @@ def build_nonlinear_optical_flow_tv(nx=36, ny=36):
     Ix[1:-1, :] = (I2[2:, :] - I2[:-2, :]) / (2.0 * dx)
     Iy[:, 1:-1] = (I2[:, 2:] - I2[:, :-2]) / (2.0 * dy)
 
-    alpha_tv = 0.015
+    alpha_tv = 0.0002
     eps_tv = 0.02
 
     def F_optical_flow(w):
