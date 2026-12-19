@@ -1,3 +1,11 @@
+## Multi-Domain Industrial Suite v25.1.0 (`nzf.solve`, `nzf.solve_sparse`, `nzf.integrate_dae`)
+
+- **4,004,001 Coupled Nonlinear PDE Unknowns (`demo_26`):** Solved to `1.13e-10` exact error in **2.65 s** (C++ `-O3` Multigrid, 0% SciPy).
+- **3D Unstructured Coupled Drift-Diffusion (`demo_26` — 100,000 vars):** Distance-1 Graph Coloring CSR (46 colors) + C++ `ILU(0)` converged in **2.07 s** (`5.11e-11` residual).
+- **Stiff Transient Radiation SEE (`demo_27` — `nzf.integrate_dae`):** Adaptive implicit `BDF2` across `2.5e13 s⁻¹` heavy-ion pulse + cubic Auger recombination in **50.2 ms**.
+- **Continental AC Power Flow (`demo_28` — 50,000 buses / 100,000 coupled equations):** Converged from flat start in **1.59 s** (`4.26e-14` residual, `1.07e-13 pu` voltage accuracy).
+- **Incompressible Navier-Stokes Cavity `Re = 1000` (`demo_29` — `nzf.solve_sparse`):** 8,450 coupled streamfunction-vorticity variables solved in **276 ms** (`1.40e-10` residual, capturing primary + corner eddies).
+
 ## Native C++ (-O3) Engine & 3D Unstructured Meshes (v25.0.0 — 1,002,001 Variables in 0.61s)
 
 - **Native C++ (`-O3`) Backend with Automatic NumPy Fallback (`nzf/native_cpp.py`):** Zero SciPy dependency (`assert 'scipy' not in sys.modules`), automatic JIT compilation via `ctypes` with seamless pure-NumPy fallback (`||x_cpp - x_numpy|| = 4.62e-15`).
