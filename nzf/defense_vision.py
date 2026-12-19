@@ -209,7 +209,7 @@ def solve_robust_mestimator(residual_fn, x0, outlier_scale=1.5, tol=1e-8):
 
     # Phase 2 : Raffinement homotopique M-Estimator de Cauchy (rejet doux des leurres)
     x_curr = best_x
-    scales_homotopy = [max(best_med * 3.0, outlier_scale * 4.0), outlier_scale * 2.0, float(outlier_scale)] if outlier_scale < 100.0 else [float(outlier_scale)]
+    scales_homotopy = [outlier_scale * 2.0, float(outlier_scale)] if outlier_scale < 100.0 else [float(outlier_scale)]
     res_last = None
 
     for c_scale in scales_homotopy:
