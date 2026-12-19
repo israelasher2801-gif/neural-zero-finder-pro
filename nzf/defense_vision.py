@@ -217,7 +217,7 @@ def solve_robust_mestimator(residual_fn, x0, outlier_scale=1.5, tol=1e-8):
             p = z[:n_p]
             lam = z[n_p:]
             r = np.asarray(residual_fn(p), dtype=np.float64).ravel()
-            w_rob = 1.0 / (1.0 + (r / c_scale) ** 2)
+            w_rob = np.where(np.abs(r) < c_scale * 2.5, (1.0 - (r / (c_scale * 2.5)) ** 2) ** 2, 0.0)
             eps = 1e-5
             J = np.zeros((m_res, n_p), dtype=np.float64)
             for j in range(n_p):
@@ -227,7 +227,7 @@ def solve_robust_mestimator(residual_fn, x0, outlier_scale=1.5, tol=1e-8):
             return np.concatenate([J.T @ lam, (w_rob * r) - lam])
 
         z_init = np.concatenate([x_curr, np.zeros(m_res)])
-        res_last = solve(F_kkt_robust, z_init, tol=tol, max_iter=50)
+        res_last = solve(F_kkt_robust, z_init, tol=tol, max_iter=35)
         if np.all(np.isfinite(res_last.x)):
             x_curr = res_last.x[:n_p].copy()
 
