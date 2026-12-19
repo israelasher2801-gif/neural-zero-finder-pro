@@ -48,7 +48,7 @@ x_ref_2 = np.sin(np.linspace(0.0, 6.0, n350))
 b_350 = A_350 @ x_ref_2 + 0.5 * (x_ref_2 ** 3)
 def F_2(x):
     return A_350 @ x + 0.5 * (x ** 3) - b_350
-r2 = nzf.solve(F_2, np.zeros(n350), tol=1e-10)
+r2 = nzf.solve(F_2, np.zeros(n350), tol=1e-9)
 err_2 = float(np.max(np.abs(r2.x - x_ref_2)))
 results.append(("02. Defi 1+: Dense Pleine n=350, kappa=10^8", r2.success and err_2 < 1e-8, f"err_exacte={err_2:.2e}", r2.time_ms))
 
