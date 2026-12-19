@@ -1,0 +1,1001 @@
+case_id,family,n_vars,scipy_ok,scipy_rel_err,scipy_ms,nzf_ok,nzf_rel_err,nzf_ms
+E0000_HighDimExp_67v,01. Haute Dim (50v) Double-Exp Raide,67,False,1.38e+00,28.79,True,0.00e+00,412.81
+E0001_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.39e+00,63.04,True,8.37e-14,1339.94
+E0002_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.40e+00,26.76,True,1.34e-14,807.80
+E0003_HighDimExp_61v,01. Haute Dim (50v) Double-Exp Raide,61,False,1.39e+00,23.30,True,8.23e-12,286.69
+E0004_HighDimExp_44v,01. Haute Dim (50v) Double-Exp Raide,44,False,1.38e+00,24.10,True,3.09e-12,545.86
+E0005_HighDimExp_53v,01. Haute Dim (50v) Double-Exp Raide,53,False,1.39e+00,24.52,True,1.42e-10,1270.41
+E0006_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.40e+00,18.19,True,5.94e-15,184.02
+E0007_HighDimExp_47v,01. Haute Dim (50v) Double-Exp Raide,47,False,1.39e+00,23.66,True,1.73e-18,844.66
+E0008_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.40e+00,56.08,True,1.73e-18,325.82
+E0009_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.36e+00,10.99,True,0.00e+00,900.31
+E0010_HighDimExp_45v,01. Haute Dim (50v) Double-Exp Raide,45,False,1.37e+00,30.29,True,1.11e-16,860.77
+E0011_HighDimExp_62v,01. Haute Dim (50v) Double-Exp Raide,62,False,1.39e+00,6.54,True,2.32e-14,321.46
+E0012_HighDimExp_59v,01. Haute Dim (50v) Double-Exp Raide,59,False,1.38e+00,23.15,True,8.67e-19,1977.35
+E0013_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.35e+00,44.55,True,1.91e-10,357.57
+E0014_HighDimExp_47v,01. Haute Dim (50v) Double-Exp Raide,47,False,1.38e+00,40.94,True,2.56e-12,1016.49
+E0015_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,23.88,True,0.00e+00,489.11
+E0016_HighDimExp_61v,01. Haute Dim (50v) Double-Exp Raide,61,False,1.39e+00,40.98,True,1.58e-13,358.53
+E0017_HighDimExp_41v,01. Haute Dim (50v) Double-Exp Raide,41,False,1.40e+00,27.90,True,3.84e-14,94.29
+E0018_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.39e+00,40.80,True,1.07e-11,327.09
+E0019_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.40e+00,33.98,True,2.85e-13,2000.41
+E0020_HighDimExp_67v,01. Haute Dim (50v) Double-Exp Raide,67,False,1.40e+00,24.80,True,1.11e-16,300.27
+E0021_HighDimExp_48v,01. Haute Dim (50v) Double-Exp Raide,48,False,1.36e+00,36.75,True,0.00e+00,955.47
+E0022_HighDimExp_47v,01. Haute Dim (50v) Double-Exp Raide,47,False,1.40e+00,4.87,True,6.32e-14,1074.44
+E0023_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,44.04,True,5.05e-10,349.14
+E0024_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.39e+00,5.58,True,1.84e-10,1326.55
+E0025_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.39e+00,8.69,True,3.89e-16,725.24
+E0026_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.39e+00,6.88,True,2.63e-12,984.75
+E0027_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.39e+00,44.26,True,0.00e+00,325.35
+E0028_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.40e+00,10.18,True,7.22e-15,324.53
+E0029_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.39e+00,9.27,True,1.73e-18,618.97
+E0030_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.40e+00,49.55,True,3.86e-12,1426.38
+E0031_HighDimExp_63v,01. Haute Dim (50v) Double-Exp Raide,63,False,1.38e+00,33.80,True,0.00e+00,313.65
+E0032_HighDimExp_48v,01. Haute Dim (50v) Double-Exp Raide,48,False,1.38e+00,6.73,True,2.78e-17,802.93
+E0033_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.39e+00,58.50,True,5.55e-16,845.39
+E0034_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.39e+00,21.71,True,4.34e-19,645.99
+E0035_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,57.37,True,1.81e-14,325.76
+E0036_HighDimExp_44v,01. Haute Dim (50v) Double-Exp Raide,44,False,1.40e+00,6.34,True,1.46e-13,681.78
+E0037_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.39e+00,24.08,True,0.00e+00,1689.59
+E0038_HighDimExp_65v,01. Haute Dim (50v) Double-Exp Raide,65,False,1.40e+00,68.33,True,0.00e+00,339.94
+E0039_HighDimExp_65v,01. Haute Dim (50v) Double-Exp Raide,65,False,1.40e+00,91.62,True,5.12e-11,288.77
+E0040_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.36e+00,21.27,True,1.16e-12,538.73
+E0041_HighDimExp_50v,01. Haute Dim (50v) Double-Exp Raide,50,False,1.39e+00,6.92,True,2.42e-11,1581.50
+E0042_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.40e+00,6.44,True,3.65e-14,285.01
+E0043_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.39e+00,13.71,True,1.03e-10,857.55
+E0044_HighDimExp_45v,01. Haute Dim (50v) Double-Exp Raide,45,False,1.39e+00,39.02,True,4.83e-11,402.52
+E0045_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.40e+00,41.66,True,3.77e-15,1769.19
+E0046_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.38e+00,31.33,True,1.68e-10,369.95
+E0047_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.38e+00,7.81,True,1.52e-18,1670.98
+E0048_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.39e+00,20.34,True,6.64e-11,410.58
+E0049_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.40e+00,5.21,True,7.57e-13,646.07
+E0050_HighDimExp_49v,01. Haute Dim (50v) Double-Exp Raide,49,False,1.38e+00,4.95,True,2.94e-11,734.62
+E0051_HighDimExp_62v,01. Haute Dim (50v) Double-Exp Raide,62,False,1.39e+00,13.00,True,0.00e+00,471.47
+E0052_HighDimExp_66v,01. Haute Dim (50v) Double-Exp Raide,66,False,1.38e+00,51.84,True,8.67e-19,415.69
+E0053_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.38e+00,33.82,True,6.44e-12,470.29
+E0054_HighDimExp_44v,01. Haute Dim (50v) Double-Exp Raide,44,False,1.39e+00,10.44,True,0.00e+00,1258.19
+E0055_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.39e+00,34.33,True,0.00e+00,340.55
+E0056_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.39e+00,13.01,True,2.78e-15,1176.17
+E0057_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.39e+00,40.81,True,8.92e-14,1041.57
+E0058_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.39e+00,13.15,True,0.00e+00,1117.72
+E0059_HighDimExp_59v,01. Haute Dim (50v) Double-Exp Raide,59,False,1.39e+00,9.21,True,8.99e-15,414.29
+E0060_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.37e+00,36.43,True,1.23e-14,196.25
+E0061_HighDimExp_48v,01. Haute Dim (50v) Double-Exp Raide,48,False,1.36e+00,23.63,True,2.05e-11,162.93
+E0062_HighDimExp_56v,01. Haute Dim (50v) Double-Exp Raide,56,False,1.37e+00,20.27,True,5.55e-16,1496.82
+E0063_HighDimExp_67v,01. Haute Dim (50v) Double-Exp Raide,67,False,1.40e+00,49.35,True,5.34e-10,343.07
+E0064_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.39e+00,22.06,True,9.55e-15,1058.76
+E0065_HighDimExp_65v,01. Haute Dim (50v) Double-Exp Raide,65,False,1.39e+00,35.49,True,0.00e+00,467.00
+E0066_HighDimExp_53v,01. Haute Dim (50v) Double-Exp Raide,53,False,1.40e+00,23.90,True,0.00e+00,1827.43
+E0067_HighDimExp_51v,01. Haute Dim (50v) Double-Exp Raide,51,False,1.40e+00,5.38,True,5.31e-11,935.36
+E0068_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,60.79,True,2.23e-10,367.13
+E0069_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.37e+00,28.02,True,3.70e-11,712.45
+E0070_HighDimExp_51v,01. Haute Dim (50v) Double-Exp Raide,51,False,1.40e+00,21.06,True,7.33e-10,715.44
+E0071_HighDimExp_51v,01. Haute Dim (50v) Double-Exp Raide,51,False,1.37e+00,17.36,True,4.03e-14,1298.35
+E0072_HighDimExp_57v,01. Haute Dim (50v) Double-Exp Raide,57,False,1.39e+00,31.86,True,6.86e-11,808.17
+E0073_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.40e+00,48.75,True,4.37e-11,852.18
+E0074_HighDimExp_45v,01. Haute Dim (50v) Double-Exp Raide,45,False,1.39e+00,6.34,True,1.77e-10,332.45
+E0075_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.39e+00,26.49,True,5.25e-14,1092.14
+E0076_HighDimExp_62v,01. Haute Dim (50v) Double-Exp Raide,62,False,1.40e+00,29.91,True,0.00e+00,294.90
+E0077_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.38e+00,5.24,True,1.44e-15,1203.43
+E0078_HighDimExp_48v,01. Haute Dim (50v) Double-Exp Raide,48,False,1.37e+00,40.71,True,2.51e-12,774.04
+E0079_HighDimExp_61v,01. Haute Dim (50v) Double-Exp Raide,61,False,1.40e+00,47.74,True,6.28e-14,292.36
+E0080_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.38e+00,9.69,True,5.55e-16,359.90
+E0081_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.40e+00,40.84,True,1.37e-14,626.59
+E0082_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.39e+00,16.97,True,5.39e-11,863.04
+E0083_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.40e+00,9.96,True,1.73e-18,354.73
+E0084_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.39e+00,29.71,True,5.76e-11,224.21
+E0085_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.39e+00,13.79,True,9.27e-10,1407.59
+E0086_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.40e+00,31.06,True,1.77e-11,632.92
+E0087_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.39e+00,23.87,True,1.13e-13,1081.28
+E0088_HighDimExp_49v,01. Haute Dim (50v) Double-Exp Raide,49,False,1.40e+00,31.23,True,1.11e-16,398.88
+E0089_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.38e+00,23.60,True,8.43e-11,1446.09
+E0090_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.38e+00,16.82,True,4.34e-19,275.89
+E0091_HighDimExp_61v,01. Haute Dim (50v) Double-Exp Raide,61,False,1.40e+00,7.54,True,7.22e-11,318.88
+E0092_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.38e+00,6.15,True,0.00e+00,622.29
+E0093_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.40e+00,26.12,True,1.67e-11,424.02
+E0094_HighDimExp_62v,01. Haute Dim (50v) Double-Exp Raide,62,False,1.39e+00,42.83,True,1.55e-11,324.48
+E0095_HighDimExp_50v,01. Haute Dim (50v) Double-Exp Raide,50,False,1.39e+00,5.28,True,1.44e-15,524.49
+E0096_HighDimExp_48v,01. Haute Dim (50v) Double-Exp Raide,48,False,1.40e+00,3.53,True,5.40e-10,755.67
+E0097_HighDimExp_41v,01. Haute Dim (50v) Double-Exp Raide,41,False,1.38e+00,17.87,True,0.00e+00,612.40
+E0098_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.39e+00,319.89,True,1.37e-12,633.94
+E0099_HighDimExp_67v,01. Haute Dim (50v) Double-Exp Raide,67,False,1.40e+00,34.81,True,2.38e-13,359.16
+E0100_HighDimExp_65v,01. Haute Dim (50v) Double-Exp Raide,65,False,1.38e+00,36.30,True,8.67e-19,365.32
+E0101_HighDimExp_41v,01. Haute Dim (50v) Double-Exp Raide,41,False,1.38e+00,6.93,True,4.34e-19,406.19
+E0102_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.40e+00,81.89,True,1.05e-09,318.65
+E0103_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.40e+00,14.22,True,2.14e-13,905.18
+E0104_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.38e+00,69.28,True,8.67e-19,1304.58
+E0105_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.40e+00,24.20,True,8.33e-17,290.54
+E0106_HighDimExp_49v,01. Haute Dim (50v) Double-Exp Raide,49,False,1.40e+00,18.49,True,2.66e-15,806.65
+E0107_HighDimExp_57v,01. Haute Dim (50v) Double-Exp Raide,57,False,1.36e+00,74.32,True,0.00e+00,1364.58
+E0108_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.35e+00,5.50,True,0.00e+00,873.67
+E0109_HighDimExp_53v,01. Haute Dim (50v) Double-Exp Raide,53,False,1.40e+00,23.78,True,3.33e-16,992.85
+E0110_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.38e+00,16.78,True,1.44e-10,746.30
+E0111_HighDimExp_65v,01. Haute Dim (50v) Double-Exp Raide,65,False,1.38e+00,46.81,True,4.44e-15,304.74
+E0112_HighDimExp_67v,01. Haute Dim (50v) Double-Exp Raide,67,False,1.40e+00,36.83,True,1.11e-16,393.48
+E0113_HighDimExp_41v,01. Haute Dim (50v) Double-Exp Raide,41,False,1.39e+00,14.44,True,8.67e-19,156.85
+E0114_HighDimExp_63v,01. Haute Dim (50v) Double-Exp Raide,63,False,1.38e+00,25.26,True,8.67e-19,339.48
+E0115_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.39e+00,36.38,True,0.00e+00,753.63
+E0116_HighDimExp_64v,01. Haute Dim (50v) Double-Exp Raide,64,False,1.40e+00,63.43,True,0.00e+00,305.34
+E0117_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.37e+00,46.09,True,2.30e-15,583.14
+E0118_HighDimExp_49v,01. Haute Dim (50v) Double-Exp Raide,49,False,1.40e+00,8.32,True,8.67e-19,1148.53
+E0119_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.39e+00,5.77,True,1.95e-13,685.74
+E0120_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.39e+00,23.27,True,3.36e-13,1494.75
+E0121_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.40e+00,7.32,True,1.99e-10,1190.38
+E0122_HighDimExp_56v,01. Haute Dim (50v) Double-Exp Raide,56,False,1.40e+00,30.45,True,1.11e-11,1498.87
+E0123_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.39e+00,14.33,True,0.00e+00,684.09
+E0124_HighDimExp_63v,01. Haute Dim (50v) Double-Exp Raide,63,False,1.40e+00,47.37,True,8.88e-16,288.02
+E0125_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,7.68,True,1.11e-16,346.58
+E0126_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.40e+00,27.67,True,1.84e-10,631.49
+E0127_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.40e+00,10.01,True,4.79e-11,193.82
+E0128_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.38e+00,36.63,True,3.04e-10,349.25
+E0129_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.40e+00,4.48,True,6.87e-11,705.26
+E0130_HighDimExp_41v,01. Haute Dim (50v) Double-Exp Raide,41,False,1.37e+00,28.97,True,0.00e+00,1439.23
+E0131_HighDimExp_44v,01. Haute Dim (50v) Double-Exp Raide,44,False,1.40e+00,30.74,True,0.00e+00,545.47
+E0132_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.39e+00,6.82,True,2.33e-15,1235.62
+E0133_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.40e+00,5.41,True,9.34e-10,1393.43
+E0134_HighDimExp_67v,01. Haute Dim (50v) Double-Exp Raide,67,False,1.40e+00,8.47,True,1.11e-16,331.09
+E0135_HighDimExp_63v,01. Haute Dim (50v) Double-Exp Raide,63,False,1.40e+00,34.26,True,1.11e-16,315.74
+E0136_HighDimExp_45v,01. Haute Dim (50v) Double-Exp Raide,45,False,1.40e+00,33.97,True,8.67e-19,420.37
+E0137_HighDimExp_64v,01. Haute Dim (50v) Double-Exp Raide,64,False,1.39e+00,37.14,True,4.03e-13,473.65
+E0138_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.38e+00,21.00,True,4.34e-19,999.49
+E0139_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.37e+00,3.98,True,6.66e-16,1247.67
+E0140_HighDimExp_64v,01. Haute Dim (50v) Double-Exp Raide,64,False,1.40e+00,7.40,True,5.91e-14,304.80
+E0141_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.39e+00,26.12,True,1.38e-13,311.00
+E0142_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.39e+00,40.27,True,1.10e-14,945.67
+E0143_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.38e+00,21.57,True,9.99e-16,586.80
+E0144_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.38e+00,47.17,True,6.25e-14,337.75
+E0145_HighDimExp_51v,01. Haute Dim (50v) Double-Exp Raide,51,False,1.39e+00,8.31,True,9.20e-13,106.32
+E0146_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.37e+00,7.41,True,0.00e+00,1414.30
+E0147_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.40e+00,17.53,True,7.22e-10,640.37
+E0148_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.37e+00,61.46,True,0.00e+00,985.35
+E0149_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.39e+00,41.57,True,2.58e-10,1538.72
+E0150_HighDimExp_50v,01. Haute Dim (50v) Double-Exp Raide,50,False,1.39e+00,24.00,True,3.64e-10,819.63
+E0151_HighDimExp_61v,01. Haute Dim (50v) Double-Exp Raide,61,False,1.40e+00,52.93,True,0.00e+00,409.77
+E0152_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.39e+00,14.45,True,2.60e-18,991.70
+E0153_HighDimExp_47v,01. Haute Dim (50v) Double-Exp Raide,47,False,1.40e+00,6.86,True,6.32e-11,1271.38
+E0154_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,54.14,True,1.73e-18,360.33
+E0155_HighDimExp_50v,01. Haute Dim (50v) Double-Exp Raide,50,False,1.40e+00,30.67,True,0.00e+00,811.27
+E0156_HighDimExp_67v,01. Haute Dim (50v) Double-Exp Raide,67,False,1.40e+00,52.58,True,4.77e-11,371.84
+E0157_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.35e+00,24.13,True,3.16e-12,1002.32
+E0158_HighDimExp_66v,01. Haute Dim (50v) Double-Exp Raide,66,False,1.40e+00,39.98,True,1.29e-09,337.61
+E0159_HighDimExp_56v,01. Haute Dim (50v) Double-Exp Raide,56,False,1.37e+00,29.61,True,0.00e+00,1624.36
+E0160_HighDimExp_49v,01. Haute Dim (50v) Double-Exp Raide,49,False,1.38e+00,36.66,True,1.26e-11,198.09
+E0161_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.40e+00,49.36,True,0.00e+00,432.88
+E0162_HighDimExp_51v,01. Haute Dim (50v) Double-Exp Raide,51,False,1.40e+00,32.23,True,7.88e-11,1040.93
+E0163_HighDimExp_63v,01. Haute Dim (50v) Double-Exp Raide,63,False,1.40e+00,38.56,True,0.00e+00,416.77
+E0164_HighDimExp_64v,01. Haute Dim (50v) Double-Exp Raide,64,False,1.40e+00,51.99,True,3.33e-16,447.54
+E0165_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.39e+00,18.60,True,8.67e-19,1604.63
+E0166_HighDimExp_53v,01. Haute Dim (50v) Double-Exp Raide,53,False,1.39e+00,38.26,True,0.00e+00,883.75
+E0167_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.39e+00,6.91,True,1.34e-14,193.80
+E0168_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.40e+00,44.07,True,3.56e-12,858.58
+E0169_HighDimExp_60v,01. Haute Dim (50v) Double-Exp Raide,60,False,1.39e+00,61.88,True,4.34e-19,929.73
+E0170_HighDimExp_61v,01. Haute Dim (50v) Double-Exp Raide,61,False,1.40e+00,24.94,True,0.00e+00,263.86
+E0171_HighDimExp_56v,01. Haute Dim (50v) Double-Exp Raide,56,False,1.35e+00,34.15,True,8.67e-19,1302.63
+E0172_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.40e+00,43.07,True,4.34e-19,319.23
+E0173_HighDimExp_55v,01. Haute Dim (50v) Double-Exp Raide,55,False,1.40e+00,38.89,True,1.09e-13,871.20
+E0174_HighDimExp_66v,01. Haute Dim (50v) Double-Exp Raide,66,False,1.39e+00,26.17,True,9.32e-11,330.97
+E0175_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.37e+00,42.50,True,0.00e+00,1551.85
+E0176_HighDimExp_59v,01. Haute Dim (50v) Double-Exp Raide,59,False,1.40e+00,44.36,True,4.95e-10,1205.01
+E0177_HighDimExp_58v,01. Haute Dim (50v) Double-Exp Raide,58,False,1.36e+00,8.31,True,8.00e-10,1555.27
+E0178_HighDimExp_42v,01. Haute Dim (50v) Double-Exp Raide,42,False,1.35e+00,23.17,True,2.36e-10,933.55
+E0179_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,41.19,True,8.07e-13,412.45
+E0180_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.40e+00,22.20,True,0.00e+00,874.43
+E0181_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.39e+00,18.56,True,3.33e-16,590.13
+E0182_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.37e+00,50.37,True,1.39e-17,145.00
+E0183_HighDimExp_69v,01. Haute Dim (50v) Double-Exp Raide,69,False,1.37e+00,51.24,True,1.30e-18,371.55
+E0184_HighDimExp_56v,01. Haute Dim (50v) Double-Exp Raide,56,False,1.40e+00,27.63,True,1.93e-14,1436.11
+E0185_HighDimExp_70v,01. Haute Dim (50v) Double-Exp Raide,70,False,1.40e+00,52.13,True,0.00e+00,520.71
+E0186_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.39e+00,33.52,True,2.75e-13,1032.72
+E0187_HighDimExp_57v,01. Haute Dim (50v) Double-Exp Raide,57,False,1.39e+00,8.00,True,1.11e-16,2259.95
+E0188_HighDimExp_52v,01. Haute Dim (50v) Double-Exp Raide,52,False,1.39e+00,7.47,True,1.82e-12,1005.64
+E0189_HighDimExp_68v,01. Haute Dim (50v) Double-Exp Raide,68,False,1.40e+00,26.04,True,1.74e-13,484.18
+E0190_HighDimExp_44v,01. Haute Dim (50v) Double-Exp Raide,44,False,1.39e+00,19.83,True,3.11e-15,630.61
+E0191_HighDimExp_44v,01. Haute Dim (50v) Double-Exp Raide,44,False,1.40e+00,26.61,True,7.80e-14,717.02
+E0192_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.39e+00,30.44,True,2.22e-16,476.87
+E0193_HighDimExp_46v,01. Haute Dim (50v) Double-Exp Raide,46,False,1.40e+00,30.01,True,6.40e-13,1060.75
+E0194_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.40e+00,3.91,True,2.45e-11,819.94
+E0195_HighDimExp_54v,01. Haute Dim (50v) Double-Exp Raide,54,False,1.39e+00,26.04,True,8.51e-13,821.61
+E0196_HighDimExp_41v,01. Haute Dim (50v) Double-Exp Raide,41,False,1.38e+00,13.57,True,1.34e-14,1243.84
+E0197_HighDimExp_41v,01. Haute Dim (50v) Double-Exp Raide,41,False,1.38e+00,21.32,True,1.74e-14,86.20
+E0198_HighDimExp_40v,01. Haute Dim (50v) Double-Exp Raide,40,False,1.39e+00,29.91,True,4.45e-10,666.61
+E0199_HighDimExp_43v,01. Haute Dim (50v) Double-Exp Raide,43,False,1.40e+00,5.37,True,1.39e-13,510.02
+E0200_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,34.02,True,0.00e+00,866.52
+E0201_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.16e+04,235.37,True,6.94e-18,715.54
+E0202_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.02e-14,5.93,True,0.00e+00,44.30
+E0203_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,27.13,True,2.42e-13,197.66
+E0204_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.25e-14,6.18,True,6.41e-13,48.46
+E0205_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,7.80,True,0.00e+00,824.58
+E0206_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,37.16,True,0.00e+00,756.56
+E0207_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,16.58,True,0.00e+00,225.39
+E0208_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.55e-15,6.36,True,0.00e+00,53.55
+E0209_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.85e-11,5.72,True,5.44e-15,44.01
+E0210_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,7.16e-14,4.13,True,1.32e-14,45.88
+E0211_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,15.31,True,4.87e-12,54.02
+E0212_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,53.24,True,0.00e+00,1208.44
+E0213_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,5.86e+01,21.49,True,6.94e-17,591.34
+E0214_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,19.88,True,2.51e-13,81.39
+E0215_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,34.70,True,1.01e-12,1094.41
+E0216_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,19.78,True,4.04e-12,685.78
+E0217_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,18.71,True,0.00e+00,1023.84
+E0218_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,14.74,True,0.00e+00,279.18
+E0219_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,6.70e-11,3.86,True,1.11e-16,77.07
+E0220_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,8.58,True,0.00e+00,417.88
+E0221_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,9.34e-14,4.41,True,0.00e+00,50.05
+E0222_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.24e-11,4.06,True,5.88e-14,44.16
+E0223_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,4.36e+01,15.42,True,0.00e+00,59.90
+E0224_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,8.52e-12,4.09,True,0.00e+00,45.93
+E0225_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.04e-15,4.30,True,2.89e-12,45.73
+E0226_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,13.08,True,0.00e+00,69.33
+E0227_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.08e-10,4.13,True,5.55e-17,49.93
+E0228_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.06e+00,11.21,True,0.00e+00,54.32
+E0229_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,4.45,True,1.57e-12,276.71
+E0230_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.39e-17,4.60,True,0.00e+00,76.48
+E0231_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,12.04,True,2.78e-17,789.16
+E0232_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.05e-12,4.00,True,0.00e+00,49.20
+E0233_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,44.12,True,0.00e+00,67.11
+E0234_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,24.65,True,1.67e-16,512.98
+E0235_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,27.47,True,0.00e+00,231.24
+E0236_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.38e-13,3.98,True,5.76e-14,44.27
+E0237_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,7.31,True,0.00e+00,241.30
+E0238_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,6.70,True,4.48e-12,195.14
+E0239_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,4.88,True,3.47e-18,849.24
+E0240_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.53e-10,4.01,True,2.96e-13,49.55
+E0241_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.07e+00,26.71,True,0.00e+00,212.34
+E0242_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.62e-10,4.21,True,0.00e+00,79.94
+E0243_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.05e-11,4.05,True,1.10e-13,71.45
+E0244_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.93e-13,3.99,True,0.00e+00,79.13
+E0245_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.74e-10,3.77,True,5.55e-17,65.33
+E0246_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,19.15,True,0.00e+00,94.66
+E0247_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,7.46,True,0.00e+00,538.00
+E0248_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,21.47,True,0.00e+00,922.14
+E0249_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,5.61,True,1.36e-13,432.24
+E0250_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,7.44e-14,6.37,True,2.78e-17,48.07
+E0251_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,7.05,True,0.00e+00,859.39
+E0252_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.28e-11,6.25,True,0.00e+00,49.56
+E0253_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.58e-15,6.83,True,0.00e+00,45.78
+E0254_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,18.46,True,0.00e+00,378.55
+E0255_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,6.31e-16,4.30,True,1.11e-16,44.66
+E0256_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,23.05,True,2.78e-17,219.41
+E0257_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,16.35,True,6.04e-13,698.04
+E0258_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,21.54,True,5.55e-17,578.16
+E0259_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.06e+00,25.67,True,1.21e-15,547.14
+E0260_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.03e-11,3.95,True,0.00e+00,45.77
+E0261_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,19.61,True,0.00e+00,633.53
+E0262_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,38.04,True,0.00e+00,333.63
+E0263_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,29.83,True,1.53e-16,222.28
+E0264_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,0.00e+00,4.42,True,8.33e-17,45.91
+E0265_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,4.60,True,0.00e+00,727.92
+E0266_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,0.00e+00,4.57,True,5.55e-17,44.69
+E0267_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,9.82,True,2.78e-17,704.76
+E0268_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.72e-14,4.30,True,5.55e-17,48.19
+E0269_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,4.05,True,0.00e+00,836.02
+E0270_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,4.93,True,0.00e+00,889.38
+E0271_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,9.69,True,0.00e+00,1034.80
+E0272_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.05e-11,4.23,True,2.78e-17,80.18
+E0273_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,145.82,True,7.22e-16,660.37
+E0274_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.17e-13,4.26,True,0.00e+00,78.23
+E0275_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,5.08,True,0.00e+00,1180.24
+E0276_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,0.00e+00,4.74,True,1.32e-16,79.30
+E0277_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.15e-12,3.83,True,0.00e+00,89.29
+E0278_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,6.33,True,0.00e+00,971.74
+E0279_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.69e-14,4.00,True,4.31e-12,53.54
+E0280_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,9.24,True,0.00e+00,1081.97
+E0281_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.08e-14,3.74,True,0.00e+00,81.14
+E0282_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,67.50,True,0.00e+00,339.05
+E0283_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.04e-10,6.24,True,0.00e+00,81.95
+E0284_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,94.55,True,0.00e+00,232.95
+E0285_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,53.02,True,6.66e-16,366.58
+E0286_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,24.20,True,1.77e-15,779.51
+E0287_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,43.59,True,6.94e-18,304.75
+E0288_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,35.38,True,4.80e-12,917.99
+E0289_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,2.46e+05,31.79,True,1.90e-12,57.38
+E0290_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,76.84,True,2.37e-14,231.62
+E0291_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.01e-10,4.09,True,0.00e+00,53.02
+E0292_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,5.90,True,0.00e+00,381.34
+E0293_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,5.66e-12,4.08,True,0.00e+00,45.84
+E0294_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.77e-14,3.94,True,0.00e+00,42.42
+E0295_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.07e-11,3.96,True,0.00e+00,52.24
+E0296_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.03e+00,28.15,True,0.00e+00,192.98
+E0297_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.32e-11,3.87,True,8.88e-16,44.51
+E0298_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,90.40,True,0.00e+00,341.44
+E0299_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,5.30e-11,3.82,True,4.44e-16,43.66
+E0300_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,8.49,True,5.55e-17,189.99
+E0301_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.24e-13,4.11,True,1.14e-14,49.53
+E0302_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,19.99,True,1.11e-16,51.91
+E0303_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,41.61,True,2.60e-13,889.98
+E0304_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.61e-12,4.05,True,0.00e+00,75.96
+E0305_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.24e+02,58.41,True,1.39e-17,316.26
+E0306_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.80e-09,3.93,True,0.00e+00,80.26
+E0307_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,4.69,True,0.00e+00,524.87
+E0308_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,12.78,True,0.00e+00,198.47
+E0309_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,5.99,True,0.00e+00,405.84
+E0310_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,18.87,True,0.00e+00,786.56
+E0311_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,4.66,True,0.00e+00,58.12
+E0312_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,5.21,True,2.64e-15,584.23
+E0313_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,47.41,True,0.00e+00,195.37
+E0314_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.08e-10,4.25,True,0.00e+00,50.17
+E0315_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,180.65,True,1.39e-17,363.66
+E0316_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,9.74e-12,4.28,True,0.00e+00,47.71
+E0317_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,4.78,True,2.36e-16,363.55
+E0318_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,18.92,True,0.00e+00,470.42
+E0319_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.81e-11,4.47,True,0.00e+00,56.78
+E0320_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.00e-11,6.17,True,0.00e+00,52.05
+E0321_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,46.24,True,0.00e+00,54.50
+E0322_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,7.32,True,0.00e+00,842.98
+E0323_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.95e-10,6.07,True,5.13e-16,49.86
+E0324_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,8.81,True,2.72e-13,422.19
+E0325_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,26.51,True,8.96e-13,358.93
+E0326_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,37.89,True,0.00e+00,59.82
+E0327_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,16.33,True,2.88e-14,395.85
+E0328_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.13e-12,4.01,True,2.78e-17,46.09
+E0329_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,8.91e-10,4.08,True,0.00e+00,51.63
+E0330_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,17.51,True,0.00e+00,608.25
+E0331_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,19.88,True,0.00e+00,807.76
+E0332_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,16.35,True,0.00e+00,740.46
+E0333_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.13e-12,4.04,True,2.78e-17,53.92
+E0334_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.28e-14,4.18,True,1.39e-17,54.93
+E0335_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,16.36,True,0.00e+00,711.11
+E0336_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,12.15,True,2.22e-16,400.89
+E0337_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,6.36,True,2.75e-13,727.17
+E0338_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,5.31,True,0.00e+00,110.92
+E0339_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,4.54,True,9.60e-15,459.46
+E0340_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,9.52,True,0.00e+00,405.58
+E0341_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,65.35,True,8.87e-14,682.86
+E0342_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.11e-10,4.42,True,1.17e-14,46.11
+E0343_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,181.95,True,0.00e+00,207.18
+E0344_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,33.37,True,1.19e-14,59.62
+E0345_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.01e-10,4.47,True,0.00e+00,52.44
+E0346_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,194.83,True,0.00e+00,751.90
+E0347_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,56.00,True,2.78e-17,60.81
+E0348_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,6.21,True,0.00e+00,965.48
+E0349_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,182.24,True,0.00e+00,216.18
+E0350_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.89e-15,4.21,True,5.55e-17,68.29
+E0351_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,4.88,True,0.00e+00,579.54
+E0352_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,7.48,True,0.00e+00,874.47
+E0353_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,180.47,True,8.05e-16,60.00
+E0354_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,10.88,True,0.00e+00,925.89
+E0355_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,35.14,True,5.00e-16,229.93
+E0356_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,22.42,True,6.38e-15,59.67
+E0357_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,28.24,True,0.00e+00,911.17
+E0358_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,2.44e-10,4.46,True,2.78e-17,55.82
+E0359_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,202.35,True,2.78e-17,63.98
+E0360_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,6.50,True,3.47e-17,234.77
+E0361_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,13.03,True,5.55e-17,54.26
+E0362_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,21.36,True,0.00e+00,532.61
+E0363_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.06e+00,13.83,True,9.11e-13,104.59
+E0364_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.58e-11,3.80,True,0.00e+00,78.06
+E0365_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,25.82,True,5.55e-17,414.56
+E0366_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,101.69,True,9.30e-16,1380.65
+E0367_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,9.74,True,0.00e+00,400.29
+E0368_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,24.85,True,0.00e+00,367.38
+E0369_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,24.07,True,0.00e+00,62.15
+E0370_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,15.61,True,0.00e+00,951.37
+E0371_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,9.91,True,0.00e+00,695.29
+E0372_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,7.94,True,0.00e+00,809.53
+E0373_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,4.55,True,0.00e+00,883.32
+E0374_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.23e-13,3.83,True,0.00e+00,76.49
+E0375_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,21.88,True,0.00e+00,573.07
+E0376_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,11.43,True,0.00e+00,809.03
+E0377_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.81e-11,3.85,True,0.00e+00,52.94
+E0378_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.17e-11,4.07,True,0.00e+00,59.13
+E0379_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.30e-10,4.01,True,1.39e-17,59.23
+E0380_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,0.00e+00,4.41,True,0.00e+00,44.53
+E0381_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,6.69e-13,4.05,True,5.55e-17,49.81
+E0382_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,1.67e-16,4.13,True,1.69e-12,47.74
+E0383_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,31.56,True,6.94e-18,426.15
+E0384_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,19.89,True,0.00e+00,445.60
+E0385_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,11.47,True,0.00e+00,63.05
+E0386_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,4.48e-13,4.01,True,0.00e+00,50.06
+E0387_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,4.81,True,2.19e-13,945.82
+E0388_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,186.35,True,0.00e+00,738.32
+E0389_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.98e-14,4.76,True,1.11e-16,52.19
+E0390_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,4.69,True,0.00e+00,667.73
+E0391_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,18.65,True,5.55e-17,832.56
+E0392_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,3.44e-11,4.11,True,0.00e+00,54.86
+E0393_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.10e+00,25.47,True,7.27e-13,658.81
+E0394_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,8.02,True,2.44e-14,826.61
+E0395_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,19.14,True,8.85e-16,1144.30
+E0396_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.08e+00,7.69,True,2.41e-14,487.37
+E0397_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,7.73e-10,4.16,True,9.18e-14,56.56
+E0398_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,True,6.14e-13,4.06,True,0.00e+00,58.60
+E0399_Troesch_50v,02. Troesch Plasma Sinh(30u) (50v),50,False,1.09e+00,9.29,True,6.94e-18,942.58
+E0400_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,6.86e+05,9.91,True,3.51e-14,674.46
+E0401_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.27e+00,48.64,True,2.37e-11,362.42
+E0402_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,5.01e+07,9.98,True,0.00e+00,661.36
+E0403_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.27e+00,4.95,True,2.96e-15,313.53
+E0404_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,8.34e+10,10.88,True,0.00e+00,328.29
+E0405_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,7.05e+09,35.51,True,9.06e-12,289.25
+E0406_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.27e+00,3.56,True,0.00e+00,390.99
+E0407_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,2.81e+00,3.00,False,4.30e+04,1303.38
+E0408_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.24e+00,24.08,True,1.49e-11,1018.78
+E0409_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,4.82e+05,4.86,True,0.00e+00,557.16
+E0410_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.22e+00,1.75,True,0.00e+00,300.15
+E0411_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.25e+00,46.57,True,6.97e-11,689.99
+E0412_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,5.89e+08,6.45,True,0.00e+00,357.25
+E0413_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.28e+00,8.19,True,1.24e-16,249.35
+E0414_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.43e+09,39.22,True,0.00e+00,334.71
+E0415_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,3.35e+04,4.03,True,0.00e+00,444.42
+E0416_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.29e+00,50.37,True,1.14e-14,470.09
+E0417_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,2.28e+00,6.16,False,8.11e+00,1901.98
+E0418_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.23e+00,1.76,True,0.00e+00,636.22
+E0419_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.23e+00,45.57,True,8.20e-13,372.31
+E0420_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,3.19e+08,7.26,True,2.93e-09,649.54
+E0421_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.27e+00,44.40,True,5.19e-14,313.48
+E0422_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.23e+00,51.67,True,0.00e+00,649.07
+E0423_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.30e+00,34.94,True,2.20e-13,409.76
+E0424_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.41e+01,1.98,True,1.81e-10,375.11
+E0425_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.10e+02,35.97,True,0.00e+00,502.19
+E0426_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,2.33e+05,8.51,True,5.77e-16,273.95
+E0427_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.25e+00,4.67,True,2.33e-10,222.33
+E0428_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.35e+01,7.40,True,9.48e-14,335.66
+E0429_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.22e+00,1.53,False,1.80e+00,1376.49
+E0430_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,7.74e+06,23.23,True,4.25e-13,326.20
+E0431_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.28e+00,11.39,True,2.27e-13,671.43
+E0432_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.22e+06,9.46,True,0.00e+00,328.18
+E0433_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.66e+08,34.00,True,0.00e+00,15.12
+E0434_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,2.05e+05,4.81,True,0.00e+00,219.51
+E0435_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,4.95e+10,6.20,True,0.00e+00,245.96
+E0436_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.65e+00,34.97,True,0.00e+00,380.73
+E0437_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.27e+00,3.44,True,0.00e+00,477.84
+E0438_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.07e+08,45.38,True,2.54e-13,915.34
+E0439_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,5.94e+00,38.65,True,0.00e+00,25.76
+E0440_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,8.73e+08,5.08,False,9.68e-01,1766.62
+E0441_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,5.71e+10,7.91,False,5.18e-01,1475.99
+E0442_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.20e+00,3.71,True,0.00e+00,345.39
+E0443_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,3.29e+08,30.32,True,1.99e-14,627.53
+E0444_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,5.60e+04,65.86,True,7.76e-17,942.21
+E0445_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.01e+05,35.42,True,3.71e-16,459.56
+E0446_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.52e+01,3.13,True,7.04e-11,30.32
+E0447_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,7.31e+05,4.87,True,6.02e-11,434.86
+E0448_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.21e+00,39.19,True,2.11e-14,507.35
+E0449_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.85e+00,4.63,True,2.41e-15,37.31
+E0450_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,6.25e+08,13.79,True,3.03e-16,687.07
+E0451_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,2.47e+08,52.04,True,0.00e+00,563.37
+E0452_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.21e+00,3.65,True,5.84e-16,379.99
+E0453_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.28e+00,45.45,True,0.00e+00,395.91
+E0454_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,3.08e+10,11.93,True,0.00e+00,303.44
+E0455_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.29e+00,5.21,True,2.36e-15,282.60
+E0456_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.28e+00,2.25,False,2.06e+00,1331.17
+E0457_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,4.65e+01,5.98,True,0.00e+00,385.25
+E0458_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.28e+00,18.44,True,8.01e-11,459.05
+E0459_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,5.32e+06,20.49,True,0.00e+00,449.81
+E0460_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.28e+00,2.38,False,6.42e+05,1349.77
+E0461_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,3.21e+01,41.26,True,2.30e-14,308.99
+E0462_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.30e+00,3.15,True,3.21e-13,357.59
+E0463_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.33e+08,9.00,True,1.21e-14,421.23
+E0464_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,4.93e+01,5.71,True,0.00e+00,278.60
+E0465_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.26e+00,3.64,True,0.00e+00,382.97
+E0466_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.26e+00,2.87,True,3.09e-13,382.52
+E0467_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,2.30e+03,4.29,False,1.92e+05,1179.15
+E0468_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.03e+11,24.94,True,0.00e+00,341.71
+E0469_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.29e+00,3.38,True,0.00e+00,1005.29
+E0470_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.22e+00,7.57,False,9.17e+00,1143.79
+E0471_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.21e+00,6.89,True,0.00e+00,277.87
+E0472_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.41e+01,8.81,False,6.97e-01,1232.56
+E0473_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.16e+00,37.85,True,2.87e-16,308.61
+E0474_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.28e+00,1.77,True,0.00e+00,331.71
+E0475_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.61e+08,5.56,True,0.00e+00,785.65
+E0476_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.18e+07,5.96,True,0.00e+00,362.46
+E0477_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,4.17e+03,35.81,True,0.00e+00,288.92
+E0478_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.30e+00,40.62,True,0.00e+00,281.60
+E0479_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,9.39e+10,39.28,True,0.00e+00,344.97
+E0480_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,6.41e+09,10.77,True,0.00e+00,606.80
+E0481_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.30e+00,67.24,True,0.00e+00,347.61
+E0482_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.25e+00,3.28,True,0.00e+00,464.44
+E0483_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,2.20e+11,11.10,False,2.49e+01,1180.78
+E0484_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.29e+00,6.05,True,1.18e-12,362.37
+E0485_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,7.63e+00,4.01,True,2.87e-13,309.68
+E0486_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.15e+01,8.93,True,1.51e-13,318.56
+E0487_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,7.84e+09,23.07,False,4.76e+00,1259.58
+E0488_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.18e+00,74.91,True,0.00e+00,729.56
+E0489_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.83e+02,53.02,True,2.62e-16,33.35
+E0490_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,3.36e+08,11.19,True,0.00e+00,362.14
+E0491_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.10e+04,4.16,True,3.16e-15,306.52
+E0492_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,2.92e+07,5.65,True,0.00e+00,612.39
+E0493_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.28e+00,14.89,True,1.57e-14,887.42
+E0494_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.18e+01,38.04,True,0.00e+00,436.55
+E0495_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,6.09e+06,8.33,True,0.00e+00,393.48
+E0496_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.26e+00,27.27,True,0.00e+00,572.69
+E0497_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,4.39e+02,5.70,True,2.04e-15,673.29
+E0498_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,5.88e+10,37.09,True,1.29e-14,257.92
+E0499_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.19e+00,16.32,False,3.02e+01,1361.60
+E0500_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,5.18e+00,2.37,True,0.00e+00,248.94
+E0501_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.28e+00,1.35,True,2.36e-14,341.60
+E0502_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.28e+00,31.91,True,0.00e+00,292.78
+E0503_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.29e+00,3.86,True,0.00e+00,382.20
+E0504_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,3.07e+04,5.09,True,1.99e-13,369.41
+E0505_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.28e+00,7.07,True,6.18e-16,901.42
+E0506_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,3.52e+02,4.43,True,8.00e-13,432.32
+E0507_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.27e+00,3.96,True,0.00e+00,438.59
+E0508_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,8.69e+06,7.28,True,0.00e+00,373.65
+E0509_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,3.13e+08,10.04,True,6.55e-11,710.51
+E0510_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.16e+00,4.54,True,0.00e+00,1034.28
+E0511_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.29e+00,4.46,True,1.15e-16,928.89
+E0512_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.19e+12,9.82,True,0.00e+00,549.96
+E0513_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,8.76e+10,5.99,True,0.00e+00,1081.80
+E0514_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.02e+05,4.09,True,6.28e-12,389.47
+E0515_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.01e+11,10.79,True,0.00e+00,578.85
+E0516_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.21e+00,40.95,True,7.05e-15,492.10
+E0517_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.28e+00,8.78,True,0.00e+00,548.15
+E0518_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.29e+00,14.06,True,0.00e+00,357.02
+E0519_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.21e+00,2.49,True,0.00e+00,308.84
+E0520_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.25e+00,10.12,True,0.00e+00,1052.88
+E0521_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.30e+00,4.62,True,0.00e+00,613.98
+E0522_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,7.33e+10,16.05,True,0.00e+00,522.31
+E0523_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.26e+11,12.11,True,0.00e+00,262.06
+E0524_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.53e+06,8.06,True,0.00e+00,265.31
+E0525_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,3.27e+05,27.18,True,0.00e+00,431.68
+E0526_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,3.87e+02,4.83,True,3.49e-12,1229.02
+E0527_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.25e+00,6.60,True,0.00e+00,452.82
+E0528_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.55e+11,41.52,True,2.70e-13,502.13
+E0529_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.19e+00,2.16,True,0.00e+00,1142.69
+E0530_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.22e+00,7.63,True,0.00e+00,1629.57
+E0531_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,2.30e+02,2.76,True,1.39e-16,454.03
+E0532_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.29e+00,2.56,False,3.15e+05,1215.42
+E0533_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.30e+01,2.43,True,0.00e+00,19.49
+E0534_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,3.02e+03,10.48,False,1.47e+06,1364.60
+E0535_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.20e+08,8.19,True,7.56e-12,323.64
+E0536_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,9.53e+09,10.96,True,0.00e+00,266.19
+E0537_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,2.78e+00,5.39,True,6.83e-14,323.10
+E0538_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.26e+00,1.57,True,0.00e+00,344.62
+E0539_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.29e+00,37.35,True,0.00e+00,287.65
+E0540_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,8.10e+01,8.46,True,6.23e-13,641.55
+E0541_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.31e+06,7.44,True,0.00e+00,295.82
+E0542_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.97e+02,4.76,True,6.26e-13,389.80
+E0543_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,7.47e+00,50.35,True,0.00e+00,362.87
+E0544_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.85e+10,44.40,True,3.05e-11,591.84
+E0545_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.23e+00,8.06,True,9.59e-13,342.42
+E0546_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,4.79e+05,6.56,True,0.00e+00,831.60
+E0547_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,2.27e+02,4.65,True,9.23e-15,1090.31
+E0548_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.10e+03,14.05,True,4.36e-13,286.10
+E0549_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.21e+00,4.58,True,0.00e+00,650.16
+E0550_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,4.07e+06,7.10,True,0.00e+00,1363.04
+E0551_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,2.19e+09,11.76,True,0.00e+00,327.78
+E0552_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.29e+00,1.50,True,2.70e-11,568.26
+E0553_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.07e+07,2.67,False,6.53e-01,1308.11
+E0554_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.24e+00,5.78,True,0.00e+00,405.01
+E0555_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,5.06e+08,28.86,True,2.31e-13,286.32
+E0556_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,5.41e+01,5.06,True,0.00e+00,413.77
+E0557_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.29e+00,4.16,True,0.00e+00,384.42
+E0558_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,3.71e+09,15.76,True,0.00e+00,342.75
+E0559_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.28e+00,5.81,True,2.57e-13,723.72
+E0560_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,9.90e+01,8.04,True,3.21e-10,870.79
+E0561_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,3.98e+04,62.72,True,0.00e+00,279.67
+E0562_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.04e+01,14.97,True,0.00e+00,388.34
+E0563_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.28e+05,61.28,True,5.60e-14,296.29
+E0564_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.13e+00,19.25,True,1.28e-14,400.64
+E0565_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,3.82e+00,3.22,True,2.56e-08,317.61
+E0566_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,6.11e+08,32.96,True,6.80e-11,340.14
+E0567_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,3.40e+08,51.36,True,0.00e+00,1131.89
+E0568_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,5.91e+00,12.58,True,0.00e+00,323.05
+E0569_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,5.27e+07,66.40,False,3.14e+04,949.52
+E0570_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.22e+08,9.41,True,1.77e-13,258.72
+E0571_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,1.29e+00,8.01,True,1.14e-13,264.79
+E0572_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.11e+08,62.44,True,5.14e-16,391.90
+E0573_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,5.07e+04,34.44,True,7.39e-14,14.91
+E0574_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,5.42e+07,9.58,True,0.00e+00,553.54
+E0575_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.38e+09,33.02,True,0.00e+00,293.39
+E0576_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.35e+02,7.58,True,0.00e+00,516.47
+E0577_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.22e+00,6.62,True,3.62e-12,537.57
+E0578_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.37e+08,13.56,True,1.14e-11,306.82
+E0579_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.30e+00,57.29,True,5.92e-13,722.60
+E0580_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,6.38e+00,1.67,True,0.00e+00,753.37
+E0581_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,1.26e+00,40.60,True,0.00e+00,521.78
+E0582_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.27e+00,1.69,True,0.00e+00,343.29
+E0583_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.15e+00,21.05,False,1.44e+09,1347.45
+E0584_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,4.00e+00,5.51,True,1.95e-15,402.15
+E0585_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,6.07e+05,60.76,True,0.00e+00,1073.42
+E0586_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,3.96e+11,13.69,True,0.00e+00,304.70
+E0587_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,8.18e+09,45.32,True,3.71e-12,473.09
+E0588_ScaleOsc_11v,03. Choc 10^16 + Piege Oscillatoire,11,False,1.27e+00,44.34,True,7.94e-13,118.69
+E0589_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,4.83e+01,3.48,False,2.23e-01,428.87
+E0590_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,2.62e+10,11.23,True,8.96e-17,1384.38
+E0591_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,2.01e+03,3.72,True,0.00e+00,518.44
+E0592_ScaleOsc_14v,03. Choc 10^16 + Piege Oscillatoire,14,False,1.27e+06,7.15,True,0.00e+00,596.57
+E0593_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,7.89e+00,2.42,True,8.19e-16,34.34
+E0594_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,2.24e+00,1.72,True,9.46e-08,467.88
+E0595_ScaleOsc_8v,03. Choc 10^16 + Piege Oscillatoire,8,False,9.16e+05,2.97,True,1.71e-13,283.46
+E0596_ScaleOsc_13v,03. Choc 10^16 + Piege Oscillatoire,13,False,1.28e+00,15.44,True,6.63e-16,427.18
+E0597_ScaleOsc_12v,03. Choc 10^16 + Piege Oscillatoire,12,False,1.05e+12,8.57,True,3.49e-11,331.48
+E0598_ScaleOsc_9v,03. Choc 10^16 + Piege Oscillatoire,9,False,1.24e+00,35.86,True,9.52e-09,285.67
+E0599_ScaleOsc_10v,03. Choc 10^16 + Piege Oscillatoire,10,False,3.26e+01,7.03,True,0.00e+00,321.58
+E0600_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.77e-07,29.45,True,0.00e+00,148.85
+E0601_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.68e-08,30.25,True,0.00e+00,148.41
+E0602_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.14e-08,23.61,True,9.62e-12,107.14
+E0603_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,32.88,True,1.23e-11,100.95
+E0604_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.80e-10,32.73,True,5.55e-17,95.51
+E0605_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.60e-09,26.77,True,1.03e-12,101.21
+E0606_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.38e-10,35.48,True,0.00e+00,102.00
+E0607_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.17e-15,39.11,True,4.91e-12,100.78
+E0608_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.98e-09,22.30,True,7.01e-14,95.64
+E0609_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.56e-13,23.00,True,2.66e-11,101.15
+E0610_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.86e-12,19.32,True,6.13e-13,102.13
+E0611_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.41e-08,18.73,True,1.58e-14,102.79
+E0612_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.12e-11,23.02,True,0.00e+00,100.59
+E0613_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.88e-16,15.51,True,0.00e+00,101.02
+E0614_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,18.81,True,1.73e-11,100.73
+E0615_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.74e-09,18.44,True,6.84e-12,95.67
+E0616_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.48e-09,16.02,True,3.81e-14,97.86
+E0617_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.02e-09,18.13,True,5.33e-13,101.87
+E0618_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.21e-08,18.87,True,9.00e-12,100.94
+E0619_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.82e-09,18.41,True,0.00e+00,101.26
+E0620_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.37e-10,15.15,True,0.00e+00,101.02
+E0621_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.31e-08,16.70,True,3.75e-13,103.12
+E0622_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.30e-10,22.32,True,1.44e-11,102.77
+E0623_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.51e-08,15.95,True,4.28e-12,99.00
+E0624_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.11e-08,15.85,True,0.00e+00,104.00
+E0625_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.15e-09,15.67,True,1.43e-11,104.14
+E0626_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.64e-08,20.46,True,1.80e-15,104.02
+E0627_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.50e-09,18.65,True,2.24e-13,145.28
+E0628_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,18.67,True,2.28e-15,136.07
+E0629_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,22.26,True,1.78e-15,101.60
+E0630_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.45e-07,19.54,True,3.37e-11,148.77
+E0631_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.85e-10,19.36,True,1.21e-12,150.12
+E0632_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.70e-10,21.42,True,6.11e-11,152.05
+E0633_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.05e-15,22.07,True,8.82e-12,150.86
+E0634_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.31e-09,18.54,True,2.35e-12,150.08
+E0635_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.23e-08,18.34,True,0.00e+00,145.29
+E0636_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,7.64e-09,15.57,True,1.19e-11,152.48
+E0637_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.53e-13,18.68,True,5.54e-13,150.45
+E0638_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.53e-13,25.78,True,0.00e+00,151.94
+E0639_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.14e-09,29.28,True,3.56e-13,151.11
+E0640_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.36e-08,19.72,True,6.28e-11,102.96
+E0641_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.60e-10,20.42,True,2.57e-14,101.83
+E0642_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.82e-08,12.33,True,2.23e-10,95.56
+E0643_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.59e-08,15.92,True,1.11e-12,101.81
+E0644_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.57e-08,15.84,True,1.39e-17,101.19
+E0645_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,19.71,True,1.11e-16,101.46
+E0646_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.77e-12,22.08,True,1.07e-11,99.16
+E0647_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.18e-09,18.27,True,1.22e-15,101.40
+E0648_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.56e-10,20.68,True,3.38e-13,102.20
+E0649_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.86e-08,18.03,True,1.49e-11,100.98
+E0650_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,19.17,True,8.37e-14,101.47
+E0651_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.94e-09,19.30,True,2.84e-12,97.07
+E0652_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,5.74e-11,33.09,True,0.00e+00,102.45
+E0653_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.43e-09,25.28,True,2.77e-13,108.11
+E0654_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.70e-10,28.17,True,5.11e-12,111.83
+E0655_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,5.31e-10,29.90,True,5.28e-13,102.88
+E0656_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.09e-09,21.09,True,1.23e-10,98.08
+E0657_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.54e-06,18.97,True,6.88e-11,100.78
+E0658_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.73e-15,18.34,True,0.00e+00,103.92
+E0659_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.18e-09,19.58,True,3.90e-12,107.93
+E0660_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,5.24e-09,13.49,True,8.88e-16,105.37
+E0661_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,18.16,True,1.93e-11,101.35
+E0662_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.72e-09,21.11,True,4.05e-13,102.19
+E0663_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.10e-11,24.70,True,3.72e-11,112.65
+E0664_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,23.00,True,3.65e-11,139.70
+E0665_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.35e-08,15.99,True,4.19e-11,151.25
+E0666_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.00e-10,20.21,True,0.00e+00,151.91
+E0667_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.60e-08,15.17,True,2.69e-15,152.63
+E0668_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.50e-08,15.79,True,1.96e-12,155.34
+E0669_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.75e-09,15.90,True,3.90e-11,150.94
+E0670_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.20e-09,24.31,True,0.00e+00,101.50
+E0671_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.28e-11,18.94,True,5.24e-14,100.85
+E0672_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.07e-10,16.11,True,3.38e-11,103.25
+E0673_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,5.63e-10,19.13,True,2.24e-12,101.23
+E0674_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.05e-07,12.26,True,5.21e-14,101.66
+E0675_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.08e-13,19.23,True,2.78e-17,100.59
+E0676_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.30e-08,17.72,True,3.05e-16,101.06
+E0677_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.03e-10,15.76,True,1.40e-12,101.93
+E0678_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,7.08e-09,16.62,True,3.93e-11,101.32
+E0679_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.50e-16,18.72,True,0.00e+00,101.53
+E0680_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.52e-13,22.26,True,1.16e-13,102.44
+E0681_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.22e-09,15.24,True,0.00e+00,101.02
+E0682_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.14e-10,20.69,True,7.79e-12,101.57
+E0683_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.37e-07,15.12,True,0.00e+00,102.94
+E0684_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.83e-11,19.17,True,2.22e-16,95.91
+E0685_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.92e-11,14.81,True,8.49e-14,101.58
+E0686_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.38e-09,18.70,True,3.76e-11,101.03
+E0687_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.38e-09,18.71,True,3.13e-14,101.16
+E0688_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.93e-12,15.20,True,0.00e+00,102.56
+E0689_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.44e-15,18.29,True,3.08e-15,102.05
+E0690_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.79e-14,22.74,True,4.76e-12,101.89
+E0691_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,7.16e-10,20.83,True,5.94e-15,109.35
+E0692_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.57e-09,18.77,True,1.02e-11,101.62
+E0693_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.90e-10,18.03,True,2.69e-17,106.98
+E0694_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.57e-08,21.70,True,0.00e+00,103.27
+E0695_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.12e-08,21.61,True,7.04e-14,101.90
+E0696_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.26e-10,17.20,True,8.40e-12,101.68
+E0697_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.77e-08,18.88,True,1.95e-12,100.95
+E0698_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.95e-09,19.25,True,7.31e-13,100.75
+E0699_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.09e-10,17.58,True,3.35e-11,101.00
+E0700_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.27e-13,29.14,True,4.18e-15,100.90
+E0701_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,37.81,True,7.49e-15,98.69
+E0702_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.27e-10,37.09,True,1.72e-12,101.47
+E0703_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,35.23,True,4.39e-11,101.17
+E0704_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.05e-09,29.43,True,0.00e+00,100.80
+E0705_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.89e-09,36.78,True,4.69e-13,102.64
+E0706_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.08e-15,26.61,True,8.22e-13,103.02
+E0707_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.82e-10,28.82,True,5.38e-14,101.82
+E0708_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.62e-10,12.94,True,6.37e-11,131.85
+E0709_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.02e-11,14.55,True,1.68e-13,151.61
+E0710_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,18.69,True,1.37e-11,96.85
+E0711_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.88e-08,16.25,True,6.24e-13,109.79
+E0712_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.10e-10,14.85,True,4.15e-11,103.64
+E0713_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.08e-11,18.65,True,3.33e-15,103.72
+E0714_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.68e-09,14.60,True,1.11e-16,101.63
+E0715_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.97e-12,16.22,True,9.03e-14,101.32
+E0716_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.75e-08,22.99,True,6.44e-15,101.07
+E0717_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.64e-13,18.20,True,9.02e-17,100.45
+E0718_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.22e-09,18.19,True,6.64e-11,100.00
+E0719_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.45e-13,15.24,True,2.40e-12,101.13
+E0720_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.18e-13,19.34,True,0.00e+00,101.68
+E0721_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.05e-09,19.75,True,2.49e-13,100.76
+E0722_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.88e-10,22.32,True,0.00e+00,101.56
+E0723_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.38e-09,25.84,True,0.00e+00,100.91
+E0724_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.11e-14,33.13,True,8.27e-13,101.58
+E0725_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.09e-13,25.34,True,1.63e-11,100.79
+E0726_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.21e-09,18.21,True,4.23e-11,100.91
+E0727_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.87e-09,9.39,True,1.21e-14,146.50
+E0728_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.28e-09,9.10,True,5.11e-15,151.21
+E0729_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.24e-09,10.83,True,4.87e-16,150.71
+E0730_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.99e-09,18.57,True,8.88e-16,154.74
+E0731_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.58e-09,17.86,True,3.44e-15,154.13
+E0732_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,7.12e-11,20.19,True,2.21e-11,153.45
+E0733_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.05e-10,22.87,True,3.33e-16,150.79
+E0734_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.78e-11,19.94,True,5.05e-12,110.13
+E0735_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.60e-10,16.00,True,1.88e-11,101.06
+E0736_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,7.47e-10,24.22,True,9.50e-13,103.57
+E0737_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.50e-08,11.70,True,0.00e+00,100.89
+E0738_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.52e-13,10.97,True,1.57e-11,99.46
+E0739_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.52e-10,11.56,True,4.62e-13,71.61
+E0740_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,5.24e-12,15.13,True,8.42e-14,101.13
+E0741_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.66e-09,18.44,True,4.22e-15,101.82
+E0742_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.81e-08,19.28,True,2.21e-14,117.03
+E0743_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.29e-08,15.93,True,4.11e-15,141.20
+E0744_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.66e-09,23.23,True,3.30e-14,102.19
+E0745_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.93e-09,18.86,True,0.00e+00,101.79
+E0746_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,9.82e-10,18.93,True,1.54e-12,101.64
+E0747_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.78e-07,19.48,True,5.85e-12,101.78
+E0748_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.36e-14,18.16,True,1.84e-11,101.50
+E0749_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.07e-11,9.24,True,6.72e-13,100.92
+E0750_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,7.45e-11,18.19,True,1.63e-13,101.88
+E0751_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.57e-09,18.59,True,2.81e-11,136.68
+E0752_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.68e-12,18.77,True,7.75e-12,151.41
+E0753_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.84e-10,21.28,True,4.97e-15,111.51
+E0754_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.11e-16,20.00,True,1.89e-14,101.83
+E0755_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.08e-10,22.30,True,0.00e+00,101.49
+E0756_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.68e-09,13.31,True,6.78e-13,101.10
+E0757_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.36e-10,15.95,True,1.72e-11,101.33
+E0758_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.15e-09,16.26,True,1.37e-12,98.88
+E0759_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.33e-16,10.56,True,1.48e-12,95.03
+E0760_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.80e-10,18.54,True,2.47e-13,104.96
+E0761_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.64e-11,19.09,True,6.21e-13,101.21
+E0762_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.37e-08,18.31,True,1.88e-14,101.43
+E0763_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.05e-09,20.44,True,2.97e-14,101.15
+E0764_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,7.77e-16,23.34,True,3.04e-12,96.96
+E0765_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.04e-09,15.28,True,2.16e-15,102.69
+E0766_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.56e-09,15.78,True,0.00e+00,102.29
+E0767_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.33e-09,18.69,True,9.75e-12,80.34
+E0768_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.06e-10,15.32,True,1.91e-11,51.77
+E0769_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,69.60,True,6.94e-18,50.46
+E0770_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.43e-09,30.63,True,8.11e-11,144.60
+E0771_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.71e-12,39.05,True,2.22e-16,153.02
+E0772_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.34e-08,26.47,True,9.78e-12,153.63
+E0773_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,12.73,True,7.97e-12,154.81
+E0774_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.59e-08,11.35,True,1.12e-11,144.69
+E0775_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.16e-14,9.67,True,0.00e+00,83.64
+E0776_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,5.69e-09,17.39,True,1.23e-11,62.69
+E0777_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.54e-11,18.14,True,0.00e+00,49.00
+E0778_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.94e-10,9.38,True,1.78e-15,47.24
+E0779_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.45e-10,10.72,True,1.10e-15,45.82
+E0780_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.49e-09,22.85,True,0.00e+00,101.61
+E0781_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.36e-13,24.88,True,0.00e+00,101.18
+E0782_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,4.48e-10,18.54,True,7.89e-13,101.56
+E0783_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,77.32,True,9.31e-12,97.32
+E0784_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.22e-08,11.38,True,4.14e-11,101.96
+E0785_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.33e-09,10.57,True,8.29e-14,103.59
+E0786_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.79e-14,13.03,True,7.23e-13,107.41
+E0787_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.78e-08,11.91,True,0.00e+00,79.82
+E0788_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.77e-09,9.95,True,0.00e+00,76.72
+E0789_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,6.48e-08,8.38,True,2.72e-13,48.88
+E0790_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.52e-09,17.66,True,1.44e-14,101.03
+E0791_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.12e-10,18.84,True,2.55e-13,151.98
+E0792_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.19e-08,16.19,True,0.00e+00,154.56
+E0793_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,0.00e+00,72.18,True,1.13e-12,154.87
+E0794_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.02e-08,15.03,True,1.88e-14,109.63
+E0795_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.16e-08,16.64,True,2.11e-11,50.05
+E0796_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,8.66e-15,19.61,True,1.34e-13,49.33
+E0797_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,2.09e-09,11.36,True,1.11e-16,47.44
+E0798_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,3.17e-12,20.84,True,3.33e-16,45.51
+E0799_Contrast12_100v,04. Contraste Conductivite 10^12 (100v),100,True,1.49e-12,12.19,True,1.77e-14,44.13
+E0800_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.43e-14,1.34,True,3.63e-11,5.34
+E0801_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.79e-10,0.95,True,2.96e-08,4.32
+E0802_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.34e-09,0.86,True,2.11e-08,4.19
+E0803_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.38e-09,1.05,True,1.74e-08,4.27
+E0804_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.44e-15,1.15,True,3.96e-11,5.08
+E0805_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.41e-10,0.85,True,1.44e-08,4.31
+E0806_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.00e-10,0.92,True,2.29e-08,4.22
+E0807_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.40e-09,1.02,True,1.84e-11,5.12
+E0808_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.06e-11,0.99,True,2.40e-08,4.21
+E0809_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.07e-10,0.92,True,1.42e-11,5.15
+E0810_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.56e-10,1.03,True,2.93e-08,4.18
+E0811_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.01e-14,1.26,True,2.66e-08,4.32
+E0812_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.09e-10,0.84,True,7.95e-12,5.00
+E0813_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.35e-11,0.89,True,7.73e-12,5.09
+E0814_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.17e-11,1.00,True,8.54e-12,5.09
+E0815_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.65e-12,0.94,True,2.05e-08,4.18
+E0816_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.05e-09,0.92,True,1.84e-08,4.31
+E0817_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.81e-09,1.00,True,2.92e-08,4.21
+E0818_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.26e-10,1.02,True,3.52e-11,5.14
+E0819_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.66e-10,0.89,True,1.99e-08,4.16
+E0820_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.31e-10,1.18,True,1.56e-11,5.15
+E0821_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.65e-11,1.02,True,2.20e-11,5.08
+E0822_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.45e-10,0.95,True,2.29e-11,5.10
+E0823_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.46e-10,0.95,True,1.74e-11,5.06
+E0824_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.19e-09,1.02,True,8.56e-12,5.09
+E0825_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.62e-14,1.17,True,2.67e-11,5.08
+E0826_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.53e-10,0.93,True,9.28e-12,5.02
+E0827_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.32e-10,1.05,True,1.84e-08,4.28
+E0828_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.79e-11,0.97,True,2.30e-08,4.20
+E0829_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.11e-10,0.87,True,1.35e-11,5.18
+E0830_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.65e-10,1.07,True,1.79e-08,6.16
+E0831_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.79e-11,0.99,True,1.93e-08,6.11
+E0832_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.33e-11,0.94,True,2.58e-11,7.33
+E0833_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.40e-10,0.90,True,2.62e-08,5.99
+E0834_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.16e-09,0.98,True,2.38e-08,6.15
+E0835_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.36e-10,1.04,True,1.02e-11,7.23
+E0836_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.93e-10,0.95,True,1.33e-11,7.31
+E0837_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.34e-10,0.95,True,2.26e-11,7.24
+E0838_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.85e-10,1.00,True,2.90e-08,6.02
+E0839_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.49e-09,0.98,True,1.79e-08,6.15
+E0840_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.70e-10,0.98,True,9.22e-12,5.05
+E0841_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.47e-09,1.06,True,2.90e-08,4.24
+E0842_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.23e-10,0.94,True,1.84e-08,4.22
+E0843_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.98e-12,0.97,True,2.03e-08,4.29
+E0844_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.71e-11,1.01,True,7.19e-12,5.11
+E0845_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.43e-11,1.05,True,4.36e-11,5.06
+E0846_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.99e-09,0.85,True,1.99e-08,4.45
+E0847_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.15e-09,0.93,True,1.95e-11,5.06
+E0848_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.81e-15,1.21,True,1.57e-08,4.23
+E0849_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,9.55e-11,0.95,True,2.28e-11,5.11
+E0850_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.58e-11,1.05,True,4.26e-11,7.27
+E0851_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.02e-09,1.03,True,1.93e-08,5.97
+E0852_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.77e-09,1.00,True,2.92e-08,5.99
+E0853_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.53e-11,0.87,True,2.32e-08,6.23
+E0854_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.36e-11,0.98,True,2.23e-08,6.09
+E0855_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.01e-09,0.96,True,4.25e-11,7.42
+E0856_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.02e-10,1.04,True,1.82e-11,7.34
+E0857_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.17e-12,1.11,True,1.86e-08,6.04
+E0858_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.58e-11,0.90,True,6.86e-12,7.26
+E0859_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.68e-10,0.97,True,2.00e-11,7.28
+E0860_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.08e-09,1.09,True,1.16e-11,5.13
+E0861_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.28e-10,0.98,True,2.33e-11,5.21
+E0862_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.85e-10,0.89,True,1.29e-11,5.10
+E0863_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.98e-10,0.93,True,1.75e-08,4.20
+E0864_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,9.49e-10,1.07,True,6.54e-12,5.13
+E0865_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,9.27e-11,0.96,True,4.37e-11,5.59
+E0866_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.71e-09,0.89,True,2.11e-08,4.42
+E0867_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.99e-13,1.29,True,2.46e-08,4.36
+E0868_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.11e-10,0.96,True,3.34e-11,5.32
+E0869_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.87e-11,0.90,True,1.38e-11,5.11
+E0870_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.54e-09,1.08,True,1.76e-08,4.31
+E0871_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.14e-10,1.01,True,2.03e-08,4.30
+E0872_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.33e-11,1.00,True,6.74e-12,5.06
+E0873_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.03e-09,1.02,True,1.53e-08,4.29
+E0874_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.03e-10,1.02,True,4.78e-11,5.22
+E0875_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.19e-09,1.00,True,2.57e-11,5.07
+E0876_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.71e-10,1.00,True,1.21e-11,5.19
+E0877_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.93e-10,1.03,True,1.52e-11,5.07
+E0878_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.78e-14,1.18,True,1.70e-08,4.26
+E0879_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.72e-09,1.01,True,1.67e-08,4.26
+E0880_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.85e-11,0.92,True,2.43e-11,5.42
+E0881_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.12e-10,1.17,True,1.25e-08,4.36
+E0882_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.11e-09,1.09,True,1.75e-08,4.33
+E0883_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.29e-08,0.84,True,1.19e-11,5.25
+E0884_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.47e-14,1.37,True,1.74e-08,4.17
+E0885_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.10e-09,1.00,True,2.06e-11,5.11
+E0886_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.16e-14,1.18,True,1.84e-11,5.06
+E0887_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.93e-10,1.00,True,1.08e-11,5.05
+E0888_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.04e-10,0.97,True,2.95e-11,5.58
+E0889_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.45e-10,0.94,True,1.18e-11,5.16
+E0890_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.42e-11,1.05,True,7.62e-12,7.22
+E0891_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.33e-15,1.14,True,1.12e-11,7.38
+E0892_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.61e-11,0.99,True,2.16e-11,7.37
+E0893_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.54e-09,1.00,True,2.63e-08,6.10
+E0894_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,9.00e-12,0.91,True,1.53e-11,7.28
+E0895_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.30e-10,1.33,True,4.22e-12,7.34
+E0896_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.74e-10,0.95,True,1.30e-11,7.41
+E0897_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.90e-10,0.92,True,1.45e-08,6.18
+E0898_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.33e-15,1.05,True,2.31e-11,7.14
+E0899_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.22e-10,1.03,True,1.32e-11,7.52
+E0900_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.54e-10,1.90,True,3.52e-11,5.12
+E0901_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.66e-10,1.43,True,1.02e-11,5.18
+E0902_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.25e-10,1.47,True,1.94e-11,5.08
+E0903_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.45e-12,1.65,True,6.51e-12,5.11
+E0904_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.14e-09,1.38,True,3.14e-11,5.01
+E0905_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.49e-09,1.37,True,8.85e-13,5.09
+E0906_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.95e-10,1.38,True,2.20e-11,5.13
+E0907_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.18e-11,1.48,True,2.25e-08,4.27
+E0908_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.26e-09,1.39,True,4.35e-11,5.07
+E0909_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.47e-10,1.35,True,6.52e-12,5.00
+E0910_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.36e-10,0.90,True,2.32e-08,4.48
+E0911_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.56e-14,1.28,True,3.23e-11,4.99
+E0912_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.19e-09,0.90,True,2.22e-11,5.07
+E0913_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.76e-14,1.20,True,1.81e-08,4.20
+E0914_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.29e-10,1.16,True,2.23e-08,4.61
+E0915_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.07e-09,0.88,True,7.22e-12,5.11
+E0916_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.91e-10,0.97,True,2.36e-11,5.06
+E0917_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,9.41e-13,1.22,True,2.47e-08,4.26
+E0918_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.70e-11,0.89,True,2.33e-08,4.19
+E0919_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.99e-11,0.99,True,1.88e-11,5.06
+E0920_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.38e-11,0.95,True,2.59e-11,7.36
+E0921_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.17e-09,1.00,True,1.75e-11,7.26
+E0922_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.97e-10,0.99,True,5.73e-12,7.25
+E0923_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.06e-10,0.96,True,9.95e-12,7.21
+E0924_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.00e-12,0.99,True,1.47e-11,7.26
+E0925_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.71e-09,0.99,True,9.86e-12,7.21
+E0926_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.36e-09,1.00,True,2.58e-11,7.13
+E0927_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.62e-11,1.01,True,1.61e-11,7.14
+E0928_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.76e-09,1.04,True,2.48e-08,6.33
+E0929_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.07e-09,0.97,True,2.50e-08,5.93
+E0930_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.25e-10,1.07,True,2.33e-11,5.18
+E0931_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.00e-15,1.27,True,1.06e-11,5.01
+E0932_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.42e-10,0.91,True,1.68e-08,4.30
+E0933_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.75e-10,1.00,True,4.15e-12,4.98
+E0934_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.57e-11,1.11,True,1.64e-08,4.29
+E0935_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.80e-13,1.20,True,4.28e-12,4.99
+E0936_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.58e-09,0.98,True,1.64e-11,5.11
+E0937_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.86e-09,0.87,True,1.73e-11,5.04
+E0938_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.66e-11,0.97,True,2.95e-08,4.39
+E0939_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.19e-09,1.01,True,1.06e-11,5.00
+E0940_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.73e-10,1.00,True,1.92e-08,4.30
+E0941_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.70e-13,1.06,True,2.11e-08,4.29
+E0942_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.87e-11,1.03,True,1.26e-08,4.21
+E0943_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.13e-10,1.01,True,2.09e-08,4.21
+E0944_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.02e-09,0.89,True,2.89e-08,4.24
+E0945_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.05e-09,0.88,True,2.98e-08,4.24
+E0946_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.27e-09,0.96,True,3.20e-08,4.26
+E0947_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.28e-10,1.06,True,2.06e-11,5.07
+E0948_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.51e-11,0.89,True,1.47e-11,6.17
+E0949_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.09e-09,0.85,True,2.42e-11,5.07
+E0950_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.46e-11,1.01,True,2.51e-08,4.25
+E0951_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.13e-10,0.83,True,1.08e-11,5.08
+E0952_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.73e-09,0.96,True,2.69e-11,5.12
+E0953_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.55e-12,1.06,True,1.64e-11,5.08
+E0954_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.98e-10,0.88,True,2.81e-11,5.08
+E0955_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.12e-09,0.93,True,1.73e-08,4.26
+E0956_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.04e-11,1.01,True,3.14e-11,5.06
+E0957_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.89e-15,1.18,True,8.86e-12,5.10
+E0958_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.09e-10,0.89,True,3.00e-08,4.19
+E0959_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.69e-10,1.03,True,9.80e-12,5.07
+E0960_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.53e-10,1.00,True,1.94e-08,6.11
+E0961_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.80e-09,1.00,True,5.13e-11,7.18
+E0962_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.26e-11,0.97,True,1.17e-11,7.41
+E0963_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.58e-10,1.03,True,3.05e-08,5.98
+E0964_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.02e-11,1.22,True,1.84e-08,6.03
+E0965_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.86e-09,1.03,True,4.52e-11,7.28
+E0966_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.05e-09,1.00,True,3.76e-11,7.30
+E0967_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.50e-10,1.00,True,1.06e-11,7.55
+E0968_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.16e-10,1.04,True,2.29e-11,4.90
+E0969_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.17e-10,1.02,True,1.42e-08,2.24
+E0970_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.99e-10,1.00,True,9.89e-12,5.15
+E0971_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.69e-09,1.04,True,1.79e-08,4.19
+E0972_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.42e-09,0.88,True,2.52e-08,4.27
+E0973_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.30e-10,1.02,True,2.20e-08,4.24
+E0974_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.13e-11,1.00,True,1.88e-11,5.01
+E0975_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.13e-09,0.92,True,2.27e-08,4.31
+E0976_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.57e-10,0.95,True,8.60e-12,5.01
+E0977_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.84e-10,0.99,True,1.61e-11,5.02
+E0978_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.07e-09,1.00,True,2.72e-08,4.17
+E0979_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.33e-10,0.91,True,2.40e-08,4.31
+E0980_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.47e-10,0.97,True,8.45e-12,5.32
+E0981_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.18e-09,1.02,True,1.93e-08,4.24
+E0982_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.48e-09,1.01,True,1.10e-11,5.12
+E0983_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.79e-12,1.07,True,1.90e-08,4.37
+E0984_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.51e-13,1.08,True,1.82e-08,4.20
+E0985_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.11e-10,1.06,True,1.97e-08,4.17
+E0986_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.88e-15,1.12,True,1.18e-08,4.19
+E0987_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,6.88e-10,1.29,True,1.27e-11,4.83
+E0988_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.41e-10,1.53,True,2.50e-11,4.94
+E0989_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.98e-11,1.41,True,4.13e-11,4.96
+E0990_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.89e-11,1.37,True,2.21e-08,5.35
+E0991_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,8.96e-11,1.37,True,1.90e-11,7.24
+E0992_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,5.48e-12,1.50,True,5.90e-12,7.23
+E0993_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,3.24e-10,1.39,True,6.93e-12,6.89
+E0994_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,4.98e-11,1.35,True,2.07e-08,5.90
+E0995_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,2.63e-11,1.46,True,1.86e-08,5.91
+E0996_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,7.75e-14,1.61,True,1.76e-08,5.88
+E0997_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,9.90e-10,1.39,True,2.30e-08,5.82
+E0998_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.18e-09,1.21,True,1.69e-11,7.02
+E0999_NashExact_12v,05. Nash Multi-Agents KKT (24v),12,True,1.78e-09,0.58,True,2.02e-08,6.00

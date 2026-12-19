@@ -131,6 +131,11 @@ def _run_dense_core(F, x0, jac=None, tol=1e-9, max_iter=350):
         if not np.all(np.isfinite(J)):
             return x, fx, False, nr, nit
 
+        row_max = np.max(np.abs(J), axis=1)
+        sat_rows = np.where(((row_max < 1e-13) & (np.abs(fx) > tol)) | (np.abs(fx) > 1e5 * np.maximum(row_max, 1e-12)))[0]
+        if len(sat_rows) > 0:
+            for r_i in sat_rows:
+                J[r_i, r_i] += np.sign(fx[r_i]) * max(np.sqrt(abs(fx[r_i])), 1.0)
         Js, rs, cs = _sinkhorn_equilibrate(J, passes=3)
         fs = fx / rs
         merit_c = float(np.linalg.norm(fs))
