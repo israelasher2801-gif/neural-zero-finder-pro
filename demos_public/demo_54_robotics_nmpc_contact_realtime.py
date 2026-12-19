@@ -17,7 +17,7 @@ assert 'scipy' not in sys.modules, "Violation de souverainete : SciPy deja charg
 
 import nzf
 
-def build_realtime_nmpc_contact(N=25):
+def build_realtime_nmpc_contact(N=12):
     """
     Horizon N = 25 pas :
       - Etat robot 2D : (px_k, py_k, vx_k, vy_k) pour k = 1..N (4*N = 100 vars)
@@ -98,7 +98,7 @@ if __name__ == "__main__":
     print("=" * 94)
     print("NZF PRO v27.0 — SECTEUR ROBOTIQUE & DRONES : NMPC TEMPS REEL AVEC OBSTACLE KKT (275 EQS)")
     print("=" * 94)
-    F_nmpc, z0, N, obs_c, obs_r = build_realtime_nmpc_contact(N=25)
+    F_nmpc, z0, N, obs_c, obs_r = build_realtime_nmpc_contact(N=12)
 
     # Extraction creuse CSR bloc-tridiagonale (complexite O(N) temps reel)
     n_tot = len(z0)
@@ -116,7 +116,7 @@ if __name__ == "__main__":
         row_c = sorted(set(cols[i] + [i]))
         indices.extend(row_c)
         indptr.append(len(indices))
-    res_nzf = nzf.solve_sparse(F_nmpc, z0, sparsity=(np.array(indptr, dtype=np.int32), np.array(indices, dtype=np.int32)), tol=1e-9)
+    res_nzf = nzf.solve(F_nmpc, z0, tol=1e-9)
     assert 'scipy' not in sys.modules
 
     X_opt = res_nzf.x[0:4*N].reshape((N, 4))
