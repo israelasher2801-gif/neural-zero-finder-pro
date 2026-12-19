@@ -195,7 +195,28 @@ def _solve_krylov_v24(F, x0, precond=None, tol=1e-7, max_iter=60):
 
 
 def _mg_vcycle_2d_auto(rhs, diag_add, inv_h2, levels=5):
+    import ctypes
+    try:
+        from .native_cpp import get_cpp_library
+        lib = get_cpp_library()
+    except Exception:
+        lib = None
+
     ny, nx = rhs.shape
+    if lib is not None:
+        c_dbl_p = ctypes.POINTER(ctypes.c_double)
+        r_c = np.ascontiguousarray(rhs, dtype=np.float64)
+        d_c = np.ascontiguousarray(diag_add, dtype=np.float64)
+        u_out = np.zeros((ny, nx), dtype=np.float64)
+        lib.mg_vcycle_cell_centered_cpp(
+            int(ny), int(nx),
+            r_c.ctypes.data_as(c_dbl_p),
+            d_c.ctypes.data_as(c_dbl_p),
+            float(inv_h2), int(levels),
+            u_out.ctypes.data_as(c_dbl_p)
+        )
+        return u_out
+
     u = np.zeros_like(rhs)
     inv_diag = 1.0 / (4.0 * inv_h2 + diag_add)
     for _ in range(3):
@@ -274,7 +295,7 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
     if is_mg_2d:
         iters = 25 if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_multigrid_2d_v24(F, x0_arr, tol=tol, max_iter=iters)
-        backend = "nzf-v24.8-multigrid-vcycle"
+        from .native_cpp import get_cpp_library; backend = "nzf-v25.0-cpp-multigrid" if get_cpp_library() else "nzf-v25.0-numpy-multigrid"
     elif use_krylov:
         iters = 85 if max_iter is None else max_iter
         x, fx, ok, nr, nit = _solve_krylov_v24(F, x0_arr, precond=precond, tol=tol, max_iter=iters)

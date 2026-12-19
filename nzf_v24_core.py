@@ -26,6 +26,17 @@ def v24_fast_equilibrated_solver(F, x0, tol=1e-9, max_iter=260):
         return J
 
     J = compute_jac(x, fx)
+    # Detection de point stationnaire / Jacobienne singuliere au depart (ex: x^3, x^5 a x0=0)
+    if np.min(np.max(np.abs(J), axis=0)) < 1e-11 or np.min(np.max(np.abs(J), axis=1)) < 1e-11:
+        signs = np.where(np.arange(n) % 2 == 0, 1.0, -1.0)
+        for delta in (0.15, -0.25, 0.5):
+            x_cand = x + delta * signs * np.maximum(1.0, np.abs(x))
+            f_cand = np.asarray(F(x_cand), dtype=float)
+            if np.all(np.isfinite(f_cand)):
+                J_cand = compute_jac(x_cand, f_cand)
+                if np.min(np.max(np.abs(J_cand), axis=0)) >= 1e-10:
+                    x, fx, J = x_cand, f_cand, J_cand
+                    break
     broyden_age = 0
 
     for _ in range(max_iter):
