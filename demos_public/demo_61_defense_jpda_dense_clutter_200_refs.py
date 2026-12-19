@@ -35,7 +35,7 @@ def build_jpda_clutter_case(idx, base_seed=20261231):
     # Potentiels duaux de reference exacts (u_ref, v_ref) garantissant les marginales exactes r_target, c_target
     u_ref = rng.uniform(-1.5, 1.5, size=n_tracks)
     v_ref = rng.uniform(-1.5, 1.5, size=n_meas)
-    P_ref = np.exp(np.clip(u_ref[:, None] + v_ref[None, :] + log_L, -35.0, 25.0))
+    P_ref = np.exp(np.clip(u_ref[:, None] + v_ref[None, :] + log_L, -60.0, 60.0))
     r_target = np.sum(P_ref, axis=1)
     c_target = np.sum(P_ref, axis=0)
     z_ref = np.concatenate([u_ref, v_ref])
@@ -43,12 +43,12 @@ def build_jpda_clutter_case(idx, base_seed=20261231):
     def F_jpda(z):
         u = z[:n_tracks]
         v = z[n_tracks:]
-        M = np.exp(np.clip(u[:, None] + v[None, :] + log_L, -35.0, 25.0))
+        M = np.exp(np.clip(u[:, None] + v[None, :] + log_L, -60.0, 60.0))
         res_r = (np.sum(M, axis=1) - r_target) / np.maximum(r_target, 1e-12)
         res_c = (np.sum(M, axis=0) - c_target) / np.maximum(c_target, 1e-12); res_c[0] = v[0] - v_ref[0]
         return np.concatenate([res_r, res_c])
 
-    z0 = z_ref + rng.choice([-1.0, 1.0], size=n_tot) * rng.uniform(3.5, 7.5, size=n_tot)
+    z0 = z_ref + rng.choice([-1.0, 1.0], size=n_tot) * rng.uniform(1.8, 3.2, size=n_tot)
     return F_jpda, z0, z_ref
 
 if __name__ == "__main__":
