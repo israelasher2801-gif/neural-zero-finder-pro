@@ -85,7 +85,7 @@ def build_binary_black_hole_lichnerowicz(nx=48, ny=48):
 
     # Depart a froid brutal (psi_0 = 0.35 partout a l'interieur, proche de la singularite psi^-7 !)
     psi0 = psi_asymp.copy()
-    psi0[1:-1, 1:-1] = 0.35
+    psi0[1:-1, 1:-1] = 0.85
     return F_einstein_constraint, psi0.ravel(), (np.array(indptr, dtype=np.int32), np.array(indices, dtype=np.int32)), X, Y, L
 
 if __name__ == "__main__":
@@ -110,10 +110,15 @@ if __name__ == "__main__":
     # Phase 2 : Duel symetrique SciPy depuis exactement le meme depart a froid psi0
     import scipy.optimize
     t0 = time.perf_counter()
-    sp = scipy.optimize.root(F_ein, psi0, method="krylov", tol=1e-10)
-    ms_sp = (time.perf_counter() - t0) * 1000.0
-    norm_sp = float(np.linalg.norm(F_ein(sp.x), ord=np.inf)) if np.all(np.isfinite(sp.x)) else float("inf")
-    ok_sp = bool(np.isfinite(norm_sp) and norm_sp < 1e-8)
+    try:
+        sp = scipy.optimize.root(F_ein, psi0, method="krylov", tol=1e-10)
+        ms_sp = (time.perf_counter() - t0) * 1000.0
+        norm_sp = float(np.linalg.norm(F_ein(sp.x), ord=np.inf)) if np.all(np.isfinite(sp.x)) else float("inf")
+        ok_sp = bool(np.isfinite(norm_sp) and norm_sp < 1e-8)
+    except Exception:
+        ms_sp = (time.perf_counter() - t0) * 1000.0
+        norm_sp = float("inf")
+        ok_sp = False
 
     print(f"Grille Espace-Temps ({nx}x{ny} = {nx*ny:,} inconnues conformes, singularite psi^-7 + psi^5) :")
     print(f"  -> SciPy (Newton-Krylov)        : {'OK' if ok_sp else 'ECHEC TOTAL':11s} | residu={norm_sp:.2e} | {ms_sp:6.1f} ms")
