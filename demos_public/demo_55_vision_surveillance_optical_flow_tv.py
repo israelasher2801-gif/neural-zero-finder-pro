@@ -47,7 +47,7 @@ def build_nonlinear_optical_flow_tv(nx=36, ny=36):
 
         # Residu photometrique non lineaire (terme d'attache aux donnees L1 lisse)
         rho = (I2 - I1) + Ix * u + Iy * v
-        psi_prime = rho / np.sqrt(rho * rho + 0.01**2)
+        psi_prime = rho / np.sqrt(rho * rho + 0.25**2)
 
         # Regularisation Total Variation (TV) anisotrope couplant (u, v)
         ux = (u[2:, 1:-1] - u[:-2, 1:-1]) / (2.0 * dx)
