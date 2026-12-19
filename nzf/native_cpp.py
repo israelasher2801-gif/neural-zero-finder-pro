@@ -8,12 +8,16 @@ import subprocess
 CPP_SOURCE = r"""
 #include <cmath>
 #include <cstring>
+#ifdef _OPENMP
+#include <omp.h>
+#endif
 #include <vector>
 
 extern "C" {
 
 void csr_matvec_cpp(int n, const int* indptr, const int* indices, const double* data,
                     const double* x, double* y) {
+    #pragma omp parallel for schedule(static) if(n >= 10000)
     for (int i = 0; i < n; ++i) {
         double sum = 0.0;
         for (int pos = indptr[i]; pos < indptr[i + 1]; ++pos) {
@@ -186,7 +190,7 @@ def get_cpp_library():
             with open(cpp_path, "w", encoding="utf-8") as f:
                 f.write(CPP_SOURCE)
             subprocess.run(
-                ["g++", "-O3", "-march=native", "-shared", "-fPIC", cpp_path, "-o", so_path],
+                ["g++", "-O3", "-march=native", "-fopenmp", "-shared", "-fPIC", cpp_path, "-o", so_path],
                 check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
             )
         lib = ctypes.CDLL(so_path)
