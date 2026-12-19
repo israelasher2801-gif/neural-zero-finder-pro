@@ -26,7 +26,7 @@ def build_rf_harmonic_balance_circuit(n_samples=64):
       - Diodes Schottky raides : I_D(v) = I_s * (exp(v / V_T) - exp(-v / V_T)) avec V_T = 0.02585 V
     """
     t = np.linspace(0.0, 2.0 * np.pi, n_samples, endpoint=False)
-    V_src = 1.65 * np.sin(t) + 0.85 * np.sin(3.0 * t)
+    V_src = 5.5 * np.sin(t) + 2.5 * np.sin(3.0 * t)
 
     # Matrice de derivation spectrale exacte D_omega sur [0, 2*pi)
     freqs = np.fft.fftfreq(n_samples, d=1.0 / n_samples)
@@ -51,10 +51,10 @@ def build_rf_harmonic_balance_circuit(n_samples=64):
         dv2_dt = D_mat @ v2
 
         # Courants exponentiels ultra-raides des diodes Schottky / jonctions CMOS
-        arg1 = np.clip((v1 - v2) / Vt, -35.0, 35.0)
-        arg2 = np.clip(v2 / Vt, -35.0, 35.0)
-        i_diode_12 = Is * (np.exp(arg1) - np.exp(-arg1))
-        i_diode_2g = Is * (np.exp(arg2) - np.exp(-arg2))
+        arg1 = np.clip((v1 - v2) / Vt, -30.0, 32.0)
+        arg2 = np.clip(v2 / Vt, -30.0, 32.0)
+        i_diode_12 = Is * (np.exp(arg1) - 1.0)
+        i_diode_2g = Is * (np.exp(arg2) - 1.0)
 
         # Lois des noeuds de Kirchhoff (KCL) sur tout le spectre harmonique
         kcl_1 = (v1 - V_src) / R_s + C1 * dv1_dt + i_diode_12
