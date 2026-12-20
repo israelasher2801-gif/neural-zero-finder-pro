@@ -1,1001 +1,1001 @@
 case_id,family,ref_ok,ref_err,nzf_ok,nzf_err,nzf_ms
-U31_0000,01. Anti-Leurres 40% Spoofing,False,1.03e+03,True,1.24e-01,6.66
-U31_0001,01. Anti-Leurres 40% Spoofing,False,1.35e+03,True,8.88e-02,6.35
+U31_0000,01. Anti-Leurres 40% Spoofing,False,1.03e+03,True,1.24e-01,6.81
+U31_0001,01. Anti-Leurres 40% Spoofing,False,1.35e+03,True,8.88e-02,6.44
 U31_0002,01. Anti-Leurres 40% Spoofing,False,1.54e+03,True,2.08e-01,5.75
-U31_0003,01. Anti-Leurres 40% Spoofing,False,1.12e+03,True,2.20e-01,6.62
-U31_0004,01. Anti-Leurres 40% Spoofing,False,4.87e+02,True,4.27e-02,6.12
-U31_0005,01. Anti-Leurres 40% Spoofing,False,1.26e+03,True,6.11e-02,6.27
-U31_0006,01. Anti-Leurres 40% Spoofing,False,1.57e+03,True,1.95e-01,6.37
-U31_0007,01. Anti-Leurres 40% Spoofing,False,2.03e+03,True,1.66e-01,6.95
-U31_0008,01. Anti-Leurres 40% Spoofing,False,1.01e+03,True,1.16e-01,6.21
-U31_0009,01. Anti-Leurres 40% Spoofing,False,1.64e+03,True,7.51e-02,6.28
-U31_0010,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,2.77e-01,6.64
-U31_0011,01. Anti-Leurres 40% Spoofing,False,2.26e+03,True,1.72e-01,8.66
-U31_0012,01. Anti-Leurres 40% Spoofing,False,1.47e+03,True,1.56e-01,7.52
-U31_0013,01. Anti-Leurres 40% Spoofing,False,4.93e+02,True,8.85e-02,6.98
-U31_0014,01. Anti-Leurres 40% Spoofing,False,1.74e+03,True,1.81e-01,6.42
-U31_0015,01. Anti-Leurres 40% Spoofing,False,1.04e+03,True,1.08e-01,5.98
-U31_0016,01. Anti-Leurres 40% Spoofing,False,1.17e+03,True,1.75e-01,6.12
-U31_0017,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,1.34e-01,6.84
-U31_0018,01. Anti-Leurres 40% Spoofing,False,1.08e+03,True,2.35e-01,6.35
-U31_0019,01. Anti-Leurres 40% Spoofing,False,1.77e+03,True,2.09e-01,6.75
-U31_0020,01. Anti-Leurres 40% Spoofing,False,1.63e+03,True,1.26e-01,6.24
-U31_0021,01. Anti-Leurres 40% Spoofing,False,5.89e+02,True,1.59e-01,6.42
-U31_0022,01. Anti-Leurres 40% Spoofing,False,1.75e+03,True,5.00e-02,6.19
-U31_0023,01. Anti-Leurres 40% Spoofing,False,1.84e+03,True,1.08e-01,6.29
-U31_0024,01. Anti-Leurres 40% Spoofing,False,1.81e+03,True,1.12e-01,6.69
-U31_0025,01. Anti-Leurres 40% Spoofing,False,5.54e+02,True,1.30e-01,6.60
-U31_0026,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,6.30e-02,5.92
-U31_0027,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,9.21e-02,6.10
-U31_0028,01. Anti-Leurres 40% Spoofing,False,1.60e+03,True,1.77e-01,6.40
-U31_0029,01. Anti-Leurres 40% Spoofing,False,9.85e+02,True,3.46e-02,6.42
-U31_0030,01. Anti-Leurres 40% Spoofing,False,1.14e+03,True,4.50e-02,6.49
-U31_0031,01. Anti-Leurres 40% Spoofing,False,1.41e+03,True,9.51e-02,7.20
-U31_0032,01. Anti-Leurres 40% Spoofing,False,1.89e+03,True,1.09e-01,6.75
-U31_0033,01. Anti-Leurres 40% Spoofing,False,1.13e+03,True,1.03e-01,6.65
-U31_0034,01. Anti-Leurres 40% Spoofing,False,1.96e+03,True,1.08e-01,6.34
-U31_0035,01. Anti-Leurres 40% Spoofing,False,7.97e+02,True,2.42e-01,5.72
-U31_0036,01. Anti-Leurres 40% Spoofing,False,9.92e+02,True,2.52e-01,6.11
-U31_0037,01. Anti-Leurres 40% Spoofing,False,1.26e+03,True,1.45e-01,6.18
-U31_0038,01. Anti-Leurres 40% Spoofing,False,1.27e+03,True,1.52e-01,6.87
-U31_0039,01. Anti-Leurres 40% Spoofing,False,4.89e+02,True,1.93e-01,6.33
-U31_0040,01. Anti-Leurres 40% Spoofing,False,1.71e+03,True,7.53e-02,6.00
-U31_0041,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,2.06e-01,6.49
-U31_0042,01. Anti-Leurres 40% Spoofing,False,2.10e+03,True,1.00e-01,6.58
-U31_0043,01. Anti-Leurres 40% Spoofing,False,1.51e+03,True,9.28e-02,7.00
+U31_0003,01. Anti-Leurres 40% Spoofing,False,1.12e+03,True,2.20e-01,6.71
+U31_0004,01. Anti-Leurres 40% Spoofing,False,4.87e+02,True,4.27e-02,6.33
+U31_0005,01. Anti-Leurres 40% Spoofing,False,1.26e+03,True,6.11e-02,6.25
+U31_0006,01. Anti-Leurres 40% Spoofing,False,1.57e+03,True,1.95e-01,6.38
+U31_0007,01. Anti-Leurres 40% Spoofing,False,2.03e+03,True,1.66e-01,6.83
+U31_0008,01. Anti-Leurres 40% Spoofing,False,1.01e+03,True,1.16e-01,6.17
+U31_0009,01. Anti-Leurres 40% Spoofing,False,1.64e+03,True,7.51e-02,6.39
+U31_0010,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,2.77e-01,6.72
+U31_0011,01. Anti-Leurres 40% Spoofing,False,2.26e+03,True,1.72e-01,7.09
+U31_0012,01. Anti-Leurres 40% Spoofing,False,1.47e+03,True,1.56e-01,6.08
+U31_0013,01. Anti-Leurres 40% Spoofing,False,4.93e+02,True,8.85e-02,6.04
+U31_0014,01. Anti-Leurres 40% Spoofing,False,1.74e+03,True,1.81e-01,6.57
+U31_0015,01. Anti-Leurres 40% Spoofing,False,1.04e+03,True,1.08e-01,5.79
+U31_0016,01. Anti-Leurres 40% Spoofing,False,1.17e+03,True,1.75e-01,6.22
+U31_0017,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,1.34e-01,6.89
+U31_0018,01. Anti-Leurres 40% Spoofing,False,1.08e+03,True,2.35e-01,6.21
+U31_0019,01. Anti-Leurres 40% Spoofing,False,1.77e+03,True,2.09e-01,6.60
+U31_0020,01. Anti-Leurres 40% Spoofing,False,1.63e+03,True,1.26e-01,6.22
+U31_0021,01. Anti-Leurres 40% Spoofing,False,5.89e+02,True,1.59e-01,6.24
+U31_0022,01. Anti-Leurres 40% Spoofing,False,1.75e+03,True,5.00e-02,6.14
+U31_0023,01. Anti-Leurres 40% Spoofing,False,1.84e+03,True,1.08e-01,6.22
+U31_0024,01. Anti-Leurres 40% Spoofing,False,1.81e+03,True,1.12e-01,6.56
+U31_0025,01. Anti-Leurres 40% Spoofing,False,5.54e+02,True,1.30e-01,6.47
+U31_0026,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,6.30e-02,5.85
+U31_0027,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,9.21e-02,5.95
+U31_0028,01. Anti-Leurres 40% Spoofing,False,1.60e+03,True,1.77e-01,6.27
+U31_0029,01. Anti-Leurres 40% Spoofing,False,9.85e+02,True,3.46e-02,6.28
+U31_0030,01. Anti-Leurres 40% Spoofing,False,1.14e+03,True,4.50e-02,6.43
+U31_0031,01. Anti-Leurres 40% Spoofing,False,1.41e+03,True,9.51e-02,7.09
+U31_0032,01. Anti-Leurres 40% Spoofing,False,1.89e+03,True,1.09e-01,6.60
+U31_0033,01. Anti-Leurres 40% Spoofing,False,1.13e+03,True,1.03e-01,6.51
+U31_0034,01. Anti-Leurres 40% Spoofing,False,1.96e+03,True,1.08e-01,6.23
+U31_0035,01. Anti-Leurres 40% Spoofing,False,7.97e+02,True,2.42e-01,5.76
+U31_0036,01. Anti-Leurres 40% Spoofing,False,9.92e+02,True,2.52e-01,6.00
+U31_0037,01. Anti-Leurres 40% Spoofing,False,1.26e+03,True,1.45e-01,6.10
+U31_0038,01. Anti-Leurres 40% Spoofing,False,1.27e+03,True,1.52e-01,6.74
+U31_0039,01. Anti-Leurres 40% Spoofing,False,4.89e+02,True,1.93e-01,6.24
+U31_0040,01. Anti-Leurres 40% Spoofing,False,1.71e+03,True,7.53e-02,5.99
+U31_0041,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,2.06e-01,6.28
+U31_0042,01. Anti-Leurres 40% Spoofing,False,2.10e+03,True,1.00e-01,6.43
+U31_0043,01. Anti-Leurres 40% Spoofing,False,1.51e+03,True,9.28e-02,6.86
 U31_0044,01. Anti-Leurres 40% Spoofing,False,9.21e+02,True,1.31e-01,6.28
-U31_0045,01. Anti-Leurres 40% Spoofing,False,1.31e+03,True,1.43e-01,6.76
-U31_0046,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,1.83e-01,6.45
-U31_0047,01. Anti-Leurres 40% Spoofing,False,2.10e+03,True,2.33e-01,6.21
-U31_0048,01. Anti-Leurres 40% Spoofing,False,6.37e+02,True,2.88e-01,6.35
-U31_0049,01. Anti-Leurres 40% Spoofing,False,1.51e+03,True,1.70e-01,6.75
+U31_0045,01. Anti-Leurres 40% Spoofing,False,1.31e+03,True,1.43e-01,6.06
+U31_0046,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,1.83e-01,6.47
+U31_0047,01. Anti-Leurres 40% Spoofing,False,2.10e+03,True,2.33e-01,6.62
+U31_0048,01. Anti-Leurres 40% Spoofing,False,6.37e+02,True,2.88e-01,6.54
+U31_0049,01. Anti-Leurres 40% Spoofing,False,1.51e+03,True,1.70e-01,6.97
 U31_0050,01. Anti-Leurres 40% Spoofing,False,1.28e+03,True,2.49e-01,6.90
-U31_0051,01. Anti-Leurres 40% Spoofing,False,4.74e+02,True,6.65e-02,5.99
-U31_0052,01. Anti-Leurres 40% Spoofing,False,1.03e+03,True,5.36e-02,6.58
-U31_0053,01. Anti-Leurres 40% Spoofing,False,9.53e+02,True,1.04e-01,6.28
-U31_0054,01. Anti-Leurres 40% Spoofing,False,1.32e+03,True,7.63e-02,7.15
-U31_0055,01. Anti-Leurres 40% Spoofing,False,1.30e+03,True,1.45e-01,6.21
-U31_0056,01. Anti-Leurres 40% Spoofing,False,1.13e+03,True,1.95e-01,5.66
-U31_0057,01. Anti-Leurres 40% Spoofing,False,6.83e+02,True,2.54e-01,5.23
-U31_0058,01. Anti-Leurres 40% Spoofing,False,8.02e+02,True,1.49e-01,6.41
-U31_0059,01. Anti-Leurres 40% Spoofing,False,5.91e+02,True,2.51e-01,5.75
-U31_0060,01. Anti-Leurres 40% Spoofing,False,2.28e+03,True,1.82e-01,5.52
-U31_0061,01. Anti-Leurres 40% Spoofing,False,1.11e+03,True,1.24e-01,6.53
-U31_0062,01. Anti-Leurres 40% Spoofing,False,1.47e+03,True,1.65e-01,6.73
-U31_0063,01. Anti-Leurres 40% Spoofing,False,1.73e+03,True,6.17e-02,5.91
-U31_0064,01. Anti-Leurres 40% Spoofing,False,2.12e+02,True,8.60e-02,5.85
-U31_0065,01. Anti-Leurres 40% Spoofing,False,1.22e+03,True,2.74e-01,6.47
-U31_0066,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,1.37e-01,6.39
-U31_0067,01. Anti-Leurres 40% Spoofing,False,5.62e+02,True,1.31e-01,6.15
-U31_0068,01. Anti-Leurres 40% Spoofing,False,1.02e+03,True,1.38e-01,5.73
-U31_0069,01. Anti-Leurres 40% Spoofing,False,4.91e+02,True,9.74e-02,6.36
-U31_0070,01. Anti-Leurres 40% Spoofing,False,7.33e+02,True,8.91e-03,6.19
-U31_0071,01. Anti-Leurres 40% Spoofing,False,1.36e+03,True,1.20e-01,5.74
-U31_0072,01. Anti-Leurres 40% Spoofing,False,1.25e+03,True,2.16e-01,6.36
-U31_0073,01. Anti-Leurres 40% Spoofing,False,1.04e+03,True,2.05e-01,5.69
-U31_0074,01. Anti-Leurres 40% Spoofing,False,2.12e+03,True,1.65e-01,5.58
-U31_0075,01. Anti-Leurres 40% Spoofing,False,1.19e+03,True,8.49e-02,6.28
-U31_0076,01. Anti-Leurres 40% Spoofing,False,9.17e+02,True,1.33e-01,6.73
-U31_0077,01. Anti-Leurres 40% Spoofing,False,1.18e+03,True,7.12e-02,7.16
-U31_0078,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,1.02e-01,7.17
-U31_0079,01. Anti-Leurres 40% Spoofing,False,1.14e+03,True,1.36e-01,5.96
-U31_0080,01. Anti-Leurres 40% Spoofing,False,2.11e+03,True,8.50e-02,6.18
-U31_0081,01. Anti-Leurres 40% Spoofing,False,8.00e+02,True,6.16e-02,6.14
-U31_0082,01. Anti-Leurres 40% Spoofing,False,1.29e+03,True,8.34e-02,5.90
-U31_0083,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,1.41e-01,7.19
-U31_0084,01. Anti-Leurres 40% Spoofing,False,9.21e+02,True,1.17e-01,5.83
-U31_0085,01. Anti-Leurres 40% Spoofing,False,4.70e+02,True,2.47e-01,6.13
-U31_0086,01. Anti-Leurres 40% Spoofing,False,1.71e+03,True,2.30e-01,6.46
-U31_0087,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,2.16e-01,6.84
-U31_0088,01. Anti-Leurres 40% Spoofing,False,1.18e+03,True,7.33e-02,5.59
-U31_0089,01. Anti-Leurres 40% Spoofing,False,1.08e+03,True,1.44e-01,5.95
-U31_0090,01. Anti-Leurres 40% Spoofing,False,1.59e+03,True,4.00e-02,7.33
-U31_0091,01. Anti-Leurres 40% Spoofing,False,1.80e+03,True,6.06e-02,6.46
-U31_0092,01. Anti-Leurres 40% Spoofing,False,1.71e+03,True,1.02e-01,6.65
-U31_0093,01. Anti-Leurres 40% Spoofing,False,1.63e+03,True,7.74e-02,6.55
-U31_0094,01. Anti-Leurres 40% Spoofing,False,1.54e+03,True,8.56e-02,6.53
-U31_0095,01. Anti-Leurres 40% Spoofing,False,1.34e+03,True,9.99e-02,6.33
-U31_0096,01. Anti-Leurres 40% Spoofing,False,4.76e+02,True,4.71e-02,6.30
-U31_0097,01. Anti-Leurres 40% Spoofing,False,1.36e+03,True,1.67e-01,6.44
-U31_0098,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,1.31e-01,6.80
-U31_0099,01. Anti-Leurres 40% Spoofing,False,7.55e+02,True,2.49e-02,6.44
-U31_0100,01. Anti-Leurres 40% Spoofing,False,2.08e+03,True,6.42e-02,6.73
-U31_0101,01. Anti-Leurres 40% Spoofing,False,1.20e+03,True,5.31e-02,6.65
-U31_0102,01. Anti-Leurres 40% Spoofing,False,1.03e+03,True,3.53e-01,6.24
-U31_0103,01. Anti-Leurres 40% Spoofing,False,1.28e+03,True,1.22e-01,6.73
-U31_0104,01. Anti-Leurres 40% Spoofing,False,9.39e+02,True,8.87e-02,6.19
-U31_0105,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,2.54e-01,6.74
-U31_0106,01. Anti-Leurres 40% Spoofing,False,1.82e+03,True,3.74e-02,6.09
-U31_0107,01. Anti-Leurres 40% Spoofing,False,6.98e+02,True,6.54e-02,5.94
-U31_0108,01. Anti-Leurres 40% Spoofing,False,1.74e+03,True,1.10e-01,5.92
-U31_0109,01. Anti-Leurres 40% Spoofing,False,1.36e+03,True,1.14e-01,6.81
-U31_0110,01. Anti-Leurres 40% Spoofing,False,1.68e+03,True,2.53e-01,6.55
-U31_0111,01. Anti-Leurres 40% Spoofing,False,1.46e+03,True,1.69e-01,6.04
-U31_0112,01. Anti-Leurres 40% Spoofing,False,1.53e+03,True,1.06e-01,7.08
-U31_0113,01. Anti-Leurres 40% Spoofing,False,2.87e+02,True,1.26e-01,6.29
-U31_0114,01. Anti-Leurres 40% Spoofing,False,1.12e+03,True,2.47e-01,5.96
-U31_0115,01. Anti-Leurres 40% Spoofing,False,1.89e+03,True,1.05e-01,6.68
-U31_0116,01. Anti-Leurres 40% Spoofing,False,7.76e+02,True,1.91e-01,6.81
-U31_0117,01. Anti-Leurres 40% Spoofing,False,1.24e+03,True,3.66e-01,6.26
-U31_0118,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,1.24e-01,6.30
-U31_0119,01. Anti-Leurres 40% Spoofing,False,1.82e+03,True,7.02e-02,6.84
-U31_0120,01. Anti-Leurres 40% Spoofing,False,2.18e+03,True,1.55e-01,7.07
-U31_0121,01. Anti-Leurres 40% Spoofing,False,1.76e+03,True,2.28e-01,6.17
-U31_0122,01. Anti-Leurres 40% Spoofing,False,1.69e+03,True,8.74e-02,6.32
-U31_0123,01. Anti-Leurres 40% Spoofing,False,4.17e+02,True,1.21e-01,6.29
-U31_0124,01. Anti-Leurres 40% Spoofing,False,8.13e+02,True,2.41e-01,6.24
-U31_0125,01. Anti-Leurres 40% Spoofing,False,9.19e+02,True,2.42e-01,6.57
-U31_0126,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,1.56e-01,6.09
-U31_0127,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,3.32e-02,6.05
-U31_0128,01. Anti-Leurres 40% Spoofing,False,7.87e+02,True,1.62e-01,5.69
-U31_0129,01. Anti-Leurres 40% Spoofing,False,1.19e+03,True,1.42e-01,5.93
-U31_0130,01. Anti-Leurres 40% Spoofing,False,1.06e+03,True,1.77e-01,5.70
-U31_0131,01. Anti-Leurres 40% Spoofing,False,1.08e+02,True,1.31e-01,5.88
-U31_0132,01. Anti-Leurres 40% Spoofing,False,7.40e+02,True,1.50e-01,5.98
-U31_0133,01. Anti-Leurres 40% Spoofing,False,1.05e+03,True,1.33e-01,6.14
-U31_0134,01. Anti-Leurres 40% Spoofing,False,1.78e+03,True,7.42e-02,7.20
-U31_0135,01. Anti-Leurres 40% Spoofing,False,7.28e+02,True,3.07e-02,6.22
-U31_0136,01. Anti-Leurres 40% Spoofing,False,9.81e+02,True,1.40e-01,6.33
-U31_0137,01. Anti-Leurres 40% Spoofing,False,8.06e+02,True,2.19e-02,5.33
-U31_0138,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,6.40e-02,6.89
-U31_0139,01. Anti-Leurres 40% Spoofing,False,1.35e+03,True,1.01e-01,6.84
-U31_0140,01. Anti-Leurres 40% Spoofing,False,1.23e+03,True,1.93e-01,5.90
-U31_0141,01. Anti-Leurres 40% Spoofing,False,1.41e+03,True,4.79e-02,6.60
-U31_0142,01. Anti-Leurres 40% Spoofing,False,1.58e+03,True,2.39e-01,10.29
-U31_0143,01. Anti-Leurres 40% Spoofing,False,1.78e+03,True,2.05e-01,6.63
-U31_0144,01. Anti-Leurres 40% Spoofing,False,1.56e+03,True,1.64e-01,6.56
-U31_0145,01. Anti-Leurres 40% Spoofing,False,2.81e+02,True,1.31e-01,5.76
+U31_0051,01. Anti-Leurres 40% Spoofing,False,4.74e+02,True,6.65e-02,6.02
+U31_0052,01. Anti-Leurres 40% Spoofing,False,1.03e+03,True,5.36e-02,6.49
+U31_0053,01. Anti-Leurres 40% Spoofing,False,9.53e+02,True,1.04e-01,6.49
+U31_0054,01. Anti-Leurres 40% Spoofing,False,1.32e+03,True,7.63e-02,7.07
+U31_0055,01. Anti-Leurres 40% Spoofing,False,1.30e+03,True,1.45e-01,6.15
+U31_0056,01. Anti-Leurres 40% Spoofing,False,1.13e+03,True,1.95e-01,5.61
+U31_0057,01. Anti-Leurres 40% Spoofing,False,6.83e+02,True,2.54e-01,5.16
+U31_0058,01. Anti-Leurres 40% Spoofing,False,8.02e+02,True,1.49e-01,6.48
+U31_0059,01. Anti-Leurres 40% Spoofing,False,5.91e+02,True,2.51e-01,5.68
+U31_0060,01. Anti-Leurres 40% Spoofing,False,2.28e+03,True,1.82e-01,5.53
+U31_0061,01. Anti-Leurres 40% Spoofing,False,1.11e+03,True,1.24e-01,6.51
+U31_0062,01. Anti-Leurres 40% Spoofing,False,1.47e+03,True,1.65e-01,6.91
+U31_0063,01. Anti-Leurres 40% Spoofing,False,1.73e+03,True,6.17e-02,5.77
+U31_0064,01. Anti-Leurres 40% Spoofing,False,2.12e+02,True,8.60e-02,5.79
+U31_0065,01. Anti-Leurres 40% Spoofing,False,1.22e+03,True,2.74e-01,6.49
+U31_0066,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,1.37e-01,6.42
+U31_0067,01. Anti-Leurres 40% Spoofing,False,5.62e+02,True,1.31e-01,6.20
+U31_0068,01. Anti-Leurres 40% Spoofing,False,1.02e+03,True,1.38e-01,5.80
+U31_0069,01. Anti-Leurres 40% Spoofing,False,4.91e+02,True,9.74e-02,6.33
+U31_0070,01. Anti-Leurres 40% Spoofing,False,7.33e+02,True,8.91e-03,6.17
+U31_0071,01. Anti-Leurres 40% Spoofing,False,1.36e+03,True,1.20e-01,5.87
+U31_0072,01. Anti-Leurres 40% Spoofing,False,1.25e+03,True,2.16e-01,6.39
+U31_0073,01. Anti-Leurres 40% Spoofing,False,1.04e+03,True,2.05e-01,5.71
+U31_0074,01. Anti-Leurres 40% Spoofing,False,2.12e+03,True,1.65e-01,5.57
+U31_0075,01. Anti-Leurres 40% Spoofing,False,1.19e+03,True,8.49e-02,6.18
+U31_0076,01. Anti-Leurres 40% Spoofing,False,9.17e+02,True,1.33e-01,6.05
+U31_0077,01. Anti-Leurres 40% Spoofing,False,1.18e+03,True,7.12e-02,6.93
+U31_0078,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,1.02e-01,7.05
+U31_0079,01. Anti-Leurres 40% Spoofing,False,1.14e+03,True,1.36e-01,5.92
+U31_0080,01. Anti-Leurres 40% Spoofing,False,2.11e+03,True,8.50e-02,6.10
+U31_0081,01. Anti-Leurres 40% Spoofing,False,8.00e+02,True,6.16e-02,6.02
+U31_0082,01. Anti-Leurres 40% Spoofing,False,1.29e+03,True,8.34e-02,5.83
+U31_0083,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,1.41e-01,7.07
+U31_0084,01. Anti-Leurres 40% Spoofing,False,9.21e+02,True,1.17e-01,5.75
+U31_0085,01. Anti-Leurres 40% Spoofing,False,4.70e+02,True,2.47e-01,6.15
+U31_0086,01. Anti-Leurres 40% Spoofing,False,1.71e+03,True,2.30e-01,6.37
+U31_0087,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,2.16e-01,7.21
+U31_0088,01. Anti-Leurres 40% Spoofing,False,1.18e+03,True,7.33e-02,5.68
+U31_0089,01. Anti-Leurres 40% Spoofing,False,1.08e+03,True,1.44e-01,6.10
+U31_0090,01. Anti-Leurres 40% Spoofing,False,1.59e+03,True,4.00e-02,7.24
+U31_0091,01. Anti-Leurres 40% Spoofing,False,1.80e+03,True,6.06e-02,6.23
+U31_0092,01. Anti-Leurres 40% Spoofing,False,1.71e+03,True,1.02e-01,6.55
+U31_0093,01. Anti-Leurres 40% Spoofing,False,1.63e+03,True,7.74e-02,6.39
+U31_0094,01. Anti-Leurres 40% Spoofing,False,1.54e+03,True,8.56e-02,6.49
+U31_0095,01. Anti-Leurres 40% Spoofing,False,1.34e+03,True,9.99e-02,6.43
+U31_0096,01. Anti-Leurres 40% Spoofing,False,4.76e+02,True,4.71e-02,6.27
+U31_0097,01. Anti-Leurres 40% Spoofing,False,1.36e+03,True,1.67e-01,6.43
+U31_0098,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,1.31e-01,6.71
+U31_0099,01. Anti-Leurres 40% Spoofing,False,7.55e+02,True,2.49e-02,6.33
+U31_0100,01. Anti-Leurres 40% Spoofing,False,2.08e+03,True,6.42e-02,6.51
+U31_0101,01. Anti-Leurres 40% Spoofing,False,1.20e+03,True,5.31e-02,6.62
+U31_0102,01. Anti-Leurres 40% Spoofing,False,1.03e+03,True,3.53e-01,6.35
+U31_0103,01. Anti-Leurres 40% Spoofing,False,1.28e+03,True,1.22e-01,6.71
+U31_0104,01. Anti-Leurres 40% Spoofing,False,9.39e+02,True,8.87e-02,6.58
+U31_0105,01. Anti-Leurres 40% Spoofing,False,1.39e+03,True,2.54e-01,7.16
+U31_0106,01. Anti-Leurres 40% Spoofing,False,1.82e+03,True,3.74e-02,6.07
+U31_0107,01. Anti-Leurres 40% Spoofing,False,6.98e+02,True,6.54e-02,6.00
+U31_0108,01. Anti-Leurres 40% Spoofing,False,1.74e+03,True,1.10e-01,5.87
+U31_0109,01. Anti-Leurres 40% Spoofing,False,1.36e+03,True,1.14e-01,6.84
+U31_0110,01. Anti-Leurres 40% Spoofing,False,1.68e+03,True,2.53e-01,6.66
+U31_0111,01. Anti-Leurres 40% Spoofing,False,1.46e+03,True,1.69e-01,6.23
+U31_0112,01. Anti-Leurres 40% Spoofing,False,1.53e+03,True,1.06e-01,7.07
+U31_0113,01. Anti-Leurres 40% Spoofing,False,2.87e+02,True,1.26e-01,6.25
+U31_0114,01. Anti-Leurres 40% Spoofing,False,1.12e+03,True,2.47e-01,6.06
+U31_0115,01. Anti-Leurres 40% Spoofing,False,1.89e+03,True,1.05e-01,6.84
+U31_0116,01. Anti-Leurres 40% Spoofing,False,7.76e+02,True,1.91e-01,6.86
+U31_0117,01. Anti-Leurres 40% Spoofing,False,1.24e+03,True,3.66e-01,6.27
+U31_0118,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,1.24e-01,6.40
+U31_0119,01. Anti-Leurres 40% Spoofing,False,1.82e+03,True,7.02e-02,6.89
+U31_0120,01. Anti-Leurres 40% Spoofing,False,2.18e+03,True,1.55e-01,7.11
+U31_0121,01. Anti-Leurres 40% Spoofing,False,1.76e+03,True,2.28e-01,6.65
+U31_0122,01. Anti-Leurres 40% Spoofing,False,1.69e+03,True,8.74e-02,6.27
+U31_0123,01. Anti-Leurres 40% Spoofing,False,4.17e+02,True,1.21e-01,6.47
+U31_0124,01. Anti-Leurres 40% Spoofing,False,8.13e+02,True,2.41e-01,6.30
+U31_0125,01. Anti-Leurres 40% Spoofing,False,9.19e+02,True,2.42e-01,6.62
+U31_0126,01. Anti-Leurres 40% Spoofing,False,1.50e+03,True,1.56e-01,6.11
+U31_0127,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,3.32e-02,6.09
+U31_0128,01. Anti-Leurres 40% Spoofing,False,7.87e+02,True,1.62e-01,5.72
+U31_0129,01. Anti-Leurres 40% Spoofing,False,1.19e+03,True,1.42e-01,5.96
+U31_0130,01. Anti-Leurres 40% Spoofing,False,1.06e+03,True,1.77e-01,5.67
+U31_0131,01. Anti-Leurres 40% Spoofing,False,1.08e+02,True,1.31e-01,5.97
+U31_0132,01. Anti-Leurres 40% Spoofing,False,7.40e+02,True,1.50e-01,6.00
+U31_0133,01. Anti-Leurres 40% Spoofing,False,1.05e+03,True,1.33e-01,6.23
+U31_0134,01. Anti-Leurres 40% Spoofing,False,1.78e+03,True,7.42e-02,7.24
+U31_0135,01. Anti-Leurres 40% Spoofing,False,7.28e+02,True,3.07e-02,6.15
+U31_0136,01. Anti-Leurres 40% Spoofing,False,9.81e+02,True,1.40e-01,6.34
+U31_0137,01. Anti-Leurres 40% Spoofing,False,8.06e+02,True,2.19e-02,5.39
+U31_0138,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,6.40e-02,6.96
+U31_0139,01. Anti-Leurres 40% Spoofing,False,1.35e+03,True,1.01e-01,6.81
+U31_0140,01. Anti-Leurres 40% Spoofing,False,1.23e+03,True,1.93e-01,5.94
+U31_0141,01. Anti-Leurres 40% Spoofing,False,1.41e+03,True,4.79e-02,6.65
+U31_0142,01. Anti-Leurres 40% Spoofing,False,1.58e+03,True,2.39e-01,7.32
+U31_0143,01. Anti-Leurres 40% Spoofing,False,1.78e+03,True,2.05e-01,6.47
+U31_0144,01. Anti-Leurres 40% Spoofing,False,1.56e+03,True,1.64e-01,6.38
+U31_0145,01. Anti-Leurres 40% Spoofing,False,2.81e+02,True,1.31e-01,5.72
 U31_0146,01. Anti-Leurres 40% Spoofing,False,1.74e+03,True,4.56e-02,6.68
-U31_0147,01. Anti-Leurres 40% Spoofing,False,1.89e+03,True,3.59e-01,6.59
-U31_0148,01. Anti-Leurres 40% Spoofing,False,8.67e+02,True,1.49e-01,6.65
-U31_0149,01. Anti-Leurres 40% Spoofing,False,1.80e+03,True,1.39e-01,6.88
-U31_0150,01. Anti-Leurres 40% Spoofing,False,1.53e+03,True,8.47e-02,6.12
-U31_0151,01. Anti-Leurres 40% Spoofing,False,1.65e+03,True,1.62e-01,6.50
-U31_0152,01. Anti-Leurres 40% Spoofing,False,1.42e+03,True,7.44e-02,5.95
-U31_0153,01. Anti-Leurres 40% Spoofing,False,1.09e+03,True,1.05e-01,6.24
-U31_0154,01. Anti-Leurres 40% Spoofing,False,1.16e+03,True,1.57e-01,6.66
-U31_0155,01. Anti-Leurres 40% Spoofing,False,3.76e+02,True,5.17e-02,6.20
-U31_0156,01. Anti-Leurres 40% Spoofing,False,1.55e+03,True,1.10e-01,5.75
-U31_0157,01. Anti-Leurres 40% Spoofing,False,1.23e+03,True,1.51e-01,6.44
-U31_0158,01. Anti-Leurres 40% Spoofing,False,9.24e+02,True,1.66e-01,6.87
-U31_0159,01. Anti-Leurres 40% Spoofing,False,1.15e+03,True,1.09e-01,5.96
-U31_0160,01. Anti-Leurres 40% Spoofing,False,1.69e+03,True,2.00e-01,6.85
-U31_0161,01. Anti-Leurres 40% Spoofing,False,6.04e+02,True,4.86e-02,6.09
-U31_0162,01. Anti-Leurres 40% Spoofing,False,1.10e+03,True,1.22e-01,6.95
-U31_0163,01. Anti-Leurres 40% Spoofing,False,9.25e+02,True,4.38e-02,6.99
-U31_0164,01. Anti-Leurres 40% Spoofing,False,1.01e+03,True,3.08e-02,6.24
-U31_0165,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,5.54e-02,6.04
-U31_0166,01. Anti-Leurres 40% Spoofing,False,1.22e+03,True,2.64e-01,6.54
-U31_0167,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,1.12e-01,6.17
-U31_0168,01. Anti-Leurres 40% Spoofing,False,1.45e+03,True,1.56e-01,6.30
-U31_0169,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,8.42e-02,6.61
-U31_0170,01. Anti-Leurres 40% Spoofing,False,1.55e+03,True,1.30e-01,6.18
-U31_0171,01. Anti-Leurres 40% Spoofing,False,7.14e+02,True,9.77e-02,5.82
-U31_0172,01. Anti-Leurres 40% Spoofing,False,7.94e+02,True,2.43e-01,6.18
-U31_0173,01. Anti-Leurres 40% Spoofing,False,1.46e+03,True,1.10e-01,6.07
-U31_0174,01. Anti-Leurres 40% Spoofing,False,9.87e+02,True,8.67e-02,6.09
-U31_0175,01. Anti-Leurres 40% Spoofing,False,1.12e+03,True,1.04e-01,6.60
-U31_0176,01. Anti-Leurres 40% Spoofing,False,9.52e+02,True,9.37e-02,6.31
-U31_0177,01. Anti-Leurres 40% Spoofing,False,1.52e+03,True,1.09e-01,6.08
-U31_0178,01. Anti-Leurres 40% Spoofing,False,1.73e+03,True,1.47e-01,5.93
-U31_0179,01. Anti-Leurres 40% Spoofing,False,3.28e+02,True,1.02e-01,6.16
-U31_0180,01. Anti-Leurres 40% Spoofing,False,8.32e+02,True,6.32e-02,5.87
-U31_0181,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,1.63e-01,5.30
-U31_0182,01. Anti-Leurres 40% Spoofing,False,1.67e+03,True,1.54e-01,6.27
-U31_0183,01. Anti-Leurres 40% Spoofing,False,1.46e+03,True,3.41e-01,6.70
-U31_0184,01. Anti-Leurres 40% Spoofing,False,1.28e+03,True,1.61e-01,6.59
-U31_0185,01. Anti-Leurres 40% Spoofing,False,1.70e+03,True,3.04e-01,6.22
-U31_0186,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,4.53e-02,5.73
-U31_0187,01. Anti-Leurres 40% Spoofing,False,5.71e+02,True,9.00e-02,6.64
-U31_0188,01. Anti-Leurres 40% Spoofing,False,6.57e+02,True,7.70e-02,5.88
-U31_0189,01. Anti-Leurres 40% Spoofing,False,1.16e+03,True,1.79e-01,6.48
-U31_0190,01. Anti-Leurres 40% Spoofing,False,4.70e+02,True,1.70e-01,6.37
-U31_0191,01. Anti-Leurres 40% Spoofing,False,1.63e+03,True,1.89e-01,6.58
-U31_0192,01. Anti-Leurres 40% Spoofing,False,1.24e+03,True,1.43e-02,6.54
-U31_0193,01. Anti-Leurres 40% Spoofing,False,1.66e+03,True,1.91e-01,6.38
-U31_0194,01. Anti-Leurres 40% Spoofing,False,9.69e+02,True,9.48e-02,6.56
-U31_0195,01. Anti-Leurres 40% Spoofing,False,4.88e+02,True,1.31e-01,5.63
-U31_0196,01. Anti-Leurres 40% Spoofing,False,5.15e+02,True,4.61e-02,6.26
-U31_0197,01. Anti-Leurres 40% Spoofing,False,1.22e+03,True,2.40e-01,6.70
-U31_0198,01. Anti-Leurres 40% Spoofing,False,1.54e+03,True,2.25e-01,6.57
-U31_0199,01. Anti-Leurres 40% Spoofing,False,1.18e+03,True,3.78e-01,7.25
-U31_0200,02. Radar SAR Autofocus,False,5.64e+00,True,1.66e-08,4.23
-U31_0201,02. Radar SAR Autofocus,False,4.02e+00,True,1.97e-10,2.86
-U31_0202,02. Radar SAR Autofocus,False,1.80e+00,True,1.71e-11,2.78
-U31_0203,02. Radar SAR Autofocus,False,2.57e+00,True,8.05e-09,2.76
-U31_0204,02. Radar SAR Autofocus,False,6.16e+00,True,1.52e-09,2.76
+U31_0147,01. Anti-Leurres 40% Spoofing,False,1.89e+03,True,3.59e-01,8.93
+U31_0148,01. Anti-Leurres 40% Spoofing,False,8.67e+02,True,1.49e-01,6.50
+U31_0149,01. Anti-Leurres 40% Spoofing,False,1.80e+03,True,1.39e-01,6.86
+U31_0150,01. Anti-Leurres 40% Spoofing,False,1.53e+03,True,8.47e-02,6.04
+U31_0151,01. Anti-Leurres 40% Spoofing,False,1.65e+03,True,1.62e-01,6.36
+U31_0152,01. Anti-Leurres 40% Spoofing,False,1.42e+03,True,7.44e-02,5.70
+U31_0153,01. Anti-Leurres 40% Spoofing,False,1.09e+03,True,1.05e-01,6.07
+U31_0154,01. Anti-Leurres 40% Spoofing,False,1.16e+03,True,1.57e-01,6.32
+U31_0155,01. Anti-Leurres 40% Spoofing,False,3.76e+02,True,5.17e-02,6.78
+U31_0156,01. Anti-Leurres 40% Spoofing,False,1.55e+03,True,1.10e-01,5.78
+U31_0157,01. Anti-Leurres 40% Spoofing,False,1.23e+03,True,1.51e-01,6.35
+U31_0158,01. Anti-Leurres 40% Spoofing,False,9.24e+02,True,1.66e-01,6.64
+U31_0159,01. Anti-Leurres 40% Spoofing,False,1.15e+03,True,1.09e-01,5.92
+U31_0160,01. Anti-Leurres 40% Spoofing,False,1.69e+03,True,2.00e-01,6.74
+U31_0161,01. Anti-Leurres 40% Spoofing,False,6.04e+02,True,4.86e-02,6.04
+U31_0162,01. Anti-Leurres 40% Spoofing,False,1.10e+03,True,1.22e-01,7.13
+U31_0163,01. Anti-Leurres 40% Spoofing,False,9.25e+02,True,4.38e-02,6.92
+U31_0164,01. Anti-Leurres 40% Spoofing,False,1.01e+03,True,3.08e-02,6.13
+U31_0165,01. Anti-Leurres 40% Spoofing,False,1.49e+03,True,5.54e-02,5.95
+U31_0166,01. Anti-Leurres 40% Spoofing,False,1.22e+03,True,2.64e-01,6.37
+U31_0167,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,1.12e-01,6.15
+U31_0168,01. Anti-Leurres 40% Spoofing,False,1.45e+03,True,1.56e-01,6.32
+U31_0169,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,8.42e-02,6.50
+U31_0170,01. Anti-Leurres 40% Spoofing,False,1.55e+03,True,1.30e-01,6.09
+U31_0171,01. Anti-Leurres 40% Spoofing,False,7.14e+02,True,9.77e-02,5.74
+U31_0172,01. Anti-Leurres 40% Spoofing,False,7.94e+02,True,2.43e-01,6.03
+U31_0173,01. Anti-Leurres 40% Spoofing,False,1.46e+03,True,1.10e-01,6.04
+U31_0174,01. Anti-Leurres 40% Spoofing,False,9.87e+02,True,8.67e-02,5.94
+U31_0175,01. Anti-Leurres 40% Spoofing,False,1.12e+03,True,1.04e-01,6.47
+U31_0176,01. Anti-Leurres 40% Spoofing,False,9.52e+02,True,9.37e-02,6.12
+U31_0177,01. Anti-Leurres 40% Spoofing,False,1.52e+03,True,1.09e-01,6.07
+U31_0178,01. Anti-Leurres 40% Spoofing,False,1.73e+03,True,1.47e-01,5.80
+U31_0179,01. Anti-Leurres 40% Spoofing,False,3.28e+02,True,1.02e-01,6.19
+U31_0180,01. Anti-Leurres 40% Spoofing,False,8.32e+02,True,6.32e-02,5.78
+U31_0181,01. Anti-Leurres 40% Spoofing,False,1.90e+03,True,1.63e-01,5.17
+U31_0182,01. Anti-Leurres 40% Spoofing,False,1.67e+03,True,1.54e-01,6.24
+U31_0183,01. Anti-Leurres 40% Spoofing,False,1.46e+03,True,3.41e-01,6.66
+U31_0184,01. Anti-Leurres 40% Spoofing,False,1.28e+03,True,1.61e-01,6.47
+U31_0185,01. Anti-Leurres 40% Spoofing,False,1.70e+03,True,3.04e-01,6.15
+U31_0186,01. Anti-Leurres 40% Spoofing,False,1.38e+03,True,4.53e-02,5.66
+U31_0187,01. Anti-Leurres 40% Spoofing,False,5.71e+02,True,9.00e-02,6.56
+U31_0188,01. Anti-Leurres 40% Spoofing,False,6.57e+02,True,7.70e-02,6.06
+U31_0189,01. Anti-Leurres 40% Spoofing,False,1.16e+03,True,1.79e-01,6.42
+U31_0190,01. Anti-Leurres 40% Spoofing,False,4.70e+02,True,1.70e-01,6.23
+U31_0191,01. Anti-Leurres 40% Spoofing,False,1.63e+03,True,1.89e-01,6.63
+U31_0192,01. Anti-Leurres 40% Spoofing,False,1.24e+03,True,1.43e-02,6.28
+U31_0193,01. Anti-Leurres 40% Spoofing,False,1.66e+03,True,1.91e-01,6.25
+U31_0194,01. Anti-Leurres 40% Spoofing,False,9.69e+02,True,9.48e-02,6.48
+U31_0195,01. Anti-Leurres 40% Spoofing,False,4.88e+02,True,1.31e-01,5.80
+U31_0196,01. Anti-Leurres 40% Spoofing,False,5.15e+02,True,4.61e-02,6.39
+U31_0197,01. Anti-Leurres 40% Spoofing,False,1.22e+03,True,2.40e-01,6.58
+U31_0198,01. Anti-Leurres 40% Spoofing,False,1.54e+03,True,2.25e-01,6.61
+U31_0199,01. Anti-Leurres 40% Spoofing,False,1.18e+03,True,3.78e-01,7.16
+U31_0200,02. Radar SAR Autofocus,False,5.64e+00,True,1.66e-08,4.20
+U31_0201,02. Radar SAR Autofocus,False,4.02e+00,True,1.97e-10,2.81
+U31_0202,02. Radar SAR Autofocus,False,1.80e+00,True,1.71e-11,2.75
+U31_0203,02. Radar SAR Autofocus,False,2.57e+00,True,8.05e-09,3.00
+U31_0204,02. Radar SAR Autofocus,False,6.16e+00,True,1.52e-09,2.78
 U31_0205,02. Radar SAR Autofocus,False,1.59e+00,True,1.96e-09,2.78
-U31_0206,02. Radar SAR Autofocus,False,3.66e+00,True,2.73e-08,2.91
-U31_0207,02. Radar SAR Autofocus,False,2.37e+00,True,1.48e-10,3.68
-U31_0208,02. Radar SAR Autofocus,False,2.71e+00,True,1.61e-08,2.83
-U31_0209,02. Radar SAR Autofocus,False,5.58e+00,True,8.02e-11,3.17
-U31_0210,02. Radar SAR Autofocus,False,3.01e+00,False,4.52e+00,4.38
-U31_0211,02. Radar SAR Autofocus,False,7.69e-01,True,2.09e-08,3.19
-U31_0212,02. Radar SAR Autofocus,False,4.97e+00,True,4.27e-10,3.21
-U31_0213,02. Radar SAR Autofocus,False,4.55e+00,True,1.31e-08,2.76
-U31_0214,02. Radar SAR Autofocus,False,2.86e+00,True,1.02e-08,3.17
-U31_0215,02. Radar SAR Autofocus,False,3.11e+00,True,2.02e-08,2.81
-U31_0216,02. Radar SAR Autofocus,False,2.78e+00,True,4.38e-11,3.58
-U31_0217,02. Radar SAR Autofocus,False,1.38e+00,True,9.76e-08,2.81
-U31_0218,02. Radar SAR Autofocus,False,5.23e+00,True,6.28e-11,3.21
-U31_0219,02. Radar SAR Autofocus,False,4.76e+00,True,3.31e-10,2.77
-U31_0220,02. Radar SAR Autofocus,False,2.05e+00,True,3.82e-08,3.58
-U31_0221,02. Radar SAR Autofocus,False,6.15e+00,True,2.78e-10,3.15
-U31_0222,02. Radar SAR Autofocus,False,2.67e+00,True,1.80e-09,3.17
-U31_0223,02. Radar SAR Autofocus,False,2.99e+00,True,6.89e-10,3.21
-U31_0224,02. Radar SAR Autofocus,False,1.84e+00,True,8.00e-11,3.18
-U31_0225,02. Radar SAR Autofocus,False,5.29e+00,True,7.45e-11,2.75
-U31_0226,02. Radar SAR Autofocus,False,4.05e+00,True,3.72e-10,2.92
-U31_0227,02. Radar SAR Autofocus,False,6.13e+00,True,3.24e-09,3.20
-U31_0228,02. Radar SAR Autofocus,False,4.30e+00,True,7.66e-09,2.35
-U31_0229,02. Radar SAR Autofocus,False,2.30e+00,True,2.54e-10,3.16
-U31_0230,02. Radar SAR Autofocus,False,4.68e+00,True,6.00e-10,2.81
-U31_0231,02. Radar SAR Autofocus,False,5.08e+00,True,1.06e-10,3.14
-U31_0232,02. Radar SAR Autofocus,False,3.88e+00,True,3.64e-08,3.14
-U31_0233,02. Radar SAR Autofocus,False,5.01e+00,True,7.12e-11,2.83
-U31_0234,02. Radar SAR Autofocus,False,4.38e+00,True,7.71e-11,3.19
-U31_0235,02. Radar SAR Autofocus,False,6.47e-01,True,8.96e-11,3.17
-U31_0236,02. Radar SAR Autofocus,False,3.99e+00,True,2.77e-09,2.78
+U31_0206,02. Radar SAR Autofocus,False,3.66e+00,True,2.73e-08,2.77
+U31_0207,02. Radar SAR Autofocus,False,2.37e+00,True,1.48e-10,3.56
+U31_0208,02. Radar SAR Autofocus,False,2.71e+00,True,1.61e-08,2.77
+U31_0209,02. Radar SAR Autofocus,False,5.58e+00,True,8.02e-11,3.15
+U31_0210,02. Radar SAR Autofocus,False,3.01e+00,False,4.52e+00,4.42
+U31_0211,02. Radar SAR Autofocus,False,7.69e-01,True,2.09e-08,3.16
+U31_0212,02. Radar SAR Autofocus,False,4.97e+00,True,4.27e-10,3.16
+U31_0213,02. Radar SAR Autofocus,False,4.55e+00,True,1.31e-08,2.71
+U31_0214,02. Radar SAR Autofocus,False,2.86e+00,True,1.02e-08,3.13
+U31_0215,02. Radar SAR Autofocus,False,3.11e+00,True,2.02e-08,2.70
+U31_0216,02. Radar SAR Autofocus,False,2.78e+00,True,4.38e-11,3.57
+U31_0217,02. Radar SAR Autofocus,False,1.38e+00,True,9.76e-08,2.72
+U31_0218,02. Radar SAR Autofocus,False,5.23e+00,True,6.28e-11,3.10
+U31_0219,02. Radar SAR Autofocus,False,4.76e+00,True,3.31e-10,2.83
+U31_0220,02. Radar SAR Autofocus,False,2.05e+00,True,3.82e-08,3.52
+U31_0221,02. Radar SAR Autofocus,False,6.15e+00,True,2.78e-10,3.17
+U31_0222,02. Radar SAR Autofocus,False,2.67e+00,True,1.80e-09,3.14
+U31_0223,02. Radar SAR Autofocus,False,2.99e+00,True,6.89e-10,3.15
+U31_0224,02. Radar SAR Autofocus,False,1.84e+00,True,8.00e-11,3.08
+U31_0225,02. Radar SAR Autofocus,False,5.29e+00,True,7.45e-11,2.78
+U31_0226,02. Radar SAR Autofocus,False,4.05e+00,True,3.72e-10,2.84
+U31_0227,02. Radar SAR Autofocus,False,6.13e+00,True,3.24e-09,3.13
+U31_0228,02. Radar SAR Autofocus,False,4.30e+00,True,7.66e-09,2.41
+U31_0229,02. Radar SAR Autofocus,False,2.30e+00,True,2.54e-10,3.21
+U31_0230,02. Radar SAR Autofocus,False,4.68e+00,True,6.00e-10,2.71
+U31_0231,02. Radar SAR Autofocus,False,5.08e+00,True,1.06e-10,3.19
+U31_0232,02. Radar SAR Autofocus,False,3.88e+00,True,3.64e-08,3.13
+U31_0233,02. Radar SAR Autofocus,False,5.01e+00,True,7.12e-11,2.75
+U31_0234,02. Radar SAR Autofocus,False,4.38e+00,True,7.71e-11,3.17
+U31_0235,02. Radar SAR Autofocus,False,6.47e-01,True,8.96e-11,3.16
+U31_0236,02. Radar SAR Autofocus,False,3.99e+00,True,2.77e-09,2.97
 U31_0237,02. Radar SAR Autofocus,False,4.21e+00,True,1.57e-09,2.76
-U31_0238,02. Radar SAR Autofocus,False,4.54e+00,True,8.26e-11,3.28
-U31_0239,02. Radar SAR Autofocus,False,2.86e+00,True,8.04e-08,2.80
-U31_0240,02. Radar SAR Autofocus,False,3.34e+00,True,1.60e-08,3.24
-U31_0241,02. Radar SAR Autofocus,False,4.72e+00,True,2.01e-09,3.16
-U31_0242,02. Radar SAR Autofocus,False,2.43e+00,True,9.83e-09,2.78
-U31_0243,02. Radar SAR Autofocus,False,2.40e+00,False,4.04e+00,19.74
-U31_0244,02. Radar SAR Autofocus,False,3.60e+00,True,1.41e-08,3.28
-U31_0245,02. Radar SAR Autofocus,False,4.17e+00,True,1.10e-08,3.22
-U31_0246,02. Radar SAR Autofocus,False,2.43e+00,True,4.89e-11,3.22
-U31_0247,02. Radar SAR Autofocus,False,3.97e+00,True,8.43e-10,2.81
-U31_0248,02. Radar SAR Autofocus,False,3.58e+00,True,5.13e-11,3.17
-U31_0249,02. Radar SAR Autofocus,False,4.89e+00,True,9.61e-09,2.46
-U31_0250,02. Radar SAR Autofocus,False,2.18e+00,True,2.17e-09,2.76
+U31_0238,02. Radar SAR Autofocus,False,4.54e+00,True,8.26e-11,3.39
+U31_0239,02. Radar SAR Autofocus,False,2.86e+00,True,8.04e-08,2.86
+U31_0240,02. Radar SAR Autofocus,False,3.34e+00,True,1.60e-08,3.19
+U31_0241,02. Radar SAR Autofocus,False,4.72e+00,True,2.01e-09,3.17
+U31_0242,02. Radar SAR Autofocus,False,2.43e+00,True,9.83e-09,2.80
+U31_0243,02. Radar SAR Autofocus,False,2.40e+00,False,4.04e+00,19.10
+U31_0244,02. Radar SAR Autofocus,False,3.60e+00,True,1.41e-08,3.26
+U31_0245,02. Radar SAR Autofocus,False,4.17e+00,True,1.10e-08,3.16
+U31_0246,02. Radar SAR Autofocus,False,2.43e+00,True,4.89e-11,3.16
+U31_0247,02. Radar SAR Autofocus,False,3.97e+00,True,8.43e-10,2.76
+U31_0248,02. Radar SAR Autofocus,False,3.58e+00,True,5.13e-11,3.18
+U31_0249,02. Radar SAR Autofocus,False,4.89e+00,True,9.61e-09,2.38
+U31_0250,02. Radar SAR Autofocus,False,2.18e+00,True,2.17e-09,2.82
 U31_0251,02. Radar SAR Autofocus,False,1.87e+00,True,6.72e-12,3.19
-U31_0252,02. Radar SAR Autofocus,False,3.00e+00,True,9.32e-08,2.81
-U31_0253,02. Radar SAR Autofocus,False,1.17e+00,True,1.40e-08,2.85
-U31_0254,02. Radar SAR Autofocus,False,4.67e+00,True,5.13e-11,3.17
-U31_0255,02. Radar SAR Autofocus,False,5.61e+00,True,1.95e-08,2.82
-U31_0256,02. Radar SAR Autofocus,False,2.90e+00,True,1.82e-10,4.36
-U31_0257,02. Radar SAR Autofocus,False,6.65e+00,True,6.29e-11,3.18
+U31_0252,02. Radar SAR Autofocus,False,3.00e+00,True,9.32e-08,2.80
+U31_0253,02. Radar SAR Autofocus,False,1.17e+00,True,1.40e-08,2.75
+U31_0254,02. Radar SAR Autofocus,False,4.67e+00,True,5.13e-11,3.27
+U31_0255,02. Radar SAR Autofocus,False,5.61e+00,True,1.95e-08,2.74
+U31_0256,02. Radar SAR Autofocus,False,2.90e+00,True,1.82e-10,4.43
+U31_0257,02. Radar SAR Autofocus,False,6.65e+00,True,6.29e-11,3.16
 U31_0258,02. Radar SAR Autofocus,False,4.92e+00,True,2.54e-10,3.17
-U31_0259,02. Radar SAR Autofocus,False,1.88e+00,True,3.74e-11,3.16
-U31_0260,02. Radar SAR Autofocus,False,2.35e+00,True,3.22e-09,2.80
-U31_0261,02. Radar SAR Autofocus,False,5.39e+00,True,3.25e-11,3.19
-U31_0262,02. Radar SAR Autofocus,False,4.29e+00,True,5.14e-08,2.77
-U31_0263,02. Radar SAR Autofocus,False,4.56e+00,True,3.65e-11,3.20
-U31_0264,02. Radar SAR Autofocus,False,4.59e+00,True,4.90e-11,3.18
-U31_0265,02. Radar SAR Autofocus,False,4.67e+00,False,1.33e+01,4.46
+U31_0259,02. Radar SAR Autofocus,False,1.88e+00,True,3.74e-11,3.15
+U31_0260,02. Radar SAR Autofocus,False,2.35e+00,True,3.22e-09,2.74
+U31_0261,02. Radar SAR Autofocus,False,5.39e+00,True,3.25e-11,3.24
+U31_0262,02. Radar SAR Autofocus,False,4.29e+00,True,5.14e-08,2.73
+U31_0263,02. Radar SAR Autofocus,False,4.56e+00,True,3.65e-11,3.25
+U31_0264,02. Radar SAR Autofocus,False,4.59e+00,True,4.90e-11,3.24
+U31_0265,02. Radar SAR Autofocus,False,4.67e+00,False,1.33e+01,4.40
 U31_0266,02. Radar SAR Autofocus,False,4.52e+00,True,1.59e-08,2.74
-U31_0267,02. Radar SAR Autofocus,False,3.96e+00,True,2.32e-08,2.77
-U31_0268,02. Radar SAR Autofocus,False,2.38e+00,True,3.53e-11,3.22
-U31_0269,02. Radar SAR Autofocus,False,4.33e+00,True,2.57e-09,2.72
-U31_0270,02. Radar SAR Autofocus,False,1.30e+00,True,2.26e-09,2.98
-U31_0271,02. Radar SAR Autofocus,False,5.61e+00,True,2.17e-09,3.39
-U31_0272,02. Radar SAR Autofocus,False,2.28e+00,True,3.11e-09,3.36
-U31_0273,02. Radar SAR Autofocus,False,2.68e+00,True,9.22e-11,3.62
-U31_0274,02. Radar SAR Autofocus,False,2.34e+00,True,4.15e-10,3.20
-U31_0275,02. Radar SAR Autofocus,False,5.56e+00,True,5.17e-09,2.86
-U31_0276,02. Radar SAR Autofocus,False,2.30e+00,True,6.07e-08,3.63
-U31_0277,02. Radar SAR Autofocus,False,1.56e+00,True,1.94e-08,2.79
-U31_0278,02. Radar SAR Autofocus,False,5.95e+00,True,2.64e-11,3.03
-U31_0279,02. Radar SAR Autofocus,False,3.18e+00,True,4.04e-11,2.78
+U31_0267,02. Radar SAR Autofocus,False,3.96e+00,True,2.32e-08,2.79
+U31_0268,02. Radar SAR Autofocus,False,2.38e+00,True,3.53e-11,3.18
+U31_0269,02. Radar SAR Autofocus,False,4.33e+00,True,2.57e-09,2.78
+U31_0270,02. Radar SAR Autofocus,False,1.30e+00,True,2.26e-09,2.74
+U31_0271,02. Radar SAR Autofocus,False,5.61e+00,True,2.17e-09,3.22
+U31_0272,02. Radar SAR Autofocus,False,2.28e+00,True,3.11e-09,3.17
+U31_0273,02. Radar SAR Autofocus,False,2.68e+00,True,9.22e-11,3.63
+U31_0274,02. Radar SAR Autofocus,False,2.34e+00,True,4.15e-10,3.26
+U31_0275,02. Radar SAR Autofocus,False,5.56e+00,True,5.17e-09,2.78
+U31_0276,02. Radar SAR Autofocus,False,2.30e+00,True,6.07e-08,3.52
+U31_0277,02. Radar SAR Autofocus,False,1.56e+00,True,1.94e-08,2.76
+U31_0278,02. Radar SAR Autofocus,False,5.95e+00,True,2.64e-11,2.77
+U31_0279,02. Radar SAR Autofocus,False,3.18e+00,True,4.04e-11,2.73
 U31_0280,02. Radar SAR Autofocus,False,6.18e+00,True,2.57e-09,2.81
-U31_0281,02. Radar SAR Autofocus,False,5.92e+00,True,1.03e-10,3.20
-U31_0282,02. Radar SAR Autofocus,False,2.80e+00,True,6.97e-08,2.80
-U31_0283,02. Radar SAR Autofocus,False,4.43e+00,True,4.94e-10,3.16
-U31_0284,02. Radar SAR Autofocus,False,4.09e+00,True,4.01e-08,3.28
-U31_0285,02. Radar SAR Autofocus,False,4.51e+00,True,4.59e-10,2.79
+U31_0281,02. Radar SAR Autofocus,False,5.92e+00,True,1.03e-10,3.37
+U31_0282,02. Radar SAR Autofocus,False,2.80e+00,True,6.97e-08,2.92
+U31_0283,02. Radar SAR Autofocus,False,4.43e+00,True,4.94e-10,2.84
+U31_0284,02. Radar SAR Autofocus,False,4.09e+00,True,4.01e-08,3.20
+U31_0285,02. Radar SAR Autofocus,False,4.51e+00,True,4.59e-10,2.80
 U31_0286,02. Radar SAR Autofocus,False,1.97e+00,True,2.52e-09,3.19
-U31_0287,02. Radar SAR Autofocus,False,3.15e+00,True,1.13e-07,2.38
-U31_0288,02. Radar SAR Autofocus,False,4.68e+00,True,1.60e-08,2.89
-U31_0289,02. Radar SAR Autofocus,False,4.83e+00,True,2.85e-08,2.97
-U31_0290,02. Radar SAR Autofocus,False,2.63e+00,True,6.67e-11,3.17
-U31_0291,02. Radar SAR Autofocus,False,3.41e+00,True,1.90e-09,3.24
-U31_0292,02. Radar SAR Autofocus,False,4.95e+00,True,1.38e-10,2.80
-U31_0293,02. Radar SAR Autofocus,False,4.98e+00,True,2.17e-08,2.80
-U31_0294,02. Radar SAR Autofocus,False,6.03e+00,True,3.54e-09,3.52
-U31_0295,02. Radar SAR Autofocus,False,4.78e+00,True,3.38e-11,3.20
-U31_0296,02. Radar SAR Autofocus,False,2.20e+00,True,7.98e-08,3.47
-U31_0297,02. Radar SAR Autofocus,False,4.81e+00,True,2.41e-08,2.78
-U31_0298,02. Radar SAR Autofocus,False,4.69e+00,True,1.14e-10,2.80
-U31_0299,02. Radar SAR Autofocus,False,5.09e+00,True,2.06e-08,3.06
-U31_0300,02. Radar SAR Autofocus,False,4.71e+00,True,4.80e-11,2.81
-U31_0301,02. Radar SAR Autofocus,False,5.25e+00,True,3.32e-09,2.80
-U31_0302,02. Radar SAR Autofocus,False,1.94e+00,True,1.35e-09,3.22
-U31_0303,02. Radar SAR Autofocus,False,2.98e+00,True,1.71e-09,3.23
-U31_0304,02. Radar SAR Autofocus,False,4.11e+00,True,1.38e-09,3.74
-U31_0305,02. Radar SAR Autofocus,False,4.22e+00,True,3.58e-09,2.78
-U31_0306,02. Radar SAR Autofocus,False,1.82e+00,True,3.68e-08,2.42
-U31_0307,02. Radar SAR Autofocus,False,4.90e+00,True,4.88e-10,3.50
-U31_0308,02. Radar SAR Autofocus,False,3.87e+00,True,4.46e-09,2.85
-U31_0309,02. Radar SAR Autofocus,False,2.33e+00,True,4.65e-09,3.24
-U31_0310,02. Radar SAR Autofocus,False,4.30e+00,True,2.43e-09,3.64
-U31_0311,02. Radar SAR Autofocus,False,2.77e+00,True,3.31e-08,5.53
-U31_0312,02. Radar SAR Autofocus,False,4.92e+00,True,1.80e-08,3.71
-U31_0313,02. Radar SAR Autofocus,False,1.23e+00,True,1.71e-08,3.00
-U31_0314,02. Radar SAR Autofocus,False,1.63e+00,True,1.21e-08,4.10
-U31_0315,02. Radar SAR Autofocus,False,4.75e+00,True,4.70e-08,2.76
-U31_0316,02. Radar SAR Autofocus,False,3.83e+00,True,2.90e-10,4.78
-U31_0317,02. Radar SAR Autofocus,False,1.54e+00,True,5.01e-10,3.03
-U31_0318,02. Radar SAR Autofocus,False,1.41e+00,True,2.89e-09,2.83
-U31_0319,02. Radar SAR Autofocus,False,2.25e+00,True,3.60e-08,2.99
-U31_0320,02. Radar SAR Autofocus,False,5.53e+00,True,2.45e-11,3.77
-U31_0321,02. Radar SAR Autofocus,False,5.82e+00,False,1.88e+01,6.85
-U31_0322,02. Radar SAR Autofocus,False,1.16e+00,True,4.26e-08,3.44
-U31_0323,02. Radar SAR Autofocus,False,5.56e+00,True,3.18e-09,3.13
-U31_0324,02. Radar SAR Autofocus,False,6.05e+00,True,2.73e-08,2.92
-U31_0325,02. Radar SAR Autofocus,False,4.70e+00,True,2.08e-10,2.91
-U31_0326,02. Radar SAR Autofocus,False,4.26e+00,True,2.33e-09,2.82
-U31_0327,02. Radar SAR Autofocus,False,2.23e+00,True,2.52e-10,3.39
-U31_0328,02. Radar SAR Autofocus,False,1.36e+00,True,1.83e-11,3.66
-U31_0329,02. Radar SAR Autofocus,False,3.38e+00,True,2.93e-11,3.40
-U31_0330,02. Radar SAR Autofocus,False,4.83e+00,True,5.25e-08,4.58
-U31_0331,02. Radar SAR Autofocus,False,2.25e+00,True,6.25e-08,3.82
-U31_0332,02. Radar SAR Autofocus,False,1.78e+00,True,7.77e-10,3.89
-U31_0333,02. Radar SAR Autofocus,False,1.89e+00,True,2.38e-08,3.55
-U31_0334,02. Radar SAR Autofocus,False,4.67e+00,True,4.86e-08,3.19
-U31_0335,02. Radar SAR Autofocus,False,6.20e+00,True,1.32e-10,3.23
-U31_0336,02. Radar SAR Autofocus,False,2.15e+00,True,1.13e-11,3.22
-U31_0337,02. Radar SAR Autofocus,False,4.65e+00,True,5.87e-10,2.93
-U31_0338,02. Radar SAR Autofocus,False,2.58e+00,True,2.19e-10,3.28
-U31_0339,02. Radar SAR Autofocus,False,6.51e+00,True,7.77e-11,3.21
-U31_0340,02. Radar SAR Autofocus,False,4.53e+00,True,1.71e-11,3.21
-U31_0341,02. Radar SAR Autofocus,False,1.02e+00,True,1.19e-10,3.29
-U31_0342,02. Radar SAR Autofocus,False,4.69e+00,True,1.32e-09,2.78
-U31_0343,02. Radar SAR Autofocus,False,4.12e+00,True,3.67e-08,3.21
-U31_0344,02. Radar SAR Autofocus,False,4.51e+00,True,1.38e-11,3.23
-U31_0345,02. Radar SAR Autofocus,False,3.03e+00,True,6.78e-08,2.78
-U31_0346,02. Radar SAR Autofocus,False,4.71e+00,True,9.10e-11,3.74
-U31_0347,02. Radar SAR Autofocus,False,4.02e+00,True,2.47e-10,3.83
-U31_0348,02. Radar SAR Autofocus,False,6.09e+00,True,1.27e-09,3.37
-U31_0349,02. Radar SAR Autofocus,False,3.48e+00,True,4.00e-09,2.97
-U31_0350,02. Radar SAR Autofocus,False,1.96e+00,True,1.95e-11,3.22
-U31_0351,02. Radar SAR Autofocus,False,5.23e+00,True,4.09e-11,3.40
-U31_0352,02. Radar SAR Autofocus,False,5.14e+00,True,2.73e-11,2.86
-U31_0353,02. Radar SAR Autofocus,False,1.55e+00,True,4.36e-09,3.66
-U31_0354,02. Radar SAR Autofocus,False,3.51e+00,True,1.24e-09,3.55
-U31_0355,02. Radar SAR Autofocus,False,5.55e+00,True,7.50e-09,2.99
-U31_0356,02. Radar SAR Autofocus,False,2.33e+00,True,6.00e-09,3.16
-U31_0357,02. Radar SAR Autofocus,False,3.47e+00,True,1.67e-09,2.88
-U31_0358,02. Radar SAR Autofocus,False,1.60e+00,True,2.48e-09,2.77
-U31_0359,02. Radar SAR Autofocus,False,4.98e+00,True,2.26e-09,2.85
-U31_0360,02. Radar SAR Autofocus,False,3.32e+00,True,3.07e-11,2.78
-U31_0361,02. Radar SAR Autofocus,False,4.21e+00,True,4.33e-11,3.11
-U31_0362,02. Radar SAR Autofocus,False,2.99e+00,True,4.28e-08,2.74
-U31_0363,02. Radar SAR Autofocus,False,2.62e+00,True,2.19e-08,2.76
-U31_0364,02. Radar SAR Autofocus,False,3.12e+00,True,6.48e-08,2.78
-U31_0365,02. Radar SAR Autofocus,False,2.26e+00,True,1.51e-11,3.15
-U31_0366,02. Radar SAR Autofocus,False,2.68e+00,True,2.04e-09,3.14
-U31_0367,02. Radar SAR Autofocus,False,1.34e+00,True,7.31e-11,3.20
-U31_0368,02. Radar SAR Autofocus,False,3.22e+00,True,5.04e-08,2.74
-U31_0369,02. Radar SAR Autofocus,False,5.26e+00,True,6.03e-11,2.75
-U31_0370,02. Radar SAR Autofocus,False,4.76e+00,True,8.92e-11,3.13
-U31_0371,02. Radar SAR Autofocus,False,4.82e+00,False,2.67e+00,3.14
-U31_0372,02. Radar SAR Autofocus,False,5.24e+00,True,5.06e-08,3.17
-U31_0373,02. Radar SAR Autofocus,False,2.20e+00,True,8.45e-11,3.36
-U31_0374,02. Radar SAR Autofocus,False,4.65e+00,True,4.09e-08,3.06
-U31_0375,02. Radar SAR Autofocus,False,1.54e+00,True,1.72e-08,2.85
-U31_0376,02. Radar SAR Autofocus,False,3.22e+00,True,2.83e-11,2.74
-U31_0377,02. Radar SAR Autofocus,False,2.70e+00,True,1.17e-08,2.73
-U31_0378,02. Radar SAR Autofocus,False,2.93e+00,True,2.89e-11,2.83
-U31_0379,02. Radar SAR Autofocus,False,6.06e+00,True,8.98e-09,2.73
-U31_0380,02. Radar SAR Autofocus,False,2.27e+00,True,5.45e-11,3.65
-U31_0381,02. Radar SAR Autofocus,False,2.00e+00,True,1.99e-08,2.77
-U31_0382,02. Radar SAR Autofocus,False,3.14e+00,True,6.71e-10,3.09
-U31_0383,02. Radar SAR Autofocus,False,3.49e+00,True,5.25e-10,3.58
-U31_0384,02. Radar SAR Autofocus,False,4.39e+00,True,1.85e-08,2.42
-U31_0385,02. Radar SAR Autofocus,False,3.59e+00,True,5.78e-11,3.60
-U31_0386,02. Radar SAR Autofocus,False,5.85e+00,True,2.07e-09,2.74
-U31_0387,02. Radar SAR Autofocus,False,2.28e+00,True,5.49e-11,3.13
-U31_0388,02. Radar SAR Autofocus,False,4.58e+00,True,1.66e-10,2.77
-U31_0389,02. Radar SAR Autofocus,False,5.62e+00,True,7.42e-10,3.16
-U31_0390,02. Radar SAR Autofocus,False,5.95e+00,True,5.95e-11,3.58
-U31_0391,02. Radar SAR Autofocus,False,2.21e+00,True,1.01e-10,3.11
-U31_0392,02. Radar SAR Autofocus,False,5.30e+00,True,2.09e-09,2.75
-U31_0393,02. Radar SAR Autofocus,False,4.36e+00,True,3.96e-11,3.12
-U31_0394,02. Radar SAR Autofocus,False,6.31e+00,True,4.47e-11,3.14
-U31_0395,02. Radar SAR Autofocus,False,2.73e+00,True,3.54e-11,3.14
-U31_0396,02. Radar SAR Autofocus,False,2.88e+00,True,4.67e-08,2.76
-U31_0397,02. Radar SAR Autofocus,False,5.47e+00,True,5.72e-11,3.15
-U31_0398,02. Radar SAR Autofocus,False,2.11e+00,True,9.20e-11,3.10
-U31_0399,02. Radar SAR Autofocus,False,4.28e+00,True,2.54e-08,2.76
-U31_0400,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.72e+08,516.59
-U31_0401,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,4.16e+08,623.19
-U31_0402,03. Choc 10^18 + sinh(28u),False,1.00e+00,False,1.69e+05,634.36
-U31_0403,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.39e+08,642.35
-U31_0404,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.67e+08,670.07
-U31_0405,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,1.60e+08,650.63
-U31_0406,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.49e+06,593.09
-U31_0407,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.48e+02,646.22
-U31_0408,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,4.42e+07,405.08
-U31_0409,03. Choc 10^18 + sinh(28u),False,3.34e+09,False,2.14e+05,431.09
-U31_0410,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.08e+00,623.90
-U31_0411,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.40e+00,700.49
-U31_0412,03. Choc 10^18 + sinh(28u),False,2.19e+08,False,8.94e+09,756.19
-U31_0413,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.79e+06,633.42
-U31_0414,03. Choc 10^18 + sinh(28u),False,1.14e+00,True,0.00e+00,8.88
-U31_0415,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.00e+08,665.56
-U31_0416,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.37e+08,760.73
-U31_0417,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,9.24e+09,696.03
-U31_0418,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,4.02e+03,705.81
-U31_0419,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.99e+08,586.42
-U31_0420,03. Choc 10^18 + sinh(28u),False,1.03e+00,False,1.31e+09,652.21
-U31_0421,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.05e+08,601.27
-U31_0422,03. Choc 10^18 + sinh(28u),False,5.17e+03,False,2.44e+10,443.82
-U31_0423,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,2.67e+07,623.84
-U31_0424,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.06e+07,576.57
-U31_0425,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.20e+10,465.76
-U31_0426,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.15e+08,620.40
-U31_0427,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.74e+07,663.05
-U31_0428,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,2.05e+10,697.69
-U31_0429,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.87e+07,766.21
-U31_0430,03. Choc 10^18 + sinh(28u),False,8.88e+09,False,1.80e+09,707.41
-U31_0431,03. Choc 10^18 + sinh(28u),False,1.98e+08,False,2.34e+09,637.47
-U31_0432,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.37e+00,813.77
-U31_0433,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.01e+07,524.53
-U31_0434,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.30e+08,749.44
-U31_0435,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.24e+07,659.09
-U31_0436,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.25e+06,613.45
-U31_0437,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,5.82e+08,635.55
-U31_0438,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.92e+02,541.28
-U31_0439,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.05e+08,806.54
-U31_0440,03. Choc 10^18 + sinh(28u),False,2.64e+09,False,1.31e+07,531.56
-U31_0441,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,5.05e+08,597.48
-U31_0442,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.66e+09,624.94
-U31_0443,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,7.81e+08,706.78
-U31_0444,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.54e+08,540.77
-U31_0445,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,7.51e+08,584.49
-U31_0446,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,1.06e+08,721.29
-U31_0447,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,6.18e+08,495.95
-U31_0448,03. Choc 10^18 + sinh(28u),False,6.69e+01,True,8.53e-17,252.64
-U31_0449,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.16e+07,576.72
-U31_0450,03. Choc 10^18 + sinh(28u),False,2.62e+09,False,4.24e+08,495.37
-U31_0451,03. Choc 10^18 + sinh(28u),False,1.03e+00,False,3.76e+08,660.01
-U31_0452,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,2.23e+08,573.08
-U31_0453,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.32e+06,669.67
-U31_0454,03. Choc 10^18 + sinh(28u),False,1.91e+00,False,1.15e+10,514.04
-U31_0455,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.69e+08,625.74
-U31_0456,03. Choc 10^18 + sinh(28u),False,1.15e+00,True,1.80e-12,8.29
-U31_0457,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.62e+09,640.80
-U31_0458,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.15e+08,656.97
-U31_0459,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.58e+09,674.87
-U31_0460,03. Choc 10^18 + sinh(28u),False,2.87e+07,False,1.58e+09,665.71
-U31_0461,03. Choc 10^18 + sinh(28u),False,1.08e+00,False,1.08e+09,586.88
-U31_0462,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,2.71e+09,656.80
-U31_0463,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.24e+08,653.50
-U31_0464,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.36e+00,623.42
-U31_0465,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.51e+09,608.86
-U31_0466,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,5.74e+08,698.66
-U31_0467,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.07e+09,675.46
-U31_0468,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.19e+00,550.17
-U31_0469,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.22e+09,562.78
-U31_0470,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,1.30e+06,578.03
-U31_0471,03. Choc 10^18 + sinh(28u),False,1.76e+08,False,1.06e+06,586.14
-U31_0472,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,9.85e+05,577.55
-U31_0473,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,7.03e+06,723.81
-U31_0474,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.17e+07,510.36
-U31_0475,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,2.60e+08,552.01
-U31_0476,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.29e+09,542.65
-U31_0477,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.97e+06,623.63
-U31_0478,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,6.16e+04,623.63
-U31_0479,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.90e+08,673.76
-U31_0480,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.88e+08,549.93
-U31_0481,03. Choc 10^18 + sinh(28u),False,1.08e+00,False,2.68e+08,352.99
-U31_0482,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.63e+03,437.83
-U31_0483,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,5.02e+07,555.43
-U31_0484,03. Choc 10^18 + sinh(28u),False,1.08e+00,False,1.40e+00,584.88
-U31_0485,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.03e+06,625.27
-U31_0486,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.02e+00,628.64
-U31_0487,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,6.33e+09,366.72
-U31_0488,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,5.53e-01,608.11
-U31_0489,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,2.20e+03,619.41
-U31_0490,03. Choc 10^18 + sinh(28u),False,1.10e+00,True,0.00e+00,7.27
-U31_0491,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.60e+07,454.65
-U31_0492,03. Choc 10^18 + sinh(28u),False,9.01e+09,False,1.25e+08,585.32
-U31_0493,03. Choc 10^18 + sinh(28u),False,8.08e+08,False,6.19e+08,670.34
-U31_0494,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.49e+08,535.49
-U31_0495,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,6.19e+08,505.12
-U31_0496,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,7.28e+11,567.43
-U31_0497,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,2.56e+09,531.90
-U31_0498,03. Choc 10^18 + sinh(28u),False,1.05e+00,False,2.06e+09,555.71
-U31_0499,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.49e+06,543.81
-U31_0500,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,6.34e+09,559.31
-U31_0501,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.98e+06,602.78
-U31_0502,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.12e+10,638.47
-U31_0503,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.74e+02,432.08
-U31_0504,03. Choc 10^18 + sinh(28u),False,2.10e+08,False,4.75e+08,676.15
-U31_0505,03. Choc 10^18 + sinh(28u),False,1.94e+07,False,1.52e+07,192.90
-U31_0506,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.32e+09,637.03
-U31_0507,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.07e+06,751.09
-U31_0508,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.24e+09,768.12
-U31_0509,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.81e+09,635.40
-U31_0510,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,1.11e+00,628.73
-U31_0511,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,7.76e+06,618.37
-U31_0512,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,5.04e+08,576.82
-U31_0513,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.42e+07,464.71
-U31_0514,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,6.16e+08,711.06
-U31_0515,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,2.02e+09,575.24
-U31_0516,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.38e+00,610.56
-U31_0517,03. Choc 10^18 + sinh(28u),False,3.15e+09,False,8.49e+06,667.12
-U31_0518,03. Choc 10^18 + sinh(28u),False,3.82e+07,False,1.15e+09,629.90
-U31_0519,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,8.93e+07,557.23
-U31_0520,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,3.02e+06,626.54
-U31_0521,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,4.34e+08,543.70
-U31_0522,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,2.36e+09,631.45
-U31_0523,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,2.87e+08,710.59
-U31_0524,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,7.92e+08,570.21
-U31_0525,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,9.42e+10,515.37
-U31_0526,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.51e+09,677.93
-U31_0527,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,5.36e+09,605.26
-U31_0528,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,6.36e+08,534.10
-U31_0529,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,4.10e+05,633.82
-U31_0530,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,3.15e+05,431.00
-U31_0531,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.91e+04,578.54
-U31_0532,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,5.05e+08,543.07
-U31_0533,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,3.43e+05,413.60
-U31_0534,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,1.74e+07,692.40
-U31_0535,03. Choc 10^18 + sinh(28u),False,1.17e+03,False,1.40e+00,582.14
-U31_0536,03. Choc 10^18 + sinh(28u),False,2.43e+00,False,1.21e+06,536.35
-U31_0537,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,4.24e+08,547.66
-U31_0538,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.24e+08,269.62
-U31_0539,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,3.37e+06,597.13
-U31_0540,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.27e+09,616.53
-U31_0541,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.38e+09,610.30
-U31_0542,03. Choc 10^18 + sinh(28u),False,1.92e+10,False,3.73e+08,568.61
-U31_0543,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,3.09e+06,613.65
-U31_0544,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,3.81e+09,721.16
-U31_0545,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.81e+07,612.53
-U31_0546,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.63e+08,702.32
-U31_0547,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,4.24e+08,510.69
-U31_0548,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,9.38e+09,561.13
-U31_0549,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.15e+07,812.81
-U31_0550,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,5.53e+07,648.15
-U31_0551,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,4.79e+05,567.66
-U31_0552,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,1.33e+06,666.84
-U31_0553,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.30e+06,535.48
-U31_0554,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.25e+05,668.62
-U31_0555,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.84e+07,716.25
-U31_0556,03. Choc 10^18 + sinh(28u),False,2.92e+00,False,1.85e+08,654.86
-U31_0557,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.25e+08,657.44
-U31_0558,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,9.15e+07,648.32
-U31_0559,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,5.83e+08,690.41
-U31_0560,03. Choc 10^18 + sinh(28u),False,1.07e+00,False,3.53e+05,660.19
-U31_0561,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.30e+09,380.09
-U31_0562,03. Choc 10^18 + sinh(28u),False,9.70e+08,False,6.13e+05,633.07
-U31_0563,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.20e+07,521.93
-U31_0564,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,2.38e+09,561.22
-U31_0565,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.35e+07,701.75
-U31_0566,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.14e+07,494.95
-U31_0567,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.97e+08,676.21
-U31_0568,03. Choc 10^18 + sinh(28u),False,1.02e+00,False,1.71e+03,715.73
-U31_0569,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,8.53e+09,610.63
-U31_0570,03. Choc 10^18 + sinh(28u),False,1.07e+00,False,4.90e+05,700.34
-U31_0571,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.63e+07,440.90
-U31_0572,03. Choc 10^18 + sinh(28u),False,4.24e+07,False,4.64e+05,647.91
-U31_0573,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.14e+07,527.36
-U31_0574,03. Choc 10^18 + sinh(28u),False,1.01e+00,False,2.07e+08,579.80
-U31_0575,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.20e+08,738.35
-U31_0576,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.97e+08,318.40
-U31_0577,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.43e+08,512.44
-U31_0578,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,8.60e+07,575.91
-U31_0579,03. Choc 10^18 + sinh(28u),False,1.07e+00,False,4.47e+00,378.78
-U31_0580,03. Choc 10^18 + sinh(28u),False,1.50e+09,False,1.36e+00,608.71
-U31_0581,03. Choc 10^18 + sinh(28u),False,1.02e+00,False,5.05e+08,606.31
-U31_0582,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,8.21e+02,541.51
-U31_0583,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.33e+10,741.50
-U31_0584,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,5.80e+08,377.62
-U31_0585,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.13e+10,615.83
-U31_0586,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,6.24e+04,492.55
-U31_0587,03. Choc 10^18 + sinh(28u),False,1.48e+09,False,1.70e+09,709.73
-U31_0588,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,3.87e+07,567.63
-U31_0589,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.37e+07,397.66
-U31_0590,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.09e+08,535.34
-U31_0591,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.13e+06,493.43
-U31_0592,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.09e+08,537.72
-U31_0593,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,9.44e+09,891.71
-U31_0594,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,3.31e+08,656.25
-U31_0595,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.74e+09,713.63
-U31_0596,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,5.55e+10,582.42
-U31_0597,03. Choc 10^18 + sinh(28u),False,1.70e+09,False,8.26e+09,477.86
-U31_0598,03. Choc 10^18 + sinh(28u),False,1.03e+00,False,3.30e+08,502.33
-U31_0599,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,5.41e+08,717.31
-U31_0600,04. Defense Radar JPDA 32v,False,3.05e+00,True,1.20e-10,9.69
-U31_0601,04. Defense Radar JPDA 32v,False,3.04e+00,True,1.02e-09,8.33
-U31_0602,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.25e-09,8.31
-U31_0603,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.32e-07,7.87
-U31_0604,04. Defense Radar JPDA 32v,False,3.03e+00,True,2.70e-09,8.43
-U31_0605,04. Defense Radar JPDA 32v,False,3.06e+00,True,6.20e-10,8.28
-U31_0606,04. Defense Radar JPDA 32v,True,1.22e-10,True,1.25e-10,7.43
-U31_0607,04. Defense Radar JPDA 32v,False,3.07e+00,True,1.03e-10,8.29
-U31_0608,04. Defense Radar JPDA 32v,True,8.66e-11,True,1.87e-10,7.50
-U31_0609,04. Defense Radar JPDA 32v,False,2.97e+00,True,5.35e-11,8.24
-U31_0610,04. Defense Radar JPDA 32v,False,3.10e+00,True,2.58e-06,7.60
-U31_0611,04. Defense Radar JPDA 32v,False,3.09e+00,True,4.63e-11,8.20
-U31_0612,04. Defense Radar JPDA 32v,True,4.47e-10,True,8.47e-10,7.39
-U31_0613,04. Defense Radar JPDA 32v,False,3.02e+00,True,7.19e-10,8.98
-U31_0614,04. Defense Radar JPDA 32v,False,3.04e+00,True,9.98e-09,7.77
-U31_0615,04. Defense Radar JPDA 32v,False,3.08e+00,True,5.18e-11,8.32
-U31_0616,04. Defense Radar JPDA 32v,True,1.39e-09,True,5.24e-10,7.44
-U31_0617,04. Defense Radar JPDA 32v,False,3.00e+00,True,3.11e-09,8.27
-U31_0618,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.89e-10,8.39
-U31_0619,04. Defense Radar JPDA 32v,False,3.09e+00,True,9.32e-11,9.33
-U31_0620,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.81e-10,9.43
-U31_0621,04. Defense Radar JPDA 32v,False,3.04e+00,True,7.55e-10,7.80
-U31_0622,04. Defense Radar JPDA 32v,False,1.37e+00,True,8.91e-11,8.77
-U31_0623,04. Defense Radar JPDA 32v,False,3.07e+00,True,1.13e-09,8.42
-U31_0624,04. Defense Radar JPDA 32v,False,2.99e+00,True,1.23e-10,8.36
-U31_0625,04. Defense Radar JPDA 32v,False,3.04e+00,True,5.06e-10,9.06
-U31_0626,04. Defense Radar JPDA 32v,False,2.04e+00,True,4.52e-11,8.82
-U31_0627,04. Defense Radar JPDA 32v,False,2.12e+00,True,8.59e-11,8.35
-U31_0628,04. Defense Radar JPDA 32v,False,4.63e-01,True,1.57e-09,8.42
-U31_0629,04. Defense Radar JPDA 32v,False,2.61e+00,True,9.07e-10,7.47
-U31_0630,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.75e-10,7.55
-U31_0631,04. Defense Radar JPDA 32v,False,3.07e+00,True,1.70e-10,8.38
-U31_0632,04. Defense Radar JPDA 32v,False,2.58e+00,True,2.69e-08,7.50
-U31_0633,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.17e-10,8.32
-U31_0634,04. Defense Radar JPDA 32v,False,2.89e+00,True,7.86e-10,7.51
-U31_0635,04. Defense Radar JPDA 32v,False,3.06e+00,True,1.03e-10,8.38
-U31_0636,04. Defense Radar JPDA 32v,False,2.77e+00,True,1.24e-09,8.32
-U31_0637,04. Defense Radar JPDA 32v,False,1.96e+00,True,4.82e-09,7.43
-U31_0638,04. Defense Radar JPDA 32v,False,1.91e+00,True,1.75e-10,9.72
-U31_0639,04. Defense Radar JPDA 32v,False,3.06e+00,True,8.91e-11,8.15
-U31_0640,04. Defense Radar JPDA 32v,True,4.57e-10,True,6.54e-11,7.48
-U31_0641,04. Defense Radar JPDA 32v,True,2.27e-09,True,5.57e-10,7.45
-U31_0642,04. Defense Radar JPDA 32v,False,3.05e+00,True,2.15e-10,7.41
-U31_0643,04. Defense Radar JPDA 32v,False,3.05e+00,True,1.13e-10,7.90
-U31_0644,04. Defense Radar JPDA 32v,False,2.27e+00,True,1.75e-10,8.78
-U31_0645,04. Defense Radar JPDA 32v,False,3.10e+00,True,1.40e-10,9.21
-U31_0646,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.59e-10,8.41
-U31_0647,04. Defense Radar JPDA 32v,False,2.77e+00,True,9.04e-11,8.85
-U31_0648,04. Defense Radar JPDA 32v,False,2.54e+00,True,1.27e-09,7.82
-U31_0649,04. Defense Radar JPDA 32v,False,3.00e+00,True,2.93e-08,8.00
-U31_0650,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.55e-10,8.83
-U31_0651,04. Defense Radar JPDA 32v,False,2.40e+00,True,1.27e-09,9.13
-U31_0652,04. Defense Radar JPDA 32v,False,2.98e+00,True,2.80e-08,8.30
-U31_0653,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.82e-10,7.46
-U31_0654,04. Defense Radar JPDA 32v,False,3.02e+00,True,4.28e-10,8.57
-U31_0655,04. Defense Radar JPDA 32v,False,3.10e+00,True,1.19e-09,7.97
-U31_0656,04. Defense Radar JPDA 32v,False,3.09e+00,True,5.87e-09,8.75
-U31_0657,04. Defense Radar JPDA 32v,False,7.65e+00,True,5.28e-10,8.80
-U31_0658,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.58e-10,7.52
-U31_0659,04. Defense Radar JPDA 32v,False,3.07e+00,True,4.01e-10,8.33
-U31_0660,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.00e-08,8.16
-U31_0661,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.50e-08,8.53
-U31_0662,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.44e-09,9.02
-U31_0663,04. Defense Radar JPDA 32v,False,1.95e+00,True,3.42e-10,9.25
-U31_0664,04. Defense Radar JPDA 32v,False,3.01e+00,True,1.24e-09,8.99
-U31_0665,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.43e-08,8.30
+U31_0287,02. Radar SAR Autofocus,False,3.15e+00,True,1.13e-07,2.39
+U31_0288,02. Radar SAR Autofocus,False,4.68e+00,True,1.60e-08,2.87
+U31_0289,02. Radar SAR Autofocus,False,4.83e+00,True,2.85e-08,2.88
+U31_0290,02. Radar SAR Autofocus,False,2.63e+00,True,6.67e-11,3.19
+U31_0291,02. Radar SAR Autofocus,False,3.41e+00,True,1.90e-09,3.16
+U31_0292,02. Radar SAR Autofocus,False,4.95e+00,True,1.38e-10,3.06
+U31_0293,02. Radar SAR Autofocus,False,4.98e+00,True,2.17e-08,3.14
+U31_0294,02. Radar SAR Autofocus,False,6.03e+00,True,3.54e-09,3.25
+U31_0295,02. Radar SAR Autofocus,False,4.78e+00,True,3.38e-11,3.17
+U31_0296,02. Radar SAR Autofocus,False,2.20e+00,True,7.98e-08,3.37
+U31_0297,02. Radar SAR Autofocus,False,4.81e+00,True,2.41e-08,2.80
+U31_0298,02. Radar SAR Autofocus,False,4.69e+00,True,1.14e-10,2.78
+U31_0299,02. Radar SAR Autofocus,False,5.09e+00,True,2.06e-08,2.78
+U31_0300,02. Radar SAR Autofocus,False,4.71e+00,True,4.80e-11,2.75
+U31_0301,02. Radar SAR Autofocus,False,5.25e+00,True,3.32e-09,2.75
+U31_0302,02. Radar SAR Autofocus,False,1.94e+00,True,1.35e-09,3.13
+U31_0303,02. Radar SAR Autofocus,False,2.98e+00,True,1.71e-09,3.22
+U31_0304,02. Radar SAR Autofocus,False,4.11e+00,True,1.38e-09,3.17
+U31_0305,02. Radar SAR Autofocus,False,4.22e+00,True,3.58e-09,2.79
+U31_0306,02. Radar SAR Autofocus,False,1.82e+00,True,3.68e-08,2.36
+U31_0307,02. Radar SAR Autofocus,False,4.90e+00,True,4.88e-10,3.12
+U31_0308,02. Radar SAR Autofocus,False,3.87e+00,True,4.46e-09,2.80
+U31_0309,02. Radar SAR Autofocus,False,2.33e+00,True,4.65e-09,2.71
+U31_0310,02. Radar SAR Autofocus,False,4.30e+00,True,2.43e-09,3.22
+U31_0311,02. Radar SAR Autofocus,False,2.77e+00,True,3.31e-08,3.52
+U31_0312,02. Radar SAR Autofocus,False,4.92e+00,True,1.80e-08,3.53
+U31_0313,02. Radar SAR Autofocus,False,1.23e+00,True,1.71e-08,2.86
+U31_0314,02. Radar SAR Autofocus,False,1.63e+00,True,1.21e-08,2.76
+U31_0315,02. Radar SAR Autofocus,False,4.75e+00,True,4.70e-08,2.37
+U31_0316,02. Radar SAR Autofocus,False,3.83e+00,True,2.90e-10,3.19
+U31_0317,02. Radar SAR Autofocus,False,1.54e+00,True,5.01e-10,2.70
+U31_0318,02. Radar SAR Autofocus,False,1.41e+00,True,2.89e-09,2.79
+U31_0319,02. Radar SAR Autofocus,False,2.25e+00,True,3.60e-08,2.72
+U31_0320,02. Radar SAR Autofocus,False,5.53e+00,True,2.45e-11,3.18
+U31_0321,02. Radar SAR Autofocus,False,5.82e+00,False,1.88e+01,5.56
+U31_0322,02. Radar SAR Autofocus,False,1.16e+00,True,4.26e-08,2.80
+U31_0323,02. Radar SAR Autofocus,False,5.56e+00,True,3.18e-09,2.79
+U31_0324,02. Radar SAR Autofocus,False,6.05e+00,True,2.73e-08,2.85
+U31_0325,02. Radar SAR Autofocus,False,4.70e+00,True,2.08e-10,2.77
+U31_0326,02. Radar SAR Autofocus,False,4.26e+00,True,2.33e-09,2.74
+U31_0327,02. Radar SAR Autofocus,False,2.23e+00,True,2.52e-10,2.71
+U31_0328,02. Radar SAR Autofocus,False,1.36e+00,True,1.83e-11,3.17
+U31_0329,02. Radar SAR Autofocus,False,3.38e+00,True,2.93e-11,3.15
+U31_0330,02. Radar SAR Autofocus,False,4.83e+00,True,5.25e-08,2.73
+U31_0331,02. Radar SAR Autofocus,False,2.25e+00,True,6.25e-08,2.75
+U31_0332,02. Radar SAR Autofocus,False,1.78e+00,True,7.77e-10,2.76
+U31_0333,02. Radar SAR Autofocus,False,1.89e+00,True,2.38e-08,3.33
+U31_0334,02. Radar SAR Autofocus,False,4.67e+00,True,4.86e-08,2.84
+U31_0335,02. Radar SAR Autofocus,False,6.20e+00,True,1.32e-10,3.18
+U31_0336,02. Radar SAR Autofocus,False,2.15e+00,True,1.13e-11,3.09
+U31_0337,02. Radar SAR Autofocus,False,4.65e+00,True,5.87e-10,2.79
+U31_0338,02. Radar SAR Autofocus,False,2.58e+00,True,2.19e-10,3.11
+U31_0339,02. Radar SAR Autofocus,False,6.51e+00,True,7.77e-11,3.17
+U31_0340,02. Radar SAR Autofocus,False,4.53e+00,True,1.71e-11,3.17
+U31_0341,02. Radar SAR Autofocus,False,1.02e+00,True,1.19e-10,3.20
+U31_0342,02. Radar SAR Autofocus,False,4.69e+00,True,1.32e-09,2.84
+U31_0343,02. Radar SAR Autofocus,False,4.12e+00,True,3.67e-08,3.12
+U31_0344,02. Radar SAR Autofocus,False,4.51e+00,True,1.38e-11,3.19
+U31_0345,02. Radar SAR Autofocus,False,3.03e+00,True,6.78e-08,2.82
+U31_0346,02. Radar SAR Autofocus,False,4.71e+00,True,9.10e-11,2.71
+U31_0347,02. Radar SAR Autofocus,False,4.02e+00,True,2.47e-10,2.81
+U31_0348,02. Radar SAR Autofocus,False,6.09e+00,True,1.27e-09,2.73
+U31_0349,02. Radar SAR Autofocus,False,3.48e+00,True,4.00e-09,2.80
+U31_0350,02. Radar SAR Autofocus,False,1.96e+00,True,1.95e-11,3.13
+U31_0351,02. Radar SAR Autofocus,False,5.23e+00,True,4.09e-11,3.14
+U31_0352,02. Radar SAR Autofocus,False,5.14e+00,True,2.73e-11,2.75
+U31_0353,02. Radar SAR Autofocus,False,1.55e+00,True,4.36e-09,2.84
+U31_0354,02. Radar SAR Autofocus,False,3.51e+00,True,1.24e-09,3.34
+U31_0355,02. Radar SAR Autofocus,False,5.55e+00,True,7.50e-09,2.92
+U31_0356,02. Radar SAR Autofocus,False,2.33e+00,True,6.00e-09,3.20
+U31_0357,02. Radar SAR Autofocus,False,3.47e+00,True,1.67e-09,2.78
+U31_0358,02. Radar SAR Autofocus,False,1.60e+00,True,2.48e-09,2.81
+U31_0359,02. Radar SAR Autofocus,False,4.98e+00,True,2.26e-09,2.86
+U31_0360,02. Radar SAR Autofocus,False,3.32e+00,True,3.07e-11,2.97
+U31_0361,02. Radar SAR Autofocus,False,4.21e+00,True,4.33e-11,3.18
+U31_0362,02. Radar SAR Autofocus,False,2.99e+00,True,4.28e-08,2.79
+U31_0363,02. Radar SAR Autofocus,False,2.62e+00,True,2.19e-08,2.81
+U31_0364,02. Radar SAR Autofocus,False,3.12e+00,True,6.48e-08,2.80
+U31_0365,02. Radar SAR Autofocus,False,2.26e+00,True,1.51e-11,3.12
+U31_0366,02. Radar SAR Autofocus,False,2.68e+00,True,2.04e-09,3.16
+U31_0367,02. Radar SAR Autofocus,False,1.34e+00,True,7.31e-11,3.15
+U31_0368,02. Radar SAR Autofocus,False,3.22e+00,True,5.04e-08,2.73
+U31_0369,02. Radar SAR Autofocus,False,5.26e+00,True,6.03e-11,2.79
+U31_0370,02. Radar SAR Autofocus,False,4.76e+00,True,8.92e-11,3.27
+U31_0371,02. Radar SAR Autofocus,False,4.82e+00,False,2.67e+00,3.55
+U31_0372,02. Radar SAR Autofocus,False,5.24e+00,True,5.06e-08,3.26
+U31_0373,02. Radar SAR Autofocus,False,2.20e+00,True,8.45e-11,3.04
+U31_0374,02. Radar SAR Autofocus,False,4.65e+00,True,4.09e-08,2.84
+U31_0375,02. Radar SAR Autofocus,False,1.54e+00,True,1.72e-08,2.88
+U31_0376,02. Radar SAR Autofocus,False,3.22e+00,True,2.83e-11,2.82
+U31_0377,02. Radar SAR Autofocus,False,2.70e+00,True,1.17e-08,2.81
+U31_0378,02. Radar SAR Autofocus,False,2.93e+00,True,2.89e-11,3.04
+U31_0379,02. Radar SAR Autofocus,False,6.06e+00,True,8.98e-09,2.82
+U31_0380,02. Radar SAR Autofocus,False,2.27e+00,True,5.45e-11,3.58
+U31_0381,02. Radar SAR Autofocus,False,2.00e+00,True,1.99e-08,2.76
+U31_0382,02. Radar SAR Autofocus,False,3.14e+00,True,6.71e-10,3.16
+U31_0383,02. Radar SAR Autofocus,False,3.49e+00,True,5.25e-10,3.65
+U31_0384,02. Radar SAR Autofocus,False,4.39e+00,True,1.85e-08,2.41
+U31_0385,02. Radar SAR Autofocus,False,3.59e+00,True,5.78e-11,3.55
+U31_0386,02. Radar SAR Autofocus,False,5.85e+00,True,2.07e-09,2.76
+U31_0387,02. Radar SAR Autofocus,False,2.28e+00,True,5.49e-11,3.17
+U31_0388,02. Radar SAR Autofocus,False,4.58e+00,True,1.66e-10,2.76
+U31_0389,02. Radar SAR Autofocus,False,5.62e+00,True,7.42e-10,3.14
+U31_0390,02. Radar SAR Autofocus,False,5.95e+00,True,5.95e-11,3.57
+U31_0391,02. Radar SAR Autofocus,False,2.21e+00,True,1.01e-10,3.17
+U31_0392,02. Radar SAR Autofocus,False,5.30e+00,True,2.09e-09,2.85
+U31_0393,02. Radar SAR Autofocus,False,4.36e+00,True,3.96e-11,3.16
+U31_0394,02. Radar SAR Autofocus,False,6.31e+00,True,4.47e-11,3.11
+U31_0395,02. Radar SAR Autofocus,False,2.73e+00,True,3.54e-11,3.21
+U31_0396,02. Radar SAR Autofocus,False,2.88e+00,True,4.67e-08,3.28
+U31_0397,02. Radar SAR Autofocus,False,5.47e+00,True,5.72e-11,3.38
+U31_0398,02. Radar SAR Autofocus,False,2.11e+00,True,9.20e-11,3.21
+U31_0399,02. Radar SAR Autofocus,False,4.28e+00,True,2.54e-08,2.79
+U31_0400,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.72e+08,505.26
+U31_0401,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,4.16e+08,628.24
+U31_0402,03. Choc 10^18 + sinh(28u),False,1.00e+00,False,1.69e+05,633.47
+U31_0403,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.39e+08,594.90
+U31_0404,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.67e+08,627.47
+U31_0405,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,1.60e+08,642.31
+U31_0406,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.49e+06,591.01
+U31_0407,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.48e+02,620.04
+U31_0408,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,4.42e+07,396.23
+U31_0409,03. Choc 10^18 + sinh(28u),False,3.34e+09,False,2.14e+05,408.46
+U31_0410,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.08e+00,622.86
+U31_0411,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.40e+00,673.70
+U31_0412,03. Choc 10^18 + sinh(28u),False,2.19e+08,False,8.94e+09,727.77
+U31_0413,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.79e+06,598.37
+U31_0414,03. Choc 10^18 + sinh(28u),False,1.14e+00,True,0.00e+00,9.29
+U31_0415,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.00e+08,648.10
+U31_0416,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.37e+08,720.31
+U31_0417,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,9.24e+09,675.87
+U31_0418,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,4.02e+03,695.91
+U31_0419,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.99e+08,554.76
+U31_0420,03. Choc 10^18 + sinh(28u),False,1.03e+00,False,1.31e+09,627.04
+U31_0421,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.05e+08,570.30
+U31_0422,03. Choc 10^18 + sinh(28u),False,5.17e+03,False,2.44e+10,432.52
+U31_0423,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,2.67e+07,602.64
+U31_0424,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.06e+07,552.38
+U31_0425,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.20e+10,456.26
+U31_0426,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.15e+08,596.40
+U31_0427,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.74e+07,658.36
+U31_0428,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,2.05e+10,651.19
+U31_0429,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.87e+07,694.90
+U31_0430,03. Choc 10^18 + sinh(28u),False,8.88e+09,False,1.80e+09,673.89
+U31_0431,03. Choc 10^18 + sinh(28u),False,1.98e+08,False,2.34e+09,610.31
+U31_0432,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.37e+00,784.99
+U31_0433,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.01e+07,494.92
+U31_0434,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.30e+08,752.93
+U31_0435,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.24e+07,617.09
+U31_0436,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.25e+06,579.52
+U31_0437,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,5.82e+08,591.88
+U31_0438,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.92e+02,503.57
+U31_0439,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.05e+08,772.25
+U31_0440,03. Choc 10^18 + sinh(28u),False,2.64e+09,False,1.31e+07,510.01
+U31_0441,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,5.05e+08,568.05
+U31_0442,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.66e+09,586.86
+U31_0443,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,7.81e+08,679.61
+U31_0444,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.54e+08,509.00
+U31_0445,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,7.51e+08,541.92
+U31_0446,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,1.06e+08,686.94
+U31_0447,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,6.18e+08,479.59
+U31_0448,03. Choc 10^18 + sinh(28u),False,6.69e+01,True,8.53e-17,249.95
+U31_0449,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.16e+07,572.74
+U31_0450,03. Choc 10^18 + sinh(28u),False,2.62e+09,False,4.24e+08,487.56
+U31_0451,03. Choc 10^18 + sinh(28u),False,1.03e+00,False,3.76e+08,644.41
+U31_0452,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,2.23e+08,564.83
+U31_0453,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.32e+06,656.66
+U31_0454,03. Choc 10^18 + sinh(28u),False,1.91e+00,False,1.15e+10,524.47
+U31_0455,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.69e+08,600.23
+U31_0456,03. Choc 10^18 + sinh(28u),False,1.15e+00,True,1.80e-12,8.23
+U31_0457,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.62e+09,646.67
+U31_0458,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.15e+08,629.24
+U31_0459,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.58e+09,669.82
+U31_0460,03. Choc 10^18 + sinh(28u),False,2.87e+07,False,1.58e+09,689.86
+U31_0461,03. Choc 10^18 + sinh(28u),False,1.08e+00,False,1.08e+09,565.83
+U31_0462,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,2.71e+09,661.91
+U31_0463,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.24e+08,639.63
+U31_0464,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.36e+00,618.48
+U31_0465,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.51e+09,594.59
+U31_0466,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,5.74e+08,679.64
+U31_0467,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.07e+09,684.39
+U31_0468,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.19e+00,538.27
+U31_0469,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.22e+09,560.90
+U31_0470,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,1.30e+06,564.41
+U31_0471,03. Choc 10^18 + sinh(28u),False,1.76e+08,False,1.06e+06,586.47
+U31_0472,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,9.85e+05,587.21
+U31_0473,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,7.03e+06,739.21
+U31_0474,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.17e+07,499.13
+U31_0475,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,2.60e+08,556.46
+U31_0476,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.29e+09,547.82
+U31_0477,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.97e+06,624.39
+U31_0478,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,6.16e+04,614.35
+U31_0479,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.90e+08,691.69
+U31_0480,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.88e+08,559.37
+U31_0481,03. Choc 10^18 + sinh(28u),False,1.08e+00,False,2.68e+08,364.73
+U31_0482,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.63e+03,441.61
+U31_0483,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,5.02e+07,564.01
+U31_0484,03. Choc 10^18 + sinh(28u),False,1.08e+00,False,1.40e+00,586.62
+U31_0485,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.03e+06,665.64
+U31_0486,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.02e+00,633.77
+U31_0487,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,6.33e+09,372.12
+U31_0488,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,5.53e-01,635.12
+U31_0489,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,2.20e+03,637.63
+U31_0490,03. Choc 10^18 + sinh(28u),False,1.10e+00,True,0.00e+00,7.40
+U31_0491,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.60e+07,445.92
+U31_0492,03. Choc 10^18 + sinh(28u),False,9.01e+09,False,1.25e+08,573.67
+U31_0493,03. Choc 10^18 + sinh(28u),False,8.08e+08,False,6.19e+08,677.43
+U31_0494,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.49e+08,552.76
+U31_0495,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,6.19e+08,509.07
+U31_0496,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,7.28e+11,583.67
+U31_0497,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,2.56e+09,522.40
+U31_0498,03. Choc 10^18 + sinh(28u),False,1.05e+00,False,2.06e+09,562.34
+U31_0499,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.49e+06,530.46
+U31_0500,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,6.34e+09,550.32
+U31_0501,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.98e+06,572.39
+U31_0502,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.12e+10,636.69
+U31_0503,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.74e+02,407.76
+U31_0504,03. Choc 10^18 + sinh(28u),False,2.10e+08,False,4.75e+08,627.47
+U31_0505,03. Choc 10^18 + sinh(28u),False,1.94e+07,False,1.52e+07,188.42
+U31_0506,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.32e+09,623.05
+U31_0507,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.07e+06,716.70
+U31_0508,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.24e+09,712.53
+U31_0509,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.81e+09,593.61
+U31_0510,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,1.11e+00,590.16
+U31_0511,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,7.76e+06,582.62
+U31_0512,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,5.04e+08,544.16
+U31_0513,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,1.42e+07,470.92
+U31_0514,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,6.16e+08,691.11
+U31_0515,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,2.02e+09,592.42
+U31_0516,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.38e+00,579.08
+U31_0517,03. Choc 10^18 + sinh(28u),False,3.15e+09,False,8.49e+06,651.69
+U31_0518,03. Choc 10^18 + sinh(28u),False,3.82e+07,False,1.15e+09,630.22
+U31_0519,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,8.93e+07,563.31
+U31_0520,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,3.02e+06,622.40
+U31_0521,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,4.34e+08,537.02
+U31_0522,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,2.36e+09,644.91
+U31_0523,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,2.87e+08,743.44
+U31_0524,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,7.92e+08,575.68
+U31_0525,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,9.42e+10,528.79
+U31_0526,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.51e+09,705.87
+U31_0527,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,5.36e+09,661.76
+U31_0528,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,6.36e+08,554.90
+U31_0529,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,4.10e+05,656.81
+U31_0530,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,3.15e+05,437.02
+U31_0531,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.91e+04,595.12
+U31_0532,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,5.05e+08,538.55
+U31_0533,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,3.43e+05,417.59
+U31_0534,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,1.74e+07,710.98
+U31_0535,03. Choc 10^18 + sinh(28u),False,1.17e+03,False,1.40e+00,601.32
+U31_0536,03. Choc 10^18 + sinh(28u),False,2.43e+00,False,1.21e+06,592.34
+U31_0537,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,4.24e+08,593.01
+U31_0538,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.24e+08,279.67
+U31_0539,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,3.37e+06,623.81
+U31_0540,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.27e+09,660.91
+U31_0541,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.38e+09,641.49
+U31_0542,03. Choc 10^18 + sinh(28u),False,1.92e+10,False,3.73e+08,576.87
+U31_0543,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,3.09e+06,578.26
+U31_0544,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,3.81e+09,712.24
+U31_0545,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.81e+07,609.00
+U31_0546,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.63e+08,685.20
+U31_0547,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,4.24e+08,497.68
+U31_0548,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,9.38e+09,558.08
+U31_0549,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.15e+07,838.86
+U31_0550,03. Choc 10^18 + sinh(28u),False,1.09e+00,False,5.53e+07,663.89
+U31_0551,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,4.79e+05,592.51
+U31_0552,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,1.33e+06,692.09
+U31_0553,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.30e+06,548.14
+U31_0554,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.25e+05,667.37
+U31_0555,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.84e+07,691.42
+U31_0556,03. Choc 10^18 + sinh(28u),False,2.92e+00,False,1.85e+08,640.81
+U31_0557,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,2.25e+08,641.85
+U31_0558,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,9.15e+07,639.86
+U31_0559,03. Choc 10^18 + sinh(28u),False,2.65e+09,False,5.83e+08,661.47
+U31_0560,03. Choc 10^18 + sinh(28u),False,1.07e+00,False,3.53e+05,660.15
+U31_0561,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.30e+09,373.04
+U31_0562,03. Choc 10^18 + sinh(28u),False,9.70e+08,False,6.13e+05,623.30
+U31_0563,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,1.20e+07,522.60
+U31_0564,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,2.38e+09,577.13
+U31_0565,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,1.35e+07,694.92
+U31_0566,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.14e+07,475.61
+U31_0567,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,4.97e+08,645.00
+U31_0568,03. Choc 10^18 + sinh(28u),False,1.02e+00,False,1.71e+03,753.39
+U31_0569,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,8.53e+09,638.10
+U31_0570,03. Choc 10^18 + sinh(28u),False,1.07e+00,False,4.90e+05,751.73
+U31_0571,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,5.63e+07,459.28
+U31_0572,03. Choc 10^18 + sinh(28u),False,4.24e+07,False,4.64e+05,636.18
+U31_0573,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.14e+07,516.77
+U31_0574,03. Choc 10^18 + sinh(28u),False,1.01e+00,False,2.07e+08,554.06
+U31_0575,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.20e+08,739.16
+U31_0576,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,4.97e+08,291.69
+U31_0577,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,6.43e+08,481.10
+U31_0578,03. Choc 10^18 + sinh(28u),False,1.06e+00,False,8.60e+07,547.58
+U31_0579,03. Choc 10^18 + sinh(28u),False,1.07e+00,False,4.47e+00,366.22
+U31_0580,03. Choc 10^18 + sinh(28u),False,1.50e+09,False,1.36e+00,591.06
+U31_0581,03. Choc 10^18 + sinh(28u),False,1.02e+00,False,5.05e+08,635.71
+U31_0582,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,8.21e+02,555.02
+U31_0583,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.33e+10,768.75
+U31_0584,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,5.80e+08,364.00
+U31_0585,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,2.13e+10,621.98
+U31_0586,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,6.24e+04,505.47
+U31_0587,03. Choc 10^18 + sinh(28u),False,1.48e+09,False,1.70e+09,676.08
+U31_0588,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,3.87e+07,569.70
+U31_0589,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.37e+07,401.30
+U31_0590,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,5.09e+08,519.40
+U31_0591,03. Choc 10^18 + sinh(28u),False,1.12e+00,False,2.13e+06,508.07
+U31_0592,03. Choc 10^18 + sinh(28u),False,1.14e+00,False,3.09e+08,531.05
+U31_0593,03. Choc 10^18 + sinh(28u),False,1.10e+00,False,9.44e+09,884.51
+U31_0594,03. Choc 10^18 + sinh(28u),False,1.11e+00,False,3.31e+08,609.62
+U31_0595,03. Choc 10^18 + sinh(28u),False,1.13e+00,False,1.74e+09,667.39
+U31_0596,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,5.55e+10,587.37
+U31_0597,03. Choc 10^18 + sinh(28u),False,1.70e+09,False,8.26e+09,465.04
+U31_0598,03. Choc 10^18 + sinh(28u),False,1.03e+00,False,3.30e+08,502.16
+U31_0599,03. Choc 10^18 + sinh(28u),False,1.15e+00,False,5.41e+08,706.93
+U31_0600,04. Defense Radar JPDA 32v,False,3.05e+00,True,1.20e-10,9.25
+U31_0601,04. Defense Radar JPDA 32v,False,3.04e+00,True,1.02e-09,8.61
+U31_0602,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.25e-09,8.16
+U31_0603,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.32e-07,7.58
+U31_0604,04. Defense Radar JPDA 32v,False,3.03e+00,True,2.70e-09,8.27
+U31_0605,04. Defense Radar JPDA 32v,False,3.06e+00,True,6.20e-10,8.22
+U31_0606,04. Defense Radar JPDA 32v,True,1.22e-10,True,1.25e-10,7.46
+U31_0607,04. Defense Radar JPDA 32v,False,3.07e+00,True,1.03e-10,8.20
+U31_0608,04. Defense Radar JPDA 32v,True,8.66e-11,True,1.87e-10,7.77
+U31_0609,04. Defense Radar JPDA 32v,False,2.97e+00,True,5.35e-11,8.27
+U31_0610,04. Defense Radar JPDA 32v,False,3.10e+00,True,2.58e-06,7.51
+U31_0611,04. Defense Radar JPDA 32v,False,3.09e+00,True,4.63e-11,8.25
+U31_0612,04. Defense Radar JPDA 32v,True,4.47e-10,True,8.47e-10,7.52
+U31_0613,04. Defense Radar JPDA 32v,False,3.02e+00,True,7.19e-10,8.97
+U31_0614,04. Defense Radar JPDA 32v,False,3.04e+00,True,9.98e-09,7.56
+U31_0615,04. Defense Radar JPDA 32v,False,3.08e+00,True,5.18e-11,8.20
+U31_0616,04. Defense Radar JPDA 32v,True,1.39e-09,True,5.24e-10,7.39
+U31_0617,04. Defense Radar JPDA 32v,False,3.00e+00,True,3.11e-09,8.20
+U31_0618,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.89e-10,8.20
+U31_0619,04. Defense Radar JPDA 32v,False,3.09e+00,True,9.32e-11,8.23
+U31_0620,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.81e-10,8.94
+U31_0621,04. Defense Radar JPDA 32v,False,3.04e+00,True,7.55e-10,7.43
+U31_0622,04. Defense Radar JPDA 32v,False,1.37e+00,True,8.91e-11,8.24
+U31_0623,04. Defense Radar JPDA 32v,False,3.07e+00,True,1.13e-09,8.23
+U31_0624,04. Defense Radar JPDA 32v,False,2.99e+00,True,1.23e-10,8.25
+U31_0625,04. Defense Radar JPDA 32v,False,3.04e+00,True,5.06e-10,8.31
+U31_0626,04. Defense Radar JPDA 32v,False,2.04e+00,True,4.52e-11,8.20
+U31_0627,04. Defense Radar JPDA 32v,False,2.12e+00,True,8.59e-11,8.23
+U31_0628,04. Defense Radar JPDA 32v,False,4.63e-01,True,1.57e-09,8.40
+U31_0629,04. Defense Radar JPDA 32v,False,2.61e+00,True,9.07e-10,7.55
+U31_0630,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.75e-10,7.56
+U31_0631,04. Defense Radar JPDA 32v,False,3.07e+00,True,1.70e-10,8.28
+U31_0632,04. Defense Radar JPDA 32v,False,2.58e+00,True,2.69e-08,7.54
+U31_0633,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.17e-10,8.18
+U31_0634,04. Defense Radar JPDA 32v,False,2.89e+00,True,7.86e-10,7.61
+U31_0635,04. Defense Radar JPDA 32v,False,3.06e+00,True,1.03e-10,8.51
+U31_0636,04. Defense Radar JPDA 32v,False,2.77e+00,True,1.24e-09,8.26
+U31_0637,04. Defense Radar JPDA 32v,False,1.96e+00,True,4.82e-09,7.54
+U31_0638,04. Defense Radar JPDA 32v,False,1.91e+00,True,1.75e-10,9.87
+U31_0639,04. Defense Radar JPDA 32v,False,3.06e+00,True,8.91e-11,8.22
+U31_0640,04. Defense Radar JPDA 32v,True,4.57e-10,True,6.54e-11,7.96
+U31_0641,04. Defense Radar JPDA 32v,True,2.27e-09,True,5.57e-10,7.63
+U31_0642,04. Defense Radar JPDA 32v,False,3.05e+00,True,2.15e-10,7.79
+U31_0643,04. Defense Radar JPDA 32v,False,3.05e+00,True,1.13e-10,7.54
+U31_0644,04. Defense Radar JPDA 32v,False,2.27e+00,True,1.75e-10,8.46
+U31_0645,04. Defense Radar JPDA 32v,False,3.10e+00,True,1.40e-10,9.35
+U31_0646,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.59e-10,8.30
+U31_0647,04. Defense Radar JPDA 32v,False,2.77e+00,True,9.04e-11,10.69
+U31_0648,04. Defense Radar JPDA 32v,False,2.54e+00,True,1.27e-09,7.77
+U31_0649,04. Defense Radar JPDA 32v,False,3.00e+00,True,2.93e-08,8.91
+U31_0650,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.55e-10,8.38
+U31_0651,04. Defense Radar JPDA 32v,False,2.40e+00,True,1.27e-09,8.59
+U31_0652,04. Defense Radar JPDA 32v,False,2.98e+00,True,2.80e-08,8.26
+U31_0653,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.82e-10,8.32
+U31_0654,04. Defense Radar JPDA 32v,False,3.02e+00,True,4.28e-10,9.52
+U31_0655,04. Defense Radar JPDA 32v,False,3.10e+00,True,1.19e-09,7.64
+U31_0656,04. Defense Radar JPDA 32v,False,3.09e+00,True,5.87e-09,9.66
+U31_0657,04. Defense Radar JPDA 32v,False,7.65e+00,True,5.28e-10,9.54
+U31_0658,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.58e-10,7.82
+U31_0659,04. Defense Radar JPDA 32v,False,3.07e+00,True,4.01e-10,8.22
+U31_0660,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.00e-08,7.49
+U31_0661,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.50e-08,7.62
+U31_0662,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.44e-09,8.46
+U31_0663,04. Defense Radar JPDA 32v,False,1.95e+00,True,3.42e-10,8.37
+U31_0664,04. Defense Radar JPDA 32v,False,3.01e+00,True,1.24e-09,8.41
+U31_0665,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.43e-08,7.68
 U31_0666,04. Defense Radar JPDA 32v,False,3.01e+00,True,7.87e-10,7.59
-U31_0667,04. Defense Radar JPDA 32v,False,3.04e+00,True,5.94e-10,8.25
-U31_0668,04. Defense Radar JPDA 32v,False,2.50e+00,True,4.29e-10,8.31
-U31_0669,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.06e-10,8.39
-U31_0670,04. Defense Radar JPDA 32v,False,2.70e+00,True,2.93e-09,7.54
-U31_0671,04. Defense Radar JPDA 32v,False,3.07e+00,True,5.10e-08,7.43
-U31_0672,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.16e-10,8.34
-U31_0673,04. Defense Radar JPDA 32v,False,3.05e+00,True,9.66e-11,9.00
-U31_0674,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.18e-09,8.21
-U31_0675,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.49e-10,8.20
-U31_0676,04. Defense Radar JPDA 32v,False,3.09e+00,True,8.49e-11,8.32
-U31_0677,04. Defense Radar JPDA 32v,False,2.81e+00,True,5.00e-11,8.23
-U31_0678,04. Defense Radar JPDA 32v,False,3.10e+00,True,8.67e-10,7.97
-U31_0679,04. Defense Radar JPDA 32v,False,2.77e+00,True,7.45e-11,8.43
-U31_0680,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.19e-09,9.42
-U31_0681,04. Defense Radar JPDA 32v,False,3.09e+00,True,4.79e-09,8.71
-U31_0682,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.30e-09,8.83
-U31_0683,04. Defense Radar JPDA 32v,False,3.08e+00,True,6.27e-09,8.75
-U31_0684,04. Defense Radar JPDA 32v,False,3.07e+00,True,8.65e-10,8.28
-U31_0685,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.77e-10,7.44
-U31_0686,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.75e-10,7.69
-U31_0687,04. Defense Radar JPDA 32v,False,2.98e+00,True,5.62e-10,8.79
-U31_0688,04. Defense Radar JPDA 32v,False,2.82e+00,True,2.32e-09,8.52
-U31_0689,04. Defense Radar JPDA 32v,True,1.50e-10,True,5.20e-10,7.38
-U31_0690,04. Defense Radar JPDA 32v,False,3.08e+00,True,6.46e-10,8.77
-U31_0691,04. Defense Radar JPDA 32v,True,1.86e-10,True,2.63e-10,7.74
-U31_0692,04. Defense Radar JPDA 32v,False,3.03e+00,True,2.33e-10,8.54
-U31_0693,04. Defense Radar JPDA 32v,False,2.33e+00,True,1.55e-09,8.57
-U31_0694,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.78e-09,9.21
-U31_0695,04. Defense Radar JPDA 32v,False,3.05e+00,True,3.89e-10,8.62
-U31_0696,04. Defense Radar JPDA 32v,False,3.10e+00,True,4.99e-09,8.74
-U31_0697,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.33e-09,7.87
-U31_0698,04. Defense Radar JPDA 32v,True,2.62e-09,True,7.06e-11,8.55
-U31_0699,04. Defense Radar JPDA 32v,False,2.06e+00,True,3.42e-10,9.39
-U31_0700,04. Defense Radar JPDA 32v,False,3.10e+00,True,2.69e-07,8.63
-U31_0701,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.64e-10,8.63
-U31_0702,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.78e-10,8.61
-U31_0703,04. Defense Radar JPDA 32v,False,2.51e+00,True,2.32e-10,8.76
-U31_0704,04. Defense Radar JPDA 32v,False,3.08e+00,True,5.48e-10,8.99
-U31_0705,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.61e-10,8.24
-U31_0706,04. Defense Radar JPDA 32v,False,2.77e+00,True,6.96e-11,8.06
-U31_0707,04. Defense Radar JPDA 32v,True,4.08e-10,True,3.73e-11,7.42
-U31_0708,04. Defense Radar JPDA 32v,False,3.09e+00,True,6.22e-10,8.34
-U31_0709,04. Defense Radar JPDA 32v,False,3.03e+00,True,3.82e-09,7.48
-U31_0710,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.09e-10,8.26
-U31_0711,04. Defense Radar JPDA 32v,False,3.10e+00,True,1.30e-08,7.57
-U31_0712,04. Defense Radar JPDA 32v,False,3.07e+00,True,6.32e-07,7.55
-U31_0713,04. Defense Radar JPDA 32v,False,2.57e+00,True,6.75e-08,8.35
-U31_0714,04. Defense Radar JPDA 32v,False,3.05e+00,True,1.60e-10,9.02
-U31_0715,04. Defense Radar JPDA 32v,False,3.08e+00,True,5.57e-08,8.26
-U31_0716,04. Defense Radar JPDA 32v,False,2.44e+00,True,1.44e-10,8.78
-U31_0717,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.88e-10,8.92
-U31_0718,04. Defense Radar JPDA 32v,False,3.08e+00,True,9.06e-10,8.42
-U31_0719,04. Defense Radar JPDA 32v,False,2.23e+00,True,1.77e-10,8.49
-U31_0720,04. Defense Radar JPDA 32v,False,2.13e+00,True,1.46e-10,8.91
-U31_0721,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.72e-09,8.12
-U31_0722,04. Defense Radar JPDA 32v,True,4.11e-10,True,2.07e-11,8.25
-U31_0723,04. Defense Radar JPDA 32v,False,1.82e+00,True,1.46e-10,9.00
-U31_0724,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.25e-07,7.80
-U31_0725,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.73e-08,8.64
-U31_0726,04. Defense Radar JPDA 32v,False,2.67e+00,True,4.35e-07,7.52
-U31_0727,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.48e-09,7.64
-U31_0728,04. Defense Radar JPDA 32v,False,2.01e+00,True,3.88e-10,8.22
+U31_0667,04. Defense Radar JPDA 32v,False,3.04e+00,True,5.94e-10,8.44
+U31_0668,04. Defense Radar JPDA 32v,False,2.50e+00,True,4.29e-10,8.72
+U31_0669,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.06e-10,10.11
+U31_0670,04. Defense Radar JPDA 32v,False,2.70e+00,True,2.93e-09,8.89
+U31_0671,04. Defense Radar JPDA 32v,False,3.07e+00,True,5.10e-08,8.69
+U31_0672,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.16e-10,9.41
+U31_0673,04. Defense Radar JPDA 32v,False,3.05e+00,True,9.66e-11,9.60
+U31_0674,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.18e-09,8.43
+U31_0675,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.49e-10,8.50
+U31_0676,04. Defense Radar JPDA 32v,False,3.09e+00,True,8.49e-11,8.40
+U31_0677,04. Defense Radar JPDA 32v,False,2.81e+00,True,5.00e-11,8.79
+U31_0678,04. Defense Radar JPDA 32v,False,3.10e+00,True,8.67e-10,7.56
+U31_0679,04. Defense Radar JPDA 32v,False,2.77e+00,True,7.45e-11,8.33
+U31_0680,04. Defense Radar JPDA 32v,False,3.09e+00,True,7.19e-09,9.06
+U31_0681,04. Defense Radar JPDA 32v,False,3.09e+00,True,4.79e-09,8.30
+U31_0682,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.30e-09,8.30
+U31_0683,04. Defense Radar JPDA 32v,False,3.08e+00,True,6.27e-09,7.50
+U31_0684,04. Defense Radar JPDA 32v,False,3.07e+00,True,8.65e-10,8.59
+U31_0685,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.77e-10,7.49
+U31_0686,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.75e-10,7.60
+U31_0687,04. Defense Radar JPDA 32v,False,2.98e+00,True,5.62e-10,8.29
+U31_0688,04. Defense Radar JPDA 32v,False,2.82e+00,True,2.32e-09,8.20
+U31_0689,04. Defense Radar JPDA 32v,True,1.50e-10,True,5.20e-10,7.53
+U31_0690,04. Defense Radar JPDA 32v,False,3.08e+00,True,6.46e-10,8.47
+U31_0691,04. Defense Radar JPDA 32v,True,1.86e-10,True,2.63e-10,7.38
+U31_0692,04. Defense Radar JPDA 32v,False,3.03e+00,True,2.33e-10,8.37
+U31_0693,04. Defense Radar JPDA 32v,False,2.33e+00,True,1.55e-09,8.28
+U31_0694,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.78e-09,8.25
+U31_0695,04. Defense Radar JPDA 32v,False,3.05e+00,True,3.89e-10,9.68
+U31_0696,04. Defense Radar JPDA 32v,False,3.10e+00,True,4.99e-09,8.97
+U31_0697,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.33e-09,7.82
+U31_0698,04. Defense Radar JPDA 32v,True,2.62e-09,True,7.06e-11,8.04
+U31_0699,04. Defense Radar JPDA 32v,False,2.06e+00,True,3.42e-10,8.62
+U31_0700,04. Defense Radar JPDA 32v,False,3.10e+00,True,2.69e-07,7.64
+U31_0701,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.64e-10,9.18
+U31_0702,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.78e-10,8.85
+U31_0703,04. Defense Radar JPDA 32v,False,2.51e+00,True,2.32e-10,8.82
+U31_0704,04. Defense Radar JPDA 32v,False,3.08e+00,True,5.48e-10,9.73
+U31_0705,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.61e-10,9.45
+U31_0706,04. Defense Radar JPDA 32v,False,2.77e+00,True,6.96e-11,8.41
+U31_0707,04. Defense Radar JPDA 32v,True,4.08e-10,True,3.73e-11,8.31
+U31_0708,04. Defense Radar JPDA 32v,False,3.09e+00,True,6.22e-10,9.22
+U31_0709,04. Defense Radar JPDA 32v,False,3.03e+00,True,3.82e-09,7.62
+U31_0710,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.09e-10,8.44
+U31_0711,04. Defense Radar JPDA 32v,False,3.10e+00,True,1.30e-08,8.20
+U31_0712,04. Defense Radar JPDA 32v,False,3.07e+00,True,6.32e-07,8.66
+U31_0713,04. Defense Radar JPDA 32v,False,2.57e+00,True,6.75e-08,8.43
+U31_0714,04. Defense Radar JPDA 32v,False,3.05e+00,True,1.60e-10,9.60
+U31_0715,04. Defense Radar JPDA 32v,False,3.08e+00,True,5.57e-08,8.91
+U31_0716,04. Defense Radar JPDA 32v,False,2.44e+00,True,1.44e-10,9.02
+U31_0717,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.88e-10,9.15
+U31_0718,04. Defense Radar JPDA 32v,False,3.08e+00,True,9.06e-10,7.74
+U31_0719,04. Defense Radar JPDA 32v,False,2.23e+00,True,1.77e-10,8.83
+U31_0720,04. Defense Radar JPDA 32v,False,2.13e+00,True,1.46e-10,8.37
+U31_0721,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.72e-09,7.56
+U31_0722,04. Defense Radar JPDA 32v,True,4.11e-10,True,2.07e-11,8.02
+U31_0723,04. Defense Radar JPDA 32v,False,1.82e+00,True,1.46e-10,8.97
+U31_0724,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.25e-07,8.31
+U31_0725,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.73e-08,8.33
+U31_0726,04. Defense Radar JPDA 32v,False,2.67e+00,True,4.35e-07,8.38
+U31_0727,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.48e-09,7.92
+U31_0728,04. Defense Radar JPDA 32v,False,2.01e+00,True,3.88e-10,9.19
 U31_0729,04. Defense Radar JPDA 32v,False,2.69e+00,True,1.94e-10,8.29
-U31_0730,04. Defense Radar JPDA 32v,False,3.02e+00,True,9.43e-11,7.80
-U31_0731,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.70e-06,7.97
-U31_0732,04. Defense Radar JPDA 32v,False,3.06e+00,True,8.92e-09,9.23
-U31_0733,04. Defense Radar JPDA 32v,False,1.95e+00,True,2.39e-10,7.87
-U31_0734,04. Defense Radar JPDA 32v,False,3.07e+00,True,9.16e-10,8.71
-U31_0735,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.59e-10,8.93
-U31_0736,04. Defense Radar JPDA 32v,True,9.90e-11,True,4.54e-10,7.50
-U31_0737,04. Defense Radar JPDA 32v,False,3.10e+00,True,3.24e-10,9.76
-U31_0738,04. Defense Radar JPDA 32v,False,3.07e+00,True,4.70e-09,8.29
-U31_0739,04. Defense Radar JPDA 32v,False,2.65e+00,True,3.42e-10,8.99
-U31_0740,04. Defense Radar JPDA 32v,False,3.01e+00,True,2.83e-08,8.30
-U31_0741,04. Defense Radar JPDA 32v,True,4.79e-10,True,1.46e-10,7.81
-U31_0742,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.14e-06,8.53
-U31_0743,04. Defense Radar JPDA 32v,False,2.27e+00,True,2.33e-10,8.11
-U31_0744,04. Defense Radar JPDA 32v,False,3.06e+00,True,2.76e-10,8.46
-U31_0745,04. Defense Radar JPDA 32v,False,3.01e+00,True,6.14e-09,8.47
-U31_0746,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.44e-09,8.53
-U31_0747,04. Defense Radar JPDA 32v,False,2.58e+00,True,2.37e-10,8.33
-U31_0748,04. Defense Radar JPDA 32v,False,3.01e+00,True,5.36e-08,9.37
-U31_0749,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.87e-10,8.52
-U31_0750,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.20e-08,8.17
-U31_0751,04. Defense Radar JPDA 32v,False,3.06e+00,True,3.95e-09,7.77
-U31_0752,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.56e-10,8.56
-U31_0753,04. Defense Radar JPDA 32v,True,9.29e-11,True,7.84e-09,7.80
-U31_0754,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.12e-10,7.86
-U31_0755,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.03e-10,8.46
-U31_0756,04. Defense Radar JPDA 32v,False,3.02e+00,True,9.93e-09,8.26
-U31_0757,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.37e-10,8.05
+U31_0730,04. Defense Radar JPDA 32v,False,3.02e+00,True,9.43e-11,7.76
+U31_0731,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.70e-06,7.56
+U31_0732,04. Defense Radar JPDA 32v,False,3.06e+00,True,8.92e-09,8.61
+U31_0733,04. Defense Radar JPDA 32v,False,1.95e+00,True,2.39e-10,7.62
+U31_0734,04. Defense Radar JPDA 32v,False,3.07e+00,True,9.16e-10,8.85
+U31_0735,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.59e-10,9.37
+U31_0736,04. Defense Radar JPDA 32v,True,9.90e-11,True,4.54e-10,8.09
+U31_0737,04. Defense Radar JPDA 32v,False,3.10e+00,True,3.24e-10,10.01
+U31_0738,04. Defense Radar JPDA 32v,False,3.07e+00,True,4.70e-09,8.62
+U31_0739,04. Defense Radar JPDA 32v,False,2.65e+00,True,3.42e-10,10.07
+U31_0740,04. Defense Radar JPDA 32v,False,3.01e+00,True,2.83e-08,8.83
+U31_0741,04. Defense Radar JPDA 32v,True,4.79e-10,True,1.46e-10,8.08
+U31_0742,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.14e-06,9.01
+U31_0743,04. Defense Radar JPDA 32v,False,2.27e+00,True,2.33e-10,7.78
+U31_0744,04. Defense Radar JPDA 32v,False,3.06e+00,True,2.76e-10,8.62
+U31_0745,04. Defense Radar JPDA 32v,False,3.01e+00,True,6.14e-09,8.86
+U31_0746,04. Defense Radar JPDA 32v,False,3.09e+00,True,2.44e-09,8.87
+U31_0747,04. Defense Radar JPDA 32v,False,2.58e+00,True,2.37e-10,9.73
+U31_0748,04. Defense Radar JPDA 32v,False,3.01e+00,True,5.36e-08,10.49
+U31_0749,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.87e-10,8.79
+U31_0750,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.20e-08,7.97
+U31_0751,04. Defense Radar JPDA 32v,False,3.06e+00,True,3.95e-09,7.56
+U31_0752,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.56e-10,8.18
+U31_0753,04. Defense Radar JPDA 32v,True,9.29e-11,True,7.84e-09,7.53
+U31_0754,04. Defense Radar JPDA 32v,False,3.03e+00,True,1.12e-10,7.59
+U31_0755,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.03e-10,8.12
+U31_0756,04. Defense Radar JPDA 32v,False,3.02e+00,True,9.93e-09,8.17
+U31_0757,04. Defense Radar JPDA 32v,False,3.06e+00,True,4.37e-10,7.52
 U31_0758,04. Defense Radar JPDA 32v,False,7.54e-01,True,6.85e-11,8.27
-U31_0759,04. Defense Radar JPDA 32v,False,2.52e+00,True,3.08e-09,8.81
-U31_0760,04. Defense Radar JPDA 32v,False,2.27e+00,True,6.05e-10,8.97
-U31_0761,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.57e-09,7.62
-U31_0762,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.18e-10,8.68
-U31_0763,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.92e-10,8.68
-U31_0764,04. Defense Radar JPDA 32v,False,3.02e+00,True,1.02e-06,8.79
-U31_0765,04. Defense Radar JPDA 32v,False,3.09e+00,True,4.11e-09,8.46
-U31_0766,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.03e-10,8.26
-U31_0767,04. Defense Radar JPDA 32v,False,2.97e+00,True,1.96e-08,7.52
+U31_0759,04. Defense Radar JPDA 32v,False,2.52e+00,True,3.08e-09,8.36
+U31_0760,04. Defense Radar JPDA 32v,False,2.27e+00,True,6.05e-10,8.35
+U31_0761,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.57e-09,7.53
+U31_0762,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.18e-10,8.46
+U31_0763,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.92e-10,8.28
+U31_0764,04. Defense Radar JPDA 32v,False,3.02e+00,True,1.02e-06,8.38
+U31_0765,04. Defense Radar JPDA 32v,False,3.09e+00,True,4.11e-09,8.29
+U31_0766,04. Defense Radar JPDA 32v,False,3.09e+00,True,3.03e-10,8.32
+U31_0767,04. Defense Radar JPDA 32v,False,2.97e+00,True,1.96e-08,7.43
 U31_0768,04. Defense Radar JPDA 32v,False,3.09e+00,True,1.25e-10,8.21
-U31_0769,04. Defense Radar JPDA 32v,False,3.07e+00,True,9.64e-10,7.51
-U31_0770,04. Defense Radar JPDA 32v,True,1.91e-10,True,2.71e-10,7.36
-U31_0771,04. Defense Radar JPDA 32v,False,3.06e+00,True,5.24e-10,8.68
-U31_0772,04. Defense Radar JPDA 32v,False,2.81e+00,True,5.55e-10,8.77
-U31_0773,04. Defense Radar JPDA 32v,False,3.01e+00,True,4.52e-10,8.18
-U31_0774,04. Defense Radar JPDA 32v,True,1.61e-10,True,2.24e-10,7.73
-U31_0775,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.29e-09,8.26
-U31_0776,04. Defense Radar JPDA 32v,False,2.55e+00,True,4.26e-10,8.16
-U31_0777,04. Defense Radar JPDA 32v,False,2.75e+00,True,1.65e-09,7.51
-U31_0778,04. Defense Radar JPDA 32v,False,2.89e+00,True,2.60e-10,8.28
-U31_0779,04. Defense Radar JPDA 32v,False,3.02e+00,True,3.26e-08,8.31
-U31_0780,04. Defense Radar JPDA 32v,False,3.92e-04,True,6.10e-10,7.48
-U31_0781,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.33e-10,8.83
-U31_0782,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.07e-10,8.44
-U31_0783,04. Defense Radar JPDA 32v,False,3.00e+00,True,1.29e-10,8.39
-U31_0784,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.21e-08,8.24
-U31_0785,04. Defense Radar JPDA 32v,False,2.10e+00,True,2.60e-07,7.52
-U31_0786,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.21e-08,7.51
-U31_0787,04. Defense Radar JPDA 32v,False,3.06e+00,True,3.71e-10,8.35
-U31_0788,04. Defense Radar JPDA 32v,False,3.02e+00,True,1.76e-08,8.41
-U31_0789,04. Defense Radar JPDA 32v,False,3.03e+00,True,2.02e-08,7.48
-U31_0790,04. Defense Radar JPDA 32v,False,3.00e+00,True,5.40e-10,8.38
-U31_0791,04. Defense Radar JPDA 32v,False,3.04e+00,True,7.93e-10,8.30
-U31_0792,04. Defense Radar JPDA 32v,False,3.10e+00,True,5.43e-09,7.76
-U31_0793,04. Defense Radar JPDA 32v,False,3.05e+00,True,5.80e-10,8.18
-U31_0794,04. Defense Radar JPDA 32v,False,3.07e+00,True,5.32e-10,8.21
-U31_0795,04. Defense Radar JPDA 32v,False,3.07e+00,True,3.23e-10,8.20
-U31_0796,04. Defense Radar JPDA 32v,False,3.04e+00,True,2.95e-10,8.25
-U31_0797,04. Defense Radar JPDA 32v,False,3.08e+00,True,4.64e-10,8.23
-U31_0798,04. Defense Radar JPDA 32v,False,1.44e+00,True,2.41e-09,6.84
-U31_0799,04. Defense Radar JPDA 32v,False,2.71e+00,True,6.46e-09,7.62
-U31_0800,05. IEKF Poursuite 10g,False,2.32e+01,True,5.97e-01,4.40
-U31_0801,05. IEKF Poursuite 10g,False,4.19e+01,True,1.68e-01,3.53
+U31_0769,04. Defense Radar JPDA 32v,False,3.07e+00,True,9.64e-10,7.60
+U31_0770,04. Defense Radar JPDA 32v,True,1.91e-10,True,2.71e-10,8.58
+U31_0771,04. Defense Radar JPDA 32v,False,3.06e+00,True,5.24e-10,8.61
+U31_0772,04. Defense Radar JPDA 32v,False,2.81e+00,True,5.55e-10,8.97
+U31_0773,04. Defense Radar JPDA 32v,False,3.01e+00,True,4.52e-10,9.09
+U31_0774,04. Defense Radar JPDA 32v,True,1.61e-10,True,2.24e-10,7.70
+U31_0775,04. Defense Radar JPDA 32v,False,3.04e+00,True,3.29e-09,9.74
+U31_0776,04. Defense Radar JPDA 32v,False,2.55e+00,True,4.26e-10,8.85
+U31_0777,04. Defense Radar JPDA 32v,False,2.75e+00,True,1.65e-09,8.38
+U31_0778,04. Defense Radar JPDA 32v,False,2.89e+00,True,2.60e-10,8.54
+U31_0779,04. Defense Radar JPDA 32v,False,3.02e+00,True,3.26e-08,8.43
+U31_0780,04. Defense Radar JPDA 32v,False,3.92e-04,True,6.10e-10,7.72
+U31_0781,04. Defense Radar JPDA 32v,False,3.08e+00,True,1.33e-10,8.31
+U31_0782,04. Defense Radar JPDA 32v,False,3.07e+00,True,2.07e-10,8.30
+U31_0783,04. Defense Radar JPDA 32v,False,3.00e+00,True,1.29e-10,8.62
+U31_0784,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.21e-08,9.66
+U31_0785,04. Defense Radar JPDA 32v,False,2.10e+00,True,2.60e-07,7.82
+U31_0786,04. Defense Radar JPDA 32v,False,3.08e+00,True,2.21e-08,8.69
+U31_0787,04. Defense Radar JPDA 32v,False,3.06e+00,True,3.71e-10,9.25
+U31_0788,04. Defense Radar JPDA 32v,False,3.02e+00,True,1.76e-08,8.86
+U31_0789,04. Defense Radar JPDA 32v,False,3.03e+00,True,2.02e-08,8.36
+U31_0790,04. Defense Radar JPDA 32v,False,3.00e+00,True,5.40e-10,8.77
+U31_0791,04. Defense Radar JPDA 32v,False,3.04e+00,True,7.93e-10,8.48
+U31_0792,04. Defense Radar JPDA 32v,False,3.10e+00,True,5.43e-09,7.80
+U31_0793,04. Defense Radar JPDA 32v,False,3.05e+00,True,5.80e-10,8.45
+U31_0794,04. Defense Radar JPDA 32v,False,3.07e+00,True,5.32e-10,8.72
+U31_0795,04. Defense Radar JPDA 32v,False,3.07e+00,True,3.23e-10,8.77
+U31_0796,04. Defense Radar JPDA 32v,False,3.04e+00,True,2.95e-10,8.52
+U31_0797,04. Defense Radar JPDA 32v,False,3.08e+00,True,4.64e-10,8.26
+U31_0798,04. Defense Radar JPDA 32v,False,1.44e+00,True,2.41e-09,6.86
+U31_0799,04. Defense Radar JPDA 32v,False,2.71e+00,True,6.46e-09,7.75
+U31_0800,05. IEKF Poursuite 10g,False,2.32e+01,True,5.97e-01,4.46
+U31_0801,05. IEKF Poursuite 10g,False,4.19e+01,True,1.68e-01,3.44
 U31_0802,05. IEKF Poursuite 10g,False,2.47e+01,True,1.58e-01,3.37
-U31_0803,05. IEKF Poursuite 10g,False,4.26e+01,True,3.19e-01,3.71
-U31_0804,05. IEKF Poursuite 10g,False,9.85e+00,True,8.60e-01,2.60
-U31_0805,05. IEKF Poursuite 10g,False,3.07e+00,True,3.86e-01,3.76
-U31_0806,05. IEKF Poursuite 10g,False,4.09e+00,True,3.94e-02,2.52
-U31_0807,05. IEKF Poursuite 10g,False,1.37e+01,True,6.83e-01,3.90
-U31_0808,05. IEKF Poursuite 10g,False,3.07e+00,True,1.85e-01,2.69
-U31_0809,05. IEKF Poursuite 10g,False,2.18e+01,True,3.59e-01,3.56
-U31_0810,05. IEKF Poursuite 10g,False,3.94e+00,True,3.23e-01,2.79
-U31_0811,05. IEKF Poursuite 10g,False,2.54e+01,True,2.61e-01,4.36
-U31_0812,05. IEKF Poursuite 10g,False,3.97e+01,True,2.02e-01,3.39
-U31_0813,05. IEKF Poursuite 10g,False,5.59e+00,True,8.82e-02,2.75
-U31_0814,05. IEKF Poursuite 10g,False,5.48e+00,True,2.97e-01,3.45
-U31_0815,05. IEKF Poursuite 10g,False,8.76e+00,True,2.60e-01,3.49
-U31_0816,05. IEKF Poursuite 10g,False,1.46e+01,True,8.71e-01,3.34
-U31_0817,05. IEKF Poursuite 10g,False,3.43e+00,True,2.74e-01,2.95
+U31_0803,05. IEKF Poursuite 10g,False,4.26e+01,True,3.19e-01,3.42
+U31_0804,05. IEKF Poursuite 10g,False,9.85e+00,True,8.60e-01,2.59
+U31_0805,05. IEKF Poursuite 10g,False,3.07e+00,True,3.86e-01,3.50
+U31_0806,05. IEKF Poursuite 10g,False,4.09e+00,True,3.94e-02,2.57
+U31_0807,05. IEKF Poursuite 10g,False,1.37e+01,True,6.83e-01,3.42
+U31_0808,05. IEKF Poursuite 10g,False,3.07e+00,True,1.85e-01,2.54
+U31_0809,05. IEKF Poursuite 10g,False,2.18e+01,True,3.59e-01,4.15
+U31_0810,05. IEKF Poursuite 10g,False,3.94e+00,True,3.23e-01,2.61
+U31_0811,05. IEKF Poursuite 10g,False,2.54e+01,True,2.61e-01,4.25
+U31_0812,05. IEKF Poursuite 10g,False,3.97e+01,True,2.02e-01,3.55
+U31_0813,05. IEKF Poursuite 10g,False,5.59e+00,True,8.82e-02,2.76
+U31_0814,05. IEKF Poursuite 10g,False,5.48e+00,True,2.97e-01,3.47
+U31_0815,05. IEKF Poursuite 10g,False,8.76e+00,True,2.60e-01,3.37
+U31_0816,05. IEKF Poursuite 10g,False,1.46e+01,True,8.71e-01,3.40
+U31_0817,05. IEKF Poursuite 10g,False,3.43e+00,True,2.74e-01,2.59
 U31_0818,05. IEKF Poursuite 10g,False,2.19e+00,True,3.32e-01,2.58
-U31_0819,05. IEKF Poursuite 10g,False,1.61e+01,True,9.20e-01,3.46
-U31_0820,05. IEKF Poursuite 10g,False,3.74e+01,True,1.80e-01,3.50
-U31_0821,05. IEKF Poursuite 10g,False,1.55e+01,True,5.44e-01,3.50
-U31_0822,05. IEKF Poursuite 10g,False,1.80e+00,True,1.42e-01,2.82
-U31_0823,05. IEKF Poursuite 10g,False,1.93e+01,True,2.73e-01,3.37
-U31_0824,05. IEKF Poursuite 10g,False,1.54e+01,True,5.57e-01,3.34
-U31_0825,05. IEKF Poursuite 10g,False,2.25e+01,True,1.51e-01,3.42
-U31_0826,05. IEKF Poursuite 10g,False,3.01e+01,True,9.07e-01,3.43
-U31_0827,05. IEKF Poursuite 10g,False,1.65e+01,True,1.29e-01,3.36
-U31_0828,05. IEKF Poursuite 10g,False,2.72e+01,True,4.40e-01,3.33
-U31_0829,05. IEKF Poursuite 10g,False,5.15e+00,True,3.30e-01,2.55
-U31_0830,05. IEKF Poursuite 10g,False,4.48e+00,True,3.65e-02,2.49
-U31_0831,05. IEKF Poursuite 10g,False,1.97e+01,True,3.88e-01,3.39
-U31_0832,05. IEKF Poursuite 10g,False,4.55e+00,True,2.45e-01,2.53
-U31_0833,05. IEKF Poursuite 10g,False,2.30e+01,True,3.74e-01,3.34
-U31_0834,05. IEKF Poursuite 10g,False,5.17e+00,True,3.96e-01,2.62
-U31_0835,05. IEKF Poursuite 10g,False,2.42e+01,True,6.06e-01,3.31
-U31_0836,05. IEKF Poursuite 10g,False,1.31e+01,True,6.20e-01,2.56
-U31_0837,05. IEKF Poursuite 10g,False,9.34e+00,True,6.08e-01,2.55
-U31_0838,05. IEKF Poursuite 10g,False,1.34e+01,True,3.45e-01,2.51
-U31_0839,05. IEKF Poursuite 10g,False,2.21e+01,True,2.62e-01,2.53
-U31_0840,05. IEKF Poursuite 10g,False,2.83e+01,True,4.46e-01,3.32
-U31_0841,05. IEKF Poursuite 10g,False,2.61e+01,True,2.66e-01,3.30
-U31_0842,05. IEKF Poursuite 10g,False,2.36e+01,True,2.05e-01,3.35
-U31_0843,05. IEKF Poursuite 10g,False,3.06e+01,True,8.75e-01,3.36
-U31_0844,05. IEKF Poursuite 10g,False,2.38e+01,True,2.78e-01,3.38
-U31_0845,05. IEKF Poursuite 10g,False,4.35e+01,True,1.18e-01,3.35
-U31_0846,05. IEKF Poursuite 10g,False,1.08e+01,True,1.91e-01,3.36
-U31_0847,05. IEKF Poursuite 10g,True,6.17e-01,True,2.66e-01,2.51
-U31_0848,05. IEKF Poursuite 10g,False,3.16e+00,True,1.66e-02,2.53
-U31_0849,05. IEKF Poursuite 10g,False,1.94e+01,True,7.49e-01,3.32
-U31_0850,05. IEKF Poursuite 10g,False,2.98e+01,True,1.19e-01,3.36
-U31_0851,05. IEKF Poursuite 10g,False,1.40e+01,True,6.33e-02,3.33
-U31_0852,05. IEKF Poursuite 10g,False,2.27e+01,True,3.16e-01,3.40
-U31_0853,05. IEKF Poursuite 10g,False,8.68e+00,True,3.39e-01,4.22
-U31_0854,05. IEKF Poursuite 10g,False,2.29e+01,True,1.61e-01,3.37
-U31_0855,05. IEKF Poursuite 10g,False,3.21e+01,True,3.90e-01,3.33
-U31_0856,05. IEKF Poursuite 10g,False,3.00e+00,True,1.78e-01,2.57
-U31_0857,05. IEKF Poursuite 10g,False,2.86e+00,True,1.96e-01,2.55
-U31_0858,05. IEKF Poursuite 10g,False,1.14e+01,True,2.13e-01,2.52
-U31_0859,05. IEKF Poursuite 10g,False,7.61e+00,True,1.65e-01,2.57
-U31_0860,05. IEKF Poursuite 10g,False,4.29e+00,True,1.86e-01,2.52
-U31_0861,05. IEKF Poursuite 10g,False,2.70e+01,True,4.93e-01,3.32
-U31_0862,05. IEKF Poursuite 10g,False,4.14e+01,True,7.75e-02,4.21
-U31_0863,05. IEKF Poursuite 10g,False,4.79e+01,True,1.53e-01,3.37
-U31_0864,05. IEKF Poursuite 10g,False,1.38e+01,True,3.08e-01,4.17
-U31_0865,05. IEKF Poursuite 10g,False,4.30e+01,True,5.70e-01,3.34
-U31_0866,05. IEKF Poursuite 10g,False,5.23e+00,True,1.72e-01,2.52
-U31_0867,05. IEKF Poursuite 10g,False,1.48e+01,True,1.98e-01,3.36
-U31_0868,05. IEKF Poursuite 10g,False,7.38e+00,True,4.98e-01,2.53
-U31_0869,05. IEKF Poursuite 10g,False,1.60e+01,True,4.02e-01,3.29
-U31_0870,05. IEKF Poursuite 10g,False,3.05e+01,True,9.30e-02,4.97
-U31_0871,05. IEKF Poursuite 10g,False,2.19e+01,True,4.39e-01,3.40
-U31_0872,05. IEKF Poursuite 10g,False,1.48e+01,True,5.06e-01,3.34
-U31_0873,05. IEKF Poursuite 10g,False,3.99e+01,True,1.07e-01,4.15
-U31_0874,05. IEKF Poursuite 10g,False,1.87e+01,True,3.92e-01,3.34
-U31_0875,05. IEKF Poursuite 10g,False,4.12e+00,True,1.36e-01,2.51
-U31_0876,05. IEKF Poursuite 10g,False,8.46e+00,True,5.81e-01,2.52
-U31_0877,05. IEKF Poursuite 10g,False,1.18e+01,True,2.41e-01,3.31
-U31_0878,05. IEKF Poursuite 10g,False,1.61e+00,True,4.60e-01,2.54
-U31_0879,05. IEKF Poursuite 10g,False,7.25e+00,True,1.90e-01,2.51
-U31_0880,05. IEKF Poursuite 10g,False,1.66e+01,True,4.27e-01,3.40
-U31_0881,05. IEKF Poursuite 10g,False,1.12e+01,True,8.31e-02,3.36
-U31_0882,05. IEKF Poursuite 10g,False,1.94e+01,True,3.65e-01,3.31
-U31_0883,05. IEKF Poursuite 10g,False,3.76e+01,True,2.30e-01,3.32
-U31_0884,05. IEKF Poursuite 10g,False,3.45e+01,True,1.42e-01,3.32
-U31_0885,05. IEKF Poursuite 10g,False,2.85e+01,True,3.58e-01,3.37
-U31_0886,05. IEKF Poursuite 10g,False,1.80e+01,True,5.28e-01,3.32
-U31_0887,05. IEKF Poursuite 10g,False,6.09e+00,True,1.90e-01,2.51
-U31_0888,05. IEKF Poursuite 10g,False,1.46e+01,True,3.59e-01,3.34
-U31_0889,05. IEKF Poursuite 10g,False,1.25e+01,True,5.85e-01,3.35
-U31_0890,05. IEKF Poursuite 10g,False,2.19e+01,True,8.16e-01,3.47
-U31_0891,05. IEKF Poursuite 10g,False,2.29e+01,True,6.92e-01,4.91
-U31_0892,05. IEKF Poursuite 10g,False,2.49e+01,True,1.24e-01,3.37
-U31_0893,05. IEKF Poursuite 10g,False,9.02e+00,True,3.79e-01,2.49
-U31_0894,05. IEKF Poursuite 10g,False,1.56e+01,True,5.34e-01,3.33
-U31_0895,05. IEKF Poursuite 10g,False,9.28e+00,True,2.03e-01,2.49
-U31_0896,05. IEKF Poursuite 10g,False,3.65e+00,True,2.90e-01,2.49
-U31_0897,05. IEKF Poursuite 10g,False,2.84e+01,True,2.79e-01,3.32
-U31_0898,05. IEKF Poursuite 10g,False,2.48e+01,True,2.18e-01,3.34
-U31_0899,05. IEKF Poursuite 10g,False,2.50e+01,True,4.98e-01,3.32
-U31_0900,05. IEKF Poursuite 10g,False,1.77e+01,True,1.82e-01,3.29
-U31_0901,05. IEKF Poursuite 10g,False,1.43e+01,True,3.20e-01,3.32
-U31_0902,05. IEKF Poursuite 10g,False,1.73e+01,True,4.02e-01,3.32
-U31_0903,05. IEKF Poursuite 10g,False,3.83e+01,True,2.59e-01,3.31
-U31_0904,05. IEKF Poursuite 10g,False,4.06e+00,True,1.74e-01,2.51
-U31_0905,05. IEKF Poursuite 10g,True,3.01e-01,True,1.08e-01,2.51
-U31_0906,05. IEKF Poursuite 10g,False,1.73e+01,True,1.20e-01,3.30
-U31_0907,05. IEKF Poursuite 10g,False,1.81e+01,True,8.24e-01,7.38
-U31_0908,05. IEKF Poursuite 10g,False,1.12e+01,True,4.88e-01,3.34
-U31_0909,05. IEKF Poursuite 10g,False,1.77e+01,True,4.16e-01,3.30
-U31_0910,05. IEKF Poursuite 10g,False,2.63e+01,True,2.28e-02,3.28
-U31_0911,05. IEKF Poursuite 10g,False,2.50e+00,True,4.62e-01,2.48
-U31_0912,05. IEKF Poursuite 10g,False,8.38e+00,True,3.25e-01,2.51
-U31_0913,05. IEKF Poursuite 10g,False,6.04e+00,True,6.52e-01,4.93
-U31_0914,05. IEKF Poursuite 10g,False,2.42e+01,True,6.21e-01,3.30
-U31_0915,05. IEKF Poursuite 10g,False,5.91e+00,True,2.44e-01,3.37
-U31_0916,05. IEKF Poursuite 10g,False,2.90e+01,True,4.25e-01,3.34
-U31_0917,05. IEKF Poursuite 10g,False,5.37e+00,True,2.45e-01,2.54
-U31_0918,05. IEKF Poursuite 10g,False,1.53e+01,True,5.38e-01,2.57
-U31_0919,05. IEKF Poursuite 10g,False,1.68e+01,True,5.96e-02,3.29
-U31_0920,05. IEKF Poursuite 10g,False,5.46e+00,True,3.32e-01,2.51
-U31_0921,05. IEKF Poursuite 10g,False,1.32e+01,True,1.41e-01,3.36
-U31_0922,05. IEKF Poursuite 10g,False,2.17e+01,True,5.50e-01,3.32
-U31_0923,05. IEKF Poursuite 10g,False,5.59e+00,True,1.93e-01,2.54
-U31_0924,05. IEKF Poursuite 10g,False,2.45e+01,True,2.16e-01,3.36
-U31_0925,05. IEKF Poursuite 10g,False,9.84e+00,True,5.05e-01,2.56
-U31_0926,05. IEKF Poursuite 10g,False,2.35e+01,True,6.22e-01,3.30
-U31_0927,05. IEKF Poursuite 10g,False,1.73e+01,True,1.32e-01,3.32
-U31_0928,05. IEKF Poursuite 10g,False,9.90e+00,True,2.56e-01,2.53
-U31_0929,05. IEKF Poursuite 10g,False,3.48e+01,True,1.06e-01,3.33
-U31_0930,05. IEKF Poursuite 10g,True,6.28e-01,True,1.44e-01,2.47
-U31_0931,05. IEKF Poursuite 10g,False,2.00e+01,True,3.80e-01,3.33
-U31_0932,05. IEKF Poursuite 10g,True,1.33e+00,True,9.41e-02,2.50
-U31_0933,05. IEKF Poursuite 10g,False,1.77e+01,True,6.28e-01,3.37
-U31_0934,05. IEKF Poursuite 10g,False,6.30e+00,True,2.58e-01,2.54
-U31_0935,05. IEKF Poursuite 10g,False,3.63e+01,True,4.24e-01,3.34
-U31_0936,05. IEKF Poursuite 10g,False,1.99e+01,True,1.17e-01,3.27
-U31_0937,05. IEKF Poursuite 10g,False,2.47e+01,True,4.81e-01,7.35
-U31_0938,05. IEKF Poursuite 10g,False,6.63e+00,True,1.42e-01,2.52
-U31_0939,05. IEKF Poursuite 10g,False,1.03e+01,True,2.35e-01,3.30
-U31_0940,05. IEKF Poursuite 10g,True,1.41e+00,True,4.74e-01,2.55
-U31_0941,05. IEKF Poursuite 10g,True,1.34e+00,True,2.63e-01,2.54
-U31_0942,05. IEKF Poursuite 10g,False,3.23e+00,True,1.07e-01,2.49
-U31_0943,05. IEKF Poursuite 10g,False,1.65e+01,True,4.35e-01,3.29
-U31_0944,05. IEKF Poursuite 10g,False,2.90e+01,True,4.05e-01,3.36
-U31_0945,05. IEKF Poursuite 10g,False,8.19e+00,True,4.30e-01,2.49
-U31_0946,05. IEKF Poursuite 10g,False,2.12e+01,True,4.48e-01,3.29
-U31_0947,05. IEKF Poursuite 10g,False,3.11e+01,True,2.50e-01,3.33
-U31_0948,05. IEKF Poursuite 10g,False,6.92e+00,True,1.19e-01,2.48
-U31_0949,05. IEKF Poursuite 10g,False,2.12e+01,True,3.25e-01,3.30
-U31_0950,05. IEKF Poursuite 10g,False,1.48e+01,True,2.60e-01,3.31
-U31_0951,05. IEKF Poursuite 10g,False,1.97e+01,True,1.42e-01,3.29
-U31_0952,05. IEKF Poursuite 10g,False,3.33e+01,True,2.89e-01,3.30
-U31_0953,05. IEKF Poursuite 10g,False,9.19e+00,True,3.71e-01,4.22
-U31_0954,05. IEKF Poursuite 10g,False,6.84e+00,True,4.93e-02,3.31
-U31_0955,05. IEKF Poursuite 10g,False,1.87e+01,True,1.98e-01,3.31
-U31_0956,05. IEKF Poursuite 10g,False,3.19e+00,True,2.53e-01,2.48
-U31_0957,05. IEKF Poursuite 10g,False,1.88e+01,True,4.32e-01,3.33
-U31_0958,05. IEKF Poursuite 10g,False,3.08e+01,True,2.63e-01,3.30
-U31_0959,05. IEKF Poursuite 10g,False,3.95e+01,True,3.60e-01,3.38
-U31_0960,05. IEKF Poursuite 10g,False,4.71e+00,True,2.93e-01,2.50
-U31_0961,05. IEKF Poursuite 10g,False,8.23e+00,True,1.01e-01,3.59
-U31_0962,05. IEKF Poursuite 10g,False,3.39e+01,True,2.59e-01,3.39
-U31_0963,05. IEKF Poursuite 10g,False,1.42e+01,True,2.87e-01,3.48
-U31_0964,05. IEKF Poursuite 10g,False,2.85e+01,True,3.66e-01,3.34
-U31_0965,05. IEKF Poursuite 10g,False,2.36e+01,True,7.92e-02,3.72
-U31_0966,05. IEKF Poursuite 10g,False,1.58e+01,True,6.12e-01,3.61
-U31_0967,05. IEKF Poursuite 10g,False,4.35e+01,True,2.04e-01,3.65
-U31_0968,05. IEKF Poursuite 10g,False,7.86e+00,True,1.21e-01,2.58
-U31_0969,05. IEKF Poursuite 10g,True,9.00e-01,True,1.72e-01,3.46
-U31_0970,05. IEKF Poursuite 10g,False,2.84e+01,True,3.41e-01,3.68
-U31_0971,05. IEKF Poursuite 10g,False,1.58e+01,True,2.12e-01,3.52
-U31_0972,05. IEKF Poursuite 10g,False,6.47e+01,True,1.42e-01,3.35
-U31_0973,05. IEKF Poursuite 10g,False,2.73e+01,True,6.04e-01,3.39
-U31_0974,05. IEKF Poursuite 10g,False,4.72e+00,True,1.19e-01,3.34
-U31_0975,05. IEKF Poursuite 10g,False,1.16e+01,True,8.27e-01,3.42
-U31_0976,05. IEKF Poursuite 10g,False,2.97e+01,True,1.04e-01,3.30
-U31_0977,05. IEKF Poursuite 10g,False,2.33e+01,True,3.58e-01,3.64
-U31_0978,05. IEKF Poursuite 10g,False,1.21e+01,True,2.55e-01,5.19
-U31_0979,05. IEKF Poursuite 10g,False,6.12e+00,True,9.12e-02,2.59
-U31_0980,05. IEKF Poursuite 10g,False,1.75e+01,True,1.99e-01,3.45
-U31_0981,05. IEKF Poursuite 10g,False,9.51e+00,True,3.89e-01,3.35
-U31_0982,05. IEKF Poursuite 10g,False,3.55e+00,True,3.63e-01,2.61
-U31_0983,05. IEKF Poursuite 10g,False,1.75e+01,True,6.11e-02,3.39
-U31_0984,05. IEKF Poursuite 10g,False,5.61e+00,True,2.94e-01,2.83
-U31_0985,05. IEKF Poursuite 10g,False,8.25e+00,True,2.07e-01,3.43
-U31_0986,05. IEKF Poursuite 10g,False,3.40e+00,True,6.78e-01,2.49
-U31_0987,05. IEKF Poursuite 10g,False,1.90e+01,True,9.61e-02,3.45
-U31_0988,05. IEKF Poursuite 10g,False,1.32e+01,True,3.17e-01,3.40
-U31_0989,05. IEKF Poursuite 10g,False,4.44e+01,True,5.47e-01,3.39
+U31_0819,05. IEKF Poursuite 10g,False,1.61e+01,True,9.20e-01,3.41
+U31_0820,05. IEKF Poursuite 10g,False,3.74e+01,True,1.80e-01,3.37
+U31_0821,05. IEKF Poursuite 10g,False,1.55e+01,True,5.44e-01,3.41
+U31_0822,05. IEKF Poursuite 10g,False,1.80e+00,True,1.42e-01,2.62
+U31_0823,05. IEKF Poursuite 10g,False,1.93e+01,True,2.73e-01,3.49
+U31_0824,05. IEKF Poursuite 10g,False,1.54e+01,True,5.57e-01,3.40
+U31_0825,05. IEKF Poursuite 10g,False,2.25e+01,True,1.51e-01,3.40
+U31_0826,05. IEKF Poursuite 10g,False,3.01e+01,True,9.07e-01,3.41
+U31_0827,05. IEKF Poursuite 10g,False,1.65e+01,True,1.29e-01,3.38
+U31_0828,05. IEKF Poursuite 10g,False,2.72e+01,True,4.40e-01,3.42
+U31_0829,05. IEKF Poursuite 10g,False,5.15e+00,True,3.30e-01,2.57
+U31_0830,05. IEKF Poursuite 10g,False,4.48e+00,True,3.65e-02,2.54
+U31_0831,05. IEKF Poursuite 10g,False,1.97e+01,True,3.88e-01,3.41
+U31_0832,05. IEKF Poursuite 10g,False,4.55e+00,True,2.45e-01,2.75
+U31_0833,05. IEKF Poursuite 10g,False,2.30e+01,True,3.74e-01,3.40
+U31_0834,05. IEKF Poursuite 10g,False,5.17e+00,True,3.96e-01,2.58
+U31_0835,05. IEKF Poursuite 10g,False,2.42e+01,True,6.06e-01,3.50
+U31_0836,05. IEKF Poursuite 10g,False,1.31e+01,True,6.20e-01,2.58
+U31_0837,05. IEKF Poursuite 10g,False,9.34e+00,True,6.08e-01,2.59
+U31_0838,05. IEKF Poursuite 10g,False,1.34e+01,True,3.45e-01,2.58
+U31_0839,05. IEKF Poursuite 10g,False,2.21e+01,True,2.62e-01,2.56
+U31_0840,05. IEKF Poursuite 10g,False,2.83e+01,True,4.46e-01,3.38
+U31_0841,05. IEKF Poursuite 10g,False,2.61e+01,True,2.66e-01,3.62
+U31_0842,05. IEKF Poursuite 10g,False,2.36e+01,True,2.05e-01,3.46
+U31_0843,05. IEKF Poursuite 10g,False,3.06e+01,True,8.75e-01,3.45
+U31_0844,05. IEKF Poursuite 10g,False,2.38e+01,True,2.78e-01,3.39
+U31_0845,05. IEKF Poursuite 10g,False,4.35e+01,True,1.18e-01,3.39
+U31_0846,05. IEKF Poursuite 10g,False,1.08e+01,True,1.91e-01,3.40
+U31_0847,05. IEKF Poursuite 10g,True,6.17e-01,True,2.66e-01,2.61
+U31_0848,05. IEKF Poursuite 10g,False,3.16e+00,True,1.66e-02,2.59
+U31_0849,05. IEKF Poursuite 10g,False,1.94e+01,True,7.49e-01,3.39
+U31_0850,05. IEKF Poursuite 10g,False,2.98e+01,True,1.19e-01,3.39
+U31_0851,05. IEKF Poursuite 10g,False,1.40e+01,True,6.33e-02,3.42
+U31_0852,05. IEKF Poursuite 10g,False,2.27e+01,True,3.16e-01,3.60
+U31_0853,05. IEKF Poursuite 10g,False,8.68e+00,True,3.39e-01,4.25
+U31_0854,05. IEKF Poursuite 10g,False,2.29e+01,True,1.61e-01,3.39
+U31_0855,05. IEKF Poursuite 10g,False,3.21e+01,True,3.90e-01,3.40
+U31_0856,05. IEKF Poursuite 10g,False,3.00e+00,True,1.78e-01,3.24
+U31_0857,05. IEKF Poursuite 10g,False,2.86e+00,True,1.96e-01,9.76
+U31_0858,05. IEKF Poursuite 10g,False,1.14e+01,True,2.13e-01,2.57
+U31_0859,05. IEKF Poursuite 10g,False,7.61e+00,True,1.65e-01,2.67
+U31_0860,05. IEKF Poursuite 10g,False,4.29e+00,True,1.86e-01,3.24
+U31_0861,05. IEKF Poursuite 10g,False,2.70e+01,True,4.93e-01,4.44
+U31_0862,05. IEKF Poursuite 10g,False,4.14e+01,True,7.75e-02,4.68
+U31_0863,05. IEKF Poursuite 10g,False,4.79e+01,True,1.53e-01,3.82
+U31_0864,05. IEKF Poursuite 10g,False,1.38e+01,True,3.08e-01,4.38
+U31_0865,05. IEKF Poursuite 10g,False,4.30e+01,True,5.70e-01,3.64
+U31_0866,05. IEKF Poursuite 10g,False,5.23e+00,True,1.72e-01,2.87
+U31_0867,05. IEKF Poursuite 10g,False,1.48e+01,True,1.98e-01,3.60
+U31_0868,05. IEKF Poursuite 10g,False,7.38e+00,True,4.98e-01,2.63
+U31_0869,05. IEKF Poursuite 10g,False,1.60e+01,True,4.02e-01,3.41
+U31_0870,05. IEKF Poursuite 10g,False,3.05e+01,True,9.30e-02,5.56
+U31_0871,05. IEKF Poursuite 10g,False,2.19e+01,True,4.39e-01,4.25
+U31_0872,05. IEKF Poursuite 10g,False,1.48e+01,True,5.06e-01,4.91
+U31_0873,05. IEKF Poursuite 10g,False,3.99e+01,True,1.07e-01,4.68
+U31_0874,05. IEKF Poursuite 10g,False,1.87e+01,True,3.92e-01,3.49
+U31_0875,05. IEKF Poursuite 10g,False,4.12e+00,True,1.36e-01,3.10
+U31_0876,05. IEKF Poursuite 10g,False,8.46e+00,True,5.81e-01,2.59
+U31_0877,05. IEKF Poursuite 10g,False,1.18e+01,True,2.41e-01,3.62
+U31_0878,05. IEKF Poursuite 10g,False,1.61e+00,True,4.60e-01,2.88
+U31_0879,05. IEKF Poursuite 10g,False,7.25e+00,True,1.90e-01,3.12
+U31_0880,05. IEKF Poursuite 10g,False,1.66e+01,True,4.27e-01,3.51
+U31_0881,05. IEKF Poursuite 10g,False,1.12e+01,True,8.31e-02,3.64
+U31_0882,05. IEKF Poursuite 10g,False,1.94e+01,True,3.65e-01,3.39
+U31_0883,05. IEKF Poursuite 10g,False,3.76e+01,True,2.30e-01,3.48
+U31_0884,05. IEKF Poursuite 10g,False,3.45e+01,True,1.42e-01,4.03
+U31_0885,05. IEKF Poursuite 10g,False,2.85e+01,True,3.58e-01,3.75
+U31_0886,05. IEKF Poursuite 10g,False,1.80e+01,True,5.28e-01,3.41
+U31_0887,05. IEKF Poursuite 10g,False,6.09e+00,True,1.90e-01,3.15
+U31_0888,05. IEKF Poursuite 10g,False,1.46e+01,True,3.59e-01,3.48
+U31_0889,05. IEKF Poursuite 10g,False,1.25e+01,True,5.85e-01,3.46
+U31_0890,05. IEKF Poursuite 10g,False,2.19e+01,True,8.16e-01,3.52
+U31_0891,05. IEKF Poursuite 10g,False,2.29e+01,True,6.92e-01,5.11
+U31_0892,05. IEKF Poursuite 10g,False,2.49e+01,True,1.24e-01,4.18
+U31_0893,05. IEKF Poursuite 10g,False,9.02e+00,True,3.79e-01,2.63
+U31_0894,05. IEKF Poursuite 10g,False,1.56e+01,True,5.34e-01,3.53
+U31_0895,05. IEKF Poursuite 10g,False,9.28e+00,True,2.03e-01,2.65
+U31_0896,05. IEKF Poursuite 10g,False,3.65e+00,True,2.90e-01,2.60
+U31_0897,05. IEKF Poursuite 10g,False,2.84e+01,True,2.79e-01,3.79
+U31_0898,05. IEKF Poursuite 10g,False,2.48e+01,True,2.18e-01,4.13
+U31_0899,05. IEKF Poursuite 10g,False,2.50e+01,True,4.98e-01,3.56
+U31_0900,05. IEKF Poursuite 10g,False,1.77e+01,True,1.82e-01,3.75
+U31_0901,05. IEKF Poursuite 10g,False,1.43e+01,True,3.20e-01,4.11
+U31_0902,05. IEKF Poursuite 10g,False,1.73e+01,True,4.02e-01,3.49
+U31_0903,05. IEKF Poursuite 10g,False,3.83e+01,True,2.59e-01,3.34
+U31_0904,05. IEKF Poursuite 10g,False,4.06e+00,True,1.74e-01,2.54
+U31_0905,05. IEKF Poursuite 10g,True,3.01e-01,True,1.08e-01,2.64
+U31_0906,05. IEKF Poursuite 10g,False,1.73e+01,True,1.20e-01,3.79
+U31_0907,05. IEKF Poursuite 10g,False,1.81e+01,True,8.24e-01,7.97
+U31_0908,05. IEKF Poursuite 10g,False,1.12e+01,True,4.88e-01,3.44
+U31_0909,05. IEKF Poursuite 10g,False,1.77e+01,True,4.16e-01,3.42
+U31_0910,05. IEKF Poursuite 10g,False,2.63e+01,True,2.28e-02,3.36
+U31_0911,05. IEKF Poursuite 10g,False,2.50e+00,True,4.62e-01,2.75
+U31_0912,05. IEKF Poursuite 10g,False,8.38e+00,True,3.25e-01,2.64
+U31_0913,05. IEKF Poursuite 10g,False,6.04e+00,True,6.52e-01,6.01
+U31_0914,05. IEKF Poursuite 10g,False,2.42e+01,True,6.21e-01,3.49
+U31_0915,05. IEKF Poursuite 10g,False,5.91e+00,True,2.44e-01,3.40
+U31_0916,05. IEKF Poursuite 10g,False,2.90e+01,True,4.25e-01,3.95
+U31_0917,05. IEKF Poursuite 10g,False,5.37e+00,True,2.45e-01,2.63
+U31_0918,05. IEKF Poursuite 10g,False,1.53e+01,True,5.38e-01,2.84
+U31_0919,05. IEKF Poursuite 10g,False,1.68e+01,True,5.96e-02,3.61
+U31_0920,05. IEKF Poursuite 10g,False,5.46e+00,True,3.32e-01,2.56
+U31_0921,05. IEKF Poursuite 10g,False,1.32e+01,True,1.41e-01,3.51
+U31_0922,05. IEKF Poursuite 10g,False,2.17e+01,True,5.50e-01,4.52
+U31_0923,05. IEKF Poursuite 10g,False,5.59e+00,True,1.93e-01,2.59
+U31_0924,05. IEKF Poursuite 10g,False,2.45e+01,True,2.16e-01,3.48
+U31_0925,05. IEKF Poursuite 10g,False,9.84e+00,True,5.05e-01,2.60
+U31_0926,05. IEKF Poursuite 10g,False,2.35e+01,True,6.22e-01,3.43
+U31_0927,05. IEKF Poursuite 10g,False,1.73e+01,True,1.32e-01,3.37
+U31_0928,05. IEKF Poursuite 10g,False,9.90e+00,True,2.56e-01,2.74
+U31_0929,05. IEKF Poursuite 10g,False,3.48e+01,True,1.06e-01,3.67
+U31_0930,05. IEKF Poursuite 10g,True,6.28e-01,True,1.44e-01,2.68
+U31_0931,05. IEKF Poursuite 10g,False,2.00e+01,True,3.80e-01,4.15
+U31_0932,05. IEKF Poursuite 10g,True,1.33e+00,True,9.41e-02,2.58
+U31_0933,05. IEKF Poursuite 10g,False,1.77e+01,True,6.28e-01,3.42
+U31_0934,05. IEKF Poursuite 10g,False,6.30e+00,True,2.58e-01,2.57
+U31_0935,05. IEKF Poursuite 10g,False,3.63e+01,True,4.24e-01,3.93
+U31_0936,05. IEKF Poursuite 10g,False,1.99e+01,True,1.17e-01,3.32
+U31_0937,05. IEKF Poursuite 10g,False,2.47e+01,True,4.81e-01,7.32
+U31_0938,05. IEKF Poursuite 10g,False,6.63e+00,True,1.42e-01,2.98
+U31_0939,05. IEKF Poursuite 10g,False,1.03e+01,True,2.35e-01,4.13
+U31_0940,05. IEKF Poursuite 10g,True,1.41e+00,True,4.74e-01,2.81
+U31_0941,05. IEKF Poursuite 10g,True,1.34e+00,True,2.63e-01,2.58
+U31_0942,05. IEKF Poursuite 10g,False,3.23e+00,True,1.07e-01,2.84
+U31_0943,05. IEKF Poursuite 10g,False,1.65e+01,True,4.35e-01,3.61
+U31_0944,05. IEKF Poursuite 10g,False,2.90e+01,True,4.05e-01,3.64
+U31_0945,05. IEKF Poursuite 10g,False,8.19e+00,True,4.30e-01,2.56
+U31_0946,05. IEKF Poursuite 10g,False,2.12e+01,True,4.48e-01,3.72
+U31_0947,05. IEKF Poursuite 10g,False,3.11e+01,True,2.50e-01,3.48
+U31_0948,05. IEKF Poursuite 10g,False,6.92e+00,True,1.19e-01,3.26
+U31_0949,05. IEKF Poursuite 10g,False,2.12e+01,True,3.25e-01,3.41
+U31_0950,05. IEKF Poursuite 10g,False,1.48e+01,True,2.60e-01,4.06
+U31_0951,05. IEKF Poursuite 10g,False,1.97e+01,True,1.42e-01,3.47
+U31_0952,05. IEKF Poursuite 10g,False,3.33e+01,True,2.89e-01,3.75
+U31_0953,05. IEKF Poursuite 10g,False,9.19e+00,True,3.71e-01,4.64
+U31_0954,05. IEKF Poursuite 10g,False,6.84e+00,True,4.93e-02,3.42
+U31_0955,05. IEKF Poursuite 10g,False,1.87e+01,True,1.98e-01,3.70
+U31_0956,05. IEKF Poursuite 10g,False,3.19e+00,True,2.53e-01,2.58
+U31_0957,05. IEKF Poursuite 10g,False,1.88e+01,True,4.32e-01,3.38
+U31_0958,05. IEKF Poursuite 10g,False,3.08e+01,True,2.63e-01,3.45
+U31_0959,05. IEKF Poursuite 10g,False,3.95e+01,True,3.60e-01,3.55
+U31_0960,05. IEKF Poursuite 10g,False,4.71e+00,True,2.93e-01,2.70
+U31_0961,05. IEKF Poursuite 10g,False,8.23e+00,True,1.01e-01,3.46
+U31_0962,05. IEKF Poursuite 10g,False,3.39e+01,True,2.59e-01,3.71
+U31_0963,05. IEKF Poursuite 10g,False,1.42e+01,True,2.87e-01,3.37
+U31_0964,05. IEKF Poursuite 10g,False,2.85e+01,True,3.66e-01,3.45
+U31_0965,05. IEKF Poursuite 10g,False,2.36e+01,True,7.92e-02,3.77
+U31_0966,05. IEKF Poursuite 10g,False,1.58e+01,True,6.12e-01,3.45
+U31_0967,05. IEKF Poursuite 10g,False,4.35e+01,True,2.04e-01,3.43
+U31_0968,05. IEKF Poursuite 10g,False,7.86e+00,True,1.21e-01,2.54
+U31_0969,05. IEKF Poursuite 10g,True,9.00e-01,True,1.72e-01,3.60
+U31_0970,05. IEKF Poursuite 10g,False,2.84e+01,True,3.41e-01,3.40
+U31_0971,05. IEKF Poursuite 10g,False,1.58e+01,True,2.12e-01,3.39
+U31_0972,05. IEKF Poursuite 10g,False,6.47e+01,True,1.42e-01,3.34
+U31_0973,05. IEKF Poursuite 10g,False,2.73e+01,True,6.04e-01,3.42
+U31_0974,05. IEKF Poursuite 10g,False,4.72e+00,True,1.19e-01,3.49
+U31_0975,05. IEKF Poursuite 10g,False,1.16e+01,True,8.27e-01,3.43
+U31_0976,05. IEKF Poursuite 10g,False,2.97e+01,True,1.04e-01,3.41
+U31_0977,05. IEKF Poursuite 10g,False,2.33e+01,True,3.58e-01,3.36
+U31_0978,05. IEKF Poursuite 10g,False,1.21e+01,True,2.55e-01,5.72
+U31_0979,05. IEKF Poursuite 10g,False,6.12e+00,True,9.12e-02,4.26
+U31_0980,05. IEKF Poursuite 10g,False,1.75e+01,True,1.99e-01,5.35
+U31_0981,05. IEKF Poursuite 10g,False,9.51e+00,True,3.89e-01,3.44
+U31_0982,05. IEKF Poursuite 10g,False,3.55e+00,True,3.63e-01,2.57
+U31_0983,05. IEKF Poursuite 10g,False,1.75e+01,True,6.11e-02,3.45
+U31_0984,05. IEKF Poursuite 10g,False,5.61e+00,True,2.94e-01,2.55
+U31_0985,05. IEKF Poursuite 10g,False,8.25e+00,True,2.07e-01,3.42
+U31_0986,05. IEKF Poursuite 10g,False,3.40e+00,True,6.78e-01,2.98
+U31_0987,05. IEKF Poursuite 10g,False,1.90e+01,True,9.61e-02,3.39
+U31_0988,05. IEKF Poursuite 10g,False,1.32e+01,True,3.17e-01,3.46
+U31_0989,05. IEKF Poursuite 10g,False,4.44e+01,True,5.47e-01,3.45
 U31_0990,05. IEKF Poursuite 10g,False,2.11e+01,True,3.86e-01,3.35
-U31_0991,05. IEKF Poursuite 10g,False,7.49e+00,True,4.75e-01,3.28
-U31_0992,05. IEKF Poursuite 10g,False,1.57e+01,True,8.13e-01,3.30
-U31_0993,05. IEKF Poursuite 10g,False,1.12e+01,True,1.10e-01,3.45
-U31_0994,05. IEKF Poursuite 10g,False,5.62e+01,True,4.22e-01,3.32
-U31_0995,05. IEKF Poursuite 10g,False,1.53e+01,True,3.42e-01,3.29
-U31_0996,05. IEKF Poursuite 10g,False,2.45e+00,True,1.73e-01,2.51
-U31_0997,05. IEKF Poursuite 10g,False,7.52e+00,True,6.16e-01,2.57
-U31_0998,05. IEKF Poursuite 10g,False,1.47e+01,True,2.46e-01,3.32
-U31_0999,05. IEKF Poursuite 10g,False,3.00e+01,True,3.59e-01,3.30
+U31_0991,05. IEKF Poursuite 10g,False,7.49e+00,True,4.75e-01,3.72
+U31_0992,05. IEKF Poursuite 10g,False,1.57e+01,True,8.13e-01,3.42
+U31_0993,05. IEKF Poursuite 10g,False,1.12e+01,True,1.10e-01,3.41
+U31_0994,05. IEKF Poursuite 10g,False,5.62e+01,True,4.22e-01,3.41
+U31_0995,05. IEKF Poursuite 10g,False,1.53e+01,True,3.42e-01,3.74
+U31_0996,05. IEKF Poursuite 10g,False,2.45e+00,True,1.73e-01,2.79
+U31_0997,05. IEKF Poursuite 10g,False,7.52e+00,True,6.16e-01,2.59
+U31_0998,05. IEKF Poursuite 10g,False,1.47e+01,True,2.46e-01,3.48
+U31_0999,05. IEKF Poursuite 10g,False,3.00e+01,True,3.59e-01,3.52
