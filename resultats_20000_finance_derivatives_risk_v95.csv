@@ -1,0 +1,5 @@
+quant_pillar,passed,total,median_latency
+01. Options : Volatilite Implicite Deep-OTM,5000,5000,4.03 us
+02. Taux : YTM Obligation 100 Periodes,5000,5000,7.84 us
+03. Credit : Modele Structurel de Merton,5000,5000,5.29 us
+04. Gestion Risque : Allocation CVaR KKT,5000,5000,1.87 us
