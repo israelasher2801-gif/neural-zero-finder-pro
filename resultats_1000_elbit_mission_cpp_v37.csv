@@ -1,0 +1,1001 @@
+case_id,family,nzf_ok,precision,time
+ELB1K_0000,01. Guidage Terminal C++,True,9.09e-13 m,14.8 us
+ELB1K_0001,01. Guidage Terminal C++,True,6.53e-13 m,8.0 us
+ELB1K_0002,01. Guidage Terminal C++,True,2.27e-13 m,5.9 us
+ELB1K_0003,01. Guidage Terminal C++,True,1.94e-12 m,5.7 us
+ELB1K_0004,01. Guidage Terminal C++,True,3.70e-12 m,4.7 us
+ELB1K_0005,01. Guidage Terminal C++,True,2.96e-12 m,4.4 us
+ELB1K_0006,01. Guidage Terminal C++,True,9.37e-13 m,4.9 us
+ELB1K_0007,01. Guidage Terminal C++,True,2.73e-12 m,4.9 us
+ELB1K_0008,01. Guidage Terminal C++,True,2.15e-12 m,6.6 us
+ELB1K_0009,01. Guidage Terminal C++,True,3.65e-12 m,9.1 us
+ELB1K_0010,01. Guidage Terminal C++,True,8.83e-12 m,5.5 us
+ELB1K_0011,01. Guidage Terminal C++,True,9.82e-13 m,4.5 us
+ELB1K_0012,01. Guidage Terminal C++,True,3.89e-12 m,4.8 us
+ELB1K_0013,01. Guidage Terminal C++,True,0.00e+00 m,4.4 us
+ELB1K_0014,01. Guidage Terminal C++,True,9.09e-13 m,4.6 us
+ELB1K_0015,01. Guidage Terminal C++,True,1.55e-12 m,4.1 us
+ELB1K_0016,01. Guidage Terminal C++,True,1.16e-11 m,5.6 us
+ELB1K_0017,01. Guidage Terminal C++,True,2.27e-13 m,4.9 us
+ELB1K_0018,01. Guidage Terminal C++,True,1.82e-12 m,4.7 us
+ELB1K_0019,01. Guidage Terminal C++,True,1.18e-11 m,4.3 us
+ELB1K_0020,01. Guidage Terminal C++,True,1.14e-12 m,5.6 us
+ELB1K_0021,01. Guidage Terminal C++,True,1.14e-13 m,4.1 us
+ELB1K_0022,01. Guidage Terminal C++,True,2.32e-12 m,4.3 us
+ELB1K_0023,01. Guidage Terminal C++,True,2.92e-11 m,3.9 us
+ELB1K_0024,01. Guidage Terminal C++,True,1.28e-11 m,4.0 us
+ELB1K_0025,01. Guidage Terminal C++,True,9.37e-13 m,4.0 us
+ELB1K_0026,01. Guidage Terminal C++,True,9.87e-12 m,4.1 us
+ELB1K_0027,01. Guidage Terminal C++,True,1.02e-12 m,4.2 us
+ELB1K_0028,01. Guidage Terminal C++,True,9.25e-13 m,4.3 us
+ELB1K_0029,01. Guidage Terminal C++,True,3.73e-12 m,4.2 us
+ELB1K_0030,01. Guidage Terminal C++,True,4.55e-13 m,4.1 us
+ELB1K_0031,01. Guidage Terminal C++,True,1.14e-12 m,4.1 us
+ELB1K_0032,01. Guidage Terminal C++,True,4.56e-13 m,4.2 us
+ELB1K_0033,01. Guidage Terminal C++,True,9.37e-13 m,5.3 us
+ELB1K_0034,01. Guidage Terminal C++,True,2.21e-11 m,4.1 us
+ELB1K_0035,01. Guidage Terminal C++,True,9.71e-13 m,4.4 us
+ELB1K_0036,01. Guidage Terminal C++,True,1.41e-12 m,4.6 us
+ELB1K_0037,01. Guidage Terminal C++,True,4.92e-12 m,4.1 us
+ELB1K_0038,01. Guidage Terminal C++,True,9.37e-13 m,4.2 us
+ELB1K_0039,01. Guidage Terminal C++,True,9.71e-13 m,4.2 us
+ELB1K_0040,01. Guidage Terminal C++,True,9.37e-13 m,4.3 us
+ELB1K_0041,01. Guidage Terminal C++,True,9.53e-13 m,4.4 us
+ELB1K_0042,01. Guidage Terminal C++,True,1.02e-12 m,4.3 us
+ELB1K_0043,01. Guidage Terminal C++,True,1.14e-12 m,4.7 us
+ELB1K_0044,01. Guidage Terminal C++,True,9.09e-13 m,4.3 us
+ELB1K_0045,01. Guidage Terminal C++,True,1.14e-13 m,4.3 us
+ELB1K_0046,01. Guidage Terminal C++,True,5.68e-12 m,5.6 us
+ELB1K_0047,01. Guidage Terminal C++,True,2.27e-13 m,4.3 us
+ELB1K_0048,01. Guidage Terminal C++,True,1.14e-13 m,4.3 us
+ELB1K_0049,01. Guidage Terminal C++,True,2.73e-12 m,4.3 us
+ELB1K_0050,01. Guidage Terminal C++,True,3.22e-11 m,4.1 us
+ELB1K_0051,01. Guidage Terminal C++,True,5.08e-13 m,4.3 us
+ELB1K_0052,01. Guidage Terminal C++,True,2.27e-13 m,4.2 us
+ELB1K_0053,01. Guidage Terminal C++,True,9.15e-13 m,4.6 us
+ELB1K_0054,01. Guidage Terminal C++,True,1.06e-11 m,4.2 us
+ELB1K_0055,01. Guidage Terminal C++,True,0.00e+00 m,4.1 us
+ELB1K_0056,01. Guidage Terminal C++,True,3.55e-13 m,4.0 us
+ELB1K_0057,01. Guidage Terminal C++,True,5.68e-13 m,4.1 us
+ELB1K_0058,01. Guidage Terminal C++,True,1.14e-13 m,4.1 us
+ELB1K_0059,01. Guidage Terminal C++,True,5.08e-13 m,5.5 us
+ELB1K_0060,01. Guidage Terminal C++,True,4.37e-11 m,3.9 us
+ELB1K_0061,01. Guidage Terminal C++,True,3.64e-12 m,4.5 us
+ELB1K_0062,01. Guidage Terminal C++,True,4.58e-13 m,4.6 us
+ELB1K_0063,01. Guidage Terminal C++,True,0.00e+00 m,4.2 us
+ELB1K_0064,01. Guidage Terminal C++,True,6.40e-12 m,3.9 us
+ELB1K_0065,01. Guidage Terminal C++,True,2.32e-12 m,4.1 us
+ELB1K_0066,01. Guidage Terminal C++,True,2.20e-11 m,4.2 us
+ELB1K_0067,01. Guidage Terminal C++,True,9.09e-13 m,4.4 us
+ELB1K_0068,01. Guidage Terminal C++,True,1.02e-12 m,4.6 us
+ELB1K_0069,01. Guidage Terminal C++,True,1.76e-12 m,4.0 us
+ELB1K_0070,01. Guidage Terminal C++,True,9.17e-13 m,4.2 us
+ELB1K_0071,01. Guidage Terminal C++,True,2.27e-13 m,5.2 us
+ELB1K_0072,01. Guidage Terminal C++,True,1.87e-12 m,9.7 us
+ELB1K_0073,01. Guidage Terminal C++,True,0.00e+00 m,6.5 us
+ELB1K_0074,01. Guidage Terminal C++,True,9.37e-13 m,5.3 us
+ELB1K_0075,01. Guidage Terminal C++,True,4.55e-13 m,4.6 us
+ELB1K_0076,01. Guidage Terminal C++,True,1.82e-12 m,4.1 us
+ELB1K_0077,01. Guidage Terminal C++,True,4.58e-13 m,4.3 us
+ELB1K_0078,01. Guidage Terminal C++,True,1.44e-12 m,4.2 us
+ELB1K_0079,01. Guidage Terminal C++,True,0.00e+00 m,4.3 us
+ELB1K_0080,01. Guidage Terminal C++,True,3.70e-12 m,5.6 us
+ELB1K_0081,01. Guidage Terminal C++,True,1.18e-11 m,4.2 us
+ELB1K_0082,01. Guidage Terminal C++,True,9.09e-13 m,4.1 us
+ELB1K_0083,01. Guidage Terminal C++,True,1.82e-12 m,4.3 us
+ELB1K_0084,01. Guidage Terminal C++,True,6.84e-13 m,5.5 us
+ELB1K_0085,01. Guidage Terminal C++,True,1.02e-12 m,4.4 us
+ELB1K_0086,01. Guidage Terminal C++,True,2.45e-12 m,4.9 us
+ELB1K_0087,01. Guidage Terminal C++,True,9.86e-13 m,4.4 us
+ELB1K_0088,01. Guidage Terminal C++,True,4.55e-13 m,4.5 us
+ELB1K_0089,01. Guidage Terminal C++,True,6.82e-13 m,4.2 us
+ELB1K_0090,01. Guidage Terminal C++,True,5.08e-13 m,4.3 us
+ELB1K_0091,01. Guidage Terminal C++,True,1.82e-12 m,4.3 us
+ELB1K_0092,01. Guidage Terminal C++,True,9.37e-13 m,4.2 us
+ELB1K_0093,01. Guidage Terminal C++,True,1.29e-12 m,4.0 us
+ELB1K_0094,01. Guidage Terminal C++,True,1.57e-11 m,4.3 us
+ELB1K_0095,01. Guidage Terminal C++,True,6.82e-13 m,4.5 us
+ELB1K_0096,01. Guidage Terminal C++,True,4.26e-14 m,4.4 us
+ELB1K_0097,01. Guidage Terminal C++,True,9.11e-13 m,5.5 us
+ELB1K_0098,01. Guidage Terminal C++,True,4.79e-12 m,4.3 us
+ELB1K_0099,01. Guidage Terminal C++,True,2.88e-12 m,4.3 us
+ELB1K_0100,01. Guidage Terminal C++,True,4.31e-12 m,4.4 us
+ELB1K_0101,01. Guidage Terminal C++,True,9.37e-13 m,4.2 us
+ELB1K_0102,01. Guidage Terminal C++,True,6.43e-13 m,4.1 us
+ELB1K_0103,01. Guidage Terminal C++,True,1.02e-12 m,4.1 us
+ELB1K_0104,01. Guidage Terminal C++,True,5.30e-12 m,4.0 us
+ELB1K_0105,01. Guidage Terminal C++,True,1.39e-12 m,4.1 us
+ELB1K_0106,01. Guidage Terminal C++,True,9.37e-13 m,4.7 us
+ELB1K_0107,01. Guidage Terminal C++,True,9.17e-13 m,4.2 us
+ELB1K_0108,01. Guidage Terminal C++,True,9.11e-13 m,4.1 us
+ELB1K_0109,01. Guidage Terminal C++,True,4.55e-13 m,4.6 us
+ELB1K_0110,01. Guidage Terminal C++,True,3.95e-12 m,5.5 us
+ELB1K_0111,01. Guidage Terminal C++,True,2.27e-13 m,4.0 us
+ELB1K_0112,01. Guidage Terminal C++,True,4.55e-13 m,4.5 us
+ELB1K_0113,01. Guidage Terminal C++,True,9.09e-13 m,4.2 us
+ELB1K_0114,01. Guidage Terminal C++,True,3.75e-12 m,4.0 us
+ELB1K_0115,01. Guidage Terminal C++,True,1.82e-12 m,4.4 us
+ELB1K_0116,01. Guidage Terminal C++,True,2.31e-11 m,4.0 us
+ELB1K_0117,01. Guidage Terminal C++,True,4.55e-13 m,4.3 us
+ELB1K_0118,01. Guidage Terminal C++,True,1.83e-12 m,4.2 us
+ELB1K_0119,01. Guidage Terminal C++,True,4.55e-13 m,4.0 us
+ELB1K_0120,01. Guidage Terminal C++,True,1.99e-13 m,4.5 us
+ELB1K_0121,01. Guidage Terminal C++,True,9.37e-13 m,4.5 us
+ELB1K_0122,01. Guidage Terminal C++,True,5.68e-14 m,5.2 us
+ELB1K_0123,01. Guidage Terminal C++,True,9.37e-13 m,4.4 us
+ELB1K_0124,01. Guidage Terminal C++,True,5.68e-14 m,4.2 us
+ELB1K_0125,01. Guidage Terminal C++,True,5.68e-13 m,4.3 us
+ELB1K_0126,01. Guidage Terminal C++,True,9.09e-13 m,4.2 us
+ELB1K_0127,01. Guidage Terminal C++,True,2.20e-13 m,4.0 us
+ELB1K_0128,01. Guidage Terminal C++,True,9.37e-13 m,4.3 us
+ELB1K_0129,01. Guidage Terminal C++,True,8.81e-13 m,4.0 us
+ELB1K_0130,01. Guidage Terminal C++,True,1.33e-14 m,4.1 us
+ELB1K_0131,01. Guidage Terminal C++,True,8.21e-12 m,3.8 us
+ELB1K_0132,01. Guidage Terminal C++,True,9.17e-13 m,3.9 us
+ELB1K_0133,01. Guidage Terminal C++,True,9.09e-13 m,4.0 us
+ELB1K_0134,01. Guidage Terminal C++,True,4.58e-13 m,4.0 us
+ELB1K_0135,01. Guidage Terminal C++,True,5.68e-13 m,12.7 us
+ELB1K_0136,01. Guidage Terminal C++,True,9.92e-13 m,8.6 us
+ELB1K_0137,01. Guidage Terminal C++,True,2.27e-13 m,4.9 us
+ELB1K_0138,01. Guidage Terminal C++,True,1.82e-12 m,4.5 us
+ELB1K_0139,01. Guidage Terminal C++,True,9.22e-13 m,4.2 us
+ELB1K_0140,01. Guidage Terminal C++,True,4.55e-13 m,4.2 us
+ELB1K_0141,01. Guidage Terminal C++,True,1.71e-13 m,4.2 us
+ELB1K_0142,01. Guidage Terminal C++,True,1.02e-12 m,4.3 us
+ELB1K_0143,01. Guidage Terminal C++,True,2.18e-11 m,5.3 us
+ELB1K_0144,01. Guidage Terminal C++,True,9.17e-13 m,4.4 us
+ELB1K_0145,01. Guidage Terminal C++,True,1.14e-12 m,4.3 us
+ELB1K_0146,01. Guidage Terminal C++,True,2.27e-13 m,4.3 us
+ELB1K_0147,01. Guidage Terminal C++,True,1.82e-12 m,4.2 us
+ELB1K_0148,01. Guidage Terminal C++,True,9.37e-13 m,5.5 us
+ELB1K_0149,01. Guidage Terminal C++,True,1.14e-13 m,4.3 us
+ELB1K_0150,01. Guidage Terminal C++,True,9.13e-13 m,4.5 us
+ELB1K_0151,01. Guidage Terminal C++,True,9.18e-13 m,4.2 us
+ELB1K_0152,01. Guidage Terminal C++,True,2.65e-11 m,4.3 us
+ELB1K_0153,01. Guidage Terminal C++,True,4.55e-13 m,3.9 us
+ELB1K_0154,01. Guidage Terminal C++,True,1.14e-13 m,4.5 us
+ELB1K_0155,01. Guidage Terminal C++,True,9.17e-13 m,4.1 us
+ELB1K_0156,01. Guidage Terminal C++,True,1.14e-13 m,4.4 us
+ELB1K_0157,01. Guidage Terminal C++,True,9.71e-13 m,4.3 us
+ELB1K_0158,01. Guidage Terminal C++,True,2.73e-12 m,4.3 us
+ELB1K_0159,01. Guidage Terminal C++,True,1.82e-12 m,3.9 us
+ELB1K_0160,01. Guidage Terminal C++,True,8.20e-13 m,4.0 us
+ELB1K_0161,01. Guidage Terminal C++,True,6.43e-13 m,5.4 us
+ELB1K_0162,01. Guidage Terminal C++,True,5.16e-12 m,3.9 us
+ELB1K_0163,01. Guidage Terminal C++,True,4.55e-13 m,4.6 us
+ELB1K_0164,01. Guidage Terminal C++,True,1.04e-12 m,4.7 us
+ELB1K_0165,01. Guidage Terminal C++,True,6.43e-13 m,4.5 us
+ELB1K_0166,01. Guidage Terminal C++,True,4.55e-13 m,4.5 us
+ELB1K_0167,01. Guidage Terminal C++,True,9.82e-13 m,4.6 us
+ELB1K_0168,01. Guidage Terminal C++,True,4.55e-12 m,4.0 us
+ELB1K_0169,01. Guidage Terminal C++,True,2.84e-14 m,4.3 us
+ELB1K_0170,01. Guidage Terminal C++,True,4.55e-13 m,8.9 us
+ELB1K_0171,01. Guidage Terminal C++,True,0.00e+00 m,5.3 us
+ELB1K_0172,01. Guidage Terminal C++,True,1.82e-12 m,4.7 us
+ELB1K_0173,01. Guidage Terminal C++,True,3.41e-13 m,5.6 us
+ELB1K_0174,01. Guidage Terminal C++,True,9.37e-13 m,4.5 us
+ELB1K_0175,01. Guidage Terminal C++,True,9.09e-13 m,4.4 us
+ELB1K_0176,01. Guidage Terminal C++,True,2.10e-11 m,4.5 us
+ELB1K_0177,01. Guidage Terminal C++,True,9.21e-13 m,4.3 us
+ELB1K_0178,01. Guidage Terminal C++,True,5.30e-12 m,4.3 us
+ELB1K_0179,01. Guidage Terminal C++,True,2.77e-12 m,5.4 us
+ELB1K_0180,01. Guidage Terminal C++,True,5.46e-12 m,4.0 us
+ELB1K_0181,01. Guidage Terminal C++,True,9.37e-13 m,4.0 us
+ELB1K_0182,01. Guidage Terminal C++,True,0.00e+00 m,4.5 us
+ELB1K_0183,01. Guidage Terminal C++,True,1.02e-12 m,4.1 us
+ELB1K_0184,01. Guidage Terminal C++,True,3.64e-12 m,4.1 us
+ELB1K_0185,01. Guidage Terminal C++,True,3.04e-11 m,4.1 us
+ELB1K_0186,01. Guidage Terminal C++,True,4.69e-13 m,5.4 us
+ELB1K_0187,01. Guidage Terminal C++,True,9.57e-12 m,4.1 us
+ELB1K_0188,01. Guidage Terminal C++,True,5.68e-13 m,4.2 us
+ELB1K_0189,01. Guidage Terminal C++,True,6.82e-13 m,4.3 us
+ELB1K_0190,01. Guidage Terminal C++,True,4.69e-13 m,4.3 us
+ELB1K_0191,01. Guidage Terminal C++,True,3.05e-11 m,3.9 us
+ELB1K_0192,01. Guidage Terminal C++,True,6.43e-13 m,4.2 us
+ELB1K_0193,01. Guidage Terminal C++,True,1.55e-11 m,3.9 us
+ELB1K_0194,01. Guidage Terminal C++,True,5.68e-13 m,4.2 us
+ELB1K_0195,01. Guidage Terminal C++,True,6.84e-13 m,5.3 us
+ELB1K_0196,01. Guidage Terminal C++,True,9.17e-13 m,4.3 us
+ELB1K_0197,01. Guidage Terminal C++,True,2.27e-12 m,4.0 us
+ELB1K_0198,01. Guidage Terminal C++,True,2.56e-13 m,9.0 us
+ELB1K_0199,01. Guidage Terminal C++,True,2.34e-12 m,6.5 us
+ELB1K_0200,02. Gimbal SO(3) C++,True,4.08e-07 urad,33.5 us
+ELB1K_0201,02. Gimbal SO(3) C++,True,4.84e-10 urad,17.2 us
+ELB1K_0202,02. Gimbal SO(3) C++,True,2.72e-08 urad,13.8 us
+ELB1K_0203,02. Gimbal SO(3) C++,True,5.54e-09 urad,11.9 us
+ELB1K_0204,02. Gimbal SO(3) C++,True,1.23e-09 urad,15.4 us
+ELB1K_0205,02. Gimbal SO(3) C++,True,1.24e-08 urad,11.3 us
+ELB1K_0206,02. Gimbal SO(3) C++,True,1.60e-10 urad,11.0 us
+ELB1K_0207,02. Gimbal SO(3) C++,True,2.81e-07 urad,10.2 us
+ELB1K_0208,02. Gimbal SO(3) C++,True,1.01e-06 urad,10.6 us
+ELB1K_0209,02. Gimbal SO(3) C++,True,8.97e-11 urad,13.3 us
+ELB1K_0210,02. Gimbal SO(3) C++,True,0.00e+00 urad,12.3 us
+ELB1K_0211,02. Gimbal SO(3) C++,True,7.15e-07 urad,11.2 us
+ELB1K_0212,02. Gimbal SO(3) C++,True,0.00e+00 urad,10.8 us
+ELB1K_0213,02. Gimbal SO(3) C++,True,7.08e-10 urad,9.9 us
+ELB1K_0214,02. Gimbal SO(3) C++,True,9.24e-11 urad,11.0 us
+ELB1K_0215,02. Gimbal SO(3) C++,True,1.23e-08 urad,10.5 us
+ELB1K_0216,02. Gimbal SO(3) C++,True,3.81e-10 urad,10.7 us
+ELB1K_0217,02. Gimbal SO(3) C++,True,3.30e-08 urad,10.5 us
+ELB1K_0218,02. Gimbal SO(3) C++,True,6.18e-10 urad,11.8 us
+ELB1K_0219,02. Gimbal SO(3) C++,True,3.54e-07 urad,10.4 us
+ELB1K_0220,02. Gimbal SO(3) C++,True,0.00e+00 urad,10.0 us
+ELB1K_0221,02. Gimbal SO(3) C++,True,1.83e-07 urad,10.1 us
+ELB1K_0222,02. Gimbal SO(3) C++,True,4.47e-07 urad,11.1 us
+ELB1K_0223,02. Gimbal SO(3) C++,True,6.01e-10 urad,9.8 us
+ELB1K_0224,02. Gimbal SO(3) C++,True,1.21e-08 urad,9.1 us
+ELB1K_0225,02. Gimbal SO(3) C++,True,4.29e-09 urad,10.8 us
+ELB1K_0226,02. Gimbal SO(3) C++,True,2.01e-07 urad,11.2 us
+ELB1K_0227,02. Gimbal SO(3) C++,True,7.59e-10 urad,9.3 us
+ELB1K_0228,02. Gimbal SO(3) C++,True,1.83e-10 urad,10.3 us
+ELB1K_0229,02. Gimbal SO(3) C++,True,2.77e-10 urad,10.8 us
+ELB1K_0230,02. Gimbal SO(3) C++,True,2.50e-08 urad,42.2 us
+ELB1K_0231,02. Gimbal SO(3) C++,True,0.00e+00 urad,14.0 us
+ELB1K_0232,02. Gimbal SO(3) C++,True,4.52e-10 urad,11.3 us
+ELB1K_0233,02. Gimbal SO(3) C++,True,1.52e-10 urad,10.8 us
+ELB1K_0234,02. Gimbal SO(3) C++,True,1.35e-09 urad,10.6 us
+ELB1K_0235,02. Gimbal SO(3) C++,True,2.10e-08 urad,237.9 us
+ELB1K_0236,02. Gimbal SO(3) C++,True,1.54e-10 urad,13.3 us
+ELB1K_0237,02. Gimbal SO(3) C++,True,1.14e-10 urad,11.3 us
+ELB1K_0238,02. Gimbal SO(3) C++,True,1.80e-07 urad,10.6 us
+ELB1K_0239,02. Gimbal SO(3) C++,True,2.46e-11 urad,13.7 us
+ELB1K_0240,02. Gimbal SO(3) C++,True,4.40e-12 urad,184.3 us
+ELB1K_0241,02. Gimbal SO(3) C++,True,2.99e-10 urad,12.7 us
+ELB1K_0242,02. Gimbal SO(3) C++,True,4.30e-09 urad,10.6 us
+ELB1K_0243,02. Gimbal SO(3) C++,True,1.17e-07 urad,14.2 us
+ELB1K_0244,02. Gimbal SO(3) C++,True,4.99e-07 urad,11.0 us
+ELB1K_0245,02. Gimbal SO(3) C++,True,6.99e-11 urad,11.1 us
+ELB1K_0246,02. Gimbal SO(3) C++,True,8.84e-08 urad,10.2 us
+ELB1K_0247,02. Gimbal SO(3) C++,True,1.99e-07 urad,10.6 us
+ELB1K_0248,02. Gimbal SO(3) C++,True,6.31e-10 urad,9.9 us
+ELB1K_0249,02. Gimbal SO(3) C++,True,1.75e-08 urad,10.3 us
+ELB1K_0250,02. Gimbal SO(3) C++,True,1.13e-06 urad,9.7 us
+ELB1K_0251,02. Gimbal SO(3) C++,True,2.32e-08 urad,9.8 us
+ELB1K_0252,02. Gimbal SO(3) C++,True,3.30e-09 urad,9.9 us
+ELB1K_0253,02. Gimbal SO(3) C++,True,8.65e-07 urad,9.7 us
+ELB1K_0254,02. Gimbal SO(3) C++,True,4.83e-10 urad,10.0 us
+ELB1K_0255,02. Gimbal SO(3) C++,True,6.16e-07 urad,9.5 us
+ELB1K_0256,02. Gimbal SO(3) C++,True,2.47e-10 urad,10.1 us
+ELB1K_0257,02. Gimbal SO(3) C++,True,4.14e-08 urad,9.6 us
+ELB1K_0258,02. Gimbal SO(3) C++,True,2.05e-08 urad,12.9 us
+ELB1K_0259,02. Gimbal SO(3) C++,True,1.98e-10 urad,11.3 us
+ELB1K_0260,02. Gimbal SO(3) C++,True,1.07e-07 urad,10.4 us
+ELB1K_0261,02. Gimbal SO(3) C++,True,2.15e-10 urad,10.3 us
+ELB1K_0262,02. Gimbal SO(3) C++,True,2.34e-07 urad,10.1 us
+ELB1K_0263,02. Gimbal SO(3) C++,True,4.52e-07 urad,9.7 us
+ELB1K_0264,02. Gimbal SO(3) C++,True,3.87e-10 urad,10.1 us
+ELB1K_0265,02. Gimbal SO(3) C++,True,4.67e-07 urad,9.7 us
+ELB1K_0266,02. Gimbal SO(3) C++,True,2.72e-10 urad,10.2 us
+ELB1K_0267,02. Gimbal SO(3) C++,True,2.61e-07 urad,9.6 us
+ELB1K_0268,02. Gimbal SO(3) C++,True,4.95e-11 urad,9.7 us
+ELB1K_0269,02. Gimbal SO(3) C++,True,0.00e+00 urad,12.9 us
+ELB1K_0270,02. Gimbal SO(3) C++,True,3.95e-07 urad,10.3 us
+ELB1K_0271,02. Gimbal SO(3) C++,True,1.29e-09 urad,9.9 us
+ELB1K_0272,02. Gimbal SO(3) C++,True,3.62e-07 urad,12.5 us
+ELB1K_0273,02. Gimbal SO(3) C++,True,2.74e-11 urad,11.0 us
+ELB1K_0274,02. Gimbal SO(3) C++,True,4.41e-09 urad,10.1 us
+ELB1K_0275,02. Gimbal SO(3) C++,True,2.33e-10 urad,13.3 us
+ELB1K_0276,02. Gimbal SO(3) C++,True,1.61e-07 urad,10.4 us
+ELB1K_0277,02. Gimbal SO(3) C++,True,4.83e-10 urad,10.1 us
+ELB1K_0278,02. Gimbal SO(3) C++,True,3.38e-10 urad,10.6 us
+ELB1K_0279,02. Gimbal SO(3) C++,True,1.48e-10 urad,9.6 us
+ELB1K_0280,02. Gimbal SO(3) C++,True,8.49e-11 urad,9.7 us
+ELB1K_0281,02. Gimbal SO(3) C++,True,1.23e-09 urad,9.9 us
+ELB1K_0282,02. Gimbal SO(3) C++,True,1.81e-07 urad,9.8 us
+ELB1K_0283,02. Gimbal SO(3) C++,True,1.32e-10 urad,11.4 us
+ELB1K_0284,02. Gimbal SO(3) C++,True,2.59e-10 urad,16.9 us
+ELB1K_0285,02. Gimbal SO(3) C++,True,1.62e-10 urad,11.5 us
+ELB1K_0286,02. Gimbal SO(3) C++,True,6.05e-10 urad,11.1 us
+ELB1K_0287,02. Gimbal SO(3) C++,True,1.14e-06 urad,10.2 us
+ELB1K_0288,02. Gimbal SO(3) C++,True,3.41e-10 urad,11.7 us
+ELB1K_0289,02. Gimbal SO(3) C++,True,2.36e-10 urad,10.5 us
+ELB1K_0290,02. Gimbal SO(3) C++,True,1.43e-11 urad,10.7 us
+ELB1K_0291,02. Gimbal SO(3) C++,True,9.13e-10 urad,9.3 us
+ELB1K_0292,02. Gimbal SO(3) C++,True,2.69e-11 urad,11.6 us
+ELB1K_0293,02. Gimbal SO(3) C++,True,8.55e-11 urad,9.9 us
+ELB1K_0294,02. Gimbal SO(3) C++,True,1.81e-07 urad,9.0 us
+ELB1K_0295,02. Gimbal SO(3) C++,True,2.72e-10 urad,9.8 us
+ELB1K_0296,02. Gimbal SO(3) C++,True,1.59e-10 urad,12.2 us
+ELB1K_0297,02. Gimbal SO(3) C++,True,3.04e-10 urad,9.7 us
+ELB1K_0298,02. Gimbal SO(3) C++,True,8.81e-08 urad,9.5 us
+ELB1K_0299,02. Gimbal SO(3) C++,True,3.17e-11 urad,13.2 us
+ELB1K_0300,02. Gimbal SO(3) C++,True,5.58e-10 urad,12.5 us
+ELB1K_0301,02. Gimbal SO(3) C++,True,1.90e-10 urad,10.3 us
+ELB1K_0302,02. Gimbal SO(3) C++,True,6.42e-07 urad,9.6 us
+ELB1K_0303,02. Gimbal SO(3) C++,True,6.10e-10 urad,13.4 us
+ELB1K_0304,02. Gimbal SO(3) C++,True,7.55e-11 urad,10.1 us
+ELB1K_0305,02. Gimbal SO(3) C++,True,5.64e-08 urad,56.1 us
+ELB1K_0306,02. Gimbal SO(3) C++,True,6.61e-10 urad,11.3 us
+ELB1K_0307,02. Gimbal SO(3) C++,True,2.89e-10 urad,11.0 us
+ELB1K_0308,02. Gimbal SO(3) C++,True,7.21e-09 urad,10.8 us
+ELB1K_0309,02. Gimbal SO(3) C++,True,1.72e-07 urad,11.7 us
+ELB1K_0310,02. Gimbal SO(3) C++,True,2.85e-07 urad,9.6 us
+ELB1K_0311,02. Gimbal SO(3) C++,True,8.28e-11 urad,10.4 us
+ELB1K_0312,02. Gimbal SO(3) C++,True,3.48e-10 urad,10.1 us
+ELB1K_0313,02. Gimbal SO(3) C++,True,1.87e-09 urad,10.6 us
+ELB1K_0314,02. Gimbal SO(3) C++,True,8.36e-11 urad,28.7 us
+ELB1K_0315,02. Gimbal SO(3) C++,True,3.16e-07 urad,15.8 us
+ELB1K_0316,02. Gimbal SO(3) C++,True,7.86e-07 urad,10.9 us
+ELB1K_0317,02. Gimbal SO(3) C++,True,1.03e-06 urad,14.9 us
+ELB1K_0318,02. Gimbal SO(3) C++,True,1.09e-06 urad,10.3 us
+ELB1K_0319,02. Gimbal SO(3) C++,True,4.05e-09 urad,10.9 us
+ELB1K_0320,02. Gimbal SO(3) C++,True,9.59e-11 urad,9.9 us
+ELB1K_0321,02. Gimbal SO(3) C++,True,5.91e-11 urad,9.7 us
+ELB1K_0322,02. Gimbal SO(3) C++,True,0.00e+00 urad,11.8 us
+ELB1K_0323,02. Gimbal SO(3) C++,True,1.80e-10 urad,10.0 us
+ELB1K_0324,02. Gimbal SO(3) C++,True,7.47e-08 urad,10.0 us
+ELB1K_0325,02. Gimbal SO(3) C++,True,3.65e-11 urad,9.3 us
+ELB1K_0326,02. Gimbal SO(3) C++,True,5.91e-09 urad,11.0 us
+ELB1K_0327,02. Gimbal SO(3) C++,True,1.04e-08 urad,9.6 us
+ELB1K_0328,02. Gimbal SO(3) C++,True,2.46e-10 urad,10.4 us
+ELB1K_0329,02. Gimbal SO(3) C++,True,1.16e-10 urad,9.9 us
+ELB1K_0330,02. Gimbal SO(3) C++,True,6.44e-11 urad,10.8 us
+ELB1K_0331,02. Gimbal SO(3) C++,True,1.83e-08 urad,9.6 us
+ELB1K_0332,02. Gimbal SO(3) C++,True,1.56e-08 urad,9.2 us
+ELB1K_0333,02. Gimbal SO(3) C++,True,6.44e-07 urad,9.1 us
+ELB1K_0334,02. Gimbal SO(3) C++,True,1.53e-09 urad,10.8 us
+ELB1K_0335,02. Gimbal SO(3) C++,True,3.88e-07 urad,14.3 us
+ELB1K_0336,02. Gimbal SO(3) C++,True,3.10e-11 urad,11.0 us
+ELB1K_0337,02. Gimbal SO(3) C++,True,5.45e-11 urad,13.1 us
+ELB1K_0338,02. Gimbal SO(3) C++,True,5.35e-09 urad,10.5 us
+ELB1K_0339,02. Gimbal SO(3) C++,True,8.53e-11 urad,12.9 us
+ELB1K_0340,02. Gimbal SO(3) C++,True,3.75e-08 urad,10.7 us
+ELB1K_0341,02. Gimbal SO(3) C++,True,2.22e-10 urad,10.2 us
+ELB1K_0342,02. Gimbal SO(3) C++,True,1.14e-08 urad,9.7 us
+ELB1K_0343,02. Gimbal SO(3) C++,True,7.69e-10 urad,10.8 us
+ELB1K_0344,02. Gimbal SO(3) C++,True,6.91e-07 urad,9.8 us
+ELB1K_0345,02. Gimbal SO(3) C++,True,1.01e-10 urad,14.3 us
+ELB1K_0346,02. Gimbal SO(3) C++,True,5.76e-11 urad,10.6 us
+ELB1K_0347,02. Gimbal SO(3) C++,True,2.21e-10 urad,12.0 us
+ELB1K_0348,02. Gimbal SO(3) C++,True,2.52e-08 urad,10.7 us
+ELB1K_0349,02. Gimbal SO(3) C++,True,6.02e-07 urad,10.1 us
+ELB1K_0350,02. Gimbal SO(3) C++,True,3.92e-07 urad,9.9 us
+ELB1K_0351,02. Gimbal SO(3) C++,True,1.27e-10 urad,13.4 us
+ELB1K_0352,02. Gimbal SO(3) C++,True,2.21e-10 urad,10.4 us
+ELB1K_0353,02. Gimbal SO(3) C++,True,4.01e-08 urad,10.3 us
+ELB1K_0354,02. Gimbal SO(3) C++,True,0.00e+00 urad,10.5 us
+ELB1K_0355,02. Gimbal SO(3) C++,True,1.17e-10 urad,10.3 us
+ELB1K_0356,02. Gimbal SO(3) C++,True,9.73e-11 urad,11.3 us
+ELB1K_0357,02. Gimbal SO(3) C++,True,8.62e-11 urad,10.4 us
+ELB1K_0358,02. Gimbal SO(3) C++,True,0.00e+00 urad,10.0 us
+ELB1K_0359,02. Gimbal SO(3) C++,True,2.90e-10 urad,9.9 us
+ELB1K_0360,02. Gimbal SO(3) C++,True,5.66e-08 urad,14.0 us
+ELB1K_0361,02. Gimbal SO(3) C++,True,1.34e-10 urad,10.2 us
+ELB1K_0362,02. Gimbal SO(3) C++,True,2.00e-07 urad,9.7 us
+ELB1K_0363,02. Gimbal SO(3) C++,True,1.28e-07 urad,9.5 us
+ELB1K_0364,02. Gimbal SO(3) C++,True,4.17e-11 urad,11.6 us
+ELB1K_0365,02. Gimbal SO(3) C++,True,4.49e-08 urad,12.4 us
+ELB1K_0366,02. Gimbal SO(3) C++,True,1.41e-07 urad,10.4 us
+ELB1K_0367,02. Gimbal SO(3) C++,True,2.56e-09 urad,10.1 us
+ELB1K_0368,02. Gimbal SO(3) C++,True,1.42e-09 urad,11.5 us
+ELB1K_0369,02. Gimbal SO(3) C++,True,1.35e-09 urad,9.9 us
+ELB1K_0370,02. Gimbal SO(3) C++,True,2.29e-09 urad,10.1 us
+ELB1K_0371,02. Gimbal SO(3) C++,True,1.40e-10 urad,10.7 us
+ELB1K_0372,02. Gimbal SO(3) C++,True,1.60e-07 urad,9.3 us
+ELB1K_0373,02. Gimbal SO(3) C++,True,1.99e-10 urad,12.2 us
+ELB1K_0374,02. Gimbal SO(3) C++,True,9.27e-11 urad,9.7 us
+ELB1K_0375,02. Gimbal SO(3) C++,True,2.82e-11 urad,9.5 us
+ELB1K_0376,02. Gimbal SO(3) C++,True,3.09e-09 urad,10.2 us
+ELB1K_0377,02. Gimbal SO(3) C++,True,1.77e-10 urad,10.8 us
+ELB1K_0378,02. Gimbal SO(3) C++,True,9.13e-10 urad,9.1 us
+ELB1K_0379,02. Gimbal SO(3) C++,True,3.90e-11 urad,9.5 us
+ELB1K_0380,02. Gimbal SO(3) C++,True,1.66e-09 urad,9.2 us
+ELB1K_0381,02. Gimbal SO(3) C++,True,3.60e-09 urad,10.5 us
+ELB1K_0382,02. Gimbal SO(3) C++,True,1.81e-10 urad,9.6 us
+ELB1K_0383,02. Gimbal SO(3) C++,True,1.48e-08 urad,10.0 us
+ELB1K_0384,02. Gimbal SO(3) C++,True,5.38e-08 urad,35.9 us
+ELB1K_0385,02. Gimbal SO(3) C++,True,2.28e-07 urad,12.6 us
+ELB1K_0386,02. Gimbal SO(3) C++,True,9.49e-10 urad,10.0 us
+ELB1K_0387,02. Gimbal SO(3) C++,True,1.39e-09 urad,9.9 us
+ELB1K_0388,02. Gimbal SO(3) C++,True,2.65e-10 urad,10.3 us
+ELB1K_0389,02. Gimbal SO(3) C++,True,8.28e-11 urad,10.0 us
+ELB1K_0390,02. Gimbal SO(3) C++,True,1.86e-09 urad,10.7 us
+ELB1K_0391,02. Gimbal SO(3) C++,True,1.90e-11 urad,13.3 us
+ELB1K_0392,02. Gimbal SO(3) C++,True,1.02e-08 urad,10.7 us
+ELB1K_0393,02. Gimbal SO(3) C++,True,4.03e-08 urad,12.6 us
+ELB1K_0394,02. Gimbal SO(3) C++,True,6.27e-11 urad,13.0 us
+ELB1K_0395,02. Gimbal SO(3) C++,True,3.61e-10 urad,10.5 us
+ELB1K_0396,02. Gimbal SO(3) C++,True,9.92e-11 urad,10.5 us
+ELB1K_0397,02. Gimbal SO(3) C++,True,4.22e-08 urad,10.1 us
+ELB1K_0398,02. Gimbal SO(3) C++,True,2.05e-09 urad,11.8 us
+ELB1K_0399,02. Gimbal SO(3) C++,True,1.37e-08 urad,9.9 us
+ELB1K_0400,03. AESA MVDR +45dB C++,True,Null=122.6 dB,34.8 us
+ELB1K_0401,03. AESA MVDR +45dB C++,True,Null=116.6 dB,25.8 us
+ELB1K_0402,03. AESA MVDR +45dB C++,True,Null=120.9 dB,73.6 us
+ELB1K_0403,03. AESA MVDR +45dB C++,True,Null=110.3 dB,26.5 us
+ELB1K_0404,03. AESA MVDR +45dB C++,True,Null=107.0 dB,19.9 us
+ELB1K_0405,03. AESA MVDR +45dB C++,True,Null=117.3 dB,21.7 us
+ELB1K_0406,03. AESA MVDR +45dB C++,True,Null=119.7 dB,19.3 us
+ELB1K_0407,03. AESA MVDR +45dB C++,True,Null=98.5 dB,20.2 us
+ELB1K_0408,03. AESA MVDR +45dB C++,True,Null=109.5 dB,18.7 us
+ELB1K_0409,03. AESA MVDR +45dB C++,True,Null=124.2 dB,20.6 us
+ELB1K_0410,03. AESA MVDR +45dB C++,True,Null=105.7 dB,18.8 us
+ELB1K_0411,03. AESA MVDR +45dB C++,True,Null=114.3 dB,20.5 us
+ELB1K_0412,03. AESA MVDR +45dB C++,True,Null=125.8 dB,18.3 us
+ELB1K_0413,03. AESA MVDR +45dB C++,True,Null=88.4 dB,63.2 us
+ELB1K_0414,03. AESA MVDR +45dB C++,True,Null=114.0 dB,23.1 us
+ELB1K_0415,03. AESA MVDR +45dB C++,True,Null=86.9 dB,18.3 us
+ELB1K_0416,03. AESA MVDR +45dB C++,True,Null=105.3 dB,20.7 us
+ELB1K_0417,03. AESA MVDR +45dB C++,True,Null=100.9 dB,17.8 us
+ELB1K_0418,03. AESA MVDR +45dB C++,True,Null=95.7 dB,19.7 us
+ELB1K_0419,03. AESA MVDR +45dB C++,True,Null=114.5 dB,17.9 us
+ELB1K_0420,03. AESA MVDR +45dB C++,True,Null=121.0 dB,19.1 us
+ELB1K_0421,03. AESA MVDR +45dB C++,True,Null=102.2 dB,17.5 us
+ELB1K_0422,03. AESA MVDR +45dB C++,True,Null=107.9 dB,19.5 us
+ELB1K_0423,03. AESA MVDR +45dB C++,True,Null=116.8 dB,19.3 us
+ELB1K_0424,03. AESA MVDR +45dB C++,True,Null=120.0 dB,24.2 us
+ELB1K_0425,03. AESA MVDR +45dB C++,True,Null=119.9 dB,19.7 us
+ELB1K_0426,03. AESA MVDR +45dB C++,True,Null=100.0 dB,19.7 us
+ELB1K_0427,03. AESA MVDR +45dB C++,True,Null=114.3 dB,18.1 us
+ELB1K_0428,03. AESA MVDR +45dB C++,True,Null=98.7 dB,19.9 us
+ELB1K_0429,03. AESA MVDR +45dB C++,True,Null=113.0 dB,18.3 us
+ELB1K_0430,03. AESA MVDR +45dB C++,True,Null=123.4 dB,19.7 us
+ELB1K_0431,03. AESA MVDR +45dB C++,True,Null=121.4 dB,17.2 us
+ELB1K_0432,03. AESA MVDR +45dB C++,True,Null=102.4 dB,17.9 us
+ELB1K_0433,03. AESA MVDR +45dB C++,True,Null=120.2 dB,19.4 us
+ELB1K_0434,03. AESA MVDR +45dB C++,True,Null=118.6 dB,17.6 us
+ELB1K_0435,03. AESA MVDR +45dB C++,True,Null=105.0 dB,18.8 us
+ELB1K_0436,03. AESA MVDR +45dB C++,True,Null=128.0 dB,20.4 us
+ELB1K_0437,03. AESA MVDR +45dB C++,True,Null=118.2 dB,59.0 us
+ELB1K_0438,03. AESA MVDR +45dB C++,True,Null=119.1 dB,20.7 us
+ELB1K_0439,03. AESA MVDR +45dB C++,True,Null=93.1 dB,20.7 us
+ELB1K_0440,03. AESA MVDR +45dB C++,True,Null=122.6 dB,18.2 us
+ELB1K_0441,03. AESA MVDR +45dB C++,True,Null=113.8 dB,20.5 us
+ELB1K_0442,03. AESA MVDR +45dB C++,True,Null=110.4 dB,18.0 us
+ELB1K_0443,03. AESA MVDR +45dB C++,True,Null=111.0 dB,22.3 us
+ELB1K_0444,03. AESA MVDR +45dB C++,True,Null=103.8 dB,17.9 us
+ELB1K_0445,03. AESA MVDR +45dB C++,True,Null=114.3 dB,19.0 us
+ELB1K_0446,03. AESA MVDR +45dB C++,True,Null=114.2 dB,17.8 us
+ELB1K_0447,03. AESA MVDR +45dB C++,True,Null=87.3 dB,20.1 us
+ELB1K_0448,03. AESA MVDR +45dB C++,True,Null=105.5 dB,18.2 us
+ELB1K_0449,03. AESA MVDR +45dB C++,True,Null=97.3 dB,17.2 us
+ELB1K_0450,03. AESA MVDR +45dB C++,True,Null=117.1 dB,19.0 us
+ELB1K_0451,03. AESA MVDR +45dB C++,True,Null=124.2 dB,22.9 us
+ELB1K_0452,03. AESA MVDR +45dB C++,True,Null=115.9 dB,20.5 us
+ELB1K_0453,03. AESA MVDR +45dB C++,True,Null=95.1 dB,18.0 us
+ELB1K_0454,03. AESA MVDR +45dB C++,True,Null=115.4 dB,18.8 us
+ELB1K_0455,03. AESA MVDR +45dB C++,True,Null=115.4 dB,17.8 us
+ELB1K_0456,03. AESA MVDR +45dB C++,True,Null=114.5 dB,20.6 us
+ELB1K_0457,03. AESA MVDR +45dB C++,True,Null=123.5 dB,17.7 us
+ELB1K_0458,03. AESA MVDR +45dB C++,True,Null=115.5 dB,19.4 us
+ELB1K_0459,03. AESA MVDR +45dB C++,True,Null=119.7 dB,17.3 us
+ELB1K_0460,03. AESA MVDR +45dB C++,True,Null=105.1 dB,49.8 us
+ELB1K_0461,03. AESA MVDR +45dB C++,True,Null=83.1 dB,24.8 us
+ELB1K_0462,03. AESA MVDR +45dB C++,True,Null=117.4 dB,21.8 us
+ELB1K_0463,03. AESA MVDR +45dB C++,True,Null=85.5 dB,18.6 us
+ELB1K_0464,03. AESA MVDR +45dB C++,True,Null=110.0 dB,19.2 us
+ELB1K_0465,03. AESA MVDR +45dB C++,True,Null=122.2 dB,18.9 us
+ELB1K_0466,03. AESA MVDR +45dB C++,True,Null=106.9 dB,194.6 us
+ELB1K_0467,03. AESA MVDR +45dB C++,True,Null=117.4 dB,21.0 us
+ELB1K_0468,03. AESA MVDR +45dB C++,True,Null=122.2 dB,18.2 us
+ELB1K_0469,03. AESA MVDR +45dB C++,True,Null=120.5 dB,17.7 us
+ELB1K_0470,03. AESA MVDR +45dB C++,True,Null=118.2 dB,17.2 us
+ELB1K_0471,03. AESA MVDR +45dB C++,True,Null=104.5 dB,17.0 us
+ELB1K_0472,03. AESA MVDR +45dB C++,True,Null=114.4 dB,17.6 us
+ELB1K_0473,03. AESA MVDR +45dB C++,True,Null=115.3 dB,16.9 us
+ELB1K_0474,03. AESA MVDR +45dB C++,True,Null=98.2 dB,17.2 us
+ELB1K_0475,03. AESA MVDR +45dB C++,True,Null=122.9 dB,18.0 us
+ELB1K_0476,03. AESA MVDR +45dB C++,True,Null=114.0 dB,18.2 us
+ELB1K_0477,03. AESA MVDR +45dB C++,True,Null=118.4 dB,17.6 us
+ELB1K_0478,03. AESA MVDR +45dB C++,True,Null=124.4 dB,23.9 us
+ELB1K_0479,03. AESA MVDR +45dB C++,True,Null=99.4 dB,21.9 us
+ELB1K_0480,03. AESA MVDR +45dB C++,True,Null=112.4 dB,23.0 us
+ELB1K_0481,03. AESA MVDR +45dB C++,True,Null=96.1 dB,18.7 us
+ELB1K_0482,03. AESA MVDR +45dB C++,True,Null=117.9 dB,18.2 us
+ELB1K_0483,03. AESA MVDR +45dB C++,True,Null=119.9 dB,22.3 us
+ELB1K_0484,03. AESA MVDR +45dB C++,True,Null=119.5 dB,18.8 us
+ELB1K_0485,03. AESA MVDR +45dB C++,True,Null=119.3 dB,18.5 us
+ELB1K_0486,03. AESA MVDR +45dB C++,True,Null=119.4 dB,18.2 us
+ELB1K_0487,03. AESA MVDR +45dB C++,True,Null=124.0 dB,18.3 us
+ELB1K_0488,03. AESA MVDR +45dB C++,True,Null=125.6 dB,17.6 us
+ELB1K_0489,03. AESA MVDR +45dB C++,True,Null=114.3 dB,17.9 us
+ELB1K_0490,03. AESA MVDR +45dB C++,True,Null=116.0 dB,18.4 us
+ELB1K_0491,03. AESA MVDR +45dB C++,True,Null=118.8 dB,18.0 us
+ELB1K_0492,03. AESA MVDR +45dB C++,True,Null=114.4 dB,17.3 us
+ELB1K_0493,03. AESA MVDR +45dB C++,True,Null=114.4 dB,21.8 us
+ELB1K_0494,03. AESA MVDR +45dB C++,True,Null=108.0 dB,18.1 us
+ELB1K_0495,03. AESA MVDR +45dB C++,True,Null=115.5 dB,18.4 us
+ELB1K_0496,03. AESA MVDR +45dB C++,True,Null=117.6 dB,17.5 us
+ELB1K_0497,03. AESA MVDR +45dB C++,True,Null=121.9 dB,17.5 us
+ELB1K_0498,03. AESA MVDR +45dB C++,True,Null=107.3 dB,17.9 us
+ELB1K_0499,03. AESA MVDR +45dB C++,True,Null=113.4 dB,17.4 us
+ELB1K_0500,03. AESA MVDR +45dB C++,True,Null=121.9 dB,17.6 us
+ELB1K_0501,03. AESA MVDR +45dB C++,True,Null=77.7 dB,17.7 us
+ELB1K_0502,03. AESA MVDR +45dB C++,True,Null=115.6 dB,17.1 us
+ELB1K_0503,03. AESA MVDR +45dB C++,True,Null=115.7 dB,33.3 us
+ELB1K_0504,03. AESA MVDR +45dB C++,True,Null=115.8 dB,18.8 us
+ELB1K_0505,03. AESA MVDR +45dB C++,True,Null=124.8 dB,17.5 us
+ELB1K_0506,03. AESA MVDR +45dB C++,True,Null=116.2 dB,18.1 us
+ELB1K_0507,03. AESA MVDR +45dB C++,True,Null=114.5 dB,17.6 us
+ELB1K_0508,03. AESA MVDR +45dB C++,True,Null=119.1 dB,17.9 us
+ELB1K_0509,03. AESA MVDR +45dB C++,True,Null=125.6 dB,17.3 us
+ELB1K_0510,03. AESA MVDR +45dB C++,True,Null=122.2 dB,18.0 us
+ELB1K_0511,03. AESA MVDR +45dB C++,True,Null=109.7 dB,16.5 us
+ELB1K_0512,03. AESA MVDR +45dB C++,True,Null=122.7 dB,17.5 us
+ELB1K_0513,03. AESA MVDR +45dB C++,True,Null=72.9 dB,17.5 us
+ELB1K_0514,03. AESA MVDR +45dB C++,True,Null=119.5 dB,17.4 us
+ELB1K_0515,03. AESA MVDR +45dB C++,True,Null=95.8 dB,16.8 us
+ELB1K_0516,03. AESA MVDR +45dB C++,True,Null=115.0 dB,16.5 us
+ELB1K_0517,03. AESA MVDR +45dB C++,True,Null=111.3 dB,16.9 us
+ELB1K_0518,03. AESA MVDR +45dB C++,True,Null=100.4 dB,16.7 us
+ELB1K_0519,03. AESA MVDR +45dB C++,True,Null=119.0 dB,18.2 us
+ELB1K_0520,03. AESA MVDR +45dB C++,True,Null=123.8 dB,17.2 us
+ELB1K_0521,03. AESA MVDR +45dB C++,True,Null=112.6 dB,17.8 us
+ELB1K_0522,03. AESA MVDR +45dB C++,True,Null=108.7 dB,17.8 us
+ELB1K_0523,03. AESA MVDR +45dB C++,True,Null=105.0 dB,17.5 us
+ELB1K_0524,03. AESA MVDR +45dB C++,True,Null=118.6 dB,17.2 us
+ELB1K_0525,03. AESA MVDR +45dB C++,True,Null=117.9 dB,17.3 us
+ELB1K_0526,03. AESA MVDR +45dB C++,True,Null=120.4 dB,17.2 us
+ELB1K_0527,03. AESA MVDR +45dB C++,True,Null=106.9 dB,17.2 us
+ELB1K_0528,03. AESA MVDR +45dB C++,True,Null=106.0 dB,17.6 us
+ELB1K_0529,03. AESA MVDR +45dB C++,True,Null=88.6 dB,29.7 us
+ELB1K_0530,03. AESA MVDR +45dB C++,True,Null=115.6 dB,21.7 us
+ELB1K_0531,03. AESA MVDR +45dB C++,True,Null=114.4 dB,45.4 us
+ELB1K_0532,03. AESA MVDR +45dB C++,True,Null=87.2 dB,30.2 us
+ELB1K_0533,03. AESA MVDR +45dB C++,True,Null=124.9 dB,27.4 us
+ELB1K_0534,03. AESA MVDR +45dB C++,True,Null=110.2 dB,24.1 us
+ELB1K_0535,03. AESA MVDR +45dB C++,True,Null=118.7 dB,22.7 us
+ELB1K_0536,03. AESA MVDR +45dB C++,True,Null=114.9 dB,21.9 us
+ELB1K_0537,03. AESA MVDR +45dB C++,True,Null=100.3 dB,22.3 us
+ELB1K_0538,03. AESA MVDR +45dB C++,True,Null=96.1 dB,21.7 us
+ELB1K_0539,03. AESA MVDR +45dB C++,True,Null=119.5 dB,21.7 us
+ELB1K_0540,03. AESA MVDR +45dB C++,True,Null=102.4 dB,22.7 us
+ELB1K_0541,03. AESA MVDR +45dB C++,True,Null=100.2 dB,21.1 us
+ELB1K_0542,03. AESA MVDR +45dB C++,True,Null=124.2 dB,21.7 us
+ELB1K_0543,03. AESA MVDR +45dB C++,True,Null=121.4 dB,37.9 us
+ELB1K_0544,03. AESA MVDR +45dB C++,True,Null=113.6 dB,23.7 us
+ELB1K_0545,03. AESA MVDR +45dB C++,True,Null=113.8 dB,26.9 us
+ELB1K_0546,03. AESA MVDR +45dB C++,True,Null=109.8 dB,22.9 us
+ELB1K_0547,03. AESA MVDR +45dB C++,True,Null=111.8 dB,21.3 us
+ELB1K_0548,03. AESA MVDR +45dB C++,True,Null=113.3 dB,20.7 us
+ELB1K_0549,03. AESA MVDR +45dB C++,True,Null=114.0 dB,20.9 us
+ELB1K_0550,03. AESA MVDR +45dB C++,True,Null=125.3 dB,20.6 us
+ELB1K_0551,03. AESA MVDR +45dB C++,True,Null=119.5 dB,26.9 us
+ELB1K_0552,03. AESA MVDR +45dB C++,True,Null=85.7 dB,22.4 us
+ELB1K_0553,03. AESA MVDR +45dB C++,True,Null=108.9 dB,21.1 us
+ELB1K_0554,03. AESA MVDR +45dB C++,True,Null=118.7 dB,20.3 us
+ELB1K_0555,03. AESA MVDR +45dB C++,True,Null=117.4 dB,25.3 us
+ELB1K_0556,03. AESA MVDR +45dB C++,True,Null=108.7 dB,20.7 us
+ELB1K_0557,03. AESA MVDR +45dB C++,True,Null=123.6 dB,19.9 us
+ELB1K_0558,03. AESA MVDR +45dB C++,True,Null=119.2 dB,20.4 us
+ELB1K_0559,03. AESA MVDR +45dB C++,True,Null=124.7 dB,19.6 us
+ELB1K_0560,03. AESA MVDR +45dB C++,True,Null=115.1 dB,18.5 us
+ELB1K_0561,03. AESA MVDR +45dB C++,True,Null=121.7 dB,19.4 us
+ELB1K_0562,03. AESA MVDR +45dB C++,True,Null=123.9 dB,18.9 us
+ELB1K_0563,03. AESA MVDR +45dB C++,True,Null=115.8 dB,19.4 us
+ELB1K_0564,03. AESA MVDR +45dB C++,True,Null=97.8 dB,19.7 us
+ELB1K_0565,03. AESA MVDR +45dB C++,True,Null=125.4 dB,25.2 us
+ELB1K_0566,03. AESA MVDR +45dB C++,True,Null=123.1 dB,19.0 us
+ELB1K_0567,03. AESA MVDR +45dB C++,True,Null=116.5 dB,23.6 us
+ELB1K_0568,03. AESA MVDR +45dB C++,True,Null=116.1 dB,19.5 us
+ELB1K_0569,03. AESA MVDR +45dB C++,True,Null=120.1 dB,19.4 us
+ELB1K_0570,03. AESA MVDR +45dB C++,True,Null=102.5 dB,24.2 us
+ELB1K_0571,03. AESA MVDR +45dB C++,True,Null=87.2 dB,20.2 us
+ELB1K_0572,03. AESA MVDR +45dB C++,True,Null=123.2 dB,20.5 us
+ELB1K_0573,03. AESA MVDR +45dB C++,True,Null=114.5 dB,19.3 us
+ELB1K_0574,03. AESA MVDR +45dB C++,True,Null=122.9 dB,18.8 us
+ELB1K_0575,03. AESA MVDR +45dB C++,True,Null=123.1 dB,18.4 us
+ELB1K_0576,03. AESA MVDR +45dB C++,True,Null=98.7 dB,18.1 us
+ELB1K_0577,03. AESA MVDR +45dB C++,True,Null=119.6 dB,24.0 us
+ELB1K_0578,03. AESA MVDR +45dB C++,True,Null=112.3 dB,20.0 us
+ELB1K_0579,03. AESA MVDR +45dB C++,True,Null=114.4 dB,18.9 us
+ELB1K_0580,03. AESA MVDR +45dB C++,True,Null=123.7 dB,18.4 us
+ELB1K_0581,03. AESA MVDR +45dB C++,True,Null=114.7 dB,18.9 us
+ELB1K_0582,03. AESA MVDR +45dB C++,True,Null=116.9 dB,19.0 us
+ELB1K_0583,03. AESA MVDR +45dB C++,True,Null=123.3 dB,18.9 us
+ELB1K_0584,03. AESA MVDR +45dB C++,True,Null=94.1 dB,18.8 us
+ELB1K_0585,03. AESA MVDR +45dB C++,True,Null=124.8 dB,19.1 us
+ELB1K_0586,03. AESA MVDR +45dB C++,True,Null=113.6 dB,18.5 us
+ELB1K_0587,03. AESA MVDR +45dB C++,True,Null=116.1 dB,20.9 us
+ELB1K_0588,03. AESA MVDR +45dB C++,True,Null=98.1 dB,18.3 us
+ELB1K_0589,03. AESA MVDR +45dB C++,True,Null=90.8 dB,22.7 us
+ELB1K_0590,03. AESA MVDR +45dB C++,True,Null=113.6 dB,19.9 us
+ELB1K_0591,03. AESA MVDR +45dB C++,True,Null=117.2 dB,19.9 us
+ELB1K_0592,03. AESA MVDR +45dB C++,True,Null=117.6 dB,19.0 us
+ELB1K_0593,03. AESA MVDR +45dB C++,True,Null=118.0 dB,18.3 us
+ELB1K_0594,03. AESA MVDR +45dB C++,True,Null=115.9 dB,18.4 us
+ELB1K_0595,03. AESA MVDR +45dB C++,True,Null=114.4 dB,18.0 us
+ELB1K_0596,03. AESA MVDR +45dB C++,True,Null=104.3 dB,18.3 us
+ELB1K_0597,03. AESA MVDR +45dB C++,True,Null=105.9 dB,22.8 us
+ELB1K_0598,03. AESA MVDR +45dB C++,True,Null=123.7 dB,18.8 us
+ELB1K_0599,03. AESA MVDR +45dB C++,True,Null=119.7 dB,19.9 us
+ELB1K_0600,04. TRN Terrain Nav C++,True,0.00e+00 m,26.8 us
+ELB1K_0601,04. TRN Terrain Nav C++,True,0.00e+00 m,16.0 us
+ELB1K_0602,04. TRN Terrain Nav C++,True,1.14e-13 m,14.0 us
+ELB1K_0603,04. TRN Terrain Nav C++,True,0.00e+00 m,17.3 us
+ELB1K_0604,04. TRN Terrain Nav C++,True,5.68e-14 m,15.4 us
+ELB1K_0605,04. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB1K_0606,04. TRN Terrain Nav C++,True,0.00e+00 m,15.0 us
+ELB1K_0607,04. TRN Terrain Nav C++,True,4.55e-13 m,12.5 us
+ELB1K_0608,04. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB1K_0609,04. TRN Terrain Nav C++,True,0.00e+00 m,13.8 us
+ELB1K_0610,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0611,04. TRN Terrain Nav C++,True,0.00e+00 m,13.6 us
+ELB1K_0612,04. TRN Terrain Nav C++,True,0.00e+00 m,15.1 us
+ELB1K_0613,04. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB1K_0614,04. TRN Terrain Nav C++,True,0.00e+00 m,13.9 us
+ELB1K_0615,04. TRN Terrain Nav C++,True,0.00e+00 m,12.4 us
+ELB1K_0616,04. TRN Terrain Nav C++,True,0.00e+00 m,16.1 us
+ELB1K_0617,04. TRN Terrain Nav C++,True,2.27e-13 m,14.1 us
+ELB1K_0618,04. TRN Terrain Nav C++,True,0.00e+00 m,15.0 us
+ELB1K_0619,04. TRN Terrain Nav C++,True,0.00e+00 m,22.5 us
+ELB1K_0620,04. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB1K_0621,04. TRN Terrain Nav C++,True,0.00e+00 m,12.8 us
+ELB1K_0622,04. TRN Terrain Nav C++,True,0.00e+00 m,14.4 us
+ELB1K_0623,04. TRN Terrain Nav C++,True,0.00e+00 m,15.4 us
+ELB1K_0624,04. TRN Terrain Nav C++,True,1.14e-13 m,12.0 us
+ELB1K_0625,04. TRN Terrain Nav C++,True,0.00e+00 m,15.1 us
+ELB1K_0626,04. TRN Terrain Nav C++,True,2.27e-13 m,13.3 us
+ELB1K_0627,04. TRN Terrain Nav C++,True,0.00e+00 m,207.1 us
+ELB1K_0628,04. TRN Terrain Nav C++,True,0.00e+00 m,20.1 us
+ELB1K_0629,04. TRN Terrain Nav C++,True,0.00e+00 m,14.3 us
+ELB1K_0630,04. TRN Terrain Nav C++,True,2.27e-13 m,12.5 us
+ELB1K_0631,04. TRN Terrain Nav C++,True,5.68e-14 m,11.9 us
+ELB1K_0632,04. TRN Terrain Nav C++,True,7.28e-13 m,13.5 us
+ELB1K_0633,04. TRN Terrain Nav C++,True,0.00e+00 m,13.6 us
+ELB1K_0634,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0635,04. TRN Terrain Nav C++,True,0.00e+00 m,12.8 us
+ELB1K_0636,04. TRN Terrain Nav C++,True,0.00e+00 m,15.3 us
+ELB1K_0637,04. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB1K_0638,04. TRN Terrain Nav C++,True,0.00e+00 m,13.5 us
+ELB1K_0639,04. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB1K_0640,04. TRN Terrain Nav C++,True,1.88e-13 m,13.5 us
+ELB1K_0641,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0642,04. TRN Terrain Nav C++,True,2.27e-13 m,15.3 us
+ELB1K_0643,04. TRN Terrain Nav C++,True,1.71e-13 m,14.0 us
+ELB1K_0644,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0645,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0646,04. TRN Terrain Nav C++,True,2.27e-13 m,14.0 us
+ELB1K_0647,04. TRN Terrain Nav C++,True,0.00e+00 m,14.9 us
+ELB1K_0648,04. TRN Terrain Nav C++,True,0.00e+00 m,13.7 us
+ELB1K_0649,04. TRN Terrain Nav C++,True,0.00e+00 m,16.6 us
+ELB1K_0650,04. TRN Terrain Nav C++,True,0.00e+00 m,13.1 us
+ELB1K_0651,04. TRN Terrain Nav C++,True,0.00e+00 m,14.4 us
+ELB1K_0652,04. TRN Terrain Nav C++,True,0.00e+00 m,13.7 us
+ELB1K_0653,04. TRN Terrain Nav C++,True,2.27e-13 m,12.8 us
+ELB1K_0654,04. TRN Terrain Nav C++,True,0.00e+00 m,24.1 us
+ELB1K_0655,04. TRN Terrain Nav C++,True,0.00e+00 m,14.2 us
+ELB1K_0656,04. TRN Terrain Nav C++,True,0.00e+00 m,14.4 us
+ELB1K_0657,04. TRN Terrain Nav C++,True,2.56e-13 m,12.9 us
+ELB1K_0658,04. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB1K_0659,04. TRN Terrain Nav C++,True,1.14e-13 m,14.1 us
+ELB1K_0660,04. TRN Terrain Nav C++,True,1.99e-13 m,13.2 us
+ELB1K_0661,04. TRN Terrain Nav C++,True,0.00e+00 m,13.1 us
+ELB1K_0662,04. TRN Terrain Nav C++,True,0.00e+00 m,13.8 us
+ELB1K_0663,04. TRN Terrain Nav C++,True,0.00e+00 m,22.9 us
+ELB1K_0664,04. TRN Terrain Nav C++,True,0.00e+00 m,15.6 us
+ELB1K_0665,04. TRN Terrain Nav C++,True,0.00e+00 m,13.1 us
+ELB1K_0666,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0667,04. TRN Terrain Nav C++,True,2.27e-13 m,15.5 us
+ELB1K_0668,04. TRN Terrain Nav C++,True,0.00e+00 m,12.6 us
+ELB1K_0669,04. TRN Terrain Nav C++,True,0.00e+00 m,11.9 us
+ELB1K_0670,04. TRN Terrain Nav C++,True,0.00e+00 m,13.4 us
+ELB1K_0671,04. TRN Terrain Nav C++,True,7.11e-14 m,12.5 us
+ELB1K_0672,04. TRN Terrain Nav C++,True,8.53e-14 m,16.3 us
+ELB1K_0673,04. TRN Terrain Nav C++,True,0.00e+00 m,12.7 us
+ELB1K_0674,04. TRN Terrain Nav C++,True,0.00e+00 m,14.8 us
+ELB1K_0675,04. TRN Terrain Nav C++,True,0.00e+00 m,12.7 us
+ELB1K_0676,04. TRN Terrain Nav C++,True,0.00e+00 m,18.1 us
+ELB1K_0677,04. TRN Terrain Nav C++,True,9.09e-13 m,14.1 us
+ELB1K_0678,04. TRN Terrain Nav C++,True,4.55e-13 m,12.6 us
+ELB1K_0679,04. TRN Terrain Nav C++,True,0.00e+00 m,13.9 us
+ELB1K_0680,04. TRN Terrain Nav C++,True,0.00e+00 m,14.5 us
+ELB1K_0681,04. TRN Terrain Nav C++,True,0.00e+00 m,12.7 us
+ELB1K_0682,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0683,04. TRN Terrain Nav C++,True,0.00e+00 m,36.1 us
+ELB1K_0684,04. TRN Terrain Nav C++,True,4.55e-13 m,18.5 us
+ELB1K_0685,04. TRN Terrain Nav C++,True,2.27e-13 m,13.4 us
+ELB1K_0686,04. TRN Terrain Nav C++,True,4.55e-13 m,13.5 us
+ELB1K_0687,04. TRN Terrain Nav C++,True,5.68e-14 m,15.3 us
+ELB1K_0688,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0689,04. TRN Terrain Nav C++,True,5.68e-14 m,12.1 us
+ELB1K_0690,04. TRN Terrain Nav C++,True,0.00e+00 m,13.9 us
+ELB1K_0691,04. TRN Terrain Nav C++,True,2.27e-13 m,12.3 us
+ELB1K_0692,04. TRN Terrain Nav C++,True,0.00e+00 m,14.0 us
+ELB1K_0693,04. TRN Terrain Nav C++,True,4.55e-13 m,12.2 us
+ELB1K_0694,04. TRN Terrain Nav C++,True,5.68e-14 m,12.6 us
+ELB1K_0695,04. TRN Terrain Nav C++,True,1.14e-13 m,12.7 us
+ELB1K_0696,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0697,04. TRN Terrain Nav C++,True,0.00e+00 m,12.0 us
+ELB1K_0698,04. TRN Terrain Nav C++,True,0.00e+00 m,12.7 us
+ELB1K_0699,04. TRN Terrain Nav C++,True,0.00e+00 m,13.9 us
+ELB1K_0700,04. TRN Terrain Nav C++,True,1.14e-13 m,13.0 us
+ELB1K_0701,04. TRN Terrain Nav C++,True,0.00e+00 m,19.5 us
+ELB1K_0702,04. TRN Terrain Nav C++,True,0.00e+00 m,17.4 us
+ELB1K_0703,04. TRN Terrain Nav C++,True,0.00e+00 m,12.7 us
+ELB1K_0704,04. TRN Terrain Nav C++,True,1.14e-13 m,12.4 us
+ELB1K_0705,04. TRN Terrain Nav C++,True,4.55e-13 m,12.3 us
+ELB1K_0706,04. TRN Terrain Nav C++,True,0.00e+00 m,12.0 us
+ELB1K_0707,04. TRN Terrain Nav C++,True,0.00e+00 m,12.3 us
+ELB1K_0708,04. TRN Terrain Nav C++,True,0.00e+00 m,11.8 us
+ELB1K_0709,04. TRN Terrain Nav C++,True,0.00e+00 m,13.5 us
+ELB1K_0710,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0711,04. TRN Terrain Nav C++,True,1.71e-13 m,13.5 us
+ELB1K_0712,04. TRN Terrain Nav C++,True,4.56e-13 m,14.8 us
+ELB1K_0713,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0714,04. TRN Terrain Nav C++,True,9.09e-13 m,17.3 us
+ELB1K_0715,04. TRN Terrain Nav C++,True,0.00e+00 m,11.8 us
+ELB1K_0716,04. TRN Terrain Nav C++,True,2.84e-14 m,12.2 us
+ELB1K_0717,04. TRN Terrain Nav C++,True,0.00e+00 m,12.6 us
+ELB1K_0718,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0719,04. TRN Terrain Nav C++,True,1.42e-14 m,14.5 us
+ELB1K_0720,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0721,04. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB1K_0722,04. TRN Terrain Nav C++,True,0.00e+00 m,12.8 us
+ELB1K_0723,04. TRN Terrain Nav C++,True,0.00e+00 m,11.7 us
+ELB1K_0724,04. TRN Terrain Nav C++,True,4.55e-13 m,12.1 us
+ELB1K_0725,04. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB1K_0726,04. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB1K_0727,04. TRN Terrain Nav C++,True,2.27e-13 m,11.7 us
+ELB1K_0728,04. TRN Terrain Nav C++,True,0.00e+00 m,14.4 us
+ELB1K_0729,04. TRN Terrain Nav C++,True,0.00e+00 m,17.5 us
+ELB1K_0730,04. TRN Terrain Nav C++,True,0.00e+00 m,13.3 us
+ELB1K_0731,04. TRN Terrain Nav C++,True,0.00e+00 m,12.3 us
+ELB1K_0732,04. TRN Terrain Nav C++,True,1.14e-13 m,11.5 us
+ELB1K_0733,04. TRN Terrain Nav C++,True,1.42e-14 m,11.8 us
+ELB1K_0734,04. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB1K_0735,04. TRN Terrain Nav C++,True,0.00e+00 m,13.0 us
+ELB1K_0736,04. TRN Terrain Nav C++,True,0.00e+00 m,12.8 us
+ELB1K_0737,04. TRN Terrain Nav C++,True,0.00e+00 m,14.9 us
+ELB1K_0738,04. TRN Terrain Nav C++,True,0.00e+00 m,13.2 us
+ELB1K_0739,04. TRN Terrain Nav C++,True,6.43e-13 m,12.7 us
+ELB1K_0740,04. TRN Terrain Nav C++,True,0.00e+00 m,13.3 us
+ELB1K_0741,04. TRN Terrain Nav C++,True,0.00e+00 m,12.8 us
+ELB1K_0742,04. TRN Terrain Nav C++,True,0.00e+00 m,24.4 us
+ELB1K_0743,04. TRN Terrain Nav C++,True,0.00e+00 m,15.4 us
+ELB1K_0744,04. TRN Terrain Nav C++,True,0.00e+00 m,14.9 us
+ELB1K_0745,04. TRN Terrain Nav C++,True,0.00e+00 m,13.1 us
+ELB1K_0746,04. TRN Terrain Nav C++,True,1.14e-13 m,12.8 us
+ELB1K_0747,04. TRN Terrain Nav C++,True,1.42e-14 m,13.9 us
+ELB1K_0748,04. TRN Terrain Nav C++,True,1.14e-13 m,13.3 us
+ELB1K_0749,04. TRN Terrain Nav C++,True,0.00e+00 m,13.9 us
+ELB1K_0750,04. TRN Terrain Nav C++,True,0.00e+00 m,13.5 us
+ELB1K_0751,04. TRN Terrain Nav C++,True,0.00e+00 m,12.6 us
+ELB1K_0752,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0753,04. TRN Terrain Nav C++,True,4.55e-13 m,12.7 us
+ELB1K_0754,04. TRN Terrain Nav C++,True,0.00e+00 m,11.9 us
+ELB1K_0755,04. TRN Terrain Nav C++,True,0.00e+00 m,12.4 us
+ELB1K_0756,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0757,04. TRN Terrain Nav C++,True,0.00e+00 m,14.7 us
+ELB1K_0758,04. TRN Terrain Nav C++,True,0.00e+00 m,13.3 us
+ELB1K_0759,04. TRN Terrain Nav C++,True,0.00e+00 m,13.1 us
+ELB1K_0760,04. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB1K_0761,04. TRN Terrain Nav C++,True,0.00e+00 m,13.4 us
+ELB1K_0762,04. TRN Terrain Nav C++,True,4.55e-13 m,11.9 us
+ELB1K_0763,04. TRN Terrain Nav C++,True,0.00e+00 m,12.1 us
+ELB1K_0764,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0765,04. TRN Terrain Nav C++,True,0.00e+00 m,13.5 us
+ELB1K_0766,04. TRN Terrain Nav C++,True,0.00e+00 m,11.9 us
+ELB1K_0767,04. TRN Terrain Nav C++,True,0.00e+00 m,12.1 us
+ELB1K_0768,04. TRN Terrain Nav C++,True,6.43e-13 m,13.9 us
+ELB1K_0769,04. TRN Terrain Nav C++,True,0.00e+00 m,11.9 us
+ELB1K_0770,04. TRN Terrain Nav C++,True,4.55e-13 m,12.5 us
+ELB1K_0771,04. TRN Terrain Nav C++,False,1.31e+02 m,30.6 us
+ELB1K_0772,04. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB1K_0773,04. TRN Terrain Nav C++,True,0.00e+00 m,11.9 us
+ELB1K_0774,04. TRN Terrain Nav C++,True,0.00e+00 m,11.8 us
+ELB1K_0775,04. TRN Terrain Nav C++,True,1.14e-13 m,13.0 us
+ELB1K_0776,04. TRN Terrain Nav C++,True,0.00e+00 m,11.2 us
+ELB1K_0777,04. TRN Terrain Nav C++,True,0.00e+00 m,12.4 us
+ELB1K_0778,04. TRN Terrain Nav C++,True,2.27e-13 m,13.0 us
+ELB1K_0779,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0780,04. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB1K_0781,04. TRN Terrain Nav C++,True,1.14e-13 m,12.8 us
+ELB1K_0782,04. TRN Terrain Nav C++,True,1.14e-13 m,24.7 us
+ELB1K_0783,04. TRN Terrain Nav C++,True,0.00e+00 m,15.8 us
+ELB1K_0784,04. TRN Terrain Nav C++,True,0.00e+00 m,13.1 us
+ELB1K_0785,04. TRN Terrain Nav C++,True,0.00e+00 m,13.8 us
+ELB1K_0786,04. TRN Terrain Nav C++,True,1.14e-13 m,12.8 us
+ELB1K_0787,04. TRN Terrain Nav C++,True,0.00e+00 m,13.6 us
+ELB1K_0788,04. TRN Terrain Nav C++,True,0.00e+00 m,12.1 us
+ELB1K_0789,04. TRN Terrain Nav C++,True,0.00e+00 m,12.1 us
+ELB1K_0790,04. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB1K_0791,04. TRN Terrain Nav C++,True,4.55e-13 m,12.2 us
+ELB1K_0792,04. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB1K_0793,04. TRN Terrain Nav C++,True,1.42e-14 m,15.1 us
+ELB1K_0794,04. TRN Terrain Nav C++,True,0.00e+00 m,11.8 us
+ELB1K_0795,04. TRN Terrain Nav C++,True,0.00e+00 m,11.6 us
+ELB1K_0796,04. TRN Terrain Nav C++,True,0.00e+00 m,12.2 us
+ELB1K_0797,04. TRN Terrain Nav C++,True,0.00e+00 m,12.3 us
+ELB1K_0798,04. TRN Terrain Nav C++,True,2.84e-14 m,13.3 us
+ELB1K_0799,04. TRN Terrain Nav C++,True,0.00e+00 m,13.9 us
+ELB1K_0800,05. IEKF Radar 10g,True,6.08e-01 m,3.89 ms
+ELB1K_0801,05. IEKF Radar 10g,True,6.50e-01 m,3.62 ms
+ELB1K_0802,05. IEKF Radar 10g,True,7.52e-01 m,3.95 ms
+ELB1K_0803,05. IEKF Radar 10g,True,1.01e-01 m,3.61 ms
+ELB1K_0804,05. IEKF Radar 10g,True,4.71e-01 m,2.65 ms
+ELB1K_0805,05. IEKF Radar 10g,True,1.35e-01 m,4.28 ms
+ELB1K_0806,05. IEKF Radar 10g,True,3.08e-01 m,4.51 ms
+ELB1K_0807,05. IEKF Radar 10g,True,3.74e-01 m,2.96 ms
+ELB1K_0808,05. IEKF Radar 10g,True,1.23e-01 m,2.56 ms
+ELB1K_0809,05. IEKF Radar 10g,True,1.00e-01 m,2.52 ms
+ELB1K_0810,05. IEKF Radar 10g,True,6.02e-01 m,4.21 ms
+ELB1K_0811,05. IEKF Radar 10g,True,2.69e-01 m,3.42 ms
+ELB1K_0812,05. IEKF Radar 10g,True,4.68e-01 m,3.34 ms
+ELB1K_0813,05. IEKF Radar 10g,True,4.88e-01 m,2.55 ms
+ELB1K_0814,05. IEKF Radar 10g,True,1.09e-01 m,2.54 ms
+ELB1K_0815,05. IEKF Radar 10g,True,2.94e-01 m,3.32 ms
+ELB1K_0816,05. IEKF Radar 10g,True,3.20e-01 m,3.52 ms
+ELB1K_0817,05. IEKF Radar 10g,True,1.21e-01 m,3.37 ms
+ELB1K_0818,05. IEKF Radar 10g,True,6.22e-01 m,3.35 ms
+ELB1K_0819,05. IEKF Radar 10g,True,2.17e-01 m,2.58 ms
+ELB1K_0820,05. IEKF Radar 10g,True,1.88e-01 m,3.52 ms
+ELB1K_0821,05. IEKF Radar 10g,True,5.48e-02 m,3.47 ms
+ELB1K_0822,05. IEKF Radar 10g,True,3.93e-01 m,3.35 ms
+ELB1K_0823,05. IEKF Radar 10g,True,5.30e-01 m,2.54 ms
+ELB1K_0824,05. IEKF Radar 10g,True,2.57e-01 m,2.50 ms
+ELB1K_0825,05. IEKF Radar 10g,True,5.73e-01 m,3.34 ms
+ELB1K_0826,05. IEKF Radar 10g,True,1.85e-01 m,4.16 ms
+ELB1K_0827,05. IEKF Radar 10g,True,7.05e-01 m,3.30 ms
+ELB1K_0828,05. IEKF Radar 10g,True,1.91e-01 m,3.30 ms
+ELB1K_0829,05. IEKF Radar 10g,True,1.80e-01 m,2.60 ms
+ELB1K_0830,05. IEKF Radar 10g,True,1.78e-01 m,3.37 ms
+ELB1K_0831,05. IEKF Radar 10g,True,4.38e-01 m,3.38 ms
+ELB1K_0832,05. IEKF Radar 10g,True,4.42e-01 m,3.36 ms
+ELB1K_0833,05. IEKF Radar 10g,True,6.17e-01 m,2.53 ms
+ELB1K_0834,05. IEKF Radar 10g,True,3.70e-02 m,2.55 ms
+ELB1K_0835,05. IEKF Radar 10g,True,7.47e-01 m,2.54 ms
+ELB1K_0836,05. IEKF Radar 10g,True,1.87e-01 m,3.31 ms
+ELB1K_0837,05. IEKF Radar 10g,True,1.06e+00 m,2.55 ms
+ELB1K_0838,05. IEKF Radar 10g,True,1.28e-01 m,3.40 ms
+ELB1K_0839,05. IEKF Radar 10g,True,6.10e-01 m,2.53 ms
+ELB1K_0840,05. IEKF Radar 10g,True,7.50e-01 m,3.42 ms
+ELB1K_0841,05. IEKF Radar 10g,True,2.66e-01 m,4.94 ms
+ELB1K_0842,05. IEKF Radar 10g,True,1.05e-01 m,3.35 ms
+ELB1K_0843,05. IEKF Radar 10g,True,3.83e-01 m,3.38 ms
+ELB1K_0844,05. IEKF Radar 10g,True,2.20e-01 m,3.35 ms
+ELB1K_0845,05. IEKF Radar 10g,True,3.91e-01 m,2.54 ms
+ELB1K_0846,05. IEKF Radar 10g,True,7.83e-02 m,3.36 ms
+ELB1K_0847,05. IEKF Radar 10g,True,1.77e-01 m,3.33 ms
+ELB1K_0848,05. IEKF Radar 10g,True,6.75e-01 m,2.60 ms
+ELB1K_0849,05. IEKF Radar 10g,True,4.01e-01 m,3.42 ms
+ELB1K_0850,05. IEKF Radar 10g,True,3.38e-01 m,2.57 ms
+ELB1K_0851,05. IEKF Radar 10g,True,5.11e-01 m,3.37 ms
+ELB1K_0852,05. IEKF Radar 10g,True,2.60e-01 m,3.33 ms
+ELB1K_0853,05. IEKF Radar 10g,True,2.51e-01 m,3.38 ms
+ELB1K_0854,05. IEKF Radar 10g,True,2.20e-01 m,3.36 ms
+ELB1K_0855,05. IEKF Radar 10g,True,3.80e-01 m,3.39 ms
+ELB1K_0856,05. IEKF Radar 10g,True,2.70e-01 m,2.51 ms
+ELB1K_0857,05. IEKF Radar 10g,True,4.07e-01 m,3.36 ms
+ELB1K_0858,05. IEKF Radar 10g,True,2.09e-01 m,3.40 ms
+ELB1K_0859,05. IEKF Radar 10g,True,4.01e-02 m,2.48 ms
+ELB1K_0860,05. IEKF Radar 10g,True,1.84e-01 m,2.54 ms
+ELB1K_0861,05. IEKF Radar 10g,True,1.02e-01 m,3.30 ms
+ELB1K_0862,05. IEKF Radar 10g,True,5.80e-01 m,2.55 ms
+ELB1K_0863,05. IEKF Radar 10g,True,3.47e-01 m,4.92 ms
+ELB1K_0864,05. IEKF Radar 10g,True,5.91e-01 m,3.38 ms
+ELB1K_0865,05. IEKF Radar 10g,True,6.56e-01 m,3.34 ms
+ELB1K_0866,05. IEKF Radar 10g,True,5.99e-01 m,3.32 ms
+ELB1K_0867,05. IEKF Radar 10g,True,3.39e-02 m,2.59 ms
+ELB1K_0868,05. IEKF Radar 10g,True,5.64e-01 m,2.52 ms
+ELB1K_0869,05. IEKF Radar 10g,True,1.08e+00 m,2.56 ms
+ELB1K_0870,05. IEKF Radar 10g,True,5.62e-01 m,2.52 ms
+ELB1K_0871,05. IEKF Radar 10g,True,4.66e-02 m,2.58 ms
+ELB1K_0872,05. IEKF Radar 10g,True,1.49e-01 m,2.54 ms
+ELB1K_0873,05. IEKF Radar 10g,True,3.86e-01 m,3.30 ms
+ELB1K_0874,05. IEKF Radar 10g,True,2.16e-01 m,3.37 ms
+ELB1K_0875,05. IEKF Radar 10g,True,2.56e-01 m,3.44 ms
+ELB1K_0876,05. IEKF Radar 10g,True,4.03e-01 m,3.38 ms
+ELB1K_0877,05. IEKF Radar 10g,True,7.32e-01 m,2.63 ms
+ELB1K_0878,05. IEKF Radar 10g,True,5.37e-02 m,3.31 ms
+ELB1K_0879,05. IEKF Radar 10g,True,2.50e-01 m,3.30 ms
+ELB1K_0880,05. IEKF Radar 10g,True,4.49e-01 m,3.34 ms
+ELB1K_0881,05. IEKF Radar 10g,True,2.41e-01 m,3.37 ms
+ELB1K_0882,05. IEKF Radar 10g,True,4.98e-01 m,2.54 ms
+ELB1K_0883,05. IEKF Radar 10g,True,5.83e-01 m,3.35 ms
+ELB1K_0884,05. IEKF Radar 10g,True,1.21e-01 m,2.52 ms
+ELB1K_0885,05. IEKF Radar 10g,True,3.10e-01 m,3.60 ms
+ELB1K_0886,05. IEKF Radar 10g,True,1.13e+00 m,3.43 ms
+ELB1K_0887,05. IEKF Radar 10g,True,1.17e+00 m,4.20 ms
+ELB1K_0888,05. IEKF Radar 10g,True,2.48e-01 m,3.30 ms
+ELB1K_0889,05. IEKF Radar 10g,True,3.18e-01 m,3.57 ms
+ELB1K_0890,05. IEKF Radar 10g,True,3.13e-01 m,3.38 ms
+ELB1K_0891,05. IEKF Radar 10g,True,4.84e-01 m,2.53 ms
+ELB1K_0892,05. IEKF Radar 10g,True,3.01e-01 m,3.33 ms
+ELB1K_0893,05. IEKF Radar 10g,True,2.35e-01 m,3.30 ms
+ELB1K_0894,05. IEKF Radar 10g,True,3.08e-01 m,3.33 ms
+ELB1K_0895,05. IEKF Radar 10g,True,3.61e-01 m,3.44 ms
+ELB1K_0896,05. IEKF Radar 10g,True,2.17e-01 m,4.15 ms
+ELB1K_0897,05. IEKF Radar 10g,True,4.20e-01 m,3.35 ms
+ELB1K_0898,05. IEKF Radar 10g,True,4.02e-01 m,3.37 ms
+ELB1K_0899,05. IEKF Radar 10g,True,5.03e-01 m,3.37 ms
+ELB1K_0900,05. IEKF Radar 10g,True,2.49e-01 m,4.16 ms
+ELB1K_0901,05. IEKF Radar 10g,True,2.74e-01 m,3.30 ms
+ELB1K_0902,05. IEKF Radar 10g,True,5.89e-01 m,3.60 ms
+ELB1K_0903,05. IEKF Radar 10g,True,5.49e-01 m,3.63 ms
+ELB1K_0904,05. IEKF Radar 10g,True,9.00e-02 m,3.39 ms
+ELB1K_0905,05. IEKF Radar 10g,True,3.68e-01 m,3.38 ms
+ELB1K_0906,05. IEKF Radar 10g,True,2.39e-01 m,3.32 ms
+ELB1K_0907,05. IEKF Radar 10g,True,9.48e-02 m,3.39 ms
+ELB1K_0908,05. IEKF Radar 10g,True,1.07e-01 m,2.53 ms
+ELB1K_0909,05. IEKF Radar 10g,True,4.26e-01 m,3.41 ms
+ELB1K_0910,05. IEKF Radar 10g,True,1.20e-01 m,2.55 ms
+ELB1K_0911,05. IEKF Radar 10g,True,2.01e-01 m,3.63 ms
+ELB1K_0912,05. IEKF Radar 10g,True,3.71e-01 m,2.63 ms
+ELB1K_0913,05. IEKF Radar 10g,True,8.21e-01 m,3.42 ms
+ELB1K_0914,05. IEKF Radar 10g,True,4.12e-01 m,2.55 ms
+ELB1K_0915,05. IEKF Radar 10g,True,5.41e-01 m,3.35 ms
+ELB1K_0916,05. IEKF Radar 10g,True,8.00e-01 m,3.32 ms
+ELB1K_0917,05. IEKF Radar 10g,True,4.56e-01 m,3.35 ms
+ELB1K_0918,05. IEKF Radar 10g,True,3.29e-01 m,2.55 ms
+ELB1K_0919,05. IEKF Radar 10g,True,1.14e+00 m,4.19 ms
+ELB1K_0920,05. IEKF Radar 10g,True,5.12e-01 m,3.32 ms
+ELB1K_0921,05. IEKF Radar 10g,True,3.01e-01 m,2.56 ms
+ELB1K_0922,05. IEKF Radar 10g,True,1.69e-01 m,3.43 ms
+ELB1K_0923,05. IEKF Radar 10g,True,3.60e-01 m,3.34 ms
+ELB1K_0924,05. IEKF Radar 10g,True,2.02e-01 m,3.36 ms
+ELB1K_0925,05. IEKF Radar 10g,True,2.35e-01 m,3.30 ms
+ELB1K_0926,05. IEKF Radar 10g,True,3.72e-01 m,3.34 ms
+ELB1K_0927,05. IEKF Radar 10g,True,6.57e-01 m,3.33 ms
+ELB1K_0928,05. IEKF Radar 10g,True,6.74e-01 m,3.37 ms
+ELB1K_0929,05. IEKF Radar 10g,True,6.51e-01 m,2.54 ms
+ELB1K_0930,05. IEKF Radar 10g,True,6.36e-01 m,3.38 ms
+ELB1K_0931,05. IEKF Radar 10g,True,3.14e-01 m,3.43 ms
+ELB1K_0932,05. IEKF Radar 10g,True,7.29e-01 m,4.15 ms
+ELB1K_0933,05. IEKF Radar 10g,True,2.27e-01 m,2.52 ms
+ELB1K_0934,05. IEKF Radar 10g,True,2.10e-01 m,3.37 ms
+ELB1K_0935,05. IEKF Radar 10g,True,1.92e-01 m,3.37 ms
+ELB1K_0936,05. IEKF Radar 10g,True,4.19e-01 m,3.33 ms
+ELB1K_0937,05. IEKF Radar 10g,True,7.70e-01 m,3.36 ms
+ELB1K_0938,05. IEKF Radar 10g,True,2.80e-01 m,3.35 ms
+ELB1K_0939,05. IEKF Radar 10g,True,2.11e-01 m,2.54 ms
+ELB1K_0940,05. IEKF Radar 10g,True,2.93e-01 m,3.40 ms
+ELB1K_0941,05. IEKF Radar 10g,True,2.77e-01 m,2.81 ms
+ELB1K_0942,05. IEKF Radar 10g,True,4.19e-02 m,2.60 ms
+ELB1K_0943,05. IEKF Radar 10g,True,8.24e-01 m,3.41 ms
+ELB1K_0944,05. IEKF Radar 10g,True,3.81e-01 m,3.38 ms
+ELB1K_0945,05. IEKF Radar 10g,True,2.39e-01 m,3.35 ms
+ELB1K_0946,05. IEKF Radar 10g,True,4.21e-01 m,3.72 ms
+ELB1K_0947,05. IEKF Radar 10g,True,1.20e-01 m,3.35 ms
+ELB1K_0948,05. IEKF Radar 10g,True,1.21e-01 m,3.31 ms
+ELB1K_0949,05. IEKF Radar 10g,True,3.71e-01 m,2.55 ms
+ELB1K_0950,05. IEKF Radar 10g,True,4.04e-01 m,3.35 ms
+ELB1K_0951,05. IEKF Radar 10g,True,1.54e-01 m,3.34 ms
+ELB1K_0952,05. IEKF Radar 10g,True,5.52e-01 m,3.40 ms
+ELB1K_0953,05. IEKF Radar 10g,True,2.42e-01 m,2.51 ms
+ELB1K_0954,05. IEKF Radar 10g,True,2.85e-01 m,2.54 ms
+ELB1K_0955,05. IEKF Radar 10g,True,9.32e-01 m,3.38 ms
+ELB1K_0956,05. IEKF Radar 10g,True,4.47e-01 m,3.36 ms
+ELB1K_0957,05. IEKF Radar 10g,True,3.23e-01 m,2.52 ms
+ELB1K_0958,05. IEKF Radar 10g,True,2.73e-01 m,2.58 ms
+ELB1K_0959,05. IEKF Radar 10g,True,3.82e-01 m,3.46 ms
+ELB1K_0960,05. IEKF Radar 10g,True,2.96e-01 m,2.57 ms
+ELB1K_0961,05. IEKF Radar 10g,True,6.44e-01 m,2.56 ms
+ELB1K_0962,05. IEKF Radar 10g,True,6.21e-01 m,3.36 ms
+ELB1K_0963,05. IEKF Radar 10g,True,5.18e-01 m,3.38 ms
+ELB1K_0964,05. IEKF Radar 10g,True,1.13e+00 m,2.54 ms
+ELB1K_0965,05. IEKF Radar 10g,True,2.70e-01 m,2.55 ms
+ELB1K_0966,05. IEKF Radar 10g,True,1.03e-01 m,3.38 ms
+ELB1K_0967,05. IEKF Radar 10g,True,4.26e-01 m,3.41 ms
+ELB1K_0968,05. IEKF Radar 10g,True,4.49e-02 m,3.33 ms
+ELB1K_0969,05. IEKF Radar 10g,True,1.33e-01 m,3.48 ms
+ELB1K_0970,05. IEKF Radar 10g,True,1.50e-01 m,3.33 ms
+ELB1K_0971,05. IEKF Radar 10g,True,7.71e-01 m,2.55 ms
+ELB1K_0972,05. IEKF Radar 10g,True,3.98e-01 m,3.36 ms
+ELB1K_0973,05. IEKF Radar 10g,True,9.49e-02 m,3.35 ms
+ELB1K_0974,05. IEKF Radar 10g,True,5.79e-01 m,3.37 ms
+ELB1K_0975,05. IEKF Radar 10g,True,2.95e-01 m,3.31 ms
+ELB1K_0976,05. IEKF Radar 10g,True,4.53e-02 m,3.31 ms
+ELB1K_0977,05. IEKF Radar 10g,True,2.35e-01 m,3.38 ms
+ELB1K_0978,05. IEKF Radar 10g,True,4.14e-01 m,2.66 ms
+ELB1K_0979,05. IEKF Radar 10g,True,1.16e-01 m,2.58 ms
+ELB1K_0980,05. IEKF Radar 10g,True,7.33e-02 m,3.38 ms
+ELB1K_0981,05. IEKF Radar 10g,True,1.91e-01 m,3.44 ms
+ELB1K_0982,05. IEKF Radar 10g,True,2.14e-01 m,3.32 ms
+ELB1K_0983,05. IEKF Radar 10g,True,3.18e-01 m,3.32 ms
+ELB1K_0984,05. IEKF Radar 10g,True,5.27e-01 m,2.53 ms
+ELB1K_0985,05. IEKF Radar 10g,True,1.38e-01 m,3.29 ms
+ELB1K_0986,05. IEKF Radar 10g,True,9.23e-02 m,3.29 ms
+ELB1K_0987,05. IEKF Radar 10g,True,1.54e-01 m,3.35 ms
+ELB1K_0988,05. IEKF Radar 10g,True,1.78e-01 m,3.35 ms
+ELB1K_0989,05. IEKF Radar 10g,True,5.47e-01 m,3.38 ms
+ELB1K_0990,05. IEKF Radar 10g,True,2.38e-01 m,2.60 ms
+ELB1K_0991,05. IEKF Radar 10g,True,6.00e-01 m,2.69 ms
+ELB1K_0992,05. IEKF Radar 10g,True,3.28e-01 m,3.29 ms
+ELB1K_0993,05. IEKF Radar 10g,True,2.07e-01 m,3.34 ms
+ELB1K_0994,05. IEKF Radar 10g,True,3.60e-01 m,3.34 ms
+ELB1K_0995,05. IEKF Radar 10g,True,2.65e-01 m,3.36 ms
+ELB1K_0996,05. IEKF Radar 10g,True,3.32e-01 m,3.31 ms
+ELB1K_0997,05. IEKF Radar 10g,True,8.06e-01 m,3.41 ms
+ELB1K_0998,05. IEKF Radar 10g,True,8.80e-02 m,2.56 ms
+ELB1K_0999,05. IEKF Radar 10g,True,4.67e-01 m,3.32 ms

@@ -179,3 +179,106 @@ def solve_trn_terrain_cpp(dx_s, dy_s, h_m, freq_x, freq_y, amp_h, xy_init, max_i
         float(xy_init[0]), float(xy_init[1]), xy_out, int(max_iter)
     )
     return xy_out, int(nit)
+
+# Extension v37.0 : Beamforming Adaptatif Anti-Brouillage AESA 16 Elements en C++ pur (-O3)
+_CPP_AESA_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// Resolution directe systeme complexe Hermitian (R_int + load * I) * w = a_sig (16x16 -> 32x32 reel)
+int nzf_aesa_mvdr_cpp(const double* R_re, const double* R_im, const double* a_re, const double* a_im,
+                      int n, double max_norm_sq, double* w_re, double* w_im) {
+    // Recherche dichotomique/Newton sur le chargement diagonal 'load' pour ||w||^2 <= max_norm_sq
+    double load = 0.05;
+    double A[32][33];
+    double sol[32];
+
+    for (int outer = 0; outer < 6; ++outer) {
+        int m = 2 * n;
+        for (int i = 0; i < n; ++i) {
+            for (int j = 0; j < n; ++j) {
+                double re = R_re[i * n + j] + (i == j ? load : 0.0);
+                double im = R_im[i * n + j];
+                A[i][j] = re;
+                A[i][j + n] = -im;
+                A[i + n][j] = im;
+                A[i + n][j + n] = re;
+            }
+            A[i][m] = a_re[i];
+            A[i + n][m] = a_im[i];
+        }
+        // Pivot de Gauss 32x32
+        for (int k = 0; k < m; ++k) {
+            int piv = k;
+            double maxv = std::fabs(A[k][k]);
+            for (int i = k + 1; i < m; ++i) {
+                double v = std::fabs(A[i][k]);
+                if (v > maxv) { maxv = v; piv = i; }
+            }
+            if (piv != k) {
+                for (int j = k; j <= m; ++j) { double t = A[k][j]; A[k][j] = A[piv][j]; A[piv][j] = t; }
+            }
+            if (std::fabs(A[k][k]) < 1e-18) continue;
+            for (int i = k + 1; i < m; ++i) {
+                double f = A[i][k] / A[k][k];
+                for (int j = k; j <= m; ++j) A[i][j] -= f * A[k][j];
+            }
+        }
+        for (int i = m - 1; i >= 0; --i) {
+            double s = A[i][m];
+            for (int j = i + 1; j < m; ++j) s -= A[i][j] * sol[j];
+            sol[i] = (std::fabs(A[i][i]) > 1e-18) ? s / A[i][i] : 0.0;
+        }
+        // Normalisation gain unitaire a^H w = 1
+        double dot_re = 0.0, dot_im = 0.0;
+        for (int i = 0; i < n; ++i) {
+            dot_re += a_re[i] * sol[i] + a_im[i] * sol[i + n];
+            dot_im += a_re[i] * sol[i + n] - a_im[i] * sol[i];
+        }
+        double denom = dot_re * dot_re + dot_im * dot_im + 1e-24;
+        double norm_sq = 0.0;
+        for (int i = 0; i < n; ++i) {
+            w_re[i] = (sol[i] * dot_re + sol[i + n] * dot_im) / denom;
+            w_im[i] = (sol[i + n] * dot_re - sol[i] * dot_im) / denom;
+            norm_sq += w_re[i] * w_re[i] + w_im[i] * w_im[i];
+        }
+        if (norm_sq <= max_norm_sq) return outer + 1;
+        load *= 3.5;
+    }
+    return 6;
+}
+
+}
+"""
+
+_LIB_AESA = None
+
+def solve_aesa_mvdr_cpp(R_int: np.ndarray, a_sig: np.ndarray, max_norm_sq: float = 3.0):
+    global _LIB_AESA
+    if _LIB_AESA is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_aesa_mvdr_v37.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_aesa_mvdr_v37.cpp")
+        if not os.path.exists(so_path):
+            with open(cpp_path, "w", encoding="utf-8") as f:
+                f.write(_CPP_AESA_SRC)
+            subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_aesa_mvdr_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, ctypes.c_double,
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+        ]
+        lib.nzf_aesa_mvdr_cpp.restype = ctypes.c_int
+        _LIB_AESA = lib
+    n = a_sig.size
+    R_re = np.ascontiguousarray(R_int.real, dtype=np.float64).ravel()
+    R_im = np.ascontiguousarray(R_int.imag, dtype=np.float64).ravel()
+    a_re = np.ascontiguousarray(a_sig.real, dtype=np.float64).ravel()
+    a_im = np.ascontiguousarray(a_sig.imag, dtype=np.float64).ravel()
+    w_re = np.zeros(n, dtype=np.float64)
+    w_im = np.zeros(n, dtype=np.float64)
+    iters = _LIB_AESA.nzf_aesa_mvdr_cpp(R_re, R_im, a_re, a_im, n, float(max_norm_sq), w_re, w_im)
+    return w_re + 1j * w_im, int(iters)
