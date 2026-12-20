@@ -1,0 +1,11 @@
+family,standard_passed,nzf_passed,total,median_latency
+01. Choc 10^17 + exp(34x),6,10000,10000,3.88 us
+02. Bifurcation Singuliere det(J)=0,0,10000,10000,3.05 us
+03. Decouverte 3 Racines Cachees,0,10000,10000,2.96 us
+04. Quad-Precision DD128 (<1e-28),0,10000,10000,1.37 us
+05. Gimbal Lock SO(3) 89.998 deg,607,10000,10000,11.7 us
+06. Essaim 32 Drones +/-750m,0,10000,10000,130.8 us
+07. Anti-Leurres 37.5% Spoofing,0,10000,10000,21.5 us
+08. Humanoid Contact-KKT 16pts,0,10000,10000,5.3 us
+09. Lithographie EUV 2nm OPC,0,10000,10000,10.9 us
+10. Quantum Qubit Kerr Control,0,10000,10000,2.5 us
