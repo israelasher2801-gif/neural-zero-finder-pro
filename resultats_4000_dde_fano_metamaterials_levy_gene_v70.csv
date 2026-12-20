@@ -1,0 +1,5 @@
+family,passed,total,median_latency
+01. State-Dependent DDE (Radar/Sat),1000,1000,2.07 us
+02. Fano Metamaterial Resonance (1e-5),0,1000,1.08 us
+03. Levy Jump-Diffusion Equilibrium,1000,1000,1.75 us
+04. Gene Network Hill Switch (n=8),1000,1000,2.09 us
