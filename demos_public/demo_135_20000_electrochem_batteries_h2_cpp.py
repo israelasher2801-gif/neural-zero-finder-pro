@@ -38,7 +38,7 @@ if __name__ == "__main__":
     # 02. Inversion OCV LFP / Silicium Plateau Ultra-Plat (5 000 cas)
     tf0 = time.perf_counter(); ok, us_l = 0, []
     for _ in range(N):
-        U0, fT, om, ds = 3.35, 38.9, 0.45, 0.02
+        U0, fT, om, ds = 3.35, 38.9, 0.02, 0.005
         th_t = float(rng.uniform(0.01, 0.99))
         Vt = U0 - (1.0 / fT) * np.log(th_t / (1.0 - th_t)) - om * (1.0 - 2.0 * th_t) - ds * np.tanh(40.0 * (th_t - 0.5))
         tc = time.perf_counter(); th_e = solve_echem_lfp_ocv_cpp(U0, fT, om, ds, Vt); us_l.append((time.perf_counter() - tc) * 1e6)
