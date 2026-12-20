@@ -1,0 +1,301 @@
+case_id,family,nzf_ok,precision,time
+DEF_000,01. Gimbal SO(3) C++ Zenith,True,3.25e-11 urad,46.6 us
+DEF_001,01. Gimbal SO(3) C++ Zenith,True,4.20e-07 urad,19.3 us
+DEF_002,01. Gimbal SO(3) C++ Zenith,True,2.10e-10 urad,13.9 us
+DEF_003,01. Gimbal SO(3) C++ Zenith,True,6.49e-08 urad,11.1 us
+DEF_004,01. Gimbal SO(3) C++ Zenith,True,2.49e-10 urad,11.8 us
+DEF_005,01. Gimbal SO(3) C++ Zenith,True,0.00e+00 urad,12.2 us
+DEF_006,01. Gimbal SO(3) C++ Zenith,True,9.84e-11 urad,10.2 us
+DEF_007,01. Gimbal SO(3) C++ Zenith,True,3.64e-10 urad,10.5 us
+DEF_008,01. Gimbal SO(3) C++ Zenith,True,6.71e-08 urad,10.2 us
+DEF_009,01. Gimbal SO(3) C++ Zenith,True,3.17e-09 urad,9.7 us
+DEF_010,01. Gimbal SO(3) C++ Zenith,True,3.73e-08 urad,11.6 us
+DEF_011,01. Gimbal SO(3) C++ Zenith,True,6.32e-09 urad,9.3 us
+DEF_012,01. Gimbal SO(3) C++ Zenith,True,3.48e-09 urad,10.0 us
+DEF_013,01. Gimbal SO(3) C++ Zenith,True,7.73e-11 urad,40.9 us
+DEF_014,01. Gimbal SO(3) C++ Zenith,True,2.45e-10 urad,19.9 us
+DEF_015,01. Gimbal SO(3) C++ Zenith,True,2.65e-08 urad,11.7 us
+DEF_016,01. Gimbal SO(3) C++ Zenith,True,0.00e+00 urad,11.2 us
+DEF_017,01. Gimbal SO(3) C++ Zenith,True,1.29e-08 urad,10.3 us
+DEF_018,01. Gimbal SO(3) C++ Zenith,True,0.00e+00 urad,11.6 us
+DEF_019,01. Gimbal SO(3) C++ Zenith,True,2.00e-10 urad,10.8 us
+DEF_020,01. Gimbal SO(3) C++ Zenith,True,5.43e-09 urad,10.3 us
+DEF_021,01. Gimbal SO(3) C++ Zenith,True,9.75e-10 urad,10.0 us
+DEF_022,01. Gimbal SO(3) C++ Zenith,True,0.00e+00 urad,11.6 us
+DEF_023,01. Gimbal SO(3) C++ Zenith,True,6.30e-09 urad,11.1 us
+DEF_024,01. Gimbal SO(3) C++ Zenith,True,3.54e-10 urad,9.7 us
+DEF_025,01. Gimbal SO(3) C++ Zenith,True,5.15e-07 urad,10.1 us
+DEF_026,01. Gimbal SO(3) C++ Zenith,True,3.26e-09 urad,10.0 us
+DEF_027,01. Gimbal SO(3) C++ Zenith,True,3.43e-10 urad,11.5 us
+DEF_028,01. Gimbal SO(3) C++ Zenith,True,0.00e+00 urad,10.4 us
+DEF_029,01. Gimbal SO(3) C++ Zenith,True,2.24e-09 urad,9.7 us
+DEF_030,01. Gimbal SO(3) C++ Zenith,True,1.36e-10 urad,10.0 us
+DEF_031,01. Gimbal SO(3) C++ Zenith,True,7.95e-07 urad,12.4 us
+DEF_032,01. Gimbal SO(3) C++ Zenith,True,0.00e+00 urad,10.3 us
+DEF_033,01. Gimbal SO(3) C++ Zenith,True,1.27e-09 urad,9.5 us
+DEF_034,01. Gimbal SO(3) C++ Zenith,True,2.10e-10 urad,13.6 us
+DEF_035,01. Gimbal SO(3) C++ Zenith,True,5.70e-07 urad,12.7 us
+DEF_036,01. Gimbal SO(3) C++ Zenith,True,1.44e-07 urad,10.6 us
+DEF_037,01. Gimbal SO(3) C++ Zenith,True,2.93e-09 urad,10.2 us
+DEF_038,01. Gimbal SO(3) C++ Zenith,True,3.31e-10 urad,10.3 us
+DEF_039,01. Gimbal SO(3) C++ Zenith,True,3.07e-09 urad,12.7 us
+DEF_040,01. Gimbal SO(3) C++ Zenith,True,1.23e-12 urad,10.5 us
+DEF_041,01. Gimbal SO(3) C++ Zenith,True,9.22e-08 urad,9.8 us
+DEF_042,01. Gimbal SO(3) C++ Zenith,True,6.55e-11 urad,10.3 us
+DEF_043,01. Gimbal SO(3) C++ Zenith,True,3.20e-09 urad,9.3 us
+DEF_044,01. Gimbal SO(3) C++ Zenith,True,1.03e-10 urad,11.1 us
+DEF_045,01. Gimbal SO(3) C++ Zenith,True,1.86e-07 urad,9.3 us
+DEF_046,01. Gimbal SO(3) C++ Zenith,True,6.12e-08 urad,9.9 us
+DEF_047,01. Gimbal SO(3) C++ Zenith,True,4.21e-07 urad,9.6 us
+DEF_048,01. Gimbal SO(3) C++ Zenith,True,1.15e-07 urad,11.1 us
+DEF_049,01. Gimbal SO(3) C++ Zenith,True,9.81e-09 urad,10.6 us
+DEF_050,01. Gimbal SO(3) C++ Zenith,True,7.35e-09 urad,10.0 us
+DEF_051,01. Gimbal SO(3) C++ Zenith,True,6.78e-10 urad,9.3 us
+DEF_052,01. Gimbal SO(3) C++ Zenith,True,2.25e-07 urad,11.1 us
+DEF_053,01. Gimbal SO(3) C++ Zenith,True,4.53e-07 urad,9.7 us
+DEF_054,01. Gimbal SO(3) C++ Zenith,True,1.19e-07 urad,9.8 us
+DEF_055,01. Gimbal SO(3) C++ Zenith,True,2.00e-07 urad,9.4 us
+DEF_056,01. Gimbal SO(3) C++ Zenith,True,6.96e-12 urad,12.0 us
+DEF_057,01. Gimbal SO(3) C++ Zenith,True,2.72e-10 urad,9.4 us
+DEF_058,01. Gimbal SO(3) C++ Zenith,True,6.42e-10 urad,9.2 us
+DEF_059,01. Gimbal SO(3) C++ Zenith,True,0.00e+00 urad,10.3 us
+DEF_060,01. Gimbal SO(3) C++ Zenith,True,3.93e-10 urad,9.8 us
+DEF_061,01. Gimbal SO(3) C++ Zenith,True,2.64e-09 urad,10.4 us
+DEF_062,01. Gimbal SO(3) C++ Zenith,True,2.43e-10 urad,10.4 us
+DEF_063,01. Gimbal SO(3) C++ Zenith,True,4.15e-09 urad,9.9 us
+DEF_064,01. Gimbal SO(3) C++ Zenith,True,1.20e-09 urad,12.7 us
+DEF_065,01. Gimbal SO(3) C++ Zenith,True,5.07e-10 urad,12.7 us
+DEF_066,01. Gimbal SO(3) C++ Zenith,True,4.48e-11 urad,16.6 us
+DEF_067,01. Gimbal SO(3) C++ Zenith,True,8.84e-11 urad,12.8 us
+DEF_068,01. Gimbal SO(3) C++ Zenith,True,2.22e-10 urad,11.0 us
+DEF_069,01. Gimbal SO(3) C++ Zenith,True,1.73e-10 urad,12.1 us
+DEF_070,01. Gimbal SO(3) C++ Zenith,True,3.54e-11 urad,9.9 us
+DEF_071,01. Gimbal SO(3) C++ Zenith,True,2.32e-10 urad,13.9 us
+DEF_072,01. Gimbal SO(3) C++ Zenith,True,6.46e-11 urad,11.1 us
+DEF_073,01. Gimbal SO(3) C++ Zenith,True,7.74e-09 urad,12.2 us
+DEF_074,01. Gimbal SO(3) C++ Zenith,True,1.08e-07 urad,10.3 us
+DEF_075,01. Gimbal SO(3) C++ Zenith,True,3.34e-11 urad,10.8 us
+DEF_076,01. Gimbal SO(3) C++ Zenith,True,2.08e-10 urad,10.5 us
+DEF_077,01. Gimbal SO(3) C++ Zenith,True,3.67e-09 urad,10.0 us
+DEF_078,01. Gimbal SO(3) C++ Zenith,True,1.28e-10 urad,11.6 us
+DEF_079,01. Gimbal SO(3) C++ Zenith,True,9.25e-10 urad,9.7 us
+DEF_080,01. Gimbal SO(3) C++ Zenith,True,2.85e-08 urad,10.1 us
+DEF_081,01. Gimbal SO(3) C++ Zenith,True,2.21e-10 urad,10.8 us
+DEF_082,01. Gimbal SO(3) C++ Zenith,True,1.31e-10 urad,11.6 us
+DEF_083,01. Gimbal SO(3) C++ Zenith,True,1.55e-10 urad,10.7 us
+DEF_084,01. Gimbal SO(3) C++ Zenith,True,8.66e-10 urad,9.5 us
+DEF_085,01. Gimbal SO(3) C++ Zenith,True,2.01e-11 urad,9.7 us
+DEF_086,01. Gimbal SO(3) C++ Zenith,True,3.03e-08 urad,10.9 us
+DEF_087,01. Gimbal SO(3) C++ Zenith,True,2.96e-07 urad,9.5 us
+DEF_088,01. Gimbal SO(3) C++ Zenith,True,1.44e-10 urad,9.7 us
+DEF_089,01. Gimbal SO(3) C++ Zenith,True,2.78e-11 urad,10.1 us
+DEF_090,01. Gimbal SO(3) C++ Zenith,True,4.74e-07 urad,10.9 us
+DEF_091,01. Gimbal SO(3) C++ Zenith,True,1.83e-07 urad,9.5 us
+DEF_092,01. Gimbal SO(3) C++ Zenith,True,2.77e-10 urad,13.2 us
+DEF_093,01. Gimbal SO(3) C++ Zenith,True,1.27e-08 urad,10.2 us
+DEF_094,01. Gimbal SO(3) C++ Zenith,True,6.48e-08 urad,10.4 us
+DEF_095,01. Gimbal SO(3) C++ Zenith,True,3.42e-07 urad,11.7 us
+DEF_096,01. Gimbal SO(3) C++ Zenith,True,2.19e-09 urad,12.8 us
+DEF_097,01. Gimbal SO(3) C++ Zenith,True,2.92e-10 urad,10.8 us
+DEF_098,01. Gimbal SO(3) C++ Zenith,True,4.70e-09 urad,10.8 us
+DEF_099,01. Gimbal SO(3) C++ Zenith,True,4.98e-10 urad,12.5 us
+DEF_100,02. SIGINT TDOA/FDOA 30%,True,2.87 m,52.58 ms
+DEF_101,02. SIGINT TDOA/FDOA 30%,True,0.92 m,54.60 ms
+DEF_102,02. SIGINT TDOA/FDOA 30%,True,3.28 m,44.56 ms
+DEF_103,02. SIGINT TDOA/FDOA 30%,True,0.78 m,46.70 ms
+DEF_104,02. SIGINT TDOA/FDOA 30%,True,3.54 m,37.86 ms
+DEF_105,02. SIGINT TDOA/FDOA 30%,True,0.28 m,47.54 ms
+DEF_106,02. SIGINT TDOA/FDOA 30%,True,1.23 m,46.55 ms
+DEF_107,02. SIGINT TDOA/FDOA 30%,True,6.13 m,45.47 ms
+DEF_108,02. SIGINT TDOA/FDOA 30%,True,12.22 m,45.17 ms
+DEF_109,02. SIGINT TDOA/FDOA 30%,True,0.88 m,48.79 ms
+DEF_110,02. SIGINT TDOA/FDOA 30%,True,0.80 m,47.13 ms
+DEF_111,02. SIGINT TDOA/FDOA 30%,True,1.37 m,43.95 ms
+DEF_112,02. SIGINT TDOA/FDOA 30%,True,1.30 m,43.72 ms
+DEF_113,02. SIGINT TDOA/FDOA 30%,True,1.42 m,46.16 ms
+DEF_114,02. SIGINT TDOA/FDOA 30%,True,2.38 m,35.60 ms
+DEF_115,02. SIGINT TDOA/FDOA 30%,True,0.81 m,38.57 ms
+DEF_116,02. SIGINT TDOA/FDOA 30%,True,4.08 m,47.84 ms
+DEF_117,02. SIGINT TDOA/FDOA 30%,True,0.66 m,38.55 ms
+DEF_118,02. SIGINT TDOA/FDOA 30%,True,12.37 m,40.70 ms
+DEF_119,02. SIGINT TDOA/FDOA 30%,True,3.24 m,44.66 ms
+DEF_120,02. SIGINT TDOA/FDOA 30%,True,2.09 m,43.57 ms
+DEF_121,02. SIGINT TDOA/FDOA 30%,True,1.65 m,49.10 ms
+DEF_122,02. SIGINT TDOA/FDOA 30%,True,1.59 m,44.57 ms
+DEF_123,02. SIGINT TDOA/FDOA 30%,True,0.67 m,43.51 ms
+DEF_124,02. SIGINT TDOA/FDOA 30%,True,4.28 m,45.59 ms
+DEF_125,02. SIGINT TDOA/FDOA 30%,True,1.72 m,53.21 ms
+DEF_126,02. SIGINT TDOA/FDOA 30%,True,1.92 m,39.69 ms
+DEF_127,02. SIGINT TDOA/FDOA 30%,True,1.26 m,37.83 ms
+DEF_128,02. SIGINT TDOA/FDOA 30%,True,3.92 m,48.11 ms
+DEF_129,02. SIGINT TDOA/FDOA 30%,True,1.35 m,43.55 ms
+DEF_130,02. SIGINT TDOA/FDOA 30%,True,7.66 m,48.60 ms
+DEF_131,02. SIGINT TDOA/FDOA 30%,True,0.51 m,41.00 ms
+DEF_132,02. SIGINT TDOA/FDOA 30%,True,0.77 m,43.81 ms
+DEF_133,02. SIGINT TDOA/FDOA 30%,True,2.21 m,45.15 ms
+DEF_134,02. SIGINT TDOA/FDOA 30%,True,0.80 m,49.82 ms
+DEF_135,02. SIGINT TDOA/FDOA 30%,True,0.24 m,43.81 ms
+DEF_136,02. SIGINT TDOA/FDOA 30%,True,1.94 m,46.45 ms
+DEF_137,02. SIGINT TDOA/FDOA 30%,False,3517.71 m,51.67 ms
+DEF_138,02. SIGINT TDOA/FDOA 30%,True,6.16 m,44.99 ms
+DEF_139,02. SIGINT TDOA/FDOA 30%,True,1.37 m,43.03 ms
+DEF_140,02. SIGINT TDOA/FDOA 30%,True,1.39 m,48.72 ms
+DEF_141,02. SIGINT TDOA/FDOA 30%,True,0.64 m,35.56 ms
+DEF_142,02. SIGINT TDOA/FDOA 30%,True,2.08 m,43.46 ms
+DEF_143,02. SIGINT TDOA/FDOA 30%,True,0.79 m,46.39 ms
+DEF_144,02. SIGINT TDOA/FDOA 30%,True,1.09 m,43.61 ms
+DEF_145,02. SIGINT TDOA/FDOA 30%,True,1.76 m,39.33 ms
+DEF_146,02. SIGINT TDOA/FDOA 30%,True,9.10 m,44.18 ms
+DEF_147,02. SIGINT TDOA/FDOA 30%,True,0.89 m,38.74 ms
+DEF_148,02. SIGINT TDOA/FDOA 30%,True,1.04 m,47.95 ms
+DEF_149,02. SIGINT TDOA/FDOA 30%,True,0.33 m,45.54 ms
+DEF_150,02. SIGINT TDOA/FDOA 30%,True,2.64 m,48.72 ms
+DEF_151,02. SIGINT TDOA/FDOA 30%,True,3.84 m,45.98 ms
+DEF_152,02. SIGINT TDOA/FDOA 30%,True,3.20 m,49.54 ms
+DEF_153,02. SIGINT TDOA/FDOA 30%,True,4.26 m,48.48 ms
+DEF_154,02. SIGINT TDOA/FDOA 30%,True,1.93 m,45.45 ms
+DEF_155,02. SIGINT TDOA/FDOA 30%,True,0.72 m,50.06 ms
+DEF_156,02. SIGINT TDOA/FDOA 30%,True,0.32 m,40.61 ms
+DEF_157,02. SIGINT TDOA/FDOA 30%,True,1.93 m,44.65 ms
+DEF_158,02. SIGINT TDOA/FDOA 30%,True,2.48 m,46.79 ms
+DEF_159,02. SIGINT TDOA/FDOA 30%,True,2.32 m,48.82 ms
+DEF_160,02. SIGINT TDOA/FDOA 30%,True,2.52 m,47.37 ms
+DEF_161,02. SIGINT TDOA/FDOA 30%,True,0.27 m,44.01 ms
+DEF_162,02. SIGINT TDOA/FDOA 30%,True,3.32 m,47.18 ms
+DEF_163,02. SIGINT TDOA/FDOA 30%,True,1.55 m,44.10 ms
+DEF_164,02. SIGINT TDOA/FDOA 30%,True,1.08 m,44.15 ms
+DEF_165,02. SIGINT TDOA/FDOA 30%,True,1.15 m,46.85 ms
+DEF_166,02. SIGINT TDOA/FDOA 30%,True,2.05 m,45.08 ms
+DEF_167,02. SIGINT TDOA/FDOA 30%,True,1.12 m,48.58 ms
+DEF_168,02. SIGINT TDOA/FDOA 30%,True,1.02 m,37.80 ms
+DEF_169,02. SIGINT TDOA/FDOA 30%,True,1.61 m,44.56 ms
+DEF_170,02. SIGINT TDOA/FDOA 30%,True,0.14 m,40.81 ms
+DEF_171,02. SIGINT TDOA/FDOA 30%,True,8.21 m,53.48 ms
+DEF_172,02. SIGINT TDOA/FDOA 30%,True,4.20 m,43.88 ms
+DEF_173,02. SIGINT TDOA/FDOA 30%,True,6.98 m,47.80 ms
+DEF_174,02. SIGINT TDOA/FDOA 30%,True,1.20 m,43.85 ms
+DEF_175,02. SIGINT TDOA/FDOA 30%,True,1.07 m,41.30 ms
+DEF_176,02. SIGINT TDOA/FDOA 30%,True,4.63 m,39.14 ms
+DEF_177,02. SIGINT TDOA/FDOA 30%,True,3.20 m,46.41 ms
+DEF_178,02. SIGINT TDOA/FDOA 30%,True,2.15 m,49.67 ms
+DEF_179,02. SIGINT TDOA/FDOA 30%,True,0.89 m,54.00 ms
+DEF_180,02. SIGINT TDOA/FDOA 30%,True,0.57 m,44.82 ms
+DEF_181,02. SIGINT TDOA/FDOA 30%,True,4.85 m,42.83 ms
+DEF_182,02. SIGINT TDOA/FDOA 30%,True,1.46 m,44.38 ms
+DEF_183,02. SIGINT TDOA/FDOA 30%,True,2.70 m,40.65 ms
+DEF_184,02. SIGINT TDOA/FDOA 30%,True,0.35 m,52.38 ms
+DEF_185,02. SIGINT TDOA/FDOA 30%,True,1.77 m,46.55 ms
+DEF_186,02. SIGINT TDOA/FDOA 30%,True,1.89 m,44.73 ms
+DEF_187,02. SIGINT TDOA/FDOA 30%,True,1.39 m,46.25 ms
+DEF_188,02. SIGINT TDOA/FDOA 30%,True,1.90 m,47.39 ms
+DEF_189,02. SIGINT TDOA/FDOA 30%,True,1.52 m,44.04 ms
+DEF_190,02. SIGINT TDOA/FDOA 30%,True,3.18 m,50.33 ms
+DEF_191,02. SIGINT TDOA/FDOA 30%,True,2.52 m,50.34 ms
+DEF_192,02. SIGINT TDOA/FDOA 30%,True,2.25 m,51.14 ms
+DEF_193,02. SIGINT TDOA/FDOA 30%,True,1.24 m,44.64 ms
+DEF_194,02. SIGINT TDOA/FDOA 30%,True,0.69 m,41.54 ms
+DEF_195,02. SIGINT TDOA/FDOA 30%,True,0.47 m,46.53 ms
+DEF_196,02. SIGINT TDOA/FDOA 30%,True,1.81 m,47.17 ms
+DEF_197,02. SIGINT TDOA/FDOA 30%,True,0.28 m,40.12 ms
+DEF_198,02. SIGINT TDOA/FDOA 30%,True,6.09 m,43.58 ms
+DEF_199,02. SIGINT TDOA/FDOA 30%,True,1.98 m,33.52 ms
+DEF_200,03. Laser Thermal Blooming,True,4.61e-13,70.67 ms
+DEF_201,03. Laser Thermal Blooming,True,4.76e-13,69.76 ms
+DEF_202,03. Laser Thermal Blooming,True,3.98e-13,70.99 ms
+DEF_203,03. Laser Thermal Blooming,True,4.60e-13,69.14 ms
+DEF_204,03. Laser Thermal Blooming,True,3.01e-13,68.40 ms
+DEF_205,03. Laser Thermal Blooming,True,3.15e-13,68.60 ms
+DEF_206,03. Laser Thermal Blooming,True,3.98e-13,77.71 ms
+DEF_207,03. Laser Thermal Blooming,True,2.75e-13,70.22 ms
+DEF_208,03. Laser Thermal Blooming,True,4.84e-13,70.58 ms
+DEF_209,03. Laser Thermal Blooming,True,3.97e-13,71.95 ms
+DEF_210,03. Laser Thermal Blooming,True,3.97e-13,69.20 ms
+DEF_211,03. Laser Thermal Blooming,True,5.11e-13,71.05 ms
+DEF_212,03. Laser Thermal Blooming,True,5.38e-13,68.53 ms
+DEF_213,03. Laser Thermal Blooming,True,3.16e-13,68.19 ms
+DEF_214,03. Laser Thermal Blooming,True,3.45e-13,67.66 ms
+DEF_215,03. Laser Thermal Blooming,True,2.97e-13,68.63 ms
+DEF_216,03. Laser Thermal Blooming,True,4.85e-13,70.14 ms
+DEF_217,03. Laser Thermal Blooming,True,3.74e-13,68.57 ms
+DEF_218,03. Laser Thermal Blooming,True,3.79e-13,69.26 ms
+DEF_219,03. Laser Thermal Blooming,True,5.42e-13,67.29 ms
+DEF_220,03. Laser Thermal Blooming,True,5.05e-13,72.02 ms
+DEF_221,03. Laser Thermal Blooming,True,4.80e-13,69.72 ms
+DEF_222,03. Laser Thermal Blooming,True,3.61e-13,68.48 ms
+DEF_223,03. Laser Thermal Blooming,True,4.24e-13,68.47 ms
+DEF_224,03. Laser Thermal Blooming,True,3.64e-13,66.98 ms
+DEF_225,03. Laser Thermal Blooming,True,2.81e-13,68.47 ms
+DEF_226,03. Laser Thermal Blooming,True,2.80e-13,70.34 ms
+DEF_227,03. Laser Thermal Blooming,True,4.34e-13,68.63 ms
+DEF_228,03. Laser Thermal Blooming,True,3.03e-13,68.44 ms
+DEF_229,03. Laser Thermal Blooming,True,2.84e-13,67.61 ms
+DEF_230,03. Laser Thermal Blooming,True,4.41e-13,68.23 ms
+DEF_231,03. Laser Thermal Blooming,True,3.20e-13,69.00 ms
+DEF_232,03. Laser Thermal Blooming,True,5.75e-13,68.76 ms
+DEF_233,03. Laser Thermal Blooming,True,2.85e-13,75.73 ms
+DEF_234,03. Laser Thermal Blooming,True,3.88e-13,70.52 ms
+DEF_235,03. Laser Thermal Blooming,True,6.11e-13,68.42 ms
+DEF_236,03. Laser Thermal Blooming,True,2.90e-13,73.93 ms
+DEF_237,03. Laser Thermal Blooming,True,3.01e-13,69.94 ms
+DEF_238,03. Laser Thermal Blooming,True,4.55e-13,69.76 ms
+DEF_239,03. Laser Thermal Blooming,True,6.28e-13,68.04 ms
+DEF_240,03. Laser Thermal Blooming,True,3.57e-13,68.60 ms
+DEF_241,03. Laser Thermal Blooming,True,5.17e-13,69.82 ms
+DEF_242,03. Laser Thermal Blooming,True,5.12e-13,69.58 ms
+DEF_243,03. Laser Thermal Blooming,True,3.19e-13,69.31 ms
+DEF_244,03. Laser Thermal Blooming,True,4.61e-13,67.47 ms
+DEF_245,03. Laser Thermal Blooming,True,2.93e-13,69.02 ms
+DEF_246,03. Laser Thermal Blooming,True,3.91e-13,69.14 ms
+DEF_247,03. Laser Thermal Blooming,True,4.89e-13,83.25 ms
+DEF_248,03. Laser Thermal Blooming,True,5.14e-13,68.88 ms
+DEF_249,03. Laser Thermal Blooming,True,3.78e-13,67.89 ms
+DEF_250,03. Laser Thermal Blooming,True,2.59e-13,69.84 ms
+DEF_251,03. Laser Thermal Blooming,True,4.56e-13,70.11 ms
+DEF_252,03. Laser Thermal Blooming,True,3.10e-13,69.17 ms
+DEF_253,03. Laser Thermal Blooming,True,3.82e-13,70.64 ms
+DEF_254,03. Laser Thermal Blooming,True,3.72e-13,67.45 ms
+DEF_255,03. Laser Thermal Blooming,True,3.23e-13,67.97 ms
+DEF_256,03. Laser Thermal Blooming,True,4.76e-13,70.22 ms
+DEF_257,03. Laser Thermal Blooming,True,3.17e-13,69.59 ms
+DEF_258,03. Laser Thermal Blooming,True,4.92e-13,69.63 ms
+DEF_259,03. Laser Thermal Blooming,True,4.74e-13,68.07 ms
+DEF_260,03. Laser Thermal Blooming,True,3.11e-13,68.92 ms
+DEF_261,03. Laser Thermal Blooming,True,4.64e-13,84.05 ms
+DEF_262,03. Laser Thermal Blooming,True,5.10e-13,69.58 ms
+DEF_263,03. Laser Thermal Blooming,True,4.30e-13,72.29 ms
+DEF_264,03. Laser Thermal Blooming,True,2.99e-13,68.68 ms
+DEF_265,03. Laser Thermal Blooming,True,4.94e-13,68.37 ms
+DEF_266,03. Laser Thermal Blooming,True,3.53e-13,71.30 ms
+DEF_267,03. Laser Thermal Blooming,True,5.25e-13,74.78 ms
+DEF_268,03. Laser Thermal Blooming,True,6.31e-13,69.39 ms
+DEF_269,03. Laser Thermal Blooming,True,3.76e-13,67.25 ms
+DEF_270,03. Laser Thermal Blooming,True,3.75e-13,72.61 ms
+DEF_271,03. Laser Thermal Blooming,True,4.84e-13,70.12 ms
+DEF_272,03. Laser Thermal Blooming,True,4.02e-13,74.96 ms
+DEF_273,03. Laser Thermal Blooming,True,5.28e-13,69.30 ms
+DEF_274,03. Laser Thermal Blooming,True,4.01e-13,67.92 ms
+DEF_275,03. Laser Thermal Blooming,True,4.16e-13,72.03 ms
+DEF_276,03. Laser Thermal Blooming,True,3.37e-13,70.18 ms
+DEF_277,03. Laser Thermal Blooming,True,3.72e-13,70.01 ms
+DEF_278,03. Laser Thermal Blooming,True,3.68e-13,70.09 ms
+DEF_279,03. Laser Thermal Blooming,True,5.18e-13,67.32 ms
+DEF_280,03. Laser Thermal Blooming,True,4.20e-13,68.29 ms
+DEF_281,03. Laser Thermal Blooming,True,4.92e-13,71.64 ms
+DEF_282,03. Laser Thermal Blooming,True,4.44e-13,70.15 ms
+DEF_283,03. Laser Thermal Blooming,True,4.14e-13,70.26 ms
+DEF_284,03. Laser Thermal Blooming,True,4.68e-13,68.90 ms
+DEF_285,03. Laser Thermal Blooming,True,3.08e-13,69.43 ms
+DEF_286,03. Laser Thermal Blooming,True,4.19e-13,68.55 ms
+DEF_287,03. Laser Thermal Blooming,True,6.00e-13,68.35 ms
+DEF_288,03. Laser Thermal Blooming,True,3.13e-13,69.50 ms
+DEF_289,03. Laser Thermal Blooming,True,5.42e-13,80.92 ms
+DEF_290,03. Laser Thermal Blooming,True,4.71e-13,70.12 ms
+DEF_291,03. Laser Thermal Blooming,True,4.15e-13,70.24 ms
+DEF_292,03. Laser Thermal Blooming,True,3.29e-13,69.64 ms
+DEF_293,03. Laser Thermal Blooming,True,4.70e-13,68.83 ms
+DEF_294,03. Laser Thermal Blooming,True,4.40e-13,70.23 ms
+DEF_295,03. Laser Thermal Blooming,True,5.40e-13,70.79 ms
+DEF_296,03. Laser Thermal Blooming,True,4.00e-13,68.56 ms
+DEF_297,03. Laser Thermal Blooming,True,2.68e-13,68.91 ms
+DEF_298,03. Laser Thermal Blooming,True,3.74e-13,69.58 ms
+DEF_299,03. Laser Thermal Blooming,True,4.00e-13,69.69 ms
