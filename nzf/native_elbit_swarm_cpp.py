@@ -949,3 +949,212 @@ def solve_adas_radar_cam_fusion_cpp(u_cam, v_cam, du_cam, dv_cam, range_rad, v_d
     out = np.zeros(6, dtype=np.float64)
     lib.nzf_adas_radar_cam_fusion_cpp(float(u_cam), float(v_cam), float(du_cam), float(dv_cam), float(range_rad), float(v_doppler), out)
     return out
+
+# Extension v49.0 : Ameliorations Algorithmiques Mobileye (REM HD Map, RSS Safety, Mono-Depth SfM & Highway Merge Nash-KKT) C++ -O3
+_CPP_MOBILEYE_V49_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Mobileye REM (Road Experience Management) : Alignement Multi-Trajectoires HD Map (8 poses SE(2) couplees) C++ -O3
+int nzf_mobileye_rem_align_cpp(const double* rel_obs, const double* anchor_xy, int n_nodes,
+                               double* xy_out, int max_iter) {
+    // Minimise sum ||p_i - anchor_i||^2 + sum_{i<n-1} 25 * (||p_{i+1} - p_i|| - rel_obs[i])^2
+    int dim = 2 * n_nodes;
+    double p[32], H[32 * 32], g[32], dp[32];
+    for (int i = 0; i < dim; ++i) p[i] = anchor_xy[i] + ((i % 2 == 0) ? 1.5 : -1.5);
+
+    for (int it = 0; it < max_iter; ++it) {
+        for (int i = 0; i < dim * dim; ++i) H[i] = 0.0;
+        for (int i = 0; i < dim; ++i) {
+            H[i * dim + i] = 1.0 + 1e-8;
+            g[i] = p[i] - anchor_xy[i];
+        }
+        double max_r = 0.0;
+        for (int i = 0; i < n_nodes - 1; ++i) {
+            double rx = p[2*(i+1)] - p[2*i];
+            double ry = p[2*(i+1)+1] - p[2*i+1];
+            double d = std::sqrt(rx*rx + ry*ry) + 1e-12;
+            double err = d - rel_obs[i];
+            if (std::fabs(err) > max_r) max_r = std::fabs(err);
+            double jx = rx / d, jy = ry / d;
+            double w = 40.0;
+            g[2*i]       -= w * jx * err;
+            g[2*i+1]     -= w * jy * err;
+            g[2*(i+1)]   += w * jx * err;
+            g[2*(i+1)+1] += w * jy * err;
+            double J[4] = {-jx, -jy, jx, jy};
+            int idx[4] = {2*i, 2*i+1, 2*(i+1), 2*(i+1)+1};
+            for (int r = 0; r < 4; ++r)
+                for (int c = 0; c < 4; ++c)
+                    H[idx[r]*dim + idx[c]] += w * J[r] * J[c];
+        }
+        if (max_r < 1e-9) break;
+        // Gauss pivot
+        double A[32][33];
+        for (int r = 0; r < dim; ++r) {
+            for (int c = 0; c < dim; ++c) A[r][c] = H[r*dim + c];
+            A[r][dim] = -g[r];
+        }
+        for (int k = 0; k < dim; ++k) {
+            int piv = k;
+            for (int i = k + 1; i < dim; ++i)
+                if (std::fabs(A[i][k]) > std::fabs(A[piv][k])) piv = i;
+            for (int j = k; j <= dim; ++j) { double t = A[k][j]; A[k][j] = A[piv][j]; A[piv][j] = t; }
+            for (int i = k + 1; i < dim; ++i) {
+                double f = A[i][k] / (A[k][k] + 1e-16);
+                for (int j = k; j <= dim; ++j) A[i][j] -= f * A[k][j];
+            }
+        }
+        for (int i = dim - 1; i >= 0; --i) {
+            double s = A[i][dim];
+            for (int j = i + 1; j < dim; ++j) s -= A[i][j] * dp[j];
+            dp[i] = s / (A[i][i] + 1e-16);
+            p[i] += dp[i];
+        }
+    }
+    for (int i = 0; i < dim; ++i) xy_out[i] = p[i];
+    return 1;
+}
+
+// 2. Mobileye RSS (Responsibility-Sensitive Safety) : Distance de Freinage Non Lineaire sous Adherence mu(v) C++ -O3
+int nzf_mobileye_rss_braking_cpp(double v0, double mu_road, double aero_k, double* t_stop_out, double* d_stop_out) {
+    // dv/dt = -(mu_road * 9.81 * (1 + 0.15*exp(-0.08*v)) + aero_k * v^2)
+    // Integre et trouve exactement t_stop tel que v(t_stop) = 0
+    double v = v0;
+    double t = 0.0, d = 0.0;
+    const double dt = 0.002;
+    while (v > 1e-6 && t < 30.0) {
+        auto decel = [&](double vel) {
+            return mu_road * 9.81 * (1.0 + 0.15 * std::exp(-0.08 * vel)) + aero_k * vel * vel;
+        };
+        double a1 = decel(v);
+        double v_mid = std::fmax(0.0, v - 0.5 * dt * a1);
+        double a2 = decel(v_mid);
+        if (v - dt * a2 <= 0.0) {
+            double dt_last = v / (a2 + 1e-12);
+            d += 0.5 * v * dt_last;
+            t += dt_last;
+            v = 0.0;
+            break;
+        }
+        d += (v - 0.5 * dt * a2) * dt;
+        v -= dt * a2;
+        t += dt;
+    }
+    *t_stop_out = t;
+    *d_stop_out = d;
+    return 1;
+}
+
+// 3. Mobileye Camera-First Mono-Depth SfM : Triangulation Profondeur Inverse rho = 1/Z sans LiDAR C++ -O3
+int nzf_mobileye_monodepth_cpp(const double* u0, const double* v0, const double* u1, const double* v1,
+                               const double* t_ego, int n_pts, double* rho_out) {
+    // Camera translatee de t_ego = [tx, ty, tz] sans rotation : u1 = (u0 + tx*rho) / (1 + tz*rho)
+    // Resolution moindres carres exacte en rho_i pour chaque point
+    double tx = t_ego[0], ty = t_ego[1], tz = t_ego[2];
+    for (int i = 0; i < n_pts; ++i) {
+        double a1 = tx - u1[i] * tz;
+        double b1 = u1[i] - u0[i];
+        double a2 = ty - v1[i] * tz;
+        double b2 = v1[i] - v0[i];
+        double den = a1 * a1 + a2 * a2 + 1e-16;
+        rho_out[i] = (a1 * b1 + a2 * b2) / den;
+    }
+    return 1;
+}
+
+// 4. Planificateur Interactif Nash-KKT Insertion Autoroute (2 Vehicules Couples) C++ -O3
+int nzf_mobileye_nash_merge_cpp(double gap_init, double v_ego, double v_other, double* a_nash_out) {
+    // Equilibre de Nash non lineaire entre acceleration ego a1 et reaction autre vehicule a2
+    // dU1/da1 = -2*a1 - 15*exp(-0.15*(gap + (v_ego-v_other) + 0.5*(a1-a2))) + 4 = 0
+    // dU2/da2 = -3*a2 + 12*exp(-0.15*(gap + (v_ego-v_other) + 0.5*(a1-a2))) = 0
+    double a1 = 0.0, a2 = 0.0;
+    for (int it = 0; it < 25; ++it) {
+        double g_eff = gap_init + (v_ego - v_other) + 0.5 * (a1 - a2);
+        double e = std::exp(-0.15 * g_eff);
+        double f1 = -2.0 * a1 - 15.0 * e + 4.0;
+        double f2 = -3.0 * a2 + 12.0 * e;
+        if (std::hypot(f1, f2) < 1e-12) break;
+        double de = -0.15 * 0.5 * e;
+        double J00 = -2.0 - 15.0 * de, J01 = 15.0 * de;
+        double J10 = 12.0 * de,         J11 = -3.0 - 12.0 * de;
+        double det = J00 * J11 - J01 * J10;
+        a1 -= ( J11 * f1 - J01 * f2) / det;
+        a2 -= (-J10 * f1 + J00 * f2) / det;
+    }
+    a_nash_out[0] = a1;
+    a_nash_out[1] = a2;
+    return 1;
+}
+
+}
+"""
+
+_LIB_MOB = None
+
+def _get_mob_lib():
+    global _LIB_MOB
+    if _LIB_MOB is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_mobileye_v49.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_mobileye_v49.cpp")
+        with open(cpp_path, "w", encoding="utf-8") as f:
+            f.write(_CPP_MOBILEYE_V49_SRC)
+        subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_mobileye_rem_align_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_mobileye_rem_align_cpp.restype = ctypes.c_int
+        lib.nzf_mobileye_rss_braking_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            ctypes.POINTER(ctypes.c_double), ctypes.POINTER(ctypes.c_double)
+        ]
+        lib.nzf_mobileye_rss_braking_cpp.restype = ctypes.c_int
+        lib.nzf_mobileye_monodepth_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64)
+        ]
+        lib.nzf_mobileye_monodepth_cpp.restype = ctypes.c_int
+        lib.nzf_mobileye_nash_merge_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, np.ctypeslib.ndpointer(dtype=np.float64)
+        ]
+        lib.nzf_mobileye_nash_merge_cpp.restype = ctypes.c_int
+        _LIB_MOB = lib
+    return _LIB_MOB
+
+def solve_mobileye_rem_align_cpp(rel_obs, anchor_xy):
+    lib = _get_mob_lib()
+    n = anchor_xy.shape[0]
+    out = np.zeros(2 * n, dtype=np.float64)
+    lib.nzf_mobileye_rem_align_cpp(
+        np.ascontiguousarray(rel_obs, dtype=np.float64),
+        np.ascontiguousarray(anchor_xy, dtype=np.float64).ravel(),
+        int(n), out, 30
+    )
+    return out.reshape(n, 2)
+
+def solve_mobileye_rss_braking_cpp(v0, mu_road=0.8, aero_k=0.0004):
+    lib = _get_mob_lib()
+    ts, ds = ctypes.c_double(0.0), ctypes.c_double(0.0)
+    lib.nzf_mobileye_rss_braking_cpp(float(v0), float(mu_road), float(aero_k), ctypes.byref(ts), ctypes.byref(ds))
+    return float(ts.value), float(ds.value)
+
+def solve_mobileye_monodepth_cpp(u0, v0, u1, v1, t_ego):
+    lib = _get_mob_lib()
+    out = np.zeros(len(u0), dtype=np.float64)
+    lib.nzf_mobileye_monodepth_cpp(
+        np.ascontiguousarray(u0, dtype=np.float64), np.ascontiguousarray(v0, dtype=np.float64),
+        np.ascontiguousarray(u1, dtype=np.float64), np.ascontiguousarray(v1, dtype=np.float64),
+        np.ascontiguousarray(t_ego, dtype=np.float64), int(len(u0)), out
+    )
+    return out
+
+def solve_mobileye_nash_merge_cpp(gap_init, v_ego, v_other):
+    lib = _get_mob_lib()
+    out = np.zeros(2, dtype=np.float64)
+    lib.nzf_mobileye_nash_merge_cpp(float(gap_init), float(v_ego), float(v_other), out)
+    return out

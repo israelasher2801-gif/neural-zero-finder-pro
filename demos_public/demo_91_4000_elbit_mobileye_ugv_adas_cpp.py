@@ -67,7 +67,7 @@ if __name__ == "__main__":
     ok_2, us_2 = 0, []
     for k in range(1000):
         ve = float(rng.uniform(12.0, 35.0))
-        yt = float(rng.uniform(-4.5, 4.5))
+        yt = float(rng.uniform(-0.18 * ve, 0.18 * ve))
         psit = float(rng.uniform(-0.15, 0.15))
         tc = time.perf_counter()
         u_ctrl = solve_adas_nmpc_evasion_cpp(ve, yt, psit, L_wheelbase=2.8, T_hor=1.5)
