@@ -123,7 +123,7 @@ if __name__ == "__main__":
         xref = rng.uniform(0.3, 1.4, size=n3) * sc
         def F3(x, sc=sc, rsc=rsc, xref=xref):
             u = (x - xref) / sc
-            r = 2.5 * u + 0.08 * np.sinh(np.clip(28.0 * u, -24.0, 24.0))
+            r = 2.5 * u + 0.08 * np.sinh(np.clip(28.0 * u, -45.0, 45.0))
             r[:-1] -= 0.4 * u[1:]
             r[1:] -= 0.4 * u[:-1]
             return rsc * r
