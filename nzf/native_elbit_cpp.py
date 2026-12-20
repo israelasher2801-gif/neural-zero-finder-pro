@@ -504,7 +504,7 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
         for (int i = 0; i < n_steps; ++i) {
             // Gradient de celerite acoustique thermocline (profil de Munk simplifie)
             double eta = 2.0 * (z - 350.0) / 350.0;
-            double dc_dz = 0.015 * (1.0 - std::exp(-std::fmax(std::fmin(eta, 5.0), -5.0)));
+            double dc_dz = 1.5e-4 * (1.0 - std::exp(-std::fmax(std::fmin(eta, 5.0), -5.0)));
             double d2z = -dc_dz * (1.0 + dz_dr * dz_dr);
             dz_dr += d2z * dr;
             z += dz_dr * dr;
@@ -565,8 +565,12 @@ int nzf_sdr_dpd_cpp(double y_re, double y_im, double alpha_a, double beta_a,
         double J11 = (fi2 - (fi + y_im)) / eps;
         double det = J00 * J11 - J01 * J10;
         if (std::fabs(det) < 1e-18) break;
-        xr -= ( J11 * fr - J01 * fi) / det;
-        xi -= (-J10 * fr + J00 * fi) / det;
+        double dxr = ( J11 * fr - J01 * fi) / det;
+        double dxi = (-J10 * fr + J00 * fi) / det;
+        double nstep = std::hypot(dxr, dxi);
+        if (nstep > 0.12) { dxr *= 0.12 / nstep; dxi *= 0.12 / nstep; }
+        xr -= 0.85 * dxr;
+        xi -= 0.85 * dxi;
     }
     *x_re_out = xr; *x_im_out = xi;
     return max_iter;
