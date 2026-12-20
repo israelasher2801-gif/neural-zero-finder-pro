@@ -44,7 +44,7 @@ int nzf_echem_lfp_flat_ocv_soc_cpp(double U0, double f_thermal, double omega_int
     long double ds = (long double)d_step;
     long double Vt = (long double)V_target;
     auto uL = [&](long double th) -> long double {
-        return U - inv_f * std::logl(th / (1.0L - th)) - om * (1.0L - 2.0L * th) - ds * std::tanhl(40.0L * (th - 0.5L)) - Vt;
+        return U - inv_f * std::logl(th / (1.0L - th)) + om * (1.0L - 2.0L * th) - ds * std::tanhl(40.0L * (th - 0.5L)) - Vt;
     };
     long double lo = 1e-12L, hi = 1.0L - 1e-12L;
     for (int it = 0; it < 95; ++it) {
