@@ -65,21 +65,20 @@ int nzf_cauchy_pv_integral_zero_cpp(double c_coeff, double k_nl, double rhs, dou
 
     // Encadrement garanti sur la branche decroissante principale (-0.86, 0.86)
     // Si non monotone, recherche de la racine de plus grand |F'(x)| (branche centrale Cauchy)
-    double best_x = 0.0, best_slope = -1.0;
+    double best_x = 0.0, best_abs = 1e30;
     for (int k = 0; k < 400; ++k) {
         double a1 = -0.86 + (1.72 * k) / 400.0;
         double a2 = -0.86 + (1.72 * (k + 1)) / 400.0;
         double f1 = eval_F(a1), f2 = eval_F(a2);
         if (f1 * f2 <= 0.0) {
             double l = a1, h = a2, xm = 0.5 * (l + h);
-            for (int it = 0; it < 48; ++it) {
+            for (int it = 0; it < 50; ++it) {
                 xm = 0.5 * (l + h);
                 double fm = eval_F(xm);
                 if (std::fabs(fm) < 1e-14 || (h - l) < 1e-14) break;
                 if (eval_F(l) * fm <= 0.0) h = xm; else l = xm;
             }
-            double slp = std::fabs(f2 - f1) / (a2 - a1);
-            if (slp > best_slope) { best_slope = slp; best_x = xm; }
+            if (std::fabs(xm) < best_abs) { best_abs = std::fabs(xm); best_x = xm; }
         }
     }
     *x_out = best_x;
@@ -123,13 +122,25 @@ int nzf_nonintegrable_tail_zero_cpp(double p_exp, double k_stiff, double rhs, do
         double df = -1.0 / (m * m * (1.0 - p_exp)) + k_stiff * std::exp(k_stiff * m);
         if (df < 0.0) lo = m; else hi = m;
     }
-    // Encadrement strict sur la branche droite [x_min, 1.25] puis bissection-Newton
-    double a = 0.5 * (lo + hi), b = 1.25;
-    for (int it = 0; it < 50; ++it) {
-        double m = 0.5 * (a + b);
-        double fm = 1.0 / (m * (1.0 - p_exp)) + std::exp(k_stiff * m) - rhs;
-        if (std::fabs(fm) < 1e-13 || (b - a) < 1e-14) { *x_out = m; return 1; }
-        if (fm < 0.0) a = m; else b = m;
+    double xmin = 0.5 * (lo + hi);
+    // Selection automatique de branche (droite [xmin, 1.25] si rhs >= exp(k*xmin)+..., sinon gauche [0.18, xmin])
+    double f_at_025 = 1.0 / (0.25 * (1.0 - p_exp)) + std::exp(k_stiff * 0.25) - rhs;
+    double a = xmin, b = 1.25;
+    if (rhs < std::exp(k_stiff * 0.45) + 1.0 / (0.45 * (1.0 - p_exp)) && f_at_025 >= 0.0) {
+        a = 0.18; b = xmin;
+        for (int it = 0; it < 50; ++it) {
+            double m = 0.5 * (a + b);
+            double fm = 1.0 / (m * (1.0 - p_exp)) + std::exp(k_stiff * m) - rhs;
+            if (std::fabs(fm) < 1e-13 || (b - a) < 1e-14) { *x_out = m; return 1; }
+            if (fm > 0.0) a = m; else b = m;
+        }
+    } else {
+        for (int it = 0; it < 50; ++it) {
+            double m = 0.5 * (a + b);
+            double fm = 1.0 / (m * (1.0 - p_exp)) + std::exp(k_stiff * m) - rhs;
+            if (std::fabs(fm) < 1e-13 || (b - a) < 1e-14) { *x_out = m; return 1; }
+            if (fm < 0.0) a = m; else b = m;
+        }
     }
     *x_out = 0.5 * (a + b);
     return 1;
