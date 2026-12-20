@@ -78,13 +78,16 @@ int nzf_horizontal_plateau_zero_cpp(double a, double k_steep, double x0, double 
 // 2. Asymptote Verticale / Pole : Resout c_num / (x - x_pole) + a * x - rhs = 0 (branche x > x_pole)
 // Newton standard saute a gauche de x_pole et diverge ; on regularise par multiplication (x - x_pole)
 int nzf_vertical_pole_zero_cpp(double c_num, double x_pole, double a, double rhs,
-                               double* x_out) {
-    // Multiplication reguliere : a * x * (x - x_pole) - rhs * (x - x_pole) + c_num = 0
-    // => a * u^2 + (a * x_pole - rhs) * u + c_num = 0 avec u = x - x_pole > 0
+                               double x_init, double* x_out) {
+    // Multiplication reguliere : a * u^2 + (a * x_pole - rhs) * u + c_num = 0 avec u = x - x_pole > 0
     double B = a * x_pole - rhs;
     double disc = B * B - 4.0 * a * c_num;
     if (disc < 0.0) disc = 0.0;
-    double u = (-B + std::sqrt(disc)) / (2.0 * a);
+    double sq = std::sqrt(disc);
+    double u_plus = (-B + sq) / (2.0 * a);
+    double u_minus = (-B - sq) / (2.0 * a);
+    double u_init = x_init - x_pole;
+    double u = (std::fabs(u_minus - u_init) < std::fabs(u_plus - u_init)) ? u_minus : u_plus;
     // Raffinement Newton sur la forme reguliere sans pole
     for (int it = 0; it < 12; ++it) {
         double f = a * u * u + B * u + c_num;
@@ -152,7 +155,7 @@ def _get_v72_lib():
         ]
         lib.nzf_horizontal_plateau_zero_cpp.restype = ctypes.c_int
         lib.nzf_vertical_pole_zero_cpp.argtypes = [
-            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double)
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double)
         ]
         lib.nzf_vertical_pole_zero_cpp.restype = ctypes.c_int
         lib.nzf_super_exponential_zero_cpp.argtypes = [
@@ -178,10 +181,11 @@ def solve_horizontal_plateau_cpp(a, k_steep, x0, b_tiny, rhs, x_init=-4.0):
     lib.nzf_horizontal_plateau_zero_cpp(float(a), float(k_steep), float(x0), float(b_tiny), float(rhs), float(x_init), ctypes.byref(xo))
     return float(xo.value)
 
-def solve_vertical_pole_cpp(c_num, x_pole, a, rhs):
+def solve_vertical_pole_cpp(c_num, x_pole, a, rhs, x_init=None):
     lib = _get_v72_lib()
     xo = ctypes.c_double(0.0)
-    lib.nzf_vertical_pole_zero_cpp(float(c_num), float(x_pole), float(a), float(rhs), ctypes.byref(xo))
+    xi = float(x_pole) + 1.0 if x_init is None else float(x_init)
+    lib.nzf_vertical_pole_zero_cpp(float(c_num), float(x_pole), float(a), float(rhs), xi, ctypes.byref(xo))
     return float(xo.value)
 
 def solve_super_exponential_cpp(k_rate, log_target):
