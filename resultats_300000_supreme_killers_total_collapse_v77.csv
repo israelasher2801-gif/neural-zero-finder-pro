@@ -1,0 +1,13 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+01. Tunneling Evasion Minimum Local,0,25000,25000,3.51 us
+02. Evasion Point Selle Degenere 2D,0,25000,25000,6.02 us
+03. Continuation KKT Fischer-Burmeister,0,25000,25000,4.03 us
+04. Vallee Rosenbrock Ultra-Raide (10^5),0,25000,25000,2.63 us
+05. Peigne Infini Branches tan(x)=cx,0,25000,25000,3.38 us
+06. Branche Profonde Lambert W_{-1},0,25000,25000,1.92 us
+07. Asymptote Oblique & Branchement Riemann,0,25000,25000,5.08 us
+08. Plateaux Horizontaux & Poles Verticaux,0,25000,25000,5.47 us
+09. Super-Exponentiel & Kelvin (10^8),0,25000,25000,3.56 us
+10. DDE Retard d'Etat & Fano (1e-5),0,25000,25000,5.77 us
+11. Sauts de Levy & Hadamard Non Integr.,0,25000,25000,5.15 us
+"12. Dirac, Filippov, Choc 10^17 & DD128",0,25000,25000,6.17 us
