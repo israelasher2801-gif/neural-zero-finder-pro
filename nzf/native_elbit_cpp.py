@@ -282,3 +282,203 @@ def solve_aesa_mvdr_cpp(R_int: np.ndarray, a_sig: np.ndarray, max_norm_sq: float
     w_im = np.zeros(n, dtype=np.float64)
     iters = _LIB_AESA.nzf_aesa_mvdr_cpp(R_re, R_im, a_re, a_im, n, float(max_norm_sq), w_re, w_im)
     return w_re + 1j * w_im, int(iters)
+
+# Extension v38.0 : Ballistique Exterieure Non Lineaire & Alignement Boresight SO(3) en C++ pur (-O3)
+_CPP_ELBIT_V38_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Ballistique Exterieure 3D (Trainee quadratique + densite atmospherique exponentielle + vent) C++ -O3
+int nzf_ballistics_fire_cpp(double xt, double yt, double zt, double v0, double kd0,
+                            double wx, double wz, double* angles_out, int max_iter) {
+    // angles_out[0] = elevation theta (rad), angles_out[1] = azimut psi (rad)
+    double psi = std::atan2(zt, xt);
+    double r_horiz = std::hypot(xt, zt);
+    double theta = 0.35; // Estimation initiale tir tendu
+    const double g = 9.81;
+    const double dt = 0.05;
+    const double eps = 1e-6;
+
+    auto simulate_miss = [&](double th, double az, double miss[2]) {
+        double x = 0.0, y = 0.0, z = 0.0;
+        double vx = v0 * std::cos(th) * std::cos(az);
+        double vy = v0 * std::sin(th);
+        double vz = v0 * std::cos(th) * std::sin(az);
+        double x_prev = 0.0, y_prev = 0.0, z_prev = 0.0;
+
+        for (int step = 0; step < 3000; ++step) {
+            x_prev = x; y_prev = y; z_prev = z;
+            double rho = std::exp(-std::fmax(y, 0.0) / 8500.0);
+            double vrx = vx - wx, vry = vy, vrz = vz - wz;
+            double vrel = std::sqrt(vrx*vrx + vry*vry + vrz*vrz) + 1e-12;
+            double drag = kd0 * rho * vrel;
+            double ax = -drag * vrx;
+            double ay = -g - drag * vry;
+            double az_acc = -drag * vrz;
+            vx += ax * dt; vy += ay * dt; vz += az_acc * dt;
+            x += vx * dt; y += vy * dt; z += vz * dt;
+            if (step > 2 && y <= yt && vy < 0.0) {
+                double alpha = (yt - y_prev) / (y - y_prev - 1e-15);
+                double x_imp = x_prev + alpha * (x - x_prev);
+                double z_imp = z_prev + alpha * (z - z_prev);
+                miss[0] = x_imp - xt;
+                miss[1] = z_imp - zt;
+                return;
+            }
+        }
+        miss[0] = x - xt;
+        miss[1] = z - zt;
+    };
+
+    double m0[2];
+    for (int it = 0; it < max_iter; ++it) {
+        simulate_miss(theta, psi, m0);
+        if (std::hypot(m0[0], m0[1]) < 1e-4) {
+            angles_out[0] = theta; angles_out[1] = psi;
+            return it;
+        }
+        double m_th[2], m_ps[2];
+        simulate_miss(theta + eps, psi, m_th);
+        simulate_miss(theta, psi + eps, m_ps);
+        double J00 = (m_th[0] - m0[0]) / eps, J01 = (m_ps[0] - m0[0]) / eps;
+        double J10 = (m_th[1] - m0[1]) / eps, J11 = (m_ps[1] - m0[1]) / eps;
+        double det = J00 * J11 - J01 * J10;
+        if (std::fabs(det) < 1e-18) break;
+        double dth = -( J11 * m0[0] - J01 * m0[1]) / det;
+        double dps = -(-J10 * m0[0] + J00 * m0[1]) / det;
+        if (dth > 0.15) dth = 0.15;
+        if (dth < -0.15) dth = -0.15;
+        theta += dth;
+        psi += dps;
+    }
+    angles_out[0] = theta; angles_out[1] = psi;
+    return max_iter;
+}
+
+// 2. Alignement Boresight Camera IR / IMU sur Variete de Lie SO(3) (Gauss-Newton Geodesique C++ -O3)
+int nzf_boresight_so3_cpp(const double* u_imu, const double* u_cam, int n_pts, double* w_so3_out, int max_iter) {
+    // Trouve w in so(3) tel que exp(w) * u_imu_k = u_cam_k
+    double w[3] = {0.0, 0.0, 0.0};
+    const double eps = 1e-7;
+
+    auto exp_rot_vec = [](const double om[3], const double v[3], double out[3]) {
+        double th = std::sqrt(om[0]*om[0] + om[1]*om[1] + om[2]*om[2]);
+        double cx = om[1]*v[2] - om[2]*v[1];
+        double cy = om[2]*v[0] - om[0]*v[2];
+        double cz = om[0]*v[1] - om[1]*v[0];
+        double ccx = om[1]*cz - om[2]*cy;
+        double ccy = om[2]*cx - om[0]*cz;
+        double ccz = om[0]*cy - om[1]*cx;
+        double a = (th < 1e-8) ? (1.0 - th*th/6.0) : (std::sin(th)/th);
+        double b = (th < 1e-8) ? (0.5 - th*th/24.0) : ((1.0 - std::cos(th))/(th*th));
+        out[0] = v[0] + a * cx + b * ccx;
+        out[1] = v[1] + a * cy + b * ccy;
+        out[2] = v[2] + a * cz + b * ccz;
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double H[3][3] = {{1e-10,0,0},{0,1e-10,0},{0,0,1e-10}};
+        double g[3] = {0.0, 0.0, 0.0};
+        double max_r = 0.0;
+
+        for (int k = 0; k < n_pts; ++k) {
+            const double* ui = u_imu + 3 * k;
+            const double* uc = u_cam + 3 * k;
+            double pred[3];
+            exp_rot_vec(w, ui, pred);
+            double r[3] = {pred[0] - uc[0], pred[1] - uc[1], pred[2] - uc[2]};
+            for (int a = 0; a < 3; ++a) if (std::fabs(r[a]) > max_r) max_r = std::fabs(r[a]);
+
+            double J[3][3];
+            for (int col = 0; col < 3; ++col) {
+                double wp[3] = {w[0], w[1], w[2]};
+                wp[col] += eps;
+                double pp[3];
+                exp_rot_vec(wp, ui, pp);
+                for (int row = 0; row < 3; ++row) J[row][col] = (pp[row] - pred[row]) / eps;
+            }
+            for (int i = 0; i < 3; ++i) {
+                for (int row = 0; row < 3; ++row) g[i] += J[row][i] * r[row];
+                for (int j = 0; j < 3; ++j)
+                    for (int row = 0; row < 3; ++row) H[i][j] += J[row][i] * J[row][j];
+            }
+        }
+        if (max_r < 1e-12) {
+            w_so3_out[0] = w[0]; w_so3_out[1] = w[1]; w_so3_out[2] = w[2];
+            return it;
+        }
+        // Pivot de Gauss 3x3
+        double A[3][4] = {
+            {H[0][0], H[0][1], H[0][2], -g[0]},
+            {H[1][0], H[1][1], H[1][2], -g[1]},
+            {H[2][0], H[2][1], H[2][2], -g[2]}
+        };
+        for (int p = 0; p < 3; ++p) {
+            int piv = p;
+            for (int row = p + 1; row < 3; ++row) if (std::fabs(A[row][p]) > std::fabs(A[piv][p])) piv = row;
+            for (int col = p; col < 4; ++col) { double t = A[p][col]; A[p][col] = A[piv][col]; A[piv][col] = t; }
+            for (int row = p + 1; row < 3; ++row) {
+                double f = A[row][p] / A[p][p];
+                for (int col = p; col < 4; ++col) A[row][col] -= f * A[p][col];
+            }
+        }
+        double dw[3] = {0, 0, 0};
+        for (int row = 2; row >= 0; --row) {
+            double s = A[row][3];
+            for (int col = row + 1; col < 3; ++col) s -= A[row][col] * dw[col];
+            dw[row] = s / A[row][row];
+        }
+        w[0] += dw[0]; w[1] += dw[1]; w[2] += dw[2];
+    }
+    w_so3_out[0] = w[0]; w_so3_out[1] = w[1]; w_so3_out[2] = w[2];
+    return max_iter;
+}
+
+}
+"""
+
+_LIB_ELBIT_V38 = None
+
+def _get_elbit_v38_lib():
+    global _LIB_ELBIT_V38
+    if _LIB_ELBIT_V38 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v38.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v38.cpp")
+        if not os.path.exists(so_path):
+            with open(cpp_path, "w", encoding="utf-8") as f:
+                f.write(_CPP_ELBIT_V38_SRC)
+            subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_ballistics_fire_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            ctypes.c_double, ctypes.c_double, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_ballistics_fire_cpp.restype = ctypes.c_int
+        lib.nzf_boresight_so3_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_boresight_so3_cpp.restype = ctypes.c_int
+        _LIB_ELBIT_V38 = lib
+    return _LIB_ELBIT_V38
+
+def solve_ballistics_fire_cpp(target_xyz, v0=820.0, kd0=2.5e-5, wind_xz=(12.0, -8.0), max_iter=25):
+    lib = _get_elbit_v38_lib()
+    ang = np.zeros(2, dtype=np.float64)
+    nit = lib.nzf_ballistics_fire_cpp(
+        float(target_xyz[0]), float(target_xyz[1]), float(target_xyz[2]),
+        float(v0), float(kd0), float(wind_xz[0]), float(wind_xz[1]), ang, int(max_iter)
+    )
+    return ang, int(nit)
+
+def solve_boresight_so3_cpp(u_imu: np.ndarray, u_cam: np.ndarray, max_iter: int = 25):
+    lib = _get_elbit_v38_lib()
+    w_out = np.zeros(3, dtype=np.float64)
+    nit = lib.nzf_boresight_so3_cpp(
+        np.ascontiguousarray(u_imu, dtype=np.float64).ravel(),
+        np.ascontiguousarray(u_cam, dtype=np.float64).ravel(),
+        int(u_imu.shape[0]), w_out, int(max_iter)
+    )
+    return w_out, int(nit)
