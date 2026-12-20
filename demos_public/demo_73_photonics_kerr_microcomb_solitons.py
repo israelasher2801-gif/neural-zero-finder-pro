@@ -3,7 +3,7 @@
 """
 NZF PRO v32.0 — PHOTONIQUE INTEGREE & OPTIQUE QUANTIQUE : SOLITONS DE KERR (LUGIATO-LEFEVER)
 Imbrication des briques :
-  - Solveur complexe natif C^n (nzf.solve_complex) sur micro-resonateur optique anneau (N = 64 modes)
+  - Solveur complexe natif C^n (nzf.solve_complex) sur micro-resonateur optique anneau (N = 128 modes)
   - Equation stationnaire non lineaire de Lugiato-Lefever (LLE) avec dispersion anormale + effet Kerr |psi|^2 psi
   - Capture directe d'un soliton dissipatif brillant (DKS) sans integration temporelle longue (0 % SciPy).
 """
@@ -16,14 +16,14 @@ assert 'scipy' not in sys.modules, "Violation de souverainete : SciPy deja charg
 import nzf
 
 def run_kerr_microcomb_demo():
-    N = 64
+    N = 128
     theta = np.linspace(-np.pi, np.pi, N, endpoint=False)
     dtheta = 2.0 * np.pi / N
 
     # Parametres physiques d'un micro-resonateur Si3N4 (peigne de frequences Kerr)
     delta = 2.8    # Desaccord pompe-cavite (regime soliton dissipatif)
     d2 = 0.08      # Coefficient de dispersion anormale
-    f_pump = 1.65 * (1.0 + 0.04 * np.cos(theta)) * (1.0 + 0.04 * np.cos(theta))  # Amplitude du laser de pompe continu
+    f_pump = 1.65 * (1.0 + 0.06 * np.cos(theta)) * (1.0 + 0.04 * np.cos(theta))  # Amplitude du laser de pompe continu
 
     # Operateur Laplacien periodique 1D sur l'anneau optique
     def laplacian_periodic(psi):
