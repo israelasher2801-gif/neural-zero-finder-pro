@@ -1,11 +1,11 @@
 family,other_solvers_passed,nzf_passed,total,avg_latency
-01. Telecoms/Radar DDE Retard d'Etat,0,10000,10000,7.18 us
-02. Metamateriaux Resonance Fano (1e-5),0,3697,10000,4.28 us
-03. Finance Quant Sauts de Levy,0,10000,10000,7.07 us
-04. Biologie Reseau Genique Hill (n=8),0,10000,10000,5.15 us
-05. Partie Finie Hadamard Non Integr.,0,10000,10000,3.12 us
-06. Dirac delta & Doublets delta',0,10000,10000,4.24 us
-07. Creneaux Pulse & Dents de Scie PWM,0,10000,10000,5.53 us
-08. Filippov & Coulomb Stick-Slip 2D,0,10000,10000,7.44 us
-09. Coins C0\C1 & Derivee Infinie +-inf,0,10000,10000,4.86 us
-10. Choc 10^17 Neural-AD & Quad-128,0,10000,10000,7.42 us
+01. Telecoms/Radar DDE Retard d'Etat,0,10000,10000,7.01 us
+02. Metamateriaux Resonance Fano (1e-5),0,3697,10000,4.30 us
+03. Finance Quant Sauts de Levy,0,10000,10000,7.12 us
+04. Biologie Reseau Genique Hill (n=8),0,10000,10000,5.21 us
+05. Partie Finie Hadamard Non Integr.,0,10000,10000,3.08 us
+06. Dirac delta & Doublets delta',0,10000,10000,4.21 us
+07. Creneaux Pulse & Dents de Scie PWM,0,10000,10000,5.60 us
+08. Filippov & Coulomb Stick-Slip 2D,0,10000,10000,7.55 us
+09. Coins C0\C1 & Derivee Infinie +-inf,0,10000,10000,4.84 us
+10. Choc 10^17 Neural-AD & Quad-128,0,10000,10000,7.52 us
