@@ -1,0 +1,5 @@
+robotics_pillar,passed,total,median_latency
+01. Cinematique Inverse Singularite Bras Tendu,1000,1000,7.81 us
+02. Controle NMPC Non-Lineaire Sature KKT,1000,1000,1.93 us
+03. Evitement Obstacles CBF Non-Convexe,1000,1000,1.94 us
+04. Navigation Sans GPS Calibration Gyro,1000,1000,1.40 us
