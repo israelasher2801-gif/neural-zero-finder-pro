@@ -84,7 +84,6 @@ int nzf_bisign_log_gauge_solver_cpp(double eps_left, double A_right, double k_ri
 // f(x) = sign(x - x_star) * |x - x_star|^p_exp * scale_factor
 int nzf_forty_orders_gauge_cpp(double p_exp, double scale_factor, double x_star,
                                double a_bound, double b_bound, double* x_out) {
-    // 80-bit hardware long double (range down to 10^-4932) prevents FP64 underflow for p = 15
     long double pL = (long double)p_exp;
     long double sfL = (long double)scale_factor;
     long double xsL = (long double)x_star;

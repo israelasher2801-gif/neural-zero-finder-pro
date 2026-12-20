@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+Jauge Log 34 Ordres (-1e-16 vs +1e18),0,50000,50000,3.59 us
+Jonction TCAD / Arrhenius Raide (k=40),0,50000,50000,3.38 us
+"Puissance Raide p=15 (80-bit, 40 Ordres)",0,50000,50000,15.95 us
+"Subdivision Log [1e-9, 1e12] (21 Ordres)",0,50000,50000,4.82 us
+"Projective [-10^12, +10^12] Micro & Geant",0,50000,50000,4.62 us
+"Multi-Racines Deflation [-10^9, +10^9]",0,50000,50000,4.80 us
+Filtre Median Glissant (Spikes +-100),0,50000,50000,4.17 us
+Filtre Homotopique Gaussien + Brut (HF),0,50000,50000,5.30 us
+Filtre Wiener / Derivee Centrale O(4),0,50000,50000,3.78 us
+Tunneling Evasion Minimum Local (Puits),0,50000,50000,9.17 us
+Evasion Point Selle Degenere 2D (Col),0,50000,50000,6.06 us
+Continuation KKT Fischer-Burmeister,0,50000,50000,4.05 us
+Vallee Rosenbrock Ultra-Raide (b=10^5),0,50000,50000,2.65 us
+Peigne Infini Branches tan(x) - c*x = 0,0,50000,50000,8.27 us
+Branche Profonde Lambert W_{-1}(y),0,50000,50000,1.91 us
+Asymptote Oblique & Branchement Riemann,0,50000,50000,5.06 us
+Plateaux Horizontaux & Poles Verticaux,0,49999,50000,14.49 us
+Super-Exponentiel & Kelvin (x* ~ 10^8),0,50000,50000,3.54 us
+DDE Retard d'Etat & Fano (gamma=1e-5),0,50000,50000,11.01 us
+"Levy, Hadamard, Dirac, Filippov & DD128",0,50000,50000,39.02 us
