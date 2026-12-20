@@ -508,6 +508,8 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
             double d2z = -dc_dz * (1.0 + dz_dr * dz_dr);
             dz_dr += d2z * dr;
             z += dz_dr * dr;
+            if (z < 0.0) { z = -z; dz_dr = -dz_dr; }
+            if (z > 600.0) { z = 1200.0 - z; dz_dr = -dz_dr; }
         }
         return z - z_target;
     };
