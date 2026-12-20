@@ -1,0 +1,5 @@
+wave_sector,passed,total,median_latency
+01. Ondes Sismiques/CND : Dispersion Rayleigh,1000,1000,2.51 us
+02. Ultrasons Medicaux HIFU : Choc Fubini,1000,1000,13.45 us
+03. Antennes Phased Array AESA : Null-Steering,1000,1000,1.19 us
+04. Plasmonique & Metasurfaces : Resonance SPP,1000,1000,1.71 us
