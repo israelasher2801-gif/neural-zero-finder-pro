@@ -1,0 +1,3001 @@
+case_id,family,nzf_ok,precision,time
+ELB3K_0000,01. EW Interferometer DF C++,True,0.00e+00 mrad,18.6 us
+ELB3K_0001,01. EW Interferometer DF C++,True,0.00e+00 mrad,13.0 us
+ELB3K_0002,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.8 us
+ELB3K_0003,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.7 us
+ELB3K_0004,01. EW Interferometer DF C++,True,1.11e-13 mrad,10.5 us
+ELB3K_0005,01. EW Interferometer DF C++,True,2.22e-13 mrad,10.7 us
+ELB3K_0006,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.8 us
+ELB3K_0007,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.5 us
+ELB3K_0008,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.7 us
+ELB3K_0009,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0010,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.0 us
+ELB3K_0011,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0012,01. EW Interferometer DF C++,True,4.44e-13 mrad,9.8 us
+ELB3K_0013,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.4 us
+ELB3K_0014,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.2 us
+ELB3K_0015,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.4 us
+ELB3K_0016,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.0 us
+ELB3K_0017,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.7 us
+ELB3K_0018,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0019,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0020,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0021,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0022,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.7 us
+ELB3K_0023,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.4 us
+ELB3K_0024,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0025,01. EW Interferometer DF C++,True,0.00e+00 mrad,19.4 us
+ELB3K_0026,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.4 us
+ELB3K_0027,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.1 us
+ELB3K_0028,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0029,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0030,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0031,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.0 us
+ELB3K_0032,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.8 us
+ELB3K_0033,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0034,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.1 us
+ELB3K_0035,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0036,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.8 us
+ELB3K_0037,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0038,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0039,01. EW Interferometer DF C++,True,1.52e-15 mrad,7.7 us
+ELB3K_0040,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0041,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.0 us
+ELB3K_0042,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0043,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0044,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0045,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0046,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.6 us
+ELB3K_0047,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0048,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0049,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0050,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.1 us
+ELB3K_0051,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0052,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0053,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0054,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0055,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.1 us
+ELB3K_0056,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.2 us
+ELB3K_0057,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.8 us
+ELB3K_0058,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0059,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.5 us
+ELB3K_0060,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0061,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0062,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0063,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0064,01. EW Interferometer DF C++,True,0.00e+00 mrad,19.6 us
+ELB3K_0065,01. EW Interferometer DF C++,True,2.22e-13 mrad,13.1 us
+ELB3K_0066,01. EW Interferometer DF C++,True,5.55e-14 mrad,8.8 us
+ELB3K_0067,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0068,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0069,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0070,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.7 us
+ELB3K_0071,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0072,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0073,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0074,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0075,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0076,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.2 us
+ELB3K_0077,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.1 us
+ELB3K_0078,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0079,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0080,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0081,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0082,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0083,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0084,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0085,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0086,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0087,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0088,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0089,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0090,01. EW Interferometer DF C++,True,2.78e-14 mrad,9.0 us
+ELB3K_0091,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0092,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0093,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.1 us
+ELB3K_0094,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.7 us
+ELB3K_0095,01. EW Interferometer DF C++,True,1.39e-14 mrad,9.0 us
+ELB3K_0096,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0097,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0098,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0099,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0100,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0101,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0102,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0103,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0104,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0105,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0106,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0107,01. EW Interferometer DF C++,True,3.47e-15 mrad,9.3 us
+ELB3K_0108,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0109,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0110,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0111,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0112,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0113,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0114,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.6 us
+ELB3K_0115,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0116,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0117,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0118,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0119,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.5 us
+ELB3K_0120,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0121,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0122,01. EW Interferometer DF C++,True,0.00e+00 mrad,332.5 us
+ELB3K_0123,01. EW Interferometer DF C++,True,2.22e-13 mrad,20.1 us
+ELB3K_0124,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.7 us
+ELB3K_0125,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.2 us
+ELB3K_0126,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.9 us
+ELB3K_0127,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.0 us
+ELB3K_0128,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0129,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.5 us
+ELB3K_0130,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0131,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0132,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0133,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0134,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0135,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0136,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0137,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0138,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0139,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0140,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0141,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0142,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0143,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0144,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.0 us
+ELB3K_0145,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0146,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0147,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0148,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.5 us
+ELB3K_0149,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0150,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0151,01. EW Interferometer DF C++,True,0.00e+00 mrad,11.7 us
+ELB3K_0152,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0153,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0154,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0155,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0156,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0157,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0158,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.4 us
+ELB3K_0159,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0160,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.0 us
+ELB3K_0161,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0162,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0163,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0164,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.4 us
+ELB3K_0165,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0166,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0167,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0168,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0169,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0170,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0171,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0172,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0173,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0174,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.3 us
+ELB3K_0175,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0176,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0177,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0178,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0179,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0180,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0181,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.1 us
+ELB3K_0182,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0183,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0184,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0185,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.4 us
+ELB3K_0186,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0187,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0188,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.2 us
+ELB3K_0189,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.1 us
+ELB3K_0190,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.4 us
+ELB3K_0191,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0192,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0193,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0194,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0195,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0196,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.2 us
+ELB3K_0197,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.1 us
+ELB3K_0198,01. EW Interferometer DF C++,True,5.55e-14 mrad,22.9 us
+ELB3K_0199,01. EW Interferometer DF C++,True,2.22e-13 mrad,13.5 us
+ELB3K_0200,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.4 us
+ELB3K_0201,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0202,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0203,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0204,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0205,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0206,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0207,01. EW Interferometer DF C++,True,5.55e-14 mrad,8.9 us
+ELB3K_0208,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0209,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0210,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.5 us
+ELB3K_0211,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0212,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0213,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0214,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0215,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.8 us
+ELB3K_0216,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0217,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0218,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0219,01. EW Interferometer DF C++,True,3.47e-15 mrad,7.4 us
+ELB3K_0220,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.9 us
+ELB3K_0221,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0222,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0223,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0224,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.1 us
+ELB3K_0225,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0226,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.2 us
+ELB3K_0227,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0228,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.3 us
+ELB3K_0229,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0230,01. EW Interferometer DF C++,True,2.78e-14 mrad,9.2 us
+ELB3K_0231,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0232,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0233,01. EW Interferometer DF C++,True,0.00e+00 mrad,11.2 us
+ELB3K_0234,01. EW Interferometer DF C++,True,3.47e-15 mrad,7.4 us
+ELB3K_0235,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.5 us
+ELB3K_0236,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0237,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.3 us
+ELB3K_0238,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0239,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0240,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0241,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0242,01. EW Interferometer DF C++,True,5.20e-15 mrad,7.5 us
+ELB3K_0243,01. EW Interferometer DF C++,True,5.55e-14 mrad,9.1 us
+ELB3K_0244,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.5 us
+ELB3K_0245,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0246,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0247,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.6 us
+ELB3K_0248,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0249,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.2 us
+ELB3K_0250,01. EW Interferometer DF C++,True,1.73e-15 mrad,9.3 us
+ELB3K_0251,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0252,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0253,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0254,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0255,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0256,01. EW Interferometer DF C++,True,5.55e-14 mrad,8.8 us
+ELB3K_0257,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0258,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0259,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0260,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0261,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0262,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0263,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0264,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0265,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0266,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.1 us
+ELB3K_0267,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0268,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0269,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.0 us
+ELB3K_0270,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0271,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.2 us
+ELB3K_0272,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0273,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0274,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0275,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.7 us
+ELB3K_0276,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0277,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0278,01. EW Interferometer DF C++,True,4.44e-13 mrad,19.3 us
+ELB3K_0279,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.4 us
+ELB3K_0280,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0281,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.3 us
+ELB3K_0282,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0283,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0284,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0285,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0286,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.8 us
+ELB3K_0287,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0288,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.1 us
+ELB3K_0289,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0290,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0291,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0292,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0293,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0294,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0295,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0296,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0297,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0298,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.5 us
+ELB3K_0299,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0300,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0301,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.2 us
+ELB3K_0302,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0303,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0304,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0305,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.4 us
+ELB3K_0306,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0307,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0308,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0309,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0310,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0311,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.4 us
+ELB3K_0312,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.1 us
+ELB3K_0313,01. EW Interferometer DF C++,True,5.55e-14 mrad,37.0 us
+ELB3K_0314,01. EW Interferometer DF C++,True,1.11e-13 mrad,10.4 us
+ELB3K_0315,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0316,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0317,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0318,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0319,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0320,01. EW Interferometer DF C++,True,5.55e-14 mrad,8.7 us
+ELB3K_0321,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0322,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0323,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0324,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0325,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0326,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.1 us
+ELB3K_0327,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0328,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0329,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0330,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0331,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0332,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.6 us
+ELB3K_0333,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.8 us
+ELB3K_0334,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0335,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0336,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0337,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0338,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0339,01. EW Interferometer DF C++,True,3.47e-15 mrad,8.9 us
+ELB3K_0340,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0341,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0342,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0343,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0344,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0345,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0346,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0347,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0348,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0349,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0350,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0351,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.6 us
+ELB3K_0352,01. EW Interferometer DF C++,True,1.11e-13 mrad,10.0 us
+ELB3K_0353,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0354,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0355,01. EW Interferometer DF C++,True,1.11e-13 mrad,16.8 us
+ELB3K_0356,01. EW Interferometer DF C++,True,6.94e-15 mrad,12.2 us
+ELB3K_0357,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0358,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.5 us
+ELB3K_0359,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0360,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0361,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.1 us
+ELB3K_0362,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0363,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0364,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0365,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0366,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0367,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0368,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0369,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0370,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.2 us
+ELB3K_0371,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0372,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0373,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.0 us
+ELB3K_0374,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0375,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0376,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0377,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0378,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0379,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0380,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0381,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0382,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.4 us
+ELB3K_0383,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0384,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0385,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0386,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0387,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0388,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0389,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0390,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0391,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0392,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0393,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0394,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0395,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0396,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0397,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0398,01. EW Interferometer DF C++,True,0.00e+00 mrad,12.8 us
+ELB3K_0399,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.1 us
+ELB3K_0400,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0401,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0402,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0403,01. EW Interferometer DF C++,True,2.22e-13 mrad,10.3 us
+ELB3K_0404,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0405,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0406,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0407,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0408,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.1 us
+ELB3K_0409,01. EW Interferometer DF C++,True,4.44e-13 mrad,8.8 us
+ELB3K_0410,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0411,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0412,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0413,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0414,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0415,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.6 us
+ELB3K_0416,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0417,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0418,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0419,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0420,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.2 us
+ELB3K_0421,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.1 us
+ELB3K_0422,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.7 us
+ELB3K_0423,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0424,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0425,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0426,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0427,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0428,01. EW Interferometer DF C++,True,5.55e-14 mrad,8.7 us
+ELB3K_0429,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0430,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0431,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0432,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0433,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0434,01. EW Interferometer DF C++,True,0.00e+00 mrad,19.4 us
+ELB3K_0435,01. EW Interferometer DF C++,True,0.00e+00 mrad,11.8 us
+ELB3K_0436,01. EW Interferometer DF C++,True,1.39e-14 mrad,8.0 us
+ELB3K_0437,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0438,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0439,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.3 us
+ELB3K_0440,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0441,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0442,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0443,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.4 us
+ELB3K_0444,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0445,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0446,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0447,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0448,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0449,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0450,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0451,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0452,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0453,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0454,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0455,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0456,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0457,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0458,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0459,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0460,01. EW Interferometer DF C++,True,0.00e+00 mrad,10.3 us
+ELB3K_0461,01. EW Interferometer DF C++,True,1.73e-15 mrad,7.4 us
+ELB3K_0462,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0463,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0464,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0465,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.3 us
+ELB3K_0466,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.4 us
+ELB3K_0467,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0468,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0469,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.4 us
+ELB3K_0470,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0471,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0472,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0473,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.2 us
+ELB3K_0474,01. EW Interferometer DF C++,True,2.78e-14 mrad,13.0 us
+ELB3K_0475,01. EW Interferometer DF C++,True,5.55e-14 mrad,9.7 us
+ELB3K_0476,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0477,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0478,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0479,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.9 us
+ELB3K_0480,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.9 us
+ELB3K_0481,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0482,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0483,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0484,01. EW Interferometer DF C++,True,0.00e+00 mrad,6.9 us
+ELB3K_0485,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.5 us
+ELB3K_0486,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0487,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0488,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0489,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0490,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0491,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0492,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.7 us
+ELB3K_0493,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0494,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0495,01. EW Interferometer DF C++,True,3.47e-15 mrad,7.1 us
+ELB3K_0496,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0497,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0498,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0499,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.6 us
+ELB3K_0500,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0501,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.9 us
+ELB3K_0502,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.2 us
+ELB3K_0503,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0504,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0505,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.7 us
+ELB3K_0506,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0507,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0508,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.2 us
+ELB3K_0509,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0510,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0511,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.7 us
+ELB3K_0512,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0513,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0514,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.8 us
+ELB3K_0515,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0516,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0517,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0518,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0519,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0520,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.0 us
+ELB3K_0521,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0522,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0523,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0524,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.7 us
+ELB3K_0525,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0526,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.6 us
+ELB3K_0527,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0528,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0529,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0530,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0531,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.0 us
+ELB3K_0532,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0533,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0534,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0535,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0536,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.0 us
+ELB3K_0537,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0538,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0539,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0540,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0541,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0542,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0543,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.2 us
+ELB3K_0544,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0545,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.5 us
+ELB3K_0546,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.5 us
+ELB3K_0547,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0548,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0549,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0550,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0551,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0552,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0553,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0554,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0555,01. EW Interferometer DF C++,True,1.11e-13 mrad,12.9 us
+ELB3K_0556,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.4 us
+ELB3K_0557,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0558,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0559,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0560,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0561,01. EW Interferometer DF C++,True,6.66e-13 mrad,7.2 us
+ELB3K_0562,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.0 us
+ELB3K_0563,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0564,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0565,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0566,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0567,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.1 us
+ELB3K_0568,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.5 us
+ELB3K_0569,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0570,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0571,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0572,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0573,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.4 us
+ELB3K_0574,01. EW Interferometer DF C++,True,1.73e-15 mrad,7.5 us
+ELB3K_0575,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0576,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.4 us
+ELB3K_0577,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.1 us
+ELB3K_0578,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0579,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0580,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0581,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0582,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0583,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0584,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0585,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0586,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0587,01. EW Interferometer DF C++,True,2.78e-14 mrad,8.6 us
+ELB3K_0588,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.6 us
+ELB3K_0589,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0590,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0591,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0592,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0593,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0594,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.8 us
+ELB3K_0595,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0596,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0597,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0598,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0599,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.6 us
+ELB3K_0600,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0601,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0602,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0603,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0604,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0605,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0606,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.3 us
+ELB3K_0607,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.5 us
+ELB3K_0608,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0609,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0610,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0611,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0612,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0613,01. EW Interferometer DF C++,True,2.78e-14 mrad,8.8 us
+ELB3K_0614,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0615,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0616,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0617,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0618,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0619,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.6 us
+ELB3K_0620,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0621,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.1 us
+ELB3K_0622,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.1 us
+ELB3K_0623,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.2 us
+ELB3K_0624,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0625,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0626,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.5 us
+ELB3K_0627,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0628,01. EW Interferometer DF C++,True,2.78e-14 mrad,9.2 us
+ELB3K_0629,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0630,01. EW Interferometer DF C++,True,0.00e+00 mrad,33.1 us
+ELB3K_0631,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.2 us
+ELB3K_0632,01. EW Interferometer DF C++,True,0.00e+00 mrad,16.5 us
+ELB3K_0633,01. EW Interferometer DF C++,True,1.11e-13 mrad,13.6 us
+ELB3K_0634,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.5 us
+ELB3K_0635,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.9 us
+ELB3K_0636,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0637,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0638,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.0 us
+ELB3K_0639,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0640,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0641,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0642,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0643,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0644,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0645,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.0 us
+ELB3K_0646,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0647,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0648,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0649,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0650,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0651,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.6 us
+ELB3K_0652,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0653,01. EW Interferometer DF C++,True,1.67e-13 mrad,7.4 us
+ELB3K_0654,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0655,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0656,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0657,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0658,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.0 us
+ELB3K_0659,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.8 us
+ELB3K_0660,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0661,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0662,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0663,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0664,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0665,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0666,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0667,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0668,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.2 us
+ELB3K_0669,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0670,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.7 us
+ELB3K_0671,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0672,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.4 us
+ELB3K_0673,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0674,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.2 us
+ELB3K_0675,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0676,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0677,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.2 us
+ELB3K_0678,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0679,01. EW Interferometer DF C++,True,0.00e+00 mrad,10.3 us
+ELB3K_0680,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0681,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.5 us
+ELB3K_0682,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0683,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.2 us
+ELB3K_0684,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0685,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0686,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0687,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0688,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0689,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0690,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0691,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0692,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0693,01. EW Interferometer DF C++,True,6.66e-13 mrad,7.2 us
+ELB3K_0694,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0695,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0696,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0697,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0698,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.3 us
+ELB3K_0699,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0700,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0701,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.8 us
+ELB3K_0702,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0703,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0704,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0705,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0706,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0707,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0708,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0709,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0710,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0711,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.4 us
+ELB3K_0712,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0713,01. EW Interferometer DF C++,True,0.00e+00 mrad,12.9 us
+ELB3K_0714,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.9 us
+ELB3K_0715,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0716,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0717,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0718,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0719,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.6 us
+ELB3K_0720,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0721,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.9 us
+ELB3K_0722,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0723,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0724,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0725,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0726,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0727,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.2 us
+ELB3K_0728,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0729,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0730,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.3 us
+ELB3K_0731,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0732,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0733,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0734,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0735,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0736,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.4 us
+ELB3K_0737,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0738,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0739,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0740,01. EW Interferometer DF C++,True,4.44e-13 mrad,8.7 us
+ELB3K_0741,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0742,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0743,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0744,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0745,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0746,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0747,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.0 us
+ELB3K_0748,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0749,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0750,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0751,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0752,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0753,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.5 us
+ELB3K_0754,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0755,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0756,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0757,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0758,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.2 us
+ELB3K_0759,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.1 us
+ELB3K_0760,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0761,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.9 us
+ELB3K_0762,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0763,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.3 us
+ELB3K_0764,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0765,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0766,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.5 us
+ELB3K_0767,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0768,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.3 us
+ELB3K_0769,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0770,01. EW Interferometer DF C++,True,8.67e-16 mrad,7.7 us
+ELB3K_0771,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0772,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.9 us
+ELB3K_0773,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0774,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0775,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0776,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0777,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0778,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.3 us
+ELB3K_0779,01. EW Interferometer DF C++,True,4.44e-13 mrad,8.8 us
+ELB3K_0780,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0781,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0782,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0783,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0784,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0785,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.4 us
+ELB3K_0786,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0787,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0788,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0789,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0790,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.1 us
+ELB3K_0791,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.5 us
+ELB3K_0792,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0793,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.1 us
+ELB3K_0794,01. EW Interferometer DF C++,True,0.00e+00 mrad,12.8 us
+ELB3K_0795,01. EW Interferometer DF C++,True,5.55e-14 mrad,8.1 us
+ELB3K_0796,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.3 us
+ELB3K_0797,01. EW Interferometer DF C++,True,5.55e-14 mrad,14.1 us
+ELB3K_0798,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.7 us
+ELB3K_0799,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.8 us
+ELB3K_0800,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0801,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0802,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0803,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0804,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.4 us
+ELB3K_0805,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.6 us
+ELB3K_0806,01. EW Interferometer DF C++,True,1.73e-15 mrad,7.4 us
+ELB3K_0807,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0808,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0809,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.2 us
+ELB3K_0810,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0811,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0812,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0813,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0814,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0815,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0816,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0817,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0818,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0819,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.8 us
+ELB3K_0820,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0821,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0822,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.3 us
+ELB3K_0823,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.4 us
+ELB3K_0824,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0825,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0826,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0827,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0828,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0829,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.7 us
+ELB3K_0830,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.7 us
+ELB3K_0831,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0832,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.7 us
+ELB3K_0833,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0834,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.6 us
+ELB3K_0835,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0836,01. EW Interferometer DF C++,True,0.00e+00 mrad,26.8 us
+ELB3K_0837,01. EW Interferometer DF C++,True,1.11e-13 mrad,11.4 us
+ELB3K_0838,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0839,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0840,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0841,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0842,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.4 us
+ELB3K_0843,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0844,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0845,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0846,01. EW Interferometer DF C++,True,1.11e-13 mrad,12.6 us
+ELB3K_0847,01. EW Interferometer DF C++,True,2.78e-14 mrad,8.1 us
+ELB3K_0848,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0849,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.7 us
+ELB3K_0850,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.3 us
+ELB3K_0851,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.5 us
+ELB3K_0852,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0853,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.1 us
+ELB3K_0854,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0855,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.4 us
+ELB3K_0856,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0857,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0858,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0859,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0860,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.3 us
+ELB3K_0861,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0862,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.5 us
+ELB3K_0863,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0864,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0865,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0866,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0867,01. EW Interferometer DF C++,True,1.39e-14 mrad,18.0 us
+ELB3K_0868,01. EW Interferometer DF C++,True,0.00e+00 mrad,10.1 us
+ELB3K_0869,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0870,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0871,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.7 us
+ELB3K_0872,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.7 us
+ELB3K_0873,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0874,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.5 us
+ELB3K_0875,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0876,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0877,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0878,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0879,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0880,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.1 us
+ELB3K_0881,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.6 us
+ELB3K_0882,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0883,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.6 us
+ELB3K_0884,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0885,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0886,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.3 us
+ELB3K_0887,01. EW Interferometer DF C++,True,1.11e-13 mrad,8.6 us
+ELB3K_0888,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0889,01. EW Interferometer DF C++,True,4.44e-13 mrad,7.3 us
+ELB3K_0890,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.5 us
+ELB3K_0891,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0892,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.1 us
+ELB3K_0893,01. EW Interferometer DF C++,True,2.78e-14 mrad,24.4 us
+ELB3K_0894,01. EW Interferometer DF C++,True,1.11e-13 mrad,11.3 us
+ELB3K_0895,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.7 us
+ELB3K_0896,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0897,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0898,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0899,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0900,01. EW Interferometer DF C++,True,2.22e-13 mrad,9.8 us
+ELB3K_0901,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0902,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.1 us
+ELB3K_0903,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0904,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.1 us
+ELB3K_0905,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0906,01. EW Interferometer DF C++,True,2.22e-13 mrad,8.4 us
+ELB3K_0907,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0908,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0909,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0910,01. EW Interferometer DF C++,True,2.78e-14 mrad,7.3 us
+ELB3K_0911,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0912,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0913,01. EW Interferometer DF C++,True,1.11e-13 mrad,9.7 us
+ELB3K_0914,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0915,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0916,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0917,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.4 us
+ELB3K_0918,01. EW Interferometer DF C++,True,0.00e+00 mrad,409.1 us
+ELB3K_0919,01. EW Interferometer DF C++,True,0.00e+00 mrad,27.2 us
+ELB3K_0920,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.8 us
+ELB3K_0921,01. EW Interferometer DF C++,True,5.55e-14 mrad,8.4 us
+ELB3K_0922,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.8 us
+ELB3K_0923,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0924,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.8 us
+ELB3K_0925,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.9 us
+ELB3K_0926,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.7 us
+ELB3K_0927,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.7 us
+ELB3K_0928,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0929,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0930,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.4 us
+ELB3K_0931,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.7 us
+ELB3K_0932,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0933,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0934,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0935,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0936,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.4 us
+ELB3K_0937,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0938,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0939,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0940,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0941,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.4 us
+ELB3K_0942,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0943,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.9 us
+ELB3K_0944,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.8 us
+ELB3K_0945,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0946,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.8 us
+ELB3K_0947,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0948,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0949,01. EW Interferometer DF C++,True,0.00e+00 mrad,9.2 us
+ELB3K_0950,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.8 us
+ELB3K_0951,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0952,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0953,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0954,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0955,01. EW Interferometer DF C++,True,2.78e-14 mrad,8.7 us
+ELB3K_0956,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0957,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0958,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0959,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0960,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0961,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0962,01. EW Interferometer DF C++,True,0.00e+00 mrad,8.8 us
+ELB3K_0963,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0964,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0965,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0966,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0967,01. EW Interferometer DF C++,True,5.55e-14 mrad,7.6 us
+ELB3K_0968,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.5 us
+ELB3K_0969,01. EW Interferometer DF C++,True,1.39e-14 mrad,7.3 us
+ELB3K_0970,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0971,01. EW Interferometer DF C++,True,1.73e-15 mrad,7.5 us
+ELB3K_0972,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0973,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0974,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0975,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0976,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.6 us
+ELB3K_0977,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0978,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0979,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0980,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0981,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0982,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0983,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.3 us
+ELB3K_0984,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0985,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0986,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_0987,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.5 us
+ELB3K_0988,01. EW Interferometer DF C++,True,6.94e-15 mrad,7.4 us
+ELB3K_0989,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0990,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.3 us
+ELB3K_0991,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0992,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.3 us
+ELB3K_0993,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.6 us
+ELB3K_0994,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0995,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.4 us
+ELB3K_0996,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.4 us
+ELB3K_0997,01. EW Interferometer DF C++,True,2.22e-13 mrad,7.5 us
+ELB3K_0998,01. EW Interferometer DF C++,True,1.11e-13 mrad,7.2 us
+ELB3K_0999,01. EW Interferometer DF C++,True,0.00e+00 mrad,7.2 us
+ELB3K_1000,02. C-UAS Drone Intercept C++,True,0.00e+00 m,48.5 us
+ELB3K_1001,02. C-UAS Drone Intercept C++,True,0.00e+00 m,21.5 us
+ELB3K_1002,02. C-UAS Drone Intercept C++,True,2.27e-13 m,12.0 us
+ELB3K_1003,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.9 us
+ELB3K_1004,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.8 us
+ELB3K_1005,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.4 us
+ELB3K_1006,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.4 us
+ELB3K_1007,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1008,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1009,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.4 us
+ELB3K_1010,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1011,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.2 us
+ELB3K_1012,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1013,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1014,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1015,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1016,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1017,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1018,02. C-UAS Drone Intercept C++,True,0.00e+00 m,23.7 us
+ELB3K_1019,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.3 us
+ELB3K_1020,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.3 us
+ELB3K_1021,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1022,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1023,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1024,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1025,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1026,02. C-UAS Drone Intercept C++,True,4.55e-13 m,14.0 us
+ELB3K_1027,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1028,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.0 us
+ELB3K_1029,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1030,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1031,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1032,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1033,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1034,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1035,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1036,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1037,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1038,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1039,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1040,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.0 us
+ELB3K_1041,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1042,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1043,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1044,02. C-UAS Drone Intercept C++,True,0.00e+00 m,13.2 us
+ELB3K_1045,02. C-UAS Drone Intercept C++,True,4.55e-13 m,12.1 us
+ELB3K_1046,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1047,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.3 us
+ELB3K_1048,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1049,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1050,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.1 us
+ELB3K_1051,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1052,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.2 us
+ELB3K_1053,02. C-UAS Drone Intercept C++,True,1.14e-13 m,8.7 us
+ELB3K_1054,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1055,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.5 us
+ELB3K_1056,02. C-UAS Drone Intercept C++,True,2.50e-12 m,8.7 us
+ELB3K_1057,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1058,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.4 us
+ELB3K_1059,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1060,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.6 us
+ELB3K_1061,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1062,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1063,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1064,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.3 us
+ELB3K_1065,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.6 us
+ELB3K_1066,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1067,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1068,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1069,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1070,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.3 us
+ELB3K_1071,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1072,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1073,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1074,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1075,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.3 us
+ELB3K_1076,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1077,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1078,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1079,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1080,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.5 us
+ELB3K_1081,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1082,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1083,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.0 us
+ELB3K_1084,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1085,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1086,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.2 us
+ELB3K_1087,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1088,02. C-UAS Drone Intercept C++,True,0.00e+00 m,183.2 us
+ELB3K_1089,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.2 us
+ELB3K_1090,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1091,02. C-UAS Drone Intercept C++,True,2.27e-13 m,28.8 us
+ELB3K_1092,02. C-UAS Drone Intercept C++,True,4.55e-13 m,11.4 us
+ELB3K_1093,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.2 us
+ELB3K_1094,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.9 us
+ELB3K_1095,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1096,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1097,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1098,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1099,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1100,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1101,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.0 us
+ELB3K_1102,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1103,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1104,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1105,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.2 us
+ELB3K_1106,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.6 us
+ELB3K_1107,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1108,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1109,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1110,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.9 us
+ELB3K_1111,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1112,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1113,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1114,02. C-UAS Drone Intercept C++,True,9.09e-13 m,116.4 us
+ELB3K_1115,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.2 us
+ELB3K_1116,02. C-UAS Drone Intercept C++,True,4.55e-13 m,18.0 us
+ELB3K_1117,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.5 us
+ELB3K_1118,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1119,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.5 us
+ELB3K_1120,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1121,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.1 us
+ELB3K_1122,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1123,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1124,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.2 us
+ELB3K_1125,02. C-UAS Drone Intercept C++,True,0.00e+00 m,12.6 us
+ELB3K_1126,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.3 us
+ELB3K_1127,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1128,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.1 us
+ELB3K_1129,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.0 us
+ELB3K_1130,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.5 us
+ELB3K_1131,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1132,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1133,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.1 us
+ELB3K_1134,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1135,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1136,02. C-UAS Drone Intercept C++,True,1.36e-12 m,8.8 us
+ELB3K_1137,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1138,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1139,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.5 us
+ELB3K_1140,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1141,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1142,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1143,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1144,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1145,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.0 us
+ELB3K_1146,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1147,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1148,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1149,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1150,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1151,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1152,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1153,02. C-UAS Drone Intercept C++,True,6.82e-13 m,9.0 us
+ELB3K_1154,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1155,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1156,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1157,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.3 us
+ELB3K_1158,02. C-UAS Drone Intercept C++,True,1.14e-13 m,14.9 us
+ELB3K_1159,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.3 us
+ELB3K_1160,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.4 us
+ELB3K_1161,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.4 us
+ELB3K_1162,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.2 us
+ELB3K_1163,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1164,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1165,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1166,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1167,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1168,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1169,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1170,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1171,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1172,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1173,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1174,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.8 us
+ELB3K_1175,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1176,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.9 us
+ELB3K_1177,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1178,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1179,02. C-UAS Drone Intercept C++,True,4.55e-13 m,21.3 us
+ELB3K_1180,02. C-UAS Drone Intercept C++,True,0.00e+00 m,13.4 us
+ELB3K_1181,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.7 us
+ELB3K_1182,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1183,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1184,02. C-UAS Drone Intercept C++,True,1.14e-13 m,10.2 us
+ELB3K_1185,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1186,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.1 us
+ELB3K_1187,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1188,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.9 us
+ELB3K_1189,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.9 us
+ELB3K_1190,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1191,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1192,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1193,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1194,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.6 us
+ELB3K_1195,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1196,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1197,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.8 us
+ELB3K_1198,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1199,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.8 us
+ELB3K_1200,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1201,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1202,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.1 us
+ELB3K_1203,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1204,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1205,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1206,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1207,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1208,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1209,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.6 us
+ELB3K_1210,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.2 us
+ELB3K_1211,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1212,02. C-UAS Drone Intercept C++,True,9.09e-13 m,10.0 us
+ELB3K_1213,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1214,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1215,02. C-UAS Drone Intercept C++,True,0.00e+00 m,15.9 us
+ELB3K_1216,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.5 us
+ELB3K_1217,02. C-UAS Drone Intercept C++,True,0.00e+00 m,58.8 us
+ELB3K_1218,02. C-UAS Drone Intercept C++,True,4.55e-13 m,12.6 us
+ELB3K_1219,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.4 us
+ELB3K_1220,02. C-UAS Drone Intercept C++,True,0.00e+00 m,23.5 us
+ELB3K_1221,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.4 us
+ELB3K_1222,02. C-UAS Drone Intercept C++,True,2.27e-13 m,11.0 us
+ELB3K_1223,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1224,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.9 us
+ELB3K_1225,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1226,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1227,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.9 us
+ELB3K_1228,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1229,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1230,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.7 us
+ELB3K_1231,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1232,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.0 us
+ELB3K_1233,02. C-UAS Drone Intercept C++,True,1.14e-13 m,9.0 us
+ELB3K_1234,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1235,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.7 us
+ELB3K_1236,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1237,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.7 us
+ELB3K_1238,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1239,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1240,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.9 us
+ELB3K_1241,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1242,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1243,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.5 us
+ELB3K_1244,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1245,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1246,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.3 us
+ELB3K_1247,02. C-UAS Drone Intercept C++,True,0.00e+00 m,29.6 us
+ELB3K_1248,02. C-UAS Drone Intercept C++,True,4.55e-13 m,15.8 us
+ELB3K_1249,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1250,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.5 us
+ELB3K_1251,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1252,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1253,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.6 us
+ELB3K_1254,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.1 us
+ELB3K_1255,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.6 us
+ELB3K_1256,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.5 us
+ELB3K_1257,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1258,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.9 us
+ELB3K_1259,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1260,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.9 us
+ELB3K_1261,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1262,02. C-UAS Drone Intercept C++,True,0.00e+00 m,20.2 us
+ELB3K_1263,02. C-UAS Drone Intercept C++,True,2.05e-12 m,12.9 us
+ELB3K_1264,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.7 us
+ELB3K_1265,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.3 us
+ELB3K_1266,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.7 us
+ELB3K_1267,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1268,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.5 us
+ELB3K_1269,02. C-UAS Drone Intercept C++,True,1.36e-12 m,209.0 us
+ELB3K_1270,02. C-UAS Drone Intercept C++,True,2.27e-13 m,11.2 us
+ELB3K_1271,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1272,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1273,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1274,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1275,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1276,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1277,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1278,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1279,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1280,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.0 us
+ELB3K_1281,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1282,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.2 us
+ELB3K_1283,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1284,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1285,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1286,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1287,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1288,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1289,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1290,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1291,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1292,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1293,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1294,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1295,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.1 us
+ELB3K_1296,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1297,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1298,02. C-UAS Drone Intercept C++,True,0.00e+00 m,19.9 us
+ELB3K_1299,02. C-UAS Drone Intercept C++,True,9.09e-13 m,10.0 us
+ELB3K_1300,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1301,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1302,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1303,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1304,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1305,02. C-UAS Drone Intercept C++,True,1.36e-12 m,8.5 us
+ELB3K_1306,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1307,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1308,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1309,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1310,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.0 us
+ELB3K_1311,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1312,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.1 us
+ELB3K_1313,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1314,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1315,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1316,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1317,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1318,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.9 us
+ELB3K_1319,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.1 us
+ELB3K_1320,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1321,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.1 us
+ELB3K_1322,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1323,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1324,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1325,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1326,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.9 us
+ELB3K_1327,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1328,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1329,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1330,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.0 us
+ELB3K_1331,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1332,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1333,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1334,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1335,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1336,02. C-UAS Drone Intercept C++,True,0.00e+00 m,32.4 us
+ELB3K_1337,02. C-UAS Drone Intercept C++,True,4.55e-13 m,12.9 us
+ELB3K_1338,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1339,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1340,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1341,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1342,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1343,02. C-UAS Drone Intercept C++,True,0.00e+00 m,19.8 us
+ELB3K_1344,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.3 us
+ELB3K_1345,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1346,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1347,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1348,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1349,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1350,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1351,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1352,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1353,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1354,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1355,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1356,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1357,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1358,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1359,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1360,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1361,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1362,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1363,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1364,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1365,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1366,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1367,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1368,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1369,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1370,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1371,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1372,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1373,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1374,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1375,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1376,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1377,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1378,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1379,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1380,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1381,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1382,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1383,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1384,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.6 us
+ELB3K_1385,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1386,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1387,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1388,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1389,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1390,02. C-UAS Drone Intercept C++,True,4.55e-13 m,14.2 us
+ELB3K_1391,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.3 us
+ELB3K_1392,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.5 us
+ELB3K_1393,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1394,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1395,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.6 us
+ELB3K_1396,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1397,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1398,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1399,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1400,02. C-UAS Drone Intercept C++,True,0.00e+00 m,17.1 us
+ELB3K_1401,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1402,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1403,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1404,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1405,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1406,02. C-UAS Drone Intercept C++,True,1.36e-12 m,8.4 us
+ELB3K_1407,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1408,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1409,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1410,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1411,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1412,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1413,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1414,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.3 us
+ELB3K_1415,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1416,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1417,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1418,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1419,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.8 us
+ELB3K_1420,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1421,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.1 us
+ELB3K_1422,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1423,02. C-UAS Drone Intercept C++,True,0.00e+00 m,25.2 us
+ELB3K_1424,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.1 us
+ELB3K_1425,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.2 us
+ELB3K_1426,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.0 us
+ELB3K_1427,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.3 us
+ELB3K_1428,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1429,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1430,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1431,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1432,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.4 us
+ELB3K_1433,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1434,02. C-UAS Drone Intercept C++,True,1.14e-13 m,8.9 us
+ELB3K_1435,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1436,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.3 us
+ELB3K_1437,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1438,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.6 us
+ELB3K_1439,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1440,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.8 us
+ELB3K_1441,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.7 us
+ELB3K_1442,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1443,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1444,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1445,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1446,02. C-UAS Drone Intercept C++,True,0.00e+00 m,15.9 us
+ELB3K_1447,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.4 us
+ELB3K_1448,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.2 us
+ELB3K_1449,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.9 us
+ELB3K_1450,02. C-UAS Drone Intercept C++,True,2.27e-13 m,464.0 us
+ELB3K_1451,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.2 us
+ELB3K_1452,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.2 us
+ELB3K_1453,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1454,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1455,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1456,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1457,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1458,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1459,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1460,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1461,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1462,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1463,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1464,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1465,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1466,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.7 us
+ELB3K_1467,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.0 us
+ELB3K_1468,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1469,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1470,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1471,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1472,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1473,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1474,02. C-UAS Drone Intercept C++,True,1.14e-13 m,8.3 us
+ELB3K_1475,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1476,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1477,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1478,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1479,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1480,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1481,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1482,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.2 us
+ELB3K_1483,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1484,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1485,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1486,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1487,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.1 us
+ELB3K_1488,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1489,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.3 us
+ELB3K_1490,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.4 us
+ELB3K_1491,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1492,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1493,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1494,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1495,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1496,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.1 us
+ELB3K_1497,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1498,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.4 us
+ELB3K_1499,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1500,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1501,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.6 us
+ELB3K_1502,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1503,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1504,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1505,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1506,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1507,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1508,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1509,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.9 us
+ELB3K_1510,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.6 us
+ELB3K_1511,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1512,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.0 us
+ELB3K_1513,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1514,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1515,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1516,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1517,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1518,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1519,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1520,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1521,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1522,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.3 us
+ELB3K_1523,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1524,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1525,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1526,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1527,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1528,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1529,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1530,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1531,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.4 us
+ELB3K_1532,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1533,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1534,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.2 us
+ELB3K_1535,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.4 us
+ELB3K_1536,02. C-UAS Drone Intercept C++,True,9.09e-13 m,13.6 us
+ELB3K_1537,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1538,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1539,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1540,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1541,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1542,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1543,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1544,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1545,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1546,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1547,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1548,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.0 us
+ELB3K_1549,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.0 us
+ELB3K_1550,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1551,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1552,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1553,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1554,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.0 us
+ELB3K_1555,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1556,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1557,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1558,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1559,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1560,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.0 us
+ELB3K_1561,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1562,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1563,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1564,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1565,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1566,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1567,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1568,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.0 us
+ELB3K_1569,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1570,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1571,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1572,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1573,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1574,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1575,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1576,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1577,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1578,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.0 us
+ELB3K_1579,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1580,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1581,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1582,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.8 us
+ELB3K_1583,02. C-UAS Drone Intercept C++,True,9.09e-13 m,13.7 us
+ELB3K_1584,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.5 us
+ELB3K_1585,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1586,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1587,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1588,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1589,02. C-UAS Drone Intercept C++,True,1.14e-13 m,8.2 us
+ELB3K_1590,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1591,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1592,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1593,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1594,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1595,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.3 us
+ELB3K_1596,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1597,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1598,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1599,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1600,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1601,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1602,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.3 us
+ELB3K_1603,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1604,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1605,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1606,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.7 us
+ELB3K_1607,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1608,02. C-UAS Drone Intercept C++,True,0.00e+00 m,16.6 us
+ELB3K_1609,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1610,02. C-UAS Drone Intercept C++,True,6.82e-13 m,8.5 us
+ELB3K_1611,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1612,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1613,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1614,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1615,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1616,02. C-UAS Drone Intercept C++,True,2.27e-13 m,11.3 us
+ELB3K_1617,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1618,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.8 us
+ELB3K_1619,02. C-UAS Drone Intercept C++,True,2.27e-13 m,33.8 us
+ELB3K_1620,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.0 us
+ELB3K_1621,02. C-UAS Drone Intercept C++,True,4.55e-13 m,12.1 us
+ELB3K_1622,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1623,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.1 us
+ELB3K_1624,02. C-UAS Drone Intercept C++,True,0.00e+00 m,20.3 us
+ELB3K_1625,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.6 us
+ELB3K_1626,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.3 us
+ELB3K_1627,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.2 us
+ELB3K_1628,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1629,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.8 us
+ELB3K_1630,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1631,02. C-UAS Drone Intercept C++,True,0.00e+00 m,222.3 us
+ELB3K_1632,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.5 us
+ELB3K_1633,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.0 us
+ELB3K_1634,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1635,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1636,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1637,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1638,02. C-UAS Drone Intercept C++,True,1.59e-12 m,8.5 us
+ELB3K_1639,02. C-UAS Drone Intercept C++,True,1.36e-12 m,8.7 us
+ELB3K_1640,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1641,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1642,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1643,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.1 us
+ELB3K_1644,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1645,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1646,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1647,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1648,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1649,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1650,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1651,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1652,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1653,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.1 us
+ELB3K_1654,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1655,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1656,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1657,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1658,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1659,02. C-UAS Drone Intercept C++,True,4.55e-13 m,17.0 us
+ELB3K_1660,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1661,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.5 us
+ELB3K_1662,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1663,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1664,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1665,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1666,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1667,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1668,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1669,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1670,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1671,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1672,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.0 us
+ELB3K_1673,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1674,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1675,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.4 us
+ELB3K_1676,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1677,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1678,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1679,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.6 us
+ELB3K_1680,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1681,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.1 us
+ELB3K_1682,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1683,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1684,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1685,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1686,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1687,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1688,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1689,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1690,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1691,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1692,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1693,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1694,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1695,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1696,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1697,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1698,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.3 us
+ELB3K_1699,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1700,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1701,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1702,02. C-UAS Drone Intercept C++,True,1.14e-13 m,9.7 us
+ELB3K_1703,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.8 us
+ELB3K_1704,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1705,02. C-UAS Drone Intercept C++,True,9.09e-13 m,19.5 us
+ELB3K_1706,02. C-UAS Drone Intercept C++,True,9.09e-13 m,10.9 us
+ELB3K_1707,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.4 us
+ELB3K_1708,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1709,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1710,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.3 us
+ELB3K_1711,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1712,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1713,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1714,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1715,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1716,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1717,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1718,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.0 us
+ELB3K_1719,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1720,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1721,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1722,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1723,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1724,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1725,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1726,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1727,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1728,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1729,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1730,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1731,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.0 us
+ELB3K_1732,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1733,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1734,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1735,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1736,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1737,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1738,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1739,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1740,02. C-UAS Drone Intercept C++,True,1.14e-13 m,8.6 us
+ELB3K_1741,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.0 us
+ELB3K_1742,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1743,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.0 us
+ELB3K_1744,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1745,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1746,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1747,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.1 us
+ELB3K_1748,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1749,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1750,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1751,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1752,02. C-UAS Drone Intercept C++,True,2.27e-13 m,15.1 us
+ELB3K_1753,02. C-UAS Drone Intercept C++,True,0.00e+00 m,12.7 us
+ELB3K_1754,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1755,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1756,02. C-UAS Drone Intercept C++,True,1.36e-12 m,8.4 us
+ELB3K_1757,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1758,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1759,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1760,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1761,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1762,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1763,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1764,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1765,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1766,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.3 us
+ELB3K_1767,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1768,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.3 us
+ELB3K_1769,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.3 us
+ELB3K_1770,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1771,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1772,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1773,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1774,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1775,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1776,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1777,02. C-UAS Drone Intercept C++,True,4.55e-13 m,45.7 us
+ELB3K_1778,02. C-UAS Drone Intercept C++,True,0.00e+00 m,15.9 us
+ELB3K_1779,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.3 us
+ELB3K_1780,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1781,02. C-UAS Drone Intercept C++,True,2.27e-13 m,13.8 us
+ELB3K_1782,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1783,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.9 us
+ELB3K_1784,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.1 us
+ELB3K_1785,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1786,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.9 us
+ELB3K_1787,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1788,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.4 us
+ELB3K_1789,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.7 us
+ELB3K_1790,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.3 us
+ELB3K_1791,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1792,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1793,02. C-UAS Drone Intercept C++,True,0.00e+00 m,33.6 us
+ELB3K_1794,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.4 us
+ELB3K_1795,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1796,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.7 us
+ELB3K_1797,02. C-UAS Drone Intercept C++,True,4.55e-13 m,12.0 us
+ELB3K_1798,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1799,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.7 us
+ELB3K_1800,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1801,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1802,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.0 us
+ELB3K_1803,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1804,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.7 us
+ELB3K_1805,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1806,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1807,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1808,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.9 us
+ELB3K_1809,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.8 us
+ELB3K_1810,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1811,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1812,02. C-UAS Drone Intercept C++,True,9.09e-13 m,1158.3 us
+ELB3K_1813,02. C-UAS Drone Intercept C++,True,4.55e-13 m,13.0 us
+ELB3K_1814,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.9 us
+ELB3K_1815,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1816,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.8 us
+ELB3K_1817,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.5 us
+ELB3K_1818,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1819,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.9 us
+ELB3K_1820,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1821,02. C-UAS Drone Intercept C++,True,4.55e-13 m,28.5 us
+ELB3K_1822,02. C-UAS Drone Intercept C++,True,0.00e+00 m,44.8 us
+ELB3K_1823,02. C-UAS Drone Intercept C++,True,0.00e+00 m,12.0 us
+ELB3K_1824,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.3 us
+ELB3K_1825,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.8 us
+ELB3K_1826,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1827,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.0 us
+ELB3K_1828,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1829,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1830,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1831,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.2 us
+ELB3K_1832,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.4 us
+ELB3K_1833,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1834,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.6 us
+ELB3K_1835,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.1 us
+ELB3K_1836,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1837,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.7 us
+ELB3K_1838,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1839,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1840,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.0 us
+ELB3K_1841,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.3 us
+ELB3K_1842,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1843,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1844,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1845,02. C-UAS Drone Intercept C++,True,4.55e-13 m,11.5 us
+ELB3K_1846,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1847,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1848,02. C-UAS Drone Intercept C++,True,4.55e-13 m,32.0 us
+ELB3K_1849,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.5 us
+ELB3K_1850,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.6 us
+ELB3K_1851,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1852,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1853,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1854,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.5 us
+ELB3K_1855,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.8 us
+ELB3K_1856,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1857,02. C-UAS Drone Intercept C++,True,4.55e-13 m,15.1 us
+ELB3K_1858,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.2 us
+ELB3K_1859,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.0 us
+ELB3K_1860,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1861,02. C-UAS Drone Intercept C++,True,9.09e-13 m,8.7 us
+ELB3K_1862,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1863,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1864,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.1 us
+ELB3K_1865,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.4 us
+ELB3K_1866,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.9 us
+ELB3K_1867,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1868,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1869,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1870,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.5 us
+ELB3K_1871,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1872,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.2 us
+ELB3K_1873,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.9 us
+ELB3K_1874,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1875,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1876,02. C-UAS Drone Intercept C++,True,0.00e+00 m,31.6 us
+ELB3K_1877,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.5 us
+ELB3K_1878,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.4 us
+ELB3K_1879,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1880,02. C-UAS Drone Intercept C++,True,0.00e+00 m,32.2 us
+ELB3K_1881,02. C-UAS Drone Intercept C++,True,4.55e-13 m,17.7 us
+ELB3K_1882,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1883,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.5 us
+ELB3K_1884,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1885,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1886,02. C-UAS Drone Intercept C++,True,9.09e-13 m,9.6 us
+ELB3K_1887,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1888,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.0 us
+ELB3K_1889,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1890,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1891,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.6 us
+ELB3K_1892,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1893,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.3 us
+ELB3K_1894,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1895,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1896,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.6 us
+ELB3K_1897,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.1 us
+ELB3K_1898,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_1899,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.7 us
+ELB3K_1900,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.6 us
+ELB3K_1901,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.5 us
+ELB3K_1902,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1903,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1904,02. C-UAS Drone Intercept C++,True,4.55e-13 m,34.1 us
+ELB3K_1905,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.9 us
+ELB3K_1906,02. C-UAS Drone Intercept C++,True,2.27e-13 m,11.1 us
+ELB3K_1907,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.5 us
+ELB3K_1908,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1909,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1910,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.8 us
+ELB3K_1911,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.9 us
+ELB3K_1912,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1913,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.8 us
+ELB3K_1914,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.0 us
+ELB3K_1915,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1916,02. C-UAS Drone Intercept C++,True,1.36e-12 m,9.5 us
+ELB3K_1917,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.5 us
+ELB3K_1918,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1919,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.4 us
+ELB3K_1920,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1921,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.5 us
+ELB3K_1922,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.0 us
+ELB3K_1923,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.1 us
+ELB3K_1924,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.5 us
+ELB3K_1925,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.0 us
+ELB3K_1926,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.9 us
+ELB3K_1927,02. C-UAS Drone Intercept C++,True,4.55e-13 m,14.6 us
+ELB3K_1928,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.8 us
+ELB3K_1929,02. C-UAS Drone Intercept C++,True,0.00e+00 m,27.4 us
+ELB3K_1930,02. C-UAS Drone Intercept C++,True,0.00e+00 m,11.4 us
+ELB3K_1931,02. C-UAS Drone Intercept C++,True,1.36e-12 m,8.9 us
+ELB3K_1932,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1933,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.7 us
+ELB3K_1934,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.6 us
+ELB3K_1935,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1936,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.0 us
+ELB3K_1937,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.0 us
+ELB3K_1938,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1939,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.6 us
+ELB3K_1940,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.7 us
+ELB3K_1941,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.2 us
+ELB3K_1942,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.0 us
+ELB3K_1943,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1944,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.8 us
+ELB3K_1945,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1946,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1947,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.9 us
+ELB3K_1948,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1949,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1950,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1951,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.1 us
+ELB3K_1952,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.8 us
+ELB3K_1953,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1954,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1955,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.5 us
+ELB3K_1956,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.4 us
+ELB3K_1957,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.4 us
+ELB3K_1958,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.3 us
+ELB3K_1959,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.2 us
+ELB3K_1960,02. C-UAS Drone Intercept C++,True,4.55e-13 m,15.5 us
+ELB3K_1961,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.5 us
+ELB3K_1962,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.9 us
+ELB3K_1963,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1964,02. C-UAS Drone Intercept C++,True,0.00e+00 m,14.0 us
+ELB3K_1965,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.4 us
+ELB3K_1966,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.0 us
+ELB3K_1967,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.7 us
+ELB3K_1968,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1969,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.4 us
+ELB3K_1970,02. C-UAS Drone Intercept C++,True,2.27e-13 m,10.0 us
+ELB3K_1971,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1972,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.5 us
+ELB3K_1973,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.5 us
+ELB3K_1974,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.3 us
+ELB3K_1975,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.7 us
+ELB3K_1976,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.1 us
+ELB3K_1977,02. C-UAS Drone Intercept C++,True,2.27e-13 m,13.7 us
+ELB3K_1978,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.1 us
+ELB3K_1979,02. C-UAS Drone Intercept C++,True,4.55e-13 m,8.6 us
+ELB3K_1980,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.0 us
+ELB3K_1981,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1982,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.6 us
+ELB3K_1983,02. C-UAS Drone Intercept C++,True,4.55e-13 m,9.8 us
+ELB3K_1984,02. C-UAS Drone Intercept C++,True,0.00e+00 m,13.8 us
+ELB3K_1985,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.4 us
+ELB3K_1986,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.1 us
+ELB3K_1987,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.7 us
+ELB3K_1988,02. C-UAS Drone Intercept C++,True,0.00e+00 m,10.2 us
+ELB3K_1989,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1990,02. C-UAS Drone Intercept C++,True,2.27e-13 m,9.8 us
+ELB3K_1991,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1992,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.6 us
+ELB3K_1993,02. C-UAS Drone Intercept C++,True,4.55e-13 m,10.6 us
+ELB3K_1994,02. C-UAS Drone Intercept C++,True,2.27e-13 m,8.4 us
+ELB3K_1995,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.6 us
+ELB3K_1996,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.7 us
+ELB3K_1997,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.2 us
+ELB3K_1998,02. C-UAS Drone Intercept C++,True,0.00e+00 m,9.5 us
+ELB3K_1999,02. C-UAS Drone Intercept C++,True,0.00e+00 m,8.8 us
+ELB3K_2000,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,14.8 us
+ELB3K_2001,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,10.1 us
+ELB3K_2002,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,7.9 us
+ELB3K_2003,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,10.0 us
+ELB3K_2004,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,6.5 us
+ELB3K_2005,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,6.3 us
+ELB3K_2006,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.7 us
+ELB3K_2007,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.8 us
+ELB3K_2008,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,6.0 us
+ELB3K_2009,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,7.3 us
+ELB3K_2010,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.4 us
+ELB3K_2011,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.7 us
+ELB3K_2012,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.8 us
+ELB3K_2013,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.5 us
+ELB3K_2014,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.8 us
+ELB3K_2015,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.7 us
+ELB3K_2016,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.2 us
+ELB3K_2017,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2018,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2019,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2020,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2021,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2022,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.9 us
+ELB3K_2023,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2024,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,30.0 us
+ELB3K_2025,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2026,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2027,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.2 us
+ELB3K_2028,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2029,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.5 us
+ELB3K_2030,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2031,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2032,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2033,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2034,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2035,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.3 us
+ELB3K_2036,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2037,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2038,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2039,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2040,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,8.5 us
+ELB3K_2041,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.9 us
+ELB3K_2042,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2043,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2044,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.7 us
+ELB3K_2045,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2046,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2047,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2048,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2049,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2050,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2051,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2052,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2053,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2054,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2055,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.4 us
+ELB3K_2056,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2057,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2058,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,3.9 us
+ELB3K_2059,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2060,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.9 us
+ELB3K_2061,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2062,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.4 us
+ELB3K_2063,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2064,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.4 us
+ELB3K_2065,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2066,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2067,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2068,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2069,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2070,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2071,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.8 us
+ELB3K_2072,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2073,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2074,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.2 us
+ELB3K_2075,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2076,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.4 us
+ELB3K_2077,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2078,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2079,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2080,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2081,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2082,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,10.7 us
+ELB3K_2083,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.8 us
+ELB3K_2084,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2085,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2086,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,78.7 us
+ELB3K_2087,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,14.3 us
+ELB3K_2088,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.5 us
+ELB3K_2089,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2090,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.5 us
+ELB3K_2091,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.1 us
+ELB3K_2092,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2093,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.3 us
+ELB3K_2094,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2095,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2096,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2097,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2098,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2099,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.3 us
+ELB3K_2100,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2101,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2102,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2103,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,38.7 us
+ELB3K_2104,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,8.7 us
+ELB3K_2105,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,11.3 us
+ELB3K_2106,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,7.8 us
+ELB3K_2107,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.6 us
+ELB3K_2108,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2109,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2110,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2111,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.6 us
+ELB3K_2112,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2113,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2114,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2115,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2116,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2117,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2118,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.6 us
+ELB3K_2119,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.9 us
+ELB3K_2120,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2121,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2122,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2123,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2124,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.0 us
+ELB3K_2125,03. Cognitive ECCM KKT C++,True,KKT=2.66e-15,4.4 us
+ELB3K_2126,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.0 us
+ELB3K_2127,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2128,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2129,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2130,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2131,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2132,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2133,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2134,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2135,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2136,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.8 us
+ELB3K_2137,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,37.3 us
+ELB3K_2138,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,8.3 us
+ELB3K_2139,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.9 us
+ELB3K_2140,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2141,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2142,03. Cognitive ECCM KKT C++,True,KKT=1.07e-14,4.0 us
+ELB3K_2143,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2144,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2145,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2146,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2147,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2148,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2149,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2150,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2151,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2152,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2153,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2154,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2155,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2156,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.3 us
+ELB3K_2157,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2158,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2159,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2160,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2161,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2162,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.9 us
+ELB3K_2163,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2164,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2165,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2166,03. Cognitive ECCM KKT C++,True,KKT=2.66e-15,4.0 us
+ELB3K_2167,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2168,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2169,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2170,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.8 us
+ELB3K_2171,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2172,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2173,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2174,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2175,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.1 us
+ELB3K_2176,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2177,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.3 us
+ELB3K_2178,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.3 us
+ELB3K_2179,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.4 us
+ELB3K_2180,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2181,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.4 us
+ELB3K_2182,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2183,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2184,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2185,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2186,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2187,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2188,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.9 us
+ELB3K_2189,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2190,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2191,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2192,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.1 us
+ELB3K_2193,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2194,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,22.3 us
+ELB3K_2195,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,7.7 us
+ELB3K_2196,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.7 us
+ELB3K_2197,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2198,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2199,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2200,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2201,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2202,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2203,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2204,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2205,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.1 us
+ELB3K_2206,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2207,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.5 us
+ELB3K_2208,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2209,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2210,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2211,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2212,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2213,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2214,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2215,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2216,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2217,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2218,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2219,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2220,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,6.1 us
+ELB3K_2221,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2222,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2223,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2224,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2225,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2226,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.3 us
+ELB3K_2227,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2228,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.0 us
+ELB3K_2229,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,14.7 us
+ELB3K_2230,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,8.5 us
+ELB3K_2231,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.8 us
+ELB3K_2232,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2233,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.5 us
+ELB3K_2234,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2235,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2236,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.5 us
+ELB3K_2237,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2238,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2239,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2240,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2241,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2242,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2243,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2244,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2245,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.0 us
+ELB3K_2246,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.6 us
+ELB3K_2247,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2248,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2249,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2250,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2251,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2252,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2253,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2254,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,8.9 us
+ELB3K_2255,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.7 us
+ELB3K_2256,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2257,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2258,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2259,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2260,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2261,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2262,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2263,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,11.4 us
+ELB3K_2264,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,6.9 us
+ELB3K_2265,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.8 us
+ELB3K_2266,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.5 us
+ELB3K_2267,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2268,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2269,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.8 us
+ELB3K_2270,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2271,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2272,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2273,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2274,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2275,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2276,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.8 us
+ELB3K_2277,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.0 us
+ELB3K_2278,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2279,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,6.1 us
+ELB3K_2280,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2281,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2282,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2283,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2284,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.7 us
+ELB3K_2285,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2286,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2287,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2288,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2289,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2290,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2291,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2292,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2293,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2294,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2295,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2296,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2297,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2298,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2299,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2300,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2301,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2302,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2303,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.5 us
+ELB3K_2304,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2305,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,11.0 us
+ELB3K_2306,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2307,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2308,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2309,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.3 us
+ELB3K_2310,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2311,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.4 us
+ELB3K_2312,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2313,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2314,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2315,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2316,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2317,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2318,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,9.0 us
+ELB3K_2319,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.7 us
+ELB3K_2320,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.4 us
+ELB3K_2321,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2322,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2323,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2324,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2325,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2326,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2327,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2328,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2329,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2330,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2331,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2332,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2333,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2334,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.5 us
+ELB3K_2335,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.5 us
+ELB3K_2336,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2337,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2338,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2339,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2340,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2341,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,5.3 us
+ELB3K_2342,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2343,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.4 us
+ELB3K_2344,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2345,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2346,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2347,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,16.4 us
+ELB3K_2348,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,7.5 us
+ELB3K_2349,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.5 us
+ELB3K_2350,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.4 us
+ELB3K_2351,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2352,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2353,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2354,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2355,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2356,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2357,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2358,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2359,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,6.3 us
+ELB3K_2360,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,23.2 us
+ELB3K_2361,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,7.6 us
+ELB3K_2362,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.7 us
+ELB3K_2363,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.5 us
+ELB3K_2364,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2365,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2366,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,5.4 us
+ELB3K_2367,03. Cognitive ECCM KKT C++,True,KKT=2.66e-15,4.1 us
+ELB3K_2368,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2369,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2370,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2371,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2372,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2373,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.3 us
+ELB3K_2374,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2375,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2376,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2377,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2378,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2379,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2380,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.2 us
+ELB3K_2381,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.9 us
+ELB3K_2382,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2383,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2384,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.9 us
+ELB3K_2385,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2386,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2387,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2388,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2389,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.8 us
+ELB3K_2390,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2391,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2392,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,5.1 us
+ELB3K_2393,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2394,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2395,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2396,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2397,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2398,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.3 us
+ELB3K_2399,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.6 us
+ELB3K_2400,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2401,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2402,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2403,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2404,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,8.9 us
+ELB3K_2405,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.2 us
+ELB3K_2406,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2407,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2408,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2409,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2410,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2411,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2412,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2413,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2414,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2415,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,19.2 us
+ELB3K_2416,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,7.2 us
+ELB3K_2417,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,11.6 us
+ELB3K_2418,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.5 us
+ELB3K_2419,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2420,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,9.7 us
+ELB3K_2421,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.7 us
+ELB3K_2422,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2423,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2424,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2425,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2426,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2427,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2428,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2429,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2430,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2431,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2432,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2433,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2434,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2435,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2436,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2437,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2438,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2439,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2440,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2441,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2442,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2443,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,6.2 us
+ELB3K_2444,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2445,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2446,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2447,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2448,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2449,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.0 us
+ELB3K_2450,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2451,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2452,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2453,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2454,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,3.9 us
+ELB3K_2455,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2456,03. Cognitive ECCM KKT C++,True,KKT=2.66e-15,5.2 us
+ELB3K_2457,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2458,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2459,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2460,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2461,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2462,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.5 us
+ELB3K_2463,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2464,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2465,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2466,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2467,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2468,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2469,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2470,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2471,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2472,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2473,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2474,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2475,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,24.8 us
+ELB3K_2476,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,6.1 us
+ELB3K_2477,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2478,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.5 us
+ELB3K_2479,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2480,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2481,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.2 us
+ELB3K_2482,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2483,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.5 us
+ELB3K_2484,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2485,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2486,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2487,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2488,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2489,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2490,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2491,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2492,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2493,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.2 us
+ELB3K_2494,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2495,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2496,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2497,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2498,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2499,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2500,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.9 us
+ELB3K_2501,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.5 us
+ELB3K_2502,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2503,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2504,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2505,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2506,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2507,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.3 us
+ELB3K_2508,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2509,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2510,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2511,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.8 us
+ELB3K_2512,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2513,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.1 us
+ELB3K_2514,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.2 us
+ELB3K_2515,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2516,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2517,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2518,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2519,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2520,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2521,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2522,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2523,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2524,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2525,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2526,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.9 us
+ELB3K_2527,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2528,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2529,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2530,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,3.9 us
+ELB3K_2531,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2532,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,19.4 us
+ELB3K_2533,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,7.6 us
+ELB3K_2534,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.8 us
+ELB3K_2535,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2536,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2537,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.3 us
+ELB3K_2538,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.2 us
+ELB3K_2539,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2540,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2541,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2542,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2543,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2544,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2545,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.0 us
+ELB3K_2546,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2547,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2548,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2549,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2550,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2551,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2552,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2553,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2554,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2555,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,4.2 us
+ELB3K_2556,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2557,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2558,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.1 us
+ELB3K_2559,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,9.4 us
+ELB3K_2560,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,6.5 us
+ELB3K_2561,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2562,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2563,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2564,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2565,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2566,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2567,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,4.2 us
+ELB3K_2568,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2569,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2570,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2571,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.5 us
+ELB3K_2572,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2573,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.2 us
+ELB3K_2574,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2575,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2576,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2577,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2578,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2579,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2580,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2581,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2582,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2583,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2584,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2585,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2586,03. Cognitive ECCM KKT C++,True,KKT=1.07e-14,4.0 us
+ELB3K_2587,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2588,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2589,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2590,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,27.1 us
+ELB3K_2591,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.3 us
+ELB3K_2592,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.5 us
+ELB3K_2593,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2594,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2595,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2596,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2597,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2598,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2599,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2600,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2601,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2602,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2603,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2604,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2605,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2606,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2607,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2608,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2609,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2610,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2611,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2612,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2613,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2614,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2615,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.9 us
+ELB3K_2616,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2617,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2618,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2619,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2620,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2621,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2622,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2623,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2624,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2625,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2626,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2627,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2628,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2629,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2630,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2631,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2632,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2633,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2634,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2635,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2636,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.9 us
+ELB3K_2637,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2638,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2639,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2640,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2641,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2642,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2643,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2644,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2645,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,22.7 us
+ELB3K_2646,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.8 us
+ELB3K_2647,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.6 us
+ELB3K_2648,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2649,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2650,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2651,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2652,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2653,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2654,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2655,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2656,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2657,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2658,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2659,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,4.0 us
+ELB3K_2660,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2661,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2662,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2663,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2664,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2665,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2666,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2667,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2668,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2669,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2670,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2671,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2672,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,5.2 us
+ELB3K_2673,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2674,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.4 us
+ELB3K_2675,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2676,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2677,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2678,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2679,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2680,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2681,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2682,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2683,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2684,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2685,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2686,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2687,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2688,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2689,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2690,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2691,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2692,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2693,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2694,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.7 us
+ELB3K_2695,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2696,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2697,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2698,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2699,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2700,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,9.2 us
+ELB3K_2701,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.1 us
+ELB3K_2702,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2703,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2704,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,5.1 us
+ELB3K_2705,03. Cognitive ECCM KKT C++,True,KKT=1.07e-14,4.0 us
+ELB3K_2706,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2707,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2708,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2709,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2710,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2711,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2712,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2713,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2714,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2715,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2716,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2717,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2718,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,9.4 us
+ELB3K_2719,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.1 us
+ELB3K_2720,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.2 us
+ELB3K_2721,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2722,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2723,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2724,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2725,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2726,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2727,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2728,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2729,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2730,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,6.0 us
+ELB3K_2731,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,3.9 us
+ELB3K_2732,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2733,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2734,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2735,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2736,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.0 us
+ELB3K_2737,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2738,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2739,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2740,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2741,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2742,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2743,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2744,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2745,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2746,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2747,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2748,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2749,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2750,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2751,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2752,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2753,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2754,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2755,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.1 us
+ELB3K_2756,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2757,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2758,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2759,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2760,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.8 us
+ELB3K_2761,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2762,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,22.4 us
+ELB3K_2763,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,6.6 us
+ELB3K_2764,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.4 us
+ELB3K_2765,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.9 us
+ELB3K_2766,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.8 us
+ELB3K_2767,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.6 us
+ELB3K_2768,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,6.9 us
+ELB3K_2769,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.9 us
+ELB3K_2770,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.8 us
+ELB3K_2771,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,6.0 us
+ELB3K_2772,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.8 us
+ELB3K_2773,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,12.3 us
+ELB3K_2774,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2775,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2776,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2777,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2778,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2779,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2780,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2781,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2782,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2783,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.0 us
+ELB3K_2784,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,18.8 us
+ELB3K_2785,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,10.3 us
+ELB3K_2786,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.6 us
+ELB3K_2787,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,5.8 us
+ELB3K_2788,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.6 us
+ELB3K_2789,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.5 us
+ELB3K_2790,03. Cognitive ECCM KKT C++,True,KKT=1.07e-14,4.0 us
+ELB3K_2791,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2792,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2793,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.2 us
+ELB3K_2794,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2795,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2796,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2797,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2798,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2799,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2800,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2801,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2802,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2803,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2804,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2805,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2806,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.9 us
+ELB3K_2807,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2808,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2809,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2810,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.4 us
+ELB3K_2811,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2812,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2813,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.9 us
+ELB3K_2814,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2815,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,10.4 us
+ELB3K_2816,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.7 us
+ELB3K_2817,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2818,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2819,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.6 us
+ELB3K_2820,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,3.9 us
+ELB3K_2821,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2822,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,3.9 us
+ELB3K_2823,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2824,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2825,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.3 us
+ELB3K_2826,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2827,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2828,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2829,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2830,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2831,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2832,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.2 us
+ELB3K_2833,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2834,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2835,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2836,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2837,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2838,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.0 us
+ELB3K_2839,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2840,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2841,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,3.9 us
+ELB3K_2842,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2843,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2844,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2845,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.4 us
+ELB3K_2846,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2847,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2848,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2849,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2850,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2851,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,5.4 us
+ELB3K_2852,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2853,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2854,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2855,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2856,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2857,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.3 us
+ELB3K_2858,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2859,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2860,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.0 us
+ELB3K_2861,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2862,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2863,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2864,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2865,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2866,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2867,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2868,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2869,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2870,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,19.5 us
+ELB3K_2871,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,7.8 us
+ELB3K_2872,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.5 us
+ELB3K_2873,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.2 us
+ELB3K_2874,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2875,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2876,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2877,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2878,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2879,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2880,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2881,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2882,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2883,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,6.6 us
+ELB3K_2884,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.3 us
+ELB3K_2885,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2886,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2887,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2888,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2889,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.3 us
+ELB3K_2890,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2891,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.2 us
+ELB3K_2892,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2893,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2894,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2895,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,8.9 us
+ELB3K_2896,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.7 us
+ELB3K_2897,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2898,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2899,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,3.9 us
+ELB3K_2900,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.1 us
+ELB3K_2901,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.4 us
+ELB3K_2902,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2903,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2904,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2905,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2906,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2907,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2908,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.0 us
+ELB3K_2909,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2910,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2911,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2912,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2913,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2914,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2915,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2916,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2917,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2918,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2919,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2920,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2921,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2922,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.3 us
+ELB3K_2923,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2924,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.1 us
+ELB3K_2925,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2926,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2927,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,20.0 us
+ELB3K_2928,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,9.0 us
+ELB3K_2929,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.9 us
+ELB3K_2930,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2931,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2932,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2933,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2934,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.2 us
+ELB3K_2935,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.1 us
+ELB3K_2936,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2937,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2938,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2939,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2940,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.5 us
+ELB3K_2941,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2942,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.2 us
+ELB3K_2943,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,5.5 us
+ELB3K_2944,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,9.9 us
+ELB3K_2945,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2946,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.7 us
+ELB3K_2947,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.3 us
+ELB3K_2948,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.2 us
+ELB3K_2949,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2950,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.1 us
+ELB3K_2951,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2952,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.3 us
+ELB3K_2953,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2954,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2955,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2956,03. Cognitive ECCM KKT C++,True,KKT=5.33e-15,4.0 us
+ELB3K_2957,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2958,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2959,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.3 us
+ELB3K_2960,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2961,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2962,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.9 us
+ELB3K_2963,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2964,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,3.8 us
+ELB3K_2965,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2966,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2967,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.2 us
+ELB3K_2968,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2969,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2970,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.0 us
+ELB3K_2971,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.1 us
+ELB3K_2972,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.1 us
+ELB3K_2973,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.1 us
+ELB3K_2974,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2975,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2976,03. Cognitive ECCM KKT C++,True,KKT=8.88e-16,4.0 us
+ELB3K_2977,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2978,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,5.0 us
+ELB3K_2979,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2980,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2981,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.3 us
+ELB3K_2982,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.8 us
+ELB3K_2983,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,8.9 us
+ELB3K_2984,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,4.7 us
+ELB3K_2985,03. Cognitive ECCM KKT C++,True,KKT=7.11e-15,7.6 us
+ELB3K_2986,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.2 us
+ELB3K_2987,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,4.0 us
+ELB3K_2988,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.1 us
+ELB3K_2989,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.0 us
+ELB3K_2990,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us
+ELB3K_2991,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.3 us
+ELB3K_2992,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2993,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,5.1 us
+ELB3K_2994,03. Cognitive ECCM KKT C++,True,KKT=3.55e-15,4.3 us
+ELB3K_2995,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.9 us
+ELB3K_2996,03. Cognitive ECCM KKT C++,True,KKT=1.78e-15,3.8 us
+ELB3K_2997,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,4.2 us
+ELB3K_2998,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,5.4 us
+ELB3K_2999,03. Cognitive ECCM KKT C++,True,KKT=0.00e+00,3.9 us

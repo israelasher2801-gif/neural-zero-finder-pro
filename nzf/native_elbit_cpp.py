@@ -716,3 +716,180 @@ def solve_helmet_se3_cpp(p_helmet: np.ndarray, p_cockpit: np.ndarray, max_iter: 
         int(p_helmet.shape[0]), xi, int(max_iter)
     )
     return xi, int(nit)
+
+# Extension v41.0 : Guerre Electronique DF/RWR, Anti-Drones C-UAS & Water-Filling ECCM (C++ -O3)
+_CPP_ELBIT_V41_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Guerre Electronique RWR/DF : Goniometrie Interferometrique Multi-Bases avec Lever d'Ambiguite 2*pi (C++ -O3)
+int nzf_ew_df_interferometer_cpp(const double* baselines_lam, const double* dphi_meas, int n_ant,
+                                 double* theta_out, int max_iter) {
+    // Recherche grossiere sur [-pi/2, pi/2] (65 hypotheses) pour lever l'ambiguite modulo 2*pi, puis Gauss-Newton C++
+    const double two_pi = 6.28318530717958647692;
+    auto wrap_pi = [&](double x) {
+        x = std::fmod(x + 3.14159265358979323846, two_pi);
+        if (x < 0.0) x += two_pi;
+        return x - 3.14159265358979323846;
+    };
+
+    double best_th = 0.0;
+    double best_cost = 1e18;
+    for (int g = -32; g <= 32; ++g) {
+        double cand = (g / 32.0) * 1.48; // [-85 deg, +85 deg]
+        double s = std::sin(cand);
+        double cost = 0.0;
+        for (int k = 0; k < n_ant; ++k) {
+            double r = wrap_pi(two_pi * baselines_lam[k] * s - dphi_meas[k]);
+            cost += r * r;
+        }
+        if (cost < best_cost) { best_cost = cost; best_th = cand; }
+    }
+
+    double th = best_th;
+    for (int it = 0; it < max_iter; ++it) {
+        double s = std::sin(th), c = std::cos(th);
+        double num = 0.0, den = 1e-12;
+        for (int k = 0; k < n_ant; ++k) {
+            double r = wrap_pi(two_pi * baselines_lam[k] * s - dphi_meas[k]);
+            double j = two_pi * baselines_lam[k] * c;
+            num += j * r;
+            den += j * j;
+        }
+        double dth = -num / den;
+        th += dth;
+        if (std::fabs(dth) < 1e-11) {
+            *theta_out = th;
+            return it;
+        }
+    }
+    *theta_out = th;
+    return max_iter;
+}
+
+// 2. Defense Anti-Drones (C-UAS / ReDron) : Calcul d'Interception Cinetique 3D Non Lineaire (C++ -O3)
+int nzf_cuas_intercept_cpp(const double* p_int, double v_int, const double* p_uav,
+                           const double* v_uav, const double* a_uav, double* t_go_out, double* p_hit_out, int max_iter) {
+    // Resout ||p_uav + v_uav*t + 0.5*a_uav*t^2 - p_int||^2 - (v_int * t)^2 = 0
+    double dx0 = p_uav[0] - p_int[0], dy0 = p_uav[1] - p_int[1], dz0 = p_uav[2] - p_int[2];
+    double t = std::sqrt(dx0*dx0 + dy0*dy0 + dz0*dz0) / (v_int + 1e-6);
+    if (t < 0.05) t = 0.05;
+
+    for (int it = 0; it < max_iter; ++it) {
+        double rx = dx0 + v_uav[0]*t + 0.5*a_uav[0]*t*t;
+        double ry = dy0 + v_uav[1]*t + 0.5*a_uav[1]*t*t;
+        double rz = dz0 + v_uav[2]*t + 0.5*a_uav[2]*t*t;
+        double vx = v_uav[0] + a_uav[0]*t;
+        double vy = v_uav[1] + a_uav[1]*t;
+        double vz = v_uav[2] + a_uav[2]*t;
+
+        double f = (rx*rx + ry*ry + rz*rz) - (v_int*v_int*t*t);
+        double df = 2.0*(rx*vx + ry*vy + rz*vz) - 2.0*(v_int*v_int*t);
+        if (std::fabs(f) < 1e-8) {
+            *t_go_out = t;
+            p_hit_out[0] = p_int[0] + rx;
+            p_hit_out[1] = p_int[1] + ry;
+            p_hit_out[2] = p_int[2] + rz;
+            return it;
+        }
+        if (std::fabs(df) < 1e-12) break;
+        double dt = -f / df;
+        if (t + dt < 0.01) dt = -0.5 * t;
+        t += dt;
+    }
+    *t_go_out = t;
+    p_hit_out[0] = p_uav[0] + v_uav[0]*t + 0.5*a_uav[0]*t*t;
+    p_hit_out[1] = p_uav[1] + v_uav[1]*t + 0.5*a_uav[1]*t*t;
+    p_hit_out[2] = p_uav[2] + v_uav[2]*t + 0.5*a_uav[2]*t*t;
+    return max_iter;
+}
+
+// 3. Guerre Electronique Cognitive ECCM : Water-Filling Non Lineaire KKT sur 8 Sous-Bandes (C++ -O3)
+int nzf_eccm_waterfill_cpp(const double* noise_jam, double p_total, int n_ch, double* p_alloc, int max_iter) {
+    // Resout sum_i max(0, 1/lambda - noise_jam[i]) = p_total par Newton-KKT exact
+    double mu = p_total / n_ch + noise_jam[0]; // mu = 1 / lambda
+    for (int it = 0; it < max_iter; ++it) {
+        double sum_p = 0.0;
+        int active = 0;
+        for (int i = 0; i < n_ch; ++i) {
+            double pi = mu - noise_jam[i];
+            if (pi > 0.0) { sum_p += pi; active++; }
+        }
+        double res = sum_p - p_total;
+        if (std::fabs(res) < 1e-12) {
+            for (int i = 0; i < n_ch; ++i) p_alloc[i] = (mu > noise_jam[i]) ? (mu - noise_jam[i]) : 0.0;
+            return it;
+        }
+        if (active == 0) { mu += 0.5 * p_total; continue; }
+        mu -= res / (double)active;
+    }
+    for (int i = 0; i < n_ch; ++i) p_alloc[i] = (mu > noise_jam[i]) ? (mu - noise_jam[i]) : 0.0;
+    return max_iter;
+}
+
+}
+"""
+
+_LIB_ELBIT_V41 = None
+
+def _get_elbit_v41_lib():
+    global _LIB_ELBIT_V41
+    if _LIB_ELBIT_V41 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v41.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v41.cpp")
+        if not os.path.exists(so_path):
+            with open(cpp_path, "w", encoding="utf-8") as f:
+                f.write(_CPP_ELBIT_V41_SRC)
+            subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_ew_df_interferometer_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, ctypes.POINTER(ctypes.c_double), ctypes.c_int
+        ]
+        lib.nzf_ew_df_interferometer_cpp.restype = ctypes.c_int
+        lib.nzf_cuas_intercept_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_double,
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.POINTER(ctypes.c_double),
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_cuas_intercept_cpp.restype = ctypes.c_int
+        lib.nzf_eccm_waterfill_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_double,
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_eccm_waterfill_cpp.restype = ctypes.c_int
+        _LIB_ELBIT_V41 = lib
+    return _LIB_ELBIT_V41
+
+def solve_ew_df_cpp(baselines_lam: np.ndarray, dphi_meas: np.ndarray, max_iter: int = 20):
+    lib = _get_elbit_v41_lib()
+    th = ctypes.c_double(0.0)
+    nit = lib.nzf_ew_df_interferometer_cpp(
+        np.ascontiguousarray(baselines_lam, dtype=np.float64),
+        np.ascontiguousarray(dphi_meas, dtype=np.float64),
+        int(len(baselines_lam)), ctypes.byref(th), int(max_iter)
+    )
+    return float(th.value), int(nit)
+
+def solve_cuas_intercept_cpp(p_int, v_int, p_uav, v_uav, a_uav, max_iter: int = 25):
+    lib = _get_elbit_v41_lib()
+    t_go = ctypes.c_double(0.0)
+    p_hit = np.zeros(3, dtype=np.float64)
+    nit = lib.nzf_cuas_intercept_cpp(
+        np.ascontiguousarray(p_int, dtype=np.float64), float(v_int),
+        np.ascontiguousarray(p_uav, dtype=np.float64), np.ascontiguousarray(v_uav, dtype=np.float64),
+        np.ascontiguousarray(a_uav, dtype=np.float64), ctypes.byref(t_go), p_hit, int(max_iter)
+    )
+    return float(t_go.value), p_hit, int(nit)
+
+def solve_eccm_waterfill_cpp(noise_jam: np.ndarray, p_total: float, max_iter: int = 25):
+    lib = _get_elbit_v41_lib()
+    p_alloc = np.zeros(len(noise_jam), dtype=np.float64)
+    nit = lib.nzf_eccm_waterfill_cpp(
+        np.ascontiguousarray(noise_jam, dtype=np.float64), float(p_total),
+        int(len(noise_jam)), p_alloc, int(max_iter)
+    )
+    return p_alloc, int(nit)
