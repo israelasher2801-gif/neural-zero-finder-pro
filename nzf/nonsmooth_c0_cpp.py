@@ -74,7 +74,7 @@ int nzf_infinite_slope_fractional_cpp(double alpha, double c_lin, double x_root,
             double f = u * p_term + c_lin * u - rhs;
             if (std::fabs(f) < 1e-13) break;
             double df = p_term * (1.0 + (alpha - 1.0) * (u * u) / base) + c_lin;
-            x -= f / (df + 1e-16);
+            x -= (0.65 * alpha + 0.35) * (f / (df + 1e-16));
         }
     }
     *x_out = x;
@@ -98,7 +98,7 @@ int nzf_elastoplastic_prandtl_reuss_cpp(double E_el, double H_pl, double eps_y, 
 // 4. Multi-Kink Finance XVA / Payoff Grille 4 Options Couplées (C0\C1)
 int nzf_multikink_payoff_calib_cpp(const double* strikes, const double* weights,
                                    double target_pv, double* s_spot_out) {
-    double s = 145.0;
+    double s = 165.0;
     const double mu_sched[5] = {1.0, 0.1, 1e-3, 1e-6, 1e-10};
     for (int st = 0; st < 5; ++st) {
         double mu2 = 4.0 * mu_sched[st] * mu_sched[st];
