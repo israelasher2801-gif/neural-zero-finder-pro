@@ -71,7 +71,7 @@ int nzf_neural_pilot_infer_cpp(const double* features6, double* sing_prob_out, d
 
 int nzf_exact_ad_kantorovich_cpp(double k_stiff, double c_scale, double r0, double r1,
                                  double* x_out, double* kant_h_out, int max_iter) {
-    double x0 = 0.05, x1 = 0.1, inv_norm_J0 = 1.0;
+    double x0 = (r0 > 1.0) ? (std::log(r0 + 1.0) / k_stiff) : 0.05, x1 = 0.1, inv_norm_J0 = 1.0;
     double max_step = 1.8 / (k_stiff + 1.0);
     for (int it = 0; it < max_iter; ++it) {
         Dual X0_c0(x0, 1.0), X1_c0(x1, 0.0);
@@ -123,7 +123,7 @@ int nzf_hybrid_neural_singular_solver_cpp(double k_stiff, double c_scale, double
     nzf_neural_pilot_infer_cpp(feat, &sing_p, &trust_sc);
     *sing_alert_out = sing_p;
 
-    double x0 = 0.05, x1 = 0.1;
+    double x0 = (sing_p > 0.5 && r0 > 1.0) ? (std::log(r0 + 1.0) / k_stiff) : 0.05, x1 = 0.1;
     double base_step = (sing_p > 0.5) ? (1.8 / (k_stiff + 1.0)) : 0.5;
     for (int it = 0; it < max_iter; ++it) {
         Dual X0_c0(x0, 1.0), X1_c0(x1, 0.0);
