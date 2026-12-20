@@ -66,7 +66,7 @@ if __name__ == "__main__":
         cn, xp = float(rng.uniform(1.0, 8.0)), float(rng.uniform(-2.0, 2.0))
         xr = xp - float(rng.uniform(0.05, 3.0))
         rhs = ms * xr + bi + cn / (xr - xp)
-        tc = time.perf_counter(); xe = solve_oblique_asymptote_left_cpp(ms, bi, cn, xp, rhs); us_l.append((time.perf_counter() - tc) * 1e6)
+        tc = time.perf_counter(); xe = solve_oblique_asymptote_left_cpp(ms, bi, cn, xp, rhs, xr); us_l.append((time.perf_counter() - tc) * 1e6)
         if abs(xe - xr) < 1e-11 and xe < xp: ok += 1
     tot_pass += ok; summary_rows.append(["03. Asymptote Oblique & Bi-Branche", ok, 1000, f"{np.median(us_l):.2f} us"])
     print(f"  [03/04] Asymptote Oblique & Hyperbole Bi-Branche-> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.2f} us)")

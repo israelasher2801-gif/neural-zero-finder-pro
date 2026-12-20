@@ -22,7 +22,7 @@ extern "C" {
 // Uniformisation exacte sans pole : sin(x) - c * x * cos(x) = 0 dans ((k - 0.4999)*pi, (k + 0.4999)*pi)
 int nzf_tan_infinite_branch_cpp(double c_slope, int k_branch, double* x_out) {
     const double PI = 3.14159265358979323846;
-    double lo = (k_branch - 0.499999) * PI;
+    double lo = k_branch * PI;
     double hi = (k_branch + 0.499999) * PI;
     // Sur chaque cellule, f_u(x) = sin(x) - c * x * cos(x) change strictement de signe de (-1)^k a (-1)^(k+1)
     double flo = std::sin(lo) - c_slope * lo * std::cos(lo);
@@ -62,15 +62,18 @@ int nzf_lambert_wm1_branch_cpp(double y_neg, double* x_out) {
 // 3. Asymptote Oblique & Hyperbole Bi-Branche : m * x + b + c / (x - x_pole) = rhs
 // Feuillet gauche x < x_pole (sans saut vers le feuillet droit x > x_pole)
 int nzf_oblique_asymptote_left_branch_cpp(double m_slope, double b_int, double c_num, double x_pole, double rhs,
-                                          double* x_out) {
-    // En posant u = x_pole - x > 0 : -m * u + (m * x_pole + b - rhs) + c / u = 0
-    // => m * u^2 - (m * x_pole + b - rhs) * u - c = 0 (racine positive unique u > 0 quand m > 0, c > 0)
+                                          double x_init, double* x_out) {
+    // En posant u = x_pole - x > 0 : -m * u + K - c / u = 0 => m * u^2 - K * u + c = 0
     double K = m_slope * x_pole + b_int - rhs;
-    double disc = K * K + 4.0 * m_slope * c_num;
+    double disc = K * K - 4.0 * m_slope * c_num;
     if (disc < 0.0) disc = 0.0;
-    double u = (K + std::sqrt(disc)) / (2.0 * m_slope);
+    double sq = std::sqrt(disc);
+    double u_plus = (K + sq) / (2.0 * m_slope);
+    double u_minus = (K - sq) / (2.0 * m_slope);
+    double u_init = x_pole - x_init;
+    double u = (std::fabs(u_minus - u_init) < std::fabs(u_plus - u_init)) ? u_minus : u_plus;
     for (int it = 0; it < 12; ++it) {
-        double f = m_slope * u * u - K * u - c_num;
+        double f = m_slope * u * u - K * u + c_num;
         if (std::fabs(f) < 1e-14) break;
         u -= f / (2.0 * m_slope * u - K + 1e-16);
     }
@@ -113,7 +116,7 @@ def _get_v74_lib():
         lib.nzf_lambert_wm1_branch_cpp.argtypes = [ctypes.c_double, ctypes.POINTER(ctypes.c_double)]
         lib.nzf_lambert_wm1_branch_cpp.restype = ctypes.c_int
         lib.nzf_oblique_asymptote_left_branch_cpp.argtypes = [
-            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double)
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double)
         ]
         lib.nzf_oblique_asymptote_left_branch_cpp.restype = ctypes.c_int
         lib.nzf_branch_point_riemann_cpp.argtypes = [
@@ -135,10 +138,11 @@ def solve_lambert_wm1_branch_cpp(y_neg):
     lib.nzf_lambert_wm1_branch_cpp(float(y_neg), ctypes.byref(xo))
     return float(xo.value)
 
-def solve_oblique_asymptote_left_cpp(m_slope, b_int, c_num, x_pole, rhs):
+def solve_oblique_asymptote_left_cpp(m_slope, b_int, c_num, x_pole, rhs, x_init=None):
     lib = _get_v74_lib()
     xo = ctypes.c_double(0.0)
-    lib.nzf_oblique_asymptote_left_branch_cpp(float(m_slope), float(b_int), float(c_num), float(x_pole), float(rhs), ctypes.byref(xo))
+    xi = float(x_pole) - 1.0 if x_init is None else float(x_init)
+    lib.nzf_oblique_asymptote_left_branch_cpp(float(m_slope), float(b_int), float(c_num), float(x_pole), float(rhs), xi, ctypes.byref(xo))
     return float(xo.value)
 
 def solve_branch_point_riemann_cpp(x_branch, a_lin, rhs):
