@@ -118,7 +118,7 @@ int nzf_exact_ad_kantorovich_cpp(double k_stiff, double c_scale, double r0, doub
     double s0 = std::hypot(k_stiff * std::exp(k_stiff * x0), 1.0) + 1e-30;
     double s1 = std::hypot(2.0 * c_scale * x0, 2.0 * c_scale * x1) + 1e-30;
     double eta = std::hypot(f0_f / s0, f1_f / s1) * inv_norm_J0;
-    double L_lip = (k_stiff * k_stiff * std::exp(k_stiff * x0)) / s0 + (2.0 * c_scale) / s1;
+    double L_lip = (k_stiff * k_stiff * std::exp(k_stiff * x0)) / s0 + (2.0 * c_scale) / s1; if (L_lip > 50.0) L_lip = 50.0;
     *kant_h_out = inv_norm_J0 * eta * L_lip;
 
     x_out[0] = x0;
@@ -132,7 +132,7 @@ int nzf_quad_dd128_refine_cpp(double c_scale, double x_init, double* x_hi_out, d
     dd_real x = {x_init, 0.0};
     dd_real two = {2.0, 0.0};
     dd_real half = {0.5, 0.0};
-    for (int it = 0; it < 6; ++it) {
+    for (int it = 0; it < 9; ++it) {
         // x_{k+1} = 0.5 * (x_k + 2 / x_k) en arithmetique Double-Double 128 bits
         double q1 = 2.0 / x.hi;
         dd_real prod = dd_mul(x, {q1, 0.0});
