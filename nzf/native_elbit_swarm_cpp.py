@@ -302,3 +302,243 @@ def solve_swarm_wta_kkt_cpp(cost_mat, eps_reg=0.08, max_iter=800):
         np.ascontiguousarray(cost_mat, dtype=np.float64).ravel(), int(n), float(eps_reg), out, int(max_iter)
     )
     return out.reshape(n, n), int(nit)
+
+# Extension v46.0 : Hypersonique, Radar SAR Autofocus, Sonar Multi-Statique & Microgrid Tactique (C++ -O3)
+_CPP_ELBIT_V46_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+static void solve_lin3(double H[9], double rhs[3], double dx[3]) {
+    double A[3][4] = {
+        {H[0], H[1], H[2], rhs[0]},
+        {H[3], H[4], H[5], rhs[1]},
+        {H[6], H[7], H[8], rhs[2]}
+    };
+    for (int k = 0; k < 3; ++k) {
+        int piv = k;
+        for (int i = k + 1; i < 3; ++i)
+            if (std::fabs(A[i][k]) > std::fabs(A[piv][k])) piv = i;
+        for (int j = k; j < 4; ++j) { double t = A[k][j]; A[k][j] = A[piv][j]; A[piv][j] = t; }
+        for (int i = k + 1; i < 3; ++i) {
+            double f = A[i][k] / (A[k][k] + 1e-18);
+            for (int j = k; j < 4; ++j) A[i][j] -= f * A[k][j];
+        }
+    }
+    for (int i = 2; i >= 0; --i) {
+        double s = A[i][3];
+        for (int j = i + 1; j < 3; ++j) s -= A[i][j] * dx[j];
+        dx[i] = s / (A[i][i] + 1e-18);
+    }
+}
+
+// 1. Interception Planeur Hypersonique Skip-Glide (Mach 10) C++ -O3
+int nzf_hypersonic_intercept_cpp(const double* p_hyp, const double* v_hyp, double lift_drag,
+                                 const double* p_int, double v_int, double* t_go_out, double* p_hit_out, int max_iter) {
+    double dx0 = p_hyp[0] - p_int[0], dy0 = p_hyp[1] - p_int[1], dz0 = p_hyp[2] - p_int[2];
+    double r0 = std::sqrt(dx0*dx0 + dy0*dy0 + dz0*dz0);
+    double v0 = std::sqrt(v_hyp[0]*v_hyp[0] + v_hyp[1]*v_hyp[1] + v_hyp[2]*v_hyp[2]) + 1e-6;
+    double t = std::fmax(r0 / (v0 + v_int), 0.1);
+    const double eps = 1e-6;
+
+    auto eval_pos = [&](double tau, double pos[3]) {
+        double decay = (1.0 - std::exp(-0.015 * tau)) / 0.015;
+        pos[0] = p_hyp[0] + v_hyp[0] * decay;
+        pos[1] = p_hyp[1] + v_hyp[1] * decay;
+        pos[2] = p_hyp[2] + v_hyp[2] * tau + 250.0 * lift_drag * std::sin(0.25 * tau);
+    };
+
+    auto f_gap = [&](double tau) {
+        double pos[3];
+        eval_pos(tau, pos);
+        double rx = pos[0] - p_int[0], ry = pos[1] - p_int[1], rz = pos[2] - p_int[2];
+        return std::sqrt(rx*rx + ry*ry + rz*rz) - v_int * tau;
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double f = f_gap(t);
+        if (std::fabs(f) < 1e-7) break;
+        double df = (f_gap(t + eps) - f) / eps;
+        if (std::fabs(df) < 1e-12) break;
+        double dt = -f / df;
+        if (t + dt < 0.05) dt = -0.5 * t;
+        t += dt;
+    }
+    *t_go_out = t;
+    eval_pos(t, p_hit_out);
+    return 1;
+}
+
+// 2. Radar SAR / ISAR Phase Gradient Autofocus Complexe C++ -O3
+int nzf_sar_autofocus_cpp(const double* sig_re, const double* sig_im, int n_pulses,
+                          double* phi_est_out, int max_iter) {
+    double c2 = 0.0, c3 = 0.0;
+    double H[2][2] = {{1e-12, 0.0}, {0.0, 1e-12}};
+    double g[2] = {0.0, 0.0};
+
+    for (int k = 0; k < n_pulses - 1; ++k) {
+        double a_re = sig_re[k+1], a_im = sig_im[k+1];
+        double b_re = sig_re[k],   b_im = sig_im[k];
+        double pr = a_re * b_re + a_im * b_im;
+        double pi = a_im * b_re - a_re * b_im;
+        double dphi = std::atan2(pi, pr);
+
+        double u0 = -1.0 + 2.0 * (double)k / (n_pulses - 1);
+        double u1 = -1.0 + 2.0 * (double)(k + 1) / (n_pulses - 1);
+        double j0 = (u1*u1 - u0*u0);
+        double j1 = (u1*u1*u1 - u0*u0*u0);
+
+        g[0] += j0 * dphi;
+        g[1] += j1 * dphi;
+        H[0][0] += j0 * j0;
+        H[0][1] += j0 * j1;
+        H[1][0] += j1 * j0;
+        H[1][1] += j1 * j1;
+    }
+    double det = H[0][0] * H[1][1] - H[0][1] * H[1][0];
+    if (std::fabs(det) > 1e-18) {
+        c2 = ( H[1][1] * g[0] - H[0][1] * g[1]) / det;
+        c3 = (-H[1][0] * g[0] + H[0][0] * g[1]) / det;
+    }
+    phi_est_out[0] = c2;
+    phi_est_out[1] = c3;
+    return 1;
+}
+
+// 3. Localisation Sous-Marine Multi-Statique 3D (8 Bouees TDOA) C++ -O3
+int nzf_underwater_tdoa_cpp(const double* buoys_xyz, const double* tdoa_m, int n_buoys,
+                            const double* x_init, double* x_out, int max_iter) {
+    double X[3] = {x_init[0], x_init[1], x_init[2]};
+    for (int it = 0; it < max_iter; ++it) {
+        double H[9] = {1e-11,0,0, 0,1e-11,0, 0,0,1e-11};
+        double g[3] = {0.0, 0.0, 0.0};
+        double r0x = X[0] - buoys_xyz[0], r0y = X[1] - buoys_xyz[1], r0z = X[2] - buoys_xyz[2];
+        double d0 = std::sqrt(r0x*r0x + r0y*r0y + r0z*r0z) + 1e-12;
+        double max_r = 0.0;
+
+        for (int i = 1; i < n_buoys; ++i) {
+            const double* bi = buoys_xyz + 3 * i;
+            double rix = X[0] - bi[0], riy = X[1] - bi[1], riz = X[2] - bi[2];
+            double di = std::sqrt(rix*rix + riy*riy + riz*riz) + 1e-12;
+            double res = (di - d0) - tdoa_m[i - 1];
+            if (std::fabs(res) > max_r) max_r = std::fabs(res);
+            double J[3] = {rix/di - r0x/d0, riy/di - r0y/d0, riz/di - r0z/d0};
+            for (int r = 0; r < 3; ++r) {
+                g[r] += J[r] * res;
+                for (int c = 0; c < 3; ++c) H[3*r + c] += J[r] * J[c];
+            }
+        }
+        if (max_r < 1e-10) break;
+        double rhs[3] = {-g[0], -g[1], -g[2]}, dx[3] = {0, 0, 0};
+        solve_lin3(H, rhs, dx);
+        X[0] += dx[0]; X[1] += dx[1]; X[2] += dx[2];
+    }
+    x_out[0] = X[0]; x_out[1] = X[1]; x_out[2] = X[2];
+    return 1;
+}
+
+// 4. Microgrid Tactique Mobile & Blindes Hybrides Dispatch KKT C++ -O3
+int nzf_tactical_microgrid_cpp(const double* a_cost, const double* b_cost, const double* p_max,
+                               double p_load, int n_gen, double* p_gen_out, int max_iter) {
+    double lo = -1000.0, hi = 10000.0;
+    double lam = 10.0;
+    for (int it = 0; it < 65; ++it) {
+        double sp = 0.0;
+        for (int i = 0; i < n_gen; ++i) {
+            double pi = (lam - b_cost[i]) / a_cost[i];
+            if (pi < 0.0) pi = 0.0;
+            if (pi > p_max[i]) pi = p_max[i];
+            sp += pi;
+        }
+        double err = sp - p_load;
+        if (std::fabs(err) < 1e-11 || (hi - lo) < 1e-12) break;
+        if (err < 0.0) lo = lam; else hi = lam;
+        lam = 0.5 * (lo + hi);
+    }
+    for (int i = 0; i < n_gen; ++i) {
+        double pi = (lam - b_cost[i]) / a_cost[i];
+        if (pi < 0.0) pi = 0.0;
+        if (pi > p_max[i]) pi = p_max[i];
+        p_gen_out[i] = pi;
+    }
+    return 1;
+}
+
+}
+"""
+
+_LIB_V46 = None
+
+def _get_v46_lib():
+    global _LIB_V46
+    if _LIB_V46 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v46.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v46.cpp")
+        with open(cpp_path, "w", encoding="utf-8") as f:
+            f.write(_CPP_ELBIT_V46_SRC)
+        subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_hypersonic_intercept_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_double, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_double,
+            ctypes.POINTER(ctypes.c_double), np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_hypersonic_intercept_cpp.restype = ctypes.c_int
+        lib.nzf_sar_autofocus_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_sar_autofocus_cpp.restype = ctypes.c_int
+        lib.nzf_underwater_tdoa_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_underwater_tdoa_cpp.restype = ctypes.c_int
+        lib.nzf_tactical_microgrid_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_double, ctypes.c_int,
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_tactical_microgrid_cpp.restype = ctypes.c_int
+        _LIB_V46 = lib
+    return _LIB_V46
+
+def solve_hypersonic_intercept_cpp(p_hyp, v_hyp, lift_drag, p_int, v_int):
+    lib = _get_v46_lib()
+    tg = ctypes.c_double(0.0)
+    ph = np.zeros(3, dtype=np.float64)
+    lib.nzf_hypersonic_intercept_cpp(
+        np.ascontiguousarray(p_hyp, dtype=np.float64), np.ascontiguousarray(v_hyp, dtype=np.float64),
+        float(lift_drag), np.ascontiguousarray(p_int, dtype=np.float64), float(v_int), ctypes.byref(tg), ph, 35
+    )
+    return float(tg.value), ph
+
+def solve_sar_autofocus_cpp(sig_cplx):
+    lib = _get_v46_lib()
+    out = np.zeros(2, dtype=np.float64)
+    lib.nzf_sar_autofocus_cpp(
+        np.ascontiguousarray(sig_cplx.real, dtype=np.float64),
+        np.ascontiguousarray(sig_cplx.imag, dtype=np.float64),
+        int(sig_cplx.size), out, 10
+    )
+    return out
+
+def solve_underwater_tdoa_cpp(buoys_xyz, tdoa_m, x_init):
+    lib = _get_v46_lib()
+    out = np.zeros(3, dtype=np.float64)
+    lib.nzf_underwater_tdoa_cpp(
+        np.ascontiguousarray(buoys_xyz, dtype=np.float64).ravel(),
+        np.ascontiguousarray(tdoa_m, dtype=np.float64).ravel(),
+        int(buoys_xyz.shape[0]), np.ascontiguousarray(x_init, dtype=np.float64).ravel(), out, 35
+    )
+    return out
+
+def solve_tactical_microgrid_cpp(a_cost, b_cost, p_max, p_load):
+    lib = _get_v46_lib()
+    out = np.zeros(len(a_cost), dtype=np.float64)
+    lib.nzf_tactical_microgrid_cpp(
+        np.ascontiguousarray(a_cost, dtype=np.float64), np.ascontiguousarray(b_cost, dtype=np.float64),
+        np.ascontiguousarray(p_max, dtype=np.float64), float(p_load), int(len(a_cost)), out, 65
+    )
+    return out
