@@ -627,8 +627,8 @@ int nzf_sigint_music_newton_cpp(const double* En_re, const double* En_im, int M_
         if (std::fabs(g) < 1e-12) break;
         if (h < 1e-8) h = 1e-8;
         double dt = -g / h;
-        if (dt > 0.08) dt = 0.08;
-        if (dt < -0.08) dt = -0.08;
+        if (dt > 0.035) dt = 0.035;
+        if (dt < -0.035) dt = -0.035;
         th += dt;
     }
     *theta_out = th;
@@ -713,7 +713,7 @@ def solve_sigint_music_newton_cpp(En_cplx, theta_init):
     lib.nzf_sigint_music_newton_cpp(
         np.ascontiguousarray(En_cplx.real, dtype=np.float64),
         np.ascontiguousarray(En_cplx.imag, dtype=np.float64),
-        int(M_ant), int(K_noise), float(theta_init), ctypes.byref(th), 25
+        int(M_ant), int(K_noise), float(theta_init), ctypes.byref(th), 45
     )
     return float(th.value)
 
@@ -723,6 +723,6 @@ def solve_magnav_localize_cpp(dx_s, dy_s, b_meas, xy_init):
     lib.nzf_magnav_localize_cpp(
         np.ascontiguousarray(dx_s, dtype=np.float64), np.ascontiguousarray(dy_s, dtype=np.float64),
         np.ascontiguousarray(b_meas, dtype=np.float64), int(len(dx_s)),
-        np.ascontiguousarray(xy_init, dtype=np.float64), out, 25
+        np.ascontiguousarray(xy_init, dtype=np.float64), out, 45
     )
     return out
