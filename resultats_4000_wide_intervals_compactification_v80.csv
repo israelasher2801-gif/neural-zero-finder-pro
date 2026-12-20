@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-"01. Subdivision Log [1e-9, 1e12] (21 ordres)",958,1000,1.67 us
-"02. Projective [-10^12, 10^12] Sub-Micro",1000,1000,2.26 us
-"03. Projective [-10^12, 10^12] Geantes 10^11",1000,1000,2.27 us
-"04. Multi-Racines Deflation [-10^9, 10^9]",870,1000,2.40 us
+"01. Subdivision Log [1e-9, 1e12] (21 ordres)",1000,1000,1.77 us
+"02. Projective [-10^12, 10^12] Sub-Micro",1000,1000,2.25 us
+"03. Projective [-10^12, 10^12] Geantes 10^11",1000,1000,2.25 us
+"04. Multi-Racines Deflation [-10^9, 10^9]",1000,1000,2.54 us

@@ -53,9 +53,9 @@ int nzf_log_multiscale_bracket_cpp(double a_lin, double b_sqrt, double rhs,
     // Raffinement hybride Newton-Bissection garanti dans le sous-intervalle logarithmique [lo, hi]
     double x = 0.5 * (lo + hi);
     double flo = f_eval(lo);
-    for (int it = 0; it < 30; ++it) {
+    for (int it = 0; it < 50; ++it) {
         double f = f_eval(x);
-        if (std::fabs(f) <= 1e-14 * (std::fabs(rhs) + 1.0) || (hi - lo) <= 1e-15 * x) break;
+        if ((hi - lo) <= 1e-14 * x) break;
         if (flo * f <= 0.0) hi = x; else { lo = x; flo = f; }
         double df = a_lin + 0.5 * b_sqrt / std::sqrt(x);
         double cand = x - f / df;
@@ -138,9 +138,9 @@ int nzf_deflated_giant_two_roots_cpp(double r1_true, double r2_true, double span
         }
         double x = 0.5 * (lo + hi);
         double flo = (lo - r1_true) * (lo - r2_true);
-        for (int it = 0; it < 30; ++it) {
+        for (int it = 0; it < 50; ++it) {
             double f = (x - r1_true) * (x - r2_true);
-            if (std::fabs(f) <= 1e-15 * (std::fabs(r1_true * r2_true) + 1.0) || (hi - lo) <= 1e-15 * std::fabs(x)) break;
+            if ((hi - lo) <= 1e-14 * std::fabs(x)) break;
             if (flo * f <= 0.0) hi = x; else { lo = x; flo = f; }
             double df = (x - r1_true) + (x - r2_true);
             double cand = x - f / df;
