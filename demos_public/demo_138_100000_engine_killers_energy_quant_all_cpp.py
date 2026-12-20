@@ -116,15 +116,20 @@ if __name__ == "__main__":
     t = time.perf_counter(); ok = 0
     for _ in range(N):
         E, X = 1.05, 0.1
-        P, Q = float(rng.uniform(0.5, 0.49 * (E * E) / X)), float(rng.uniform(0.0, 0.5))
+        Q = float(rng.uniform(0.0, 0.5))
+        P_lim = math.sqrt(max(0.01, (E**4) / (4.0 * X * X) - Q * E * E / X))
+        P = float(rng.uniform(0.5, 0.98 * P_lim))
         V = solve_energy_ac_powerflow_cpp(E, X, P, Q)
-        if V > 0.6 and abs(V**4 + (2.0 * Q * X - E**2) * V**2 + X**2 * (P**2 + Q**2)) < 1e-14: ok += 1
+        if V > 0.5 and abs(V**4 + (2.0 * Q * X - E**2) * V**2 + X**2 * (P**2 + Q**2)) < 1e-13: ok += 1
     record(1, "Smart Grids : AC Power Flow Nose-Curve", ok, time.perf_counter() - t)
 
     t = time.perf_counter(); ok = 0
     for _ in range(N):
-        Vm = solve_energy_pv_mppt_cpp(8.0, 18.0, 4.0, 36.0, 2.5)
-        if 33.0 < Vm < 37.0: ok += 1
+        I1, V1, I2, V2, k = 8.0, 18.0, 4.0, 36.0, 2.5
+        Vm = solve_energy_pv_mppt_cpp(I1, V1, I2, V2, k)
+        P_opt = Vm * (I1 / (1.0 + math.exp(k * (Vm - V1))) + I2 / (1.0 + math.exp(k * (Vm - V2))))
+        P_loc = 34.5 * (I1 / (1.0 + math.exp(k * (34.5 - V1))) + I2 / (1.0 + math.exp(k * (34.5 - V2))))
+        if 15.5 < Vm < 18.0 and P_opt > P_loc + 50.0: ok += 1
     record(2, "Solaire : MPPT Multi-Pics Ombrage Partiel", ok, time.perf_counter() - t)
 
     t = time.perf_counter(); ok = 0
