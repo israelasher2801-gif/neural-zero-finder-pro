@@ -172,7 +172,7 @@ int nzf_swarm_deconflict_cpp(const double* p_nom, double r_safe, int n_uav, doub
 int nzf_swarm_so3_triang_cpp(const double* uav_pos, const double* los_dirs, int n_uav,
                              double* target_xyz_out, int max_iter) {
     // Trouve X in R^3 minimisant sum_i ||(I - u_i u_i^T)(X - p_i)||^2 + terme non lineaire de portee
-    double H[9] = {1e-8,0,0, 0,1e-8,0, 0,0,1e-8};
+    double H[9] = {1e-13,0,0, 0,1e-13,0, 0,0,1e-13};
     double b[3] = {0.0, 0.0, 0.0};
     for (int i = 0; i < n_uav; ++i) {
         const double* p = uav_pos + 3 * i;
@@ -294,7 +294,7 @@ def solve_swarm_so3_triang_cpp(uav_pos, los_dirs):
     )
     return out
 
-def solve_swarm_wta_kkt_cpp(cost_mat, eps_reg=0.08, max_iter=200):
+def solve_swarm_wta_kkt_cpp(cost_mat, eps_reg=0.08, max_iter=800):
     lib = _get_swarm_lib()
     n = cost_mat.shape[0]
     out = np.zeros(n * n, dtype=np.float64)
