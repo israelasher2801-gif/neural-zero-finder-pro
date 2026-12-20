@@ -66,7 +66,7 @@ def try_fast_newton_broyden(F, x0, tol=1e-10, max_iter=18):
             fn = np.asarray(F(xn), dtype=np.float64)
             if np.all(np.isfinite(fn)):
                 nr_new = float(np.linalg.norm(fn, ord=np.inf))
-                if nr_new < 0.85 * nr or nr_new <= tol:
+                if nr_new < 2.0 * nr or nr_new <= tol:
                     accepted = True
                     break
             alpha *= 0.25
