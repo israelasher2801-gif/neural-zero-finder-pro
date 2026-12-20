@@ -1197,7 +1197,7 @@ int nzf_imaging_radar_mimo_cpp(const double* sig_re, const double* sig_im, int M
         double det = G00 * G11 - (G01_r * G01_r + G01_i * G01_i) + 1e-10;
         // c = G^-1 b
         double c0_r = (G11 * b0_r - (G01_r * b1_r + G01_i * b1_i)) / det;
-        double c0_i = (G11 * b0_i - (G01_r * b1_i - G01_i * b1_r)) / det;
+        double c0_i = (G11 * b0_i - (G01_r * b1_i + G01_i * b1_r)) / det;
         double c1_r = (-(G01_r * b0_r - G01_i * b0_i) + G00 * b1_r) / det;
         double c1_i = (-(G01_r * b0_i - G01_i * b0_r) + G00 * b1_i) / det;
 
