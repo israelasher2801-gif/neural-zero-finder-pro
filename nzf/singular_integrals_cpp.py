@@ -66,21 +66,24 @@ int nzf_cauchy_pv_integral_zero_cpp(double c_coeff, double k_nl, double rhs, dou
         return pv + k_nl * x * x * x - rhs;
     };
 
-    // Balayage adaptatif sur 60 sous-intervalles de [-0.95, 0.95] pour isoler le changement de signe
-    for (int k = 0; k < 60; ++k) {
-        double a1 = -0.95 + (1.90 * k) / 60.0;
-        double a2 = -0.95 + (1.90 * (k + 1)) / 60.0;
-        if (eval_F(a1) * eval_F(a2) <= 0.0) { lo = a1; hi = a2; break; }
+    // Isolation multi-racines sur [-0.88, 0.88] : selectionne la racine centrale la plus proche de l'origine
+    double best_x = 0.0, best_abs = 1e30;
+    for (int k = 0; k < 88; ++k) {
+        double a1 = -0.88 + (1.76 * k) / 88.0;
+        double a2 = -0.88 + (1.76 * (k + 1)) / 88.0;
+        double f1 = eval_F(a1), f2 = eval_F(a2);
+        if (f1 * f2 <= 0.0) {
+            double l = a1, h = a2, xm = 0.5 * (l + h);
+            for (int it = 0; it < 45; ++it) {
+                xm = 0.5 * (l + h);
+                double fm = eval_F(xm);
+                if (std::fabs(fm) < 1e-14 || (h - l) < 1e-14) break;
+                if (eval_F(l) * fm <= 0.0) h = xm; else l = xm;
+            }
+            if (std::fabs(xm) < best_abs) { best_abs = std::fabs(xm); best_x = xm; }
+        }
     }
-    double x = 0.5 * (lo + hi);
-    for (int it = 0; it < 55; ++it) {
-        double mid = 0.5 * (lo + hi);
-        double fm = eval_F(mid);
-        if (std::fabs(fm) < 1e-13 || (hi - lo) < 1e-14) { x = mid; break; }
-        double flo = eval_F(lo);
-        if (flo * fm <= 0.0) hi = mid; else lo = mid;
-        x = 0.5 * (lo + hi);
-    }
+    double x = best_x;
     *x_out = x;
     return 1;
 }
@@ -116,7 +119,7 @@ int nzf_hadamard_finite_part_zero_cpp(double alpha, double rhs, double* x_out) {
 // Regularisation analytique de Riesz/Hadamard + terme exponentiel raide exp(k*x) = rhs
 int nzf_nonintegrable_tail_zero_cpp(double p_exp, double k_stiff, double rhs, double* x_out) {
     // Partie finie regularisee de int_0^{inf} (1 + x*t)^(-p) dt = 1 / (x * (1 - p))
-    double x = 0.5;
+    double x = 1.35;
     for (int it = 0; it < 55; ++it) {
         double fp_tail = 1.0 / (x * (1.0 - p_exp));
         double f = fp_tail + std::exp(k_stiff * x) - rhs;
