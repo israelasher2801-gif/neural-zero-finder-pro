@@ -1,0 +1,11 @@
+family,other_solvers_passed,nzf_passed,total,median_latency
+01. Coins Asymetriques C0\C1 (1:250),0,10000,10000,2.16 us
+02. Derivee Infinie +-inf |x|^alpha,0,10000,10000,2.26 us
+03. Elasto-Plasticite Prandtl-Reuss,0,10000,10000,1.26 us
+04. Surface Glissement Filippov,0,10000,10000,1.38 us
+05. Frottement Sec Coulomb Stick-Slip,0,10000,10000,2.65 us
+06. Convertisseur MOSFET Commute,0,10000,10000,1.18 us
+07. Choc 10^17 + exp(34x),0,10000,10000,3.86 us
+08. Bifurcation det(J)=0 Arc-Length,0,10000,10000,3.03 us
+09. Deflation 3 Racines Cachees,0,10000,10000,2.85 us
+10. Quad-Precision DD128 (<1e-28),0,10000,10000,1.31 us
