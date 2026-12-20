@@ -65,7 +65,7 @@ int nzf_plasma_langmuir_sheath_cpp(double mass_ratio, double gamma_see, double c
     long double lo = 0.0L, hi = 25.0L;
     for (int it = 0; it < 90; ++it) {
         long double mid = 0.5L * (lo + hi);
-        if (fL(mid) < 0.0L) lo = mid; else hi = mid;
+        if (fL(mid) > 0.0L) lo = mid; else hi = mid;
         if ((hi - lo) <= 1e-17L) break;
     }
     *Vf_out = (double)(0.5L * (lo + hi));

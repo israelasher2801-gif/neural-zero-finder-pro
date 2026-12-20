@@ -1,0 +1,5 @@
+semi_pillar,passed,total,median_latency
+01. 2nm GAA-FET : Potentiel Surface Quantique,5000,5000,16.46 us
+02. Metrologie KLA : Epaisseur Optique High-k,5000,5000,8.19 us
+03. Lithographie EUV 13.5nm : Dose Photoresist,5000,5000,4.29 us
+04. Thermique 2nm : Autochauffage Jonction Tj,5000,5000,4.08 us

@@ -1,5 +1,5 @@
 plasma_pillar,passed,total,median_latency
-01. Plasmas : Equation d'Ionisation de Saha,5000,5000,1.23 us
-02. Fusion Tokamak : Point d'Ignition Lawson,5000,5000,6.47 us
-03. Plasmas : Gaine de Langmuir & Emission SEE,0,5000,2.72 us
-04. Astrophysique : Inversion Corps Noir Planck,5000,5000,3.59 us
+01. Plasmas : Equation d'Ionisation de Saha,5000,5000,1.20 us
+02. Fusion Tokamak : Point d'Ignition Lawson,5000,5000,6.48 us
+03. Plasmas : Gaine de Langmuir & Emission SEE,5000,5000,3.92 us
+04. Astrophysique : Inversion Corps Noir Planck,5000,5000,3.57 us
