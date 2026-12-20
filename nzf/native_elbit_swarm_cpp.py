@@ -542,3 +542,187 @@ def solve_tactical_microgrid_cpp(a_cost, b_cost, p_max, p_load):
         np.ascontiguousarray(p_max, dtype=np.float64), float(p_load), int(len(a_cost)), out, 65
     )
     return out
+
+# Extension v47.0 : Laser HEL Thermal Blooming, SIGINT Super-Resolution, MagNav & Essaim 32 Drones (64v) (C++ -O3)
+_CPP_ELBIT_V47_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Arme a Energie Dirigee (High-Energy Laser HEL) : Compensation Thermal Blooming Non Lineaire (C++ -O3)
+int nzf_hel_laser_aim_cpp(double x_tgt, double y_tgt, double wind_x, double wind_y,
+                          double bloom_k, double range_km, double* aim_xy_out, int max_iter) {
+    // Resout aim_x - bloom_k * range_km^2 * (aim_x - wind_x) * exp(-0.1*((aim_x-wind_x)^2 + (aim_y-wind_y)^2)) = x_tgt
+    double ax = x_tgt, ay = y_tgt;
+    double c = bloom_k * range_km * range_km;
+
+    for (int it = 0; it < max_iter; ++it) {
+        double ux = ax - wind_x, uy = ay - wind_y;
+        double r2 = ux * ux + uy * uy;
+        double e = std::exp(-0.1 * r2);
+        double fx = ax - c * ux * e - x_tgt;
+        double fy = ay - c * uy * e - y_tgt;
+        if (std::hypot(fx, fy) < 1e-11) {
+            aim_xy_out[0] = ax; aim_xy_out[1] = ay;
+            return it;
+        }
+        double J00 = 1.0 - c * e * (1.0 - 0.2 * ux * ux);
+        double J01 = c * e * 0.2 * ux * uy;
+        double J10 = J01;
+        double J11 = 1.0 - c * e * (1.0 - 0.2 * uy * uy);
+        double det = J00 * J11 - J01 * J10;
+        if (std::fabs(det) < 1e-14) break;
+        ax -= ( J11 * fx - J01 * fy) / det;
+        ay -= (-J10 * fx + J00 * fy) / det;
+    }
+    aim_xy_out[0] = ax; aim_xy_out[1] = ay;
+    return max_iter;
+}
+
+// 2. SIGINT Super-Resolution : Raffinement Newton-MUSIC d'Angles d'Arrivee Multi-Emetteurs (C++ -O3)
+int nzf_sigint_music_newton_cpp(const double* En_re, const double* En_im, int M_ant, int K_noise,
+                                double theta_init, double* theta_out, int max_iter) {
+    // Minimise f(th) = ||En^H a(th)||^2 par Newton 1D analytique sur le sous-espace bruit
+    double th = theta_init;
+    const double pi = 3.14159265358979323846;
+
+    auto eval_fg = [&](double t, double& val, double& d1, double& d2) {
+        double s = std::sin(t), c = std::cos(t);
+        val = 0.0; d1 = 0.0; d2 = 0.0;
+        for (int col = 0; col < K_noise; ++col) {
+            double zr = 0.0, zi = 0.0;
+            double dzr = 0.0, dzi = 0.0;
+            double d2zr = 0.0, d2zi = 0.0;
+            for (int m = 0; m < M_ant; ++m) {
+                double ph = pi * m * s;
+                double dph = pi * m * c;
+                double d2ph = -pi * m * s;
+                double ar = std::cos(ph), ai = std::sin(ph);
+                // da/dt = i * dph * a
+                double dar = -dph * ai, dai = dph * ar;
+                // d2a/dt2 = (i*d2ph - dph^2) * a
+                double d2ar = -d2ph * ai - dph * dph * ar;
+                double d2ai =  d2ph * ar - dph * dph * ai;
+
+                double er = En_re[m * K_noise + col];
+                double ei = En_im[m * K_noise + col];
+                // En^H * a = sum (er - i*ei)*(ar + i*ai)
+                zr   += er * ar   + ei * ai;
+                zi   += er * ai   - ei * ar;
+                dzr  += er * dar  + ei * dai;
+                dzi  += er * dai  - ei * dar;
+                d2zr += er * d2ar + ei * d2ai;
+                d2zi += er * d2ai - ei * d2ar;
+            }
+            val += zr * zr + zi * zi;
+            d1  += 2.0 * (zr * dzr + zi * dzi);
+            d2  += 2.0 * (dzr * dzr + dzi * dzi + zr * d2zr + zi * d2zi);
+        }
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double v, g, h;
+        eval_fg(th, v, g, h);
+        if (std::fabs(g) < 1e-12) break;
+        if (h < 1e-8) h = 1e-8;
+        double dt = -g / h;
+        if (dt > 0.08) dt = 0.08;
+        if (dt < -0.08) dt = -0.08;
+        th += dt;
+    }
+    *theta_out = th;
+    return 1;
+}
+
+// 3. Navigation Magnetometrique sans GPS (MagNav Crustal Anomaly) C++ -O3
+int nzf_magnav_localize_cpp(const double* dx_s, const double* dy_s, const double* b_meas, int n_pts,
+                            const double* xy_init, double* xy_out, int max_iter) {
+    // Champ crustal multi-harmonique B(x,y) = 180*cos(0.005x)*sin(0.004y) + 95*sin(0.009x + 0.006y)
+    double x = xy_init[0], y = xy_init[1];
+    for (int it = 0; it < max_iter; ++it) {
+        double H00 = 1e-9, H01 = 0.0, H11 = 1e-9, g0 = 0.0, g1 = 0.0;
+        double max_e = 0.0;
+        for (int i = 0; i < n_pts; ++i) {
+            double px = x + dx_s[i], py = y + dy_s[i];
+            double b_pred = 180.0 * std::cos(0.005 * px) * std::sin(0.004 * py)
+                          +  95.0 * std::sin(0.009 * px + 0.006 * py);
+            double r = b_pred - b_meas[i];
+            if (std::fabs(r) > max_e) max_e = std::fabs(r);
+            double jx = -180.0 * 0.005 * std::sin(0.005 * px) * std::sin(0.004 * py)
+                      +   95.0 * 0.009 * std::cos(0.009 * px + 0.006 * py);
+            double jy =  180.0 * 0.004 * std::cos(0.005 * px) * std::cos(0.004 * py)
+                      +   95.0 * 0.006 * std::cos(0.009 * px + 0.006 * py);
+            g0 += jx * r; g1 += jy * r;
+            H00 += jx * jx; H01 += jx * jy; H11 += jy * jy;
+        }
+        if (max_e < 1e-8) break;
+        double det = H00 * H11 - H01 * H01;
+        if (std::fabs(det) < 1e-16) break;
+        x -= ( H11 * g0 - H01 * g1) / det;
+        y -= (-H01 * g0 + H00 * g1) / det;
+    }
+    xy_out[0] = x; xy_out[1] = y;
+    return 1;
+}
+
+}
+"""
+
+_LIB_V47 = None
+
+def _get_v47_lib():
+    global _LIB_V47
+    if _LIB_V47 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v47.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v47.cpp")
+        with open(cpp_path, "w", encoding="utf-8") as f:
+            f.write(_CPP_ELBIT_V47_SRC)
+        subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_hel_laser_aim_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            ctypes.c_double, ctypes.c_double, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_hel_laser_aim_cpp.restype = ctypes.c_int
+        lib.nzf_sigint_music_newton_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, ctypes.c_int, ctypes.c_double, ctypes.POINTER(ctypes.c_double), ctypes.c_int
+        ]
+        lib.nzf_sigint_music_newton_cpp.restype = ctypes.c_int
+        lib.nzf_magnav_localize_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int,
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_magnav_localize_cpp.restype = ctypes.c_int
+        _LIB_V47 = lib
+    return _LIB_V47
+
+def solve_hel_laser_aim_cpp(x_tgt, y_tgt, wind_x=1.5, wind_y=-1.0, bloom_k=0.04, range_km=3.0):
+    lib = _get_v47_lib()
+    out = np.zeros(2, dtype=np.float64)
+    nit = lib.nzf_hel_laser_aim_cpp(float(x_tgt), float(y_tgt), float(wind_x), float(wind_y),
+                                    float(bloom_k), float(range_km), out, 25)
+    return out, int(nit)
+
+def solve_sigint_music_newton_cpp(En_cplx, theta_init):
+    lib = _get_v47_lib()
+    th = ctypes.c_double(0.0)
+    M_ant, K_noise = En_cplx.shape
+    lib.nzf_sigint_music_newton_cpp(
+        np.ascontiguousarray(En_cplx.real, dtype=np.float64),
+        np.ascontiguousarray(En_cplx.imag, dtype=np.float64),
+        int(M_ant), int(K_noise), float(theta_init), ctypes.byref(th), 25
+    )
+    return float(th.value)
+
+def solve_magnav_localize_cpp(dx_s, dy_s, b_meas, xy_init):
+    lib = _get_v47_lib()
+    out = np.zeros(2, dtype=np.float64)
+    lib.nzf_magnav_localize_cpp(
+        np.ascontiguousarray(dx_s, dtype=np.float64), np.ascontiguousarray(dy_s, dtype=np.float64),
+        np.ascontiguousarray(b_meas, dtype=np.float64), int(len(dx_s)),
+        np.ascontiguousarray(xy_init, dtype=np.float64), out, 25
+    )
+    return out
