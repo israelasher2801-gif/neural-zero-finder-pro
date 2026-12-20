@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+"Subdivision Log [1e-9, 1e12] (21 Ordres)",0,50000,50000,4.95 us
+"Projective [-10^12, +10^12] Sub-Micro 10^-7",0,50000,50000,4.60 us
+"Projective [-10^12, +10^12] Geantes 10^11",0,50000,50000,4.58 us
+"Multi-Racines Deflation [-10^9, +10^9]",0,50000,50000,4.98 us
+Filtre Median Glissant (Spikes +-100),0,50000,50000,4.24 us
+Filtre Homotopique Gaussien + Brut (HF),0,50000,50000,5.37 us
+Filtre Wiener / Derivee Centrale O(4),0,50000,50000,3.85 us
+Tunneling Evasion Minimum Local (Puits),0,50000,50000,3.48 us
+Evasion Point Selle Degenere 2D (Col),0,50000,50000,6.05 us
+Continuation KKT Fischer-Burmeister,0,50000,50000,4.17 us
+Vallee Rosenbrock Ultra-Raide (b=10^5),0,50000,50000,2.71 us
+Peigne Infini Branches tan(x) - c*x = 0,0,50000,50000,3.32 us
+Branche Profonde Lambert W_{-1}(y),0,50000,50000,1.94 us
+Asymptote Oblique & Branchement Riemann,0,49998,50000,5.09 us
+Plateaux Horizontaux & Poles Verticaux,0,50000,50000,5.48 us
+Super-Exponentiel & Kelvin (x* ~ 10^8),0,50000,50000,3.63 us
+DDE Retard d'Etat & Fano (gamma=1e-5),0,50000,50000,5.98 us
+Sauts de Levy & Hadamard Non Integrable,0,50000,50000,5.15 us
+"Dirac delta, Doublets delta' & Filippov",0,50000,50000,4.59 us
+Choc 10^17 Neural-AD & Quad-128 DD128,0,50000,50000,7.46 us
