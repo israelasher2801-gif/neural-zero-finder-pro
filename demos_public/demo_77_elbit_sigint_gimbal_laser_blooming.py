@@ -26,7 +26,7 @@ if __name__ == "__main__":
 
     # 1. SIGINT / ELINT : Geolocalisation passive TDOA + FDOA 3D sous 30 % multi-trajets
     c_light = 299792458.0
-    fc = 9.5e9  # Radar bande X (9.5 GHz)
+    fc = 9.5e9
     rx_pos = np.array([
         [0.0, 0.0, 3500.0], [8000.0, 1200.0, 3800.0], [-6500.0, 7500.0, 3600.0],
         [4500.0, -7000.0, 4100.0], [-7200.0, -5400.0, 3900.0], [11000.0, 6200.0, 4200.0],
@@ -36,7 +36,6 @@ if __name__ == "__main__":
     rx_vel = rng.uniform(-180.0, 180.0, size=(10, 3))
     tx_true = np.array([18500.0, -14200.0, 450.0])
 
-    # Mesures differentielles TDOA (m) et FDOA (Hz) par rapport au recepteur 0
     d0 = float(np.linalg.norm(tx_true - rx_pos[0]))
     u0 = (rx_pos[0] - tx_true) / d0
     f0 = (fc / c_light) * float(np.dot(rx_vel[0], u0))
@@ -71,8 +70,6 @@ if __name__ == "__main__":
     print(f"[1. SIGINT Passive TDOA/FDOA 30% Multipath] err_3D = {err_sigint:.2f} m (sur 23 km portee) | {res_elint['time_ms']:.1f} ms")
 
     # 2. Optronique : Stabilisation Gimbal 3-Axes sur SO(3) sans singularite Gimbal Lock
-    t0_g = time.perf_counter()
-    # Position quasi-zenithale (pitch = 89.2 deg -> zone critique de gimbal lock classique !)
     q_gimbal_true = np.array([0.65, np.deg2rad(89.2), -0.45])
     def fk_gimbal(q):
         return _so3_exp(np.array([0, 0, q[0]])) @ _so3_exp(np.array([0, q[1], 0])) @ _so3_exp(np.array([q[2], 0, 0]))
@@ -80,7 +77,7 @@ if __name__ == "__main__":
     def F_gimbal(q):
         return _so3_log(R_los_target.T @ fk_gimbal(q))
     res_gimb = nzf.solve(F_gimbal, np.array([0.4, np.deg2rad(85.0), -0.2]), tol=1e-12, max_iter=30)
-    err_los = float(np.linalg.norm(_so3_log(R_los_target.T @ fk_gimbal(res_gimb.x)))) * 1e6  # microradians
+    err_los = float(np.linalg.norm(_so3_log(R_los_target.T @ fk_gimbal(res_gimb.x)))) * 1e6
     print(f"[2. Gimbal Optronique SO(3) Zenith 89.2°]  err_LOS = {err_los:.2e} urad | {res_gimb.time_ms:.2f} ms")
 
     # 3. Laser Haute Energie : Couplage Non Lineaire Thermal Blooming (EDP 25x25 = 625 vars)
