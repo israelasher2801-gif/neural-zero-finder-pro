@@ -493,7 +493,6 @@ extern "C" {
 // 1. Acoustic Ray-Tracing Sous-Marin (Profil Thermocline de Munk) C++ -O3
 int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double* theta0_out, int max_iter) {
     // Resolution de l'angle de tir initial theta0 pour atteindre (r_target, z_target)
-    double th = std::atan2(z_target - z_source, r_target);
     const double eps = 1e-6;
     const int n_steps = 120;
     const double dr = r_target / n_steps;
@@ -502,7 +501,6 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
         double z = z_source;
         double dz_dr = std::tan(ang);
         for (int i = 0; i < n_steps; ++i) {
-            // Gradient de celerite acoustique thermocline (profil de Munk simplifie)
             double eta = 2.0 * (z - 350.0) / 350.0;
             double dc_dz = 1.5e-4 * (1.0 - std::exp(-std::fmax(std::fmin(eta, 5.0), -5.0)));
             double d2z = -dc_dz * (1.0 + dz_dr * dz_dr);
@@ -513,6 +511,15 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
         }
         return z - z_target;
     };
+
+    double th_base = std::atan2(z_target - z_source, r_target);
+    double th = th_base;
+    double best_e = 1e18;
+    for (int b = -8; b <= 8; ++b) {
+        double cand = th_base + 0.015 * b;
+        double e = std::fabs(trace_z_err(cand));
+        if (e < best_e) { best_e = e; th = cand; }
+    }
 
     for (int it = 0; it < max_iter; ++it) {
         double f = trace_z_err(th);
