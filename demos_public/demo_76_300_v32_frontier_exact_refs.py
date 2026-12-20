@@ -40,9 +40,9 @@ if __name__ == "__main__":
     theta = np.linspace(-np.pi, np.pi, N_m, endpoint=False)
     dth2 = (2.0 * np.pi / N_m) ** 2
     for k in range(100):
-        delta = float(rng.uniform(2.5, 3.1))
+        delta = float(rng.uniform(2.65, 3.25))
         d2 = float(rng.uniform(0.06, 0.10))
-        fp_amp = float(rng.uniform(1.55, 1.75))
+        fp_amp = float(rng.uniform(1.48, 1.62))
         fp = fp_amp * (1.0 + 0.06 * np.cos(theta))
         def F_lle(psi, delta=delta, d2=d2, fp=fp):
             lap = (np.roll(psi, -1) - 2.0 * psi + np.roll(psi, 1)) / dth2
@@ -100,8 +100,8 @@ if __name__ == "__main__":
                 rn[eid] = float(np.hypot(np.linalg.norm(er)*5.0, np.linalg.norm(et)))
             return rv, rn
 
-        for cs in (24.0, 12.0, 4.0, 1.5, 0.5):
-            for _ in range(4):
+        for cs in (5.5, 2.0, 0.5):
+            for _ in range(7):
                 rv, rn = eval_e(Re, te)
                 we = np.where(rn < cs, (1.0 - (rn / cs)**2)**2, 0.0)
                 wd = np.repeat(we, 6)

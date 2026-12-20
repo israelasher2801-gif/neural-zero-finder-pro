@@ -1,301 +1,301 @@
 case_id,family,nzf_ok,metric_1,metric_2,nzf_ms
-F32_000,01. Solitons Kerr C^128,True,3.39e-14,30.1x,175.54
-F32_001,01. Solitons Kerr C^128,False,1.64e-02,33.5x,1041.11
-F32_002,01. Solitons Kerr C^128,True,7.47e-13,31.4x,298.88
-F32_003,01. Solitons Kerr C^128,True,3.03e-12,28.2x,186.86
-F32_004,01. Solitons Kerr C^128,True,2.43e-13,32.7x,340.50
-F32_005,01. Solitons Kerr C^128,False,3.21e-02,28.3x,1033.32
-F32_006,01. Solitons Kerr C^128,True,1.34e-14,30.6x,286.77
-F32_007,01. Solitons Kerr C^128,True,1.94e-14,29.8x,214.19
-F32_008,01. Solitons Kerr C^128,True,3.12e-11,30.5x,60.58
-F32_009,01. Solitons Kerr C^128,True,2.49e-14,29.3x,227.06
-F32_010,01. Solitons Kerr C^128,False,5.30e-02,28.4x,1014.56
-F32_011,01. Solitons Kerr C^128,True,7.99e-13,28.9x,200.30
-F32_012,01. Solitons Kerr C^128,False,2.37e-02,27.5x,1019.56
-F32_013,01. Solitons Kerr C^128,True,4.65e-14,30.1x,191.79
-F32_014,01. Solitons Kerr C^128,True,1.19e-12,28.9x,171.18
-F32_015,01. Solitons Kerr C^128,True,1.16e-13,32.6x,394.93
-F32_016,01. Solitons Kerr C^128,False,4.42e-02,26.2x,1031.40
-F32_017,01. Solitons Kerr C^128,True,1.53e-14,31.1x,224.57
-F32_018,01. Solitons Kerr C^128,False,3.47e-02,31.8x,1023.76
-F32_019,01. Solitons Kerr C^128,True,1.62e-14,32.2x,285.89
-F32_020,01. Solitons Kerr C^128,False,2.04e-02,31.3x,1031.85
-F32_021,01. Solitons Kerr C^128,True,8.36e-13,28.3x,194.06
-F32_022,01. Solitons Kerr C^128,False,4.08e-02,30.5x,1031.09
-F32_023,01. Solitons Kerr C^128,True,4.87e-14,29.1x,234.33
-F32_024,01. Solitons Kerr C^128,True,1.82e-14,29.1x,163.48
-F32_025,01. Solitons Kerr C^128,False,2.91e-02,28.0x,1030.99
-F32_026,01. Solitons Kerr C^128,False,9.91e-03,25.7x,1032.05
-F32_027,01. Solitons Kerr C^128,True,1.35e-13,30.1x,285.60
-F32_028,01. Solitons Kerr C^128,True,2.31e-14,31.5x,245.34
-F32_029,01. Solitons Kerr C^128,True,1.49e-13,30.3x,275.62
-F32_030,01. Solitons Kerr C^128,False,2.97e-02,28.2x,1030.82
-F32_031,01. Solitons Kerr C^128,True,1.64e-13,27.6x,70.97
-F32_032,01. Solitons Kerr C^128,True,1.96e-14,32.9x,389.51
-F32_033,01. Solitons Kerr C^128,True,9.13e-13,29.9x,327.30
-F32_034,01. Solitons Kerr C^128,True,2.40e-13,26.9x,193.09
-F32_035,01. Solitons Kerr C^128,False,3.39e-02,27.7x,1031.48
-F32_036,01. Solitons Kerr C^128,False,2.63e-02,31.0x,1036.86
-F32_037,01. Solitons Kerr C^128,False,2.60e-02,25.1x,1031.86
-F32_038,01. Solitons Kerr C^128,False,2.29e-02,28.9x,1031.54
-F32_039,01. Solitons Kerr C^128,False,3.16e-02,31.0x,1035.02
-F32_040,01. Solitons Kerr C^128,False,3.39e-02,29.4x,1038.06
-F32_041,01. Solitons Kerr C^128,True,2.82e-13,27.5x,336.60
-F32_042,01. Solitons Kerr C^128,True,2.34e-14,31.8x,244.74
-F32_043,01. Solitons Kerr C^128,True,1.64e-14,31.5x,234.71
-F32_044,01. Solitons Kerr C^128,True,3.25e-11,28.3x,152.68
-F32_045,01. Solitons Kerr C^128,False,3.78e-02,32.3x,1041.62
-F32_046,01. Solitons Kerr C^128,False,1.13e-02,24.9x,1035.80
-F32_047,01. Solitons Kerr C^128,False,1.29e-02,27.4x,1035.80
-F32_048,01. Solitons Kerr C^128,True,1.17e-13,33.4x,304.43
-F32_049,01. Solitons Kerr C^128,False,1.76e-02,33.1x,1032.81
-F32_050,01. Solitons Kerr C^128,True,1.42e-14,31.9x,264.95
-F32_051,01. Solitons Kerr C^128,True,1.24e-14,31.4x,181.66
-F32_052,01. Solitons Kerr C^128,True,1.50e-14,26.9x,236.12
-F32_053,01. Solitons Kerr C^128,True,2.85e-14,30.6x,152.33
-F32_054,01. Solitons Kerr C^128,True,2.31e-14,29.4x,284.04
-F32_055,01. Solitons Kerr C^128,True,4.55e-14,29.6x,273.81
-F32_056,01. Solitons Kerr C^128,True,3.60e-13,26.3x,234.56
-F32_057,01. Solitons Kerr C^128,True,9.00e-13,31.2x,205.13
-F32_058,01. Solitons Kerr C^128,True,3.28e-14,32.9x,338.72
-F32_059,01. Solitons Kerr C^128,True,1.74e-13,26.7x,226.45
-F32_060,01. Solitons Kerr C^128,True,1.80e-12,29.5x,223.71
-F32_061,01. Solitons Kerr C^128,True,2.33e-14,31.1x,256.60
-F32_062,01. Solitons Kerr C^128,True,1.97e-12,29.4x,162.78
-F32_063,01. Solitons Kerr C^128,True,3.24e-11,30.5x,71.36
-F32_064,01. Solitons Kerr C^128,True,1.53e-12,30.7x,216.58
-F32_065,01. Solitons Kerr C^128,False,4.09e-02,30.0x,1029.38
-F32_066,01. Solitons Kerr C^128,False,4.12e-02,29.6x,1027.91
-F32_067,01. Solitons Kerr C^128,False,1.39e-02,30.7x,1023.82
-F32_068,01. Solitons Kerr C^128,False,2.51e-02,30.8x,1028.15
-F32_069,01. Solitons Kerr C^128,True,4.31e-14,26.7x,223.98
-F32_070,01. Solitons Kerr C^128,False,4.99e-02,29.3x,1022.32
-F32_071,01. Solitons Kerr C^128,True,6.35e-14,34.3x,359.44
-F32_072,01. Solitons Kerr C^128,False,3.29e-02,31.4x,1028.75
-F32_073,01. Solitons Kerr C^128,True,2.96e-14,26.9x,185.39
-F32_074,01. Solitons Kerr C^128,False,3.45e-02,30.4x,1028.85
-F32_075,01. Solitons Kerr C^128,False,3.59e-02,29.7x,1028.73
-F32_076,01. Solitons Kerr C^128,False,3.57e-02,25.0x,1028.25
-F32_077,01. Solitons Kerr C^128,True,1.89e-14,31.0x,182.22
-F32_078,01. Solitons Kerr C^128,False,2.54e-02,26.0x,1029.90
-F32_079,01. Solitons Kerr C^128,False,1.73e-02,32.9x,1025.47
-F32_080,01. Solitons Kerr C^128,True,3.06e-11,28.4x,162.55
-F32_081,01. Solitons Kerr C^128,True,1.78e-14,29.7x,213.85
-F32_082,01. Solitons Kerr C^128,False,3.91e-02,29.4x,1026.87
-F32_083,01. Solitons Kerr C^128,False,2.09e-02,28.5x,1029.07
-F32_084,01. Solitons Kerr C^128,True,3.60e-13,32.3x,73.87
-F32_085,01. Solitons Kerr C^128,False,2.76e-02,25.7x,1028.41
-F32_086,01. Solitons Kerr C^128,True,1.67e-14,32.0x,407.77
-F32_087,01. Solitons Kerr C^128,True,2.36e-13,27.7x,226.25
-F32_088,01. Solitons Kerr C^128,True,1.96e-14,30.4x,216.60
-F32_089,01. Solitons Kerr C^128,True,6.15e-13,31.2x,204.50
-F32_090,01. Solitons Kerr C^128,True,1.64e-14,33.2x,309.75
-F32_091,01. Solitons Kerr C^128,False,2.85e-02,30.8x,1035.48
-F32_092,01. Solitons Kerr C^128,True,1.62e-14,31.4x,193.88
-F32_093,01. Solitons Kerr C^128,True,3.34e-14,29.2x,193.63
-F32_094,01. Solitons Kerr C^128,True,3.02e-14,27.4x,212.08
-F32_095,01. Solitons Kerr C^128,True,1.34e-13,30.8x,252.36
-F32_096,01. Solitons Kerr C^128,False,3.64e-02,29.3x,1023.33
-F32_097,01. Solitons Kerr C^128,False,4.67e-02,30.3x,1028.82
-F32_098,01. Solitons Kerr C^128,True,8.84e-13,31.5x,354.92
-F32_099,01. Solitons Kerr C^128,False,3.90e-02,27.9x,1045.66
-F32_100,02. Essaim SE(3)^6 Spoof,True,4.44e-15,66.7% inliers,101.61
-F32_101,02. Essaim SE(3)^6 Spoof,False,1.85e+01,66.7% inliers,109.75
-F32_102,02. Essaim SE(3)^6 Spoof,False,1.12e+01,66.7% inliers,105.55
-F32_103,02. Essaim SE(3)^6 Spoof,False,2.13e+01,66.7% inliers,103.45
-F32_104,02. Essaim SE(3)^6 Spoof,True,3.58e-15,66.7% inliers,98.69
-F32_105,02. Essaim SE(3)^6 Spoof,True,1.82e-15,66.7% inliers,102.83
-F32_106,02. Essaim SE(3)^6 Spoof,False,3.98e+00,66.7% inliers,97.86
-F32_107,02. Essaim SE(3)^6 Spoof,False,7.66e+00,66.7% inliers,96.88
-F32_108,02. Essaim SE(3)^6 Spoof,False,1.25e+01,66.7% inliers,96.19
-F32_109,02. Essaim SE(3)^6 Spoof,False,2.30e+00,66.7% inliers,112.41
-F32_110,02. Essaim SE(3)^6 Spoof,False,1.84e+01,66.7% inliers,108.70
-F32_111,02. Essaim SE(3)^6 Spoof,False,5.63e+00,66.7% inliers,99.60
-F32_112,02. Essaim SE(3)^6 Spoof,False,8.63e+00,66.7% inliers,97.17
-F32_113,02. Essaim SE(3)^6 Spoof,True,5.40e-15,66.7% inliers,96.33
-F32_114,02. Essaim SE(3)^6 Spoof,False,1.72e+01,66.7% inliers,96.75
-F32_115,02. Essaim SE(3)^6 Spoof,True,2.51e-15,66.7% inliers,97.74
-F32_116,02. Essaim SE(3)^6 Spoof,False,2.39e+01,66.7% inliers,98.32
-F32_117,02. Essaim SE(3)^6 Spoof,False,1.69e+01,66.7% inliers,97.24
-F32_118,02. Essaim SE(3)^6 Spoof,False,1.45e+01,66.7% inliers,97.23
-F32_119,02. Essaim SE(3)^6 Spoof,True,3.80e-15,66.7% inliers,96.89
-F32_120,02. Essaim SE(3)^6 Spoof,True,3.35e-15,66.7% inliers,97.72
-F32_121,02. Essaim SE(3)^6 Spoof,False,1.75e+01,66.7% inliers,98.67
-F32_122,02. Essaim SE(3)^6 Spoof,False,1.52e+01,66.7% inliers,97.18
-F32_123,02. Essaim SE(3)^6 Spoof,False,1.82e+01,66.7% inliers,97.34
-F32_124,02. Essaim SE(3)^6 Spoof,True,5.40e-15,66.7% inliers,96.61
-F32_125,02. Essaim SE(3)^6 Spoof,True,7.79e-15,66.7% inliers,96.99
-F32_126,02. Essaim SE(3)^6 Spoof,True,3.22e-15,66.7% inliers,97.95
-F32_127,02. Essaim SE(3)^6 Spoof,True,3.56e-15,66.7% inliers,97.10
-F32_128,02. Essaim SE(3)^6 Spoof,False,1.78e+01,66.7% inliers,97.07
-F32_129,02. Essaim SE(3)^6 Spoof,False,9.29e+00,66.7% inliers,97.31
-F32_130,02. Essaim SE(3)^6 Spoof,False,1.91e+01,66.7% inliers,97.00
-F32_131,02. Essaim SE(3)^6 Spoof,False,2.00e+01,66.7% inliers,96.96
-F32_132,02. Essaim SE(3)^6 Spoof,False,9.19e+00,66.7% inliers,97.31
-F32_133,02. Essaim SE(3)^6 Spoof,False,1.18e+01,66.7% inliers,97.36
-F32_134,02. Essaim SE(3)^6 Spoof,False,2.01e+01,66.7% inliers,97.28
-F32_135,02. Essaim SE(3)^6 Spoof,False,1.30e+01,66.7% inliers,96.79
-F32_136,02. Essaim SE(3)^6 Spoof,False,1.93e+01,66.7% inliers,97.64
-F32_137,02. Essaim SE(3)^6 Spoof,False,1.75e+01,66.7% inliers,98.18
-F32_138,02. Essaim SE(3)^6 Spoof,True,4.80e-15,66.7% inliers,97.29
-F32_139,02. Essaim SE(3)^6 Spoof,False,3.10e-01,66.7% inliers,96.98
-F32_140,02. Essaim SE(3)^6 Spoof,False,3.10e-01,66.7% inliers,97.02
-F32_141,02. Essaim SE(3)^6 Spoof,True,3.58e-15,66.7% inliers,97.23
-F32_142,02. Essaim SE(3)^6 Spoof,True,2.52e-15,66.7% inliers,98.06
-F32_143,02. Essaim SE(3)^6 Spoof,False,8.01e-01,66.7% inliers,97.23
-F32_144,02. Essaim SE(3)^6 Spoof,False,5.66e+00,66.7% inliers,96.80
-F32_145,02. Essaim SE(3)^6 Spoof,False,1.05e+01,66.7% inliers,97.00
-F32_146,02. Essaim SE(3)^6 Spoof,True,2.22e-15,66.7% inliers,96.90
-F32_147,02. Essaim SE(3)^6 Spoof,False,6.45e-01,66.7% inliers,97.50
-F32_148,02. Essaim SE(3)^6 Spoof,True,5.48e-15,66.7% inliers,97.44
-F32_149,02. Essaim SE(3)^6 Spoof,True,3.20e-15,66.7% inliers,97.67
-F32_150,02. Essaim SE(3)^6 Spoof,False,1.64e+01,66.7% inliers,96.82
-F32_151,02. Essaim SE(3)^6 Spoof,False,1.58e+01,66.7% inliers,97.39
-F32_152,02. Essaim SE(3)^6 Spoof,False,2.38e+01,66.7% inliers,96.84
-F32_153,02. Essaim SE(3)^6 Spoof,False,5.51e-01,66.7% inliers,97.70
-F32_154,02. Essaim SE(3)^6 Spoof,False,7.54e+00,66.7% inliers,97.89
-F32_155,02. Essaim SE(3)^6 Spoof,False,2.29e+01,66.7% inliers,97.19
-F32_156,02. Essaim SE(3)^6 Spoof,True,6.99e-15,66.7% inliers,97.01
-F32_157,02. Essaim SE(3)^6 Spoof,False,1.89e+01,66.7% inliers,97.12
-F32_158,02. Essaim SE(3)^6 Spoof,True,4.00e-15,66.7% inliers,96.96
-F32_159,02. Essaim SE(3)^6 Spoof,False,1.68e+01,66.7% inliers,98.18
-F32_160,02. Essaim SE(3)^6 Spoof,False,1.81e+01,66.7% inliers,97.70
-F32_161,02. Essaim SE(3)^6 Spoof,True,1.39e-14,66.7% inliers,97.76
-F32_162,02. Essaim SE(3)^6 Spoof,False,2.17e+01,66.7% inliers,97.21
-F32_163,02. Essaim SE(3)^6 Spoof,False,1.21e+00,66.7% inliers,97.27
-F32_164,02. Essaim SE(3)^6 Spoof,False,1.09e+01,66.7% inliers,97.98
-F32_165,02. Essaim SE(3)^6 Spoof,False,1.98e+01,66.7% inliers,97.19
-F32_166,02. Essaim SE(3)^6 Spoof,False,2.91e+01,66.7% inliers,97.19
-F32_167,02. Essaim SE(3)^6 Spoof,True,3.58e-15,66.7% inliers,97.52
-F32_168,02. Essaim SE(3)^6 Spoof,False,2.05e+01,66.7% inliers,97.76
-F32_169,02. Essaim SE(3)^6 Spoof,False,1.66e+01,66.7% inliers,97.21
-F32_170,02. Essaim SE(3)^6 Spoof,False,1.08e+01,66.7% inliers,98.11
-F32_171,02. Essaim SE(3)^6 Spoof,False,8.28e+00,66.7% inliers,97.99
-F32_172,02. Essaim SE(3)^6 Spoof,False,5.25e-01,66.7% inliers,97.33
-F32_173,02. Essaim SE(3)^6 Spoof,True,6.41e-15,66.7% inliers,97.26
-F32_174,02. Essaim SE(3)^6 Spoof,False,1.96e+01,66.7% inliers,97.64
-F32_175,02. Essaim SE(3)^6 Spoof,False,2.29e+01,66.7% inliers,99.14
-F32_176,02. Essaim SE(3)^6 Spoof,False,9.18e+00,66.7% inliers,98.41
-F32_177,02. Essaim SE(3)^6 Spoof,True,3.70e-15,66.7% inliers,98.32
-F32_178,02. Essaim SE(3)^6 Spoof,False,1.43e+01,66.7% inliers,98.98
-F32_179,02. Essaim SE(3)^6 Spoof,True,2.06e-15,66.7% inliers,96.99
-F32_180,02. Essaim SE(3)^6 Spoof,False,3.43e+00,66.7% inliers,97.35
-F32_181,02. Essaim SE(3)^6 Spoof,False,1.72e+01,66.7% inliers,98.72
-F32_182,02. Essaim SE(3)^6 Spoof,True,1.68e-14,66.7% inliers,97.33
-F32_183,02. Essaim SE(3)^6 Spoof,False,2.01e+01,66.7% inliers,97.10
-F32_184,02. Essaim SE(3)^6 Spoof,False,2.11e+01,66.7% inliers,97.65
-F32_185,02. Essaim SE(3)^6 Spoof,False,2.35e+00,66.7% inliers,97.18
-F32_186,02. Essaim SE(3)^6 Spoof,False,9.00e+00,66.7% inliers,97.62
-F32_187,02. Essaim SE(3)^6 Spoof,True,1.03e-14,66.7% inliers,96.96
-F32_188,02. Essaim SE(3)^6 Spoof,False,4.22e+00,66.7% inliers,97.09
-F32_189,02. Essaim SE(3)^6 Spoof,False,1.07e+01,66.7% inliers,97.55
-F32_190,02. Essaim SE(3)^6 Spoof,False,4.96e+00,66.7% inliers,97.18
-F32_191,02. Essaim SE(3)^6 Spoof,False,4.49e-01,66.7% inliers,97.25
-F32_192,02. Essaim SE(3)^6 Spoof,False,1.25e+01,66.7% inliers,96.92
-F32_193,02. Essaim SE(3)^6 Spoof,True,2.66e-15,66.7% inliers,96.85
-F32_194,02. Essaim SE(3)^6 Spoof,False,1.48e+01,66.7% inliers,97.72
-F32_195,02. Essaim SE(3)^6 Spoof,False,2.56e+00,66.7% inliers,96.95
-F32_196,02. Essaim SE(3)^6 Spoof,False,3.83e+00,66.7% inliers,97.45
-F32_197,02. Essaim SE(3)^6 Spoof,False,1.69e+01,66.7% inliers,97.71
-F32_198,02. Essaim SE(3)^6 Spoof,False,1.64e+01,66.7% inliers,96.83
-F32_199,02. Essaim SE(3)^6 Spoof,False,8.67e+00,66.7% inliers,97.33
-F32_200,03. IRM Quantique C^144,True,1.48e-10,corr=99.49%,325.48
-F32_201,03. IRM Quantique C^144,True,6.24e-10,corr=99.32%,200.95
-F32_202,03. IRM Quantique C^144,True,8.71e-12,corr=99.82%,229.87
-F32_203,03. IRM Quantique C^144,True,3.14e-13,corr=99.33%,374.99
-F32_204,03. IRM Quantique C^144,True,3.63e-12,corr=99.40%,288.28
-F32_205,03. IRM Quantique C^144,True,1.30e-10,corr=99.42%,173.24
-F32_206,03. IRM Quantique C^144,True,5.55e-11,corr=99.55%,315.66
-F32_207,03. IRM Quantique C^144,True,3.72e-12,corr=99.28%,288.28
-F32_208,03. IRM Quantique C^144,True,4.32e-09,corr=99.43%,372.43
-F32_209,03. IRM Quantique C^144,True,8.17e-13,corr=99.67%,203.53
-F32_210,03. IRM Quantique C^144,True,1.31e-11,corr=99.60%,289.18
-F32_211,03. IRM Quantique C^144,True,2.58e-09,corr=99.70%,288.32
-F32_212,03. IRM Quantique C^144,True,2.45e-14,corr=99.78%,345.89
-F32_213,03. IRM Quantique C^144,True,9.01e-15,corr=99.70%,259.32
-F32_214,03. IRM Quantique C^144,True,6.52e-09,corr=99.54%,317.60
-F32_215,03. IRM Quantique C^144,True,3.25e-12,corr=99.66%,437.20
-F32_216,03. IRM Quantique C^144,True,4.44e-09,corr=99.75%,176.71
-F32_217,03. IRM Quantique C^144,True,1.97e-10,corr=99.81%,317.40
-F32_218,03. IRM Quantique C^144,True,1.16e-11,corr=99.93%,201.46
-F32_219,03. IRM Quantique C^144,True,1.27e-14,corr=99.76%,461.65
-F32_220,03. IRM Quantique C^144,True,1.61e-14,corr=99.63%,258.84
-F32_221,03. IRM Quantique C^144,True,5.08e-13,corr=98.48%,318.30
-F32_222,03. IRM Quantique C^144,True,5.32e-10,corr=99.68%,202.78
-F32_223,03. IRM Quantique C^144,True,3.15e-10,corr=99.68%,346.35
-F32_224,03. IRM Quantique C^144,True,2.66e-10,corr=97.93%,230.06
-F32_225,03. IRM Quantique C^144,True,1.69e-14,corr=99.68%,231.09
-F32_226,03. IRM Quantique C^144,True,7.70e-12,corr=99.26%,288.42
-F32_227,03. IRM Quantique C^144,True,9.38e-10,corr=98.13%,260.24
-F32_228,03. IRM Quantique C^144,True,1.98e-09,corr=99.83%,203.79
-F32_229,03. IRM Quantique C^144,True,1.67e-11,corr=99.59%,259.18
-F32_230,03. IRM Quantique C^144,True,2.99e-11,corr=98.97%,400.94
-F32_231,03. IRM Quantique C^144,True,1.05e-09,corr=98.82%,340.68
-F32_232,03. IRM Quantique C^144,True,7.49e-12,corr=99.35%,201.67
-F32_233,03. IRM Quantique C^144,True,5.74e-09,corr=99.82%,397.27
-F32_234,03. IRM Quantique C^144,True,2.30e-09,corr=99.32%,375.51
-F32_235,03. IRM Quantique C^144,True,4.17e-13,corr=99.71%,369.17
-F32_236,03. IRM Quantique C^144,True,1.22e-09,corr=98.98%,230.38
-F32_237,03. IRM Quantique C^144,True,2.28e-09,corr=99.80%,284.05
-F32_238,03. IRM Quantique C^144,True,4.43e-11,corr=99.82%,284.80
-F32_239,03. IRM Quantique C^144,True,3.52e-11,corr=98.96%,283.28
-F32_240,03. IRM Quantique C^144,True,1.53e-11,corr=99.63%,340.83
-F32_241,03. IRM Quantique C^144,True,6.41e-15,corr=99.46%,255.36
-F32_242,03. IRM Quantique C^144,True,4.51e-10,corr=99.77%,284.92
-F32_243,03. IRM Quantique C^144,True,1.50e-11,corr=98.05%,228.26
-F32_244,03. IRM Quantique C^144,True,6.28e-09,corr=99.71%,370.20
-F32_245,03. IRM Quantique C^144,True,2.12e-09,corr=99.82%,227.34
-F32_246,03. IRM Quantique C^144,True,5.97e-10,corr=99.77%,228.44
-F32_247,03. IRM Quantique C^144,True,9.13e-10,corr=99.75%,370.66
-F32_248,03. IRM Quantique C^144,True,1.68e-09,corr=99.01%,285.00
-F32_249,03. IRM Quantique C^144,True,1.60e-13,corr=99.67%,427.46
-F32_250,03. IRM Quantique C^144,True,7.19e-09,corr=99.47%,313.20
-F32_251,03. IRM Quantique C^144,True,1.68e-10,corr=99.14%,200.41
-F32_252,03. IRM Quantique C^144,True,5.01e-10,corr=99.78%,228.19
-F32_253,03. IRM Quantique C^144,True,2.18e-13,corr=99.57%,171.43
-F32_254,03. IRM Quantique C^144,True,1.13e-14,corr=99.72%,311.88
-F32_255,03. IRM Quantique C^144,True,1.72e-12,corr=99.48%,259.61
-F32_256,03. IRM Quantique C^144,True,7.35e-10,corr=99.56%,286.12
-F32_257,03. IRM Quantique C^144,True,6.68e-14,corr=99.55%,286.15
-F32_258,03. IRM Quantique C^144,True,1.51e-10,corr=99.57%,288.25
-F32_259,03. IRM Quantique C^144,True,2.92e-10,corr=99.81%,283.15
-F32_260,03. IRM Quantique C^144,True,1.48e-14,corr=99.40%,289.20
-F32_261,03. IRM Quantique C^144,True,1.62e-12,corr=99.42%,255.25
-F32_262,03. IRM Quantique C^144,True,3.04e-09,corr=99.43%,269.13
-F32_263,03. IRM Quantique C^144,True,3.85e-12,corr=99.87%,284.34
-F32_264,03. IRM Quantique C^144,True,5.61e-10,corr=99.72%,207.53
-F32_265,03. IRM Quantique C^144,True,2.88e-09,corr=99.67%,314.10
-F32_266,03. IRM Quantique C^144,True,6.32e-13,corr=98.91%,397.52
-F32_267,03. IRM Quantique C^144,True,2.96e-14,corr=99.61%,257.26
-F32_268,03. IRM Quantique C^144,True,7.50e-14,corr=98.93%,202.14
-F32_269,03. IRM Quantique C^144,True,4.85e-10,corr=99.79%,256.07
-F32_270,03. IRM Quantique C^144,True,2.38e-09,corr=99.56%,285.43
-F32_271,03. IRM Quantique C^144,True,2.40e-09,corr=99.03%,256.46
-F32_272,03. IRM Quantique C^144,True,4.99e-13,corr=99.59%,400.15
-F32_273,03. IRM Quantique C^144,True,5.05e-13,corr=99.72%,258.22
-F32_274,03. IRM Quantique C^144,True,2.07e-12,corr=99.74%,170.54
-F32_275,03. IRM Quantique C^144,True,5.18e-15,corr=99.37%,318.27
-F32_276,03. IRM Quantique C^144,True,1.53e-12,corr=99.76%,257.04
-F32_277,03. IRM Quantique C^144,True,2.02e-13,corr=99.82%,256.92
-F32_278,03. IRM Quantique C^144,True,3.48e-09,corr=99.41%,201.41
-F32_279,03. IRM Quantique C^144,True,1.81e-12,corr=99.77%,341.34
-F32_280,03. IRM Quantique C^144,True,7.42e-12,corr=99.30%,288.19
-F32_281,03. IRM Quantique C^144,True,4.16e-11,corr=99.68%,287.39
-F32_282,03. IRM Quantique C^144,True,7.87e-10,corr=99.71%,318.94
-F32_283,03. IRM Quantique C^144,True,5.44e-09,corr=99.77%,172.60
-F32_284,03. IRM Quantique C^144,True,1.85e-13,corr=99.86%,287.76
-F32_285,03. IRM Quantique C^144,True,2.72e-13,corr=99.47%,199.41
-F32_286,03. IRM Quantique C^144,True,3.70e-12,corr=99.50%,200.59
-F32_287,03. IRM Quantique C^144,True,3.05e-09,corr=99.21%,256.71
-F32_288,03. IRM Quantique C^144,True,1.22e-14,corr=99.26%,257.83
-F32_289,03. IRM Quantique C^144,True,8.39e-11,corr=98.34%,350.15
-F32_290,03. IRM Quantique C^144,True,3.77e-10,corr=99.07%,342.47
-F32_291,03. IRM Quantique C^144,True,9.76e-10,corr=99.41%,313.71
-F32_292,03. IRM Quantique C^144,True,3.20e-14,corr=99.21%,286.67
-F32_293,03. IRM Quantique C^144,True,9.67e-12,corr=99.37%,312.73
-F32_294,03. IRM Quantique C^144,True,5.20e-13,corr=97.97%,373.52
-F32_295,03. IRM Quantique C^144,True,8.97e-10,corr=98.98%,373.16
-F32_296,03. IRM Quantique C^144,True,8.65e-10,corr=99.67%,485.79
-F32_297,03. IRM Quantique C^144,True,4.67e-12,corr=99.41%,231.32
-F32_298,03. IRM Quantique C^144,True,1.48e-14,corr=99.17%,256.03
-F32_299,03. IRM Quantique C^144,True,2.71e-09,corr=99.70%,229.42
+F32_000,01. Solitons Kerr C^128,False,3.56e-02,27.2x,1023.10
+F32_001,01. Solitons Kerr C^128,False,5.19e-02,31.3x,1025.59
+F32_002,01. Solitons Kerr C^128,False,4.22e-02,29.9x,1027.28
+F32_003,01. Solitons Kerr C^128,False,4.17e-02,26.1x,1024.88
+F32_004,01. Solitons Kerr C^128,False,4.65e-02,31.4x,1025.23
+F32_005,01. Solitons Kerr C^128,False,5.37e-01,24.4x,1068.32
+F32_006,01. Solitons Kerr C^128,False,4.19e-02,28.7x,1032.47
+F32_007,01. Solitons Kerr C^128,False,2.93e-02,25.9x,1024.75
+F32_008,01. Solitons Kerr C^128,False,1.66e-01,30.7x,1070.36
+F32_009,01. Solitons Kerr C^128,False,2.64e-02,25.6x,1036.30
+F32_010,01. Solitons Kerr C^128,False,1.03e+00,27.9x,1055.78
+F32_011,01. Solitons Kerr C^128,False,3.88e-02,26.7x,1015.20
+F32_012,01. Solitons Kerr C^128,False,5.25e-02,26.0x,1023.22
+F32_013,01. Solitons Kerr C^128,False,4.31e-02,28.9x,1026.40
+F32_014,01. Solitons Kerr C^128,False,3.89e-02,26.3x,1021.84
+F32_015,01. Solitons Kerr C^128,False,5.33e-02,31.0x,1021.33
+F32_016,01. Solitons Kerr C^128,False,4.26e-01,22.3x,1060.01
+F32_017,01. Solitons Kerr C^128,False,2.27e-02,26.5x,1019.80
+F32_018,01. Solitons Kerr C^128,False,7.32e-01,27.0x,1058.47
+F32_019,01. Solitons Kerr C^128,False,4.07e-02,30.4x,1017.58
+F32_020,01. Solitons Kerr C^128,False,5.06e-02,29.5x,1019.11
+F32_021,01. Solitons Kerr C^128,False,3.50e-02,24.6x,1022.44
+F32_022,01. Solitons Kerr C^128,False,7.63e-01,26.3x,1060.36
+F32_023,01. Solitons Kerr C^128,False,4.36e-02,27.1x,1028.10
+F32_024,01. Solitons Kerr C^128,False,3.76e-02,25.7x,1030.54
+F32_025,01. Solitons Kerr C^128,False,5.37e-02,26.0x,1126.68
+F32_026,01. Solitons Kerr C^128,False,4.77e-02,25.0x,1086.89
+F32_027,01. Solitons Kerr C^128,False,4.20e-02,28.1x,1029.69
+F32_028,01. Solitons Kerr C^128,False,3.47e-02,28.4x,1037.35
+F32_029,01. Solitons Kerr C^128,False,4.12e-02,27.9x,1033.66
+F32_030,01. Solitons Kerr C^128,True,9.77e-15,26.6x,71.10
+F32_031,01. Solitons Kerr C^128,False,1.60e-01,28.1x,1061.97
+F32_032,01. Solitons Kerr C^128,False,4.70e-02,31.3x,1022.04
+F32_033,01. Solitons Kerr C^128,False,4.47e-02,28.0x,1031.34
+F32_034,01. Solitons Kerr C^128,False,4.35e-02,25.1x,1025.93
+F32_035,01. Solitons Kerr C^128,True,2.31e-14,26.1x,71.24
+F32_036,01. Solitons Kerr C^128,True,2.67e-14,28.9x,71.29
+F32_037,01. Solitons Kerr C^128,False,4.88e-02,24.1x,1028.87
+F32_038,01. Solitons Kerr C^128,False,4.71e-02,26.9x,1027.18
+F32_039,01. Solitons Kerr C^128,False,5.22e-02,27.8x,1024.60
+F32_040,01. Solitons Kerr C^128,False,5.83e-01,25.7x,1061.99
+F32_041,01. Solitons Kerr C^128,False,4.68e-02,26.1x,1035.89
+F32_042,01. Solitons Kerr C^128,False,3.53e-02,28.5x,1027.70
+F32_043,01. Solitons Kerr C^128,False,2.34e-02,27.5x,1033.63
+F32_044,01. Solitons Kerr C^128,False,2.62e-02,25.1x,1025.61
+F32_045,01. Solitons Kerr C^128,False,7.94e-01,27.7x,1067.94
+F32_046,01. Solitons Kerr C^128,False,4.87e-02,24.2x,1029.85
+F32_047,01. Solitons Kerr C^128,False,4.88e-02,26.0x,1037.78
+F32_048,01. Solitons Kerr C^128,False,4.01e-02,32.0x,1032.31
+F32_049,01. Solitons Kerr C^128,False,5.28e-02,30.7x,1034.20
+F32_050,01. Solitons Kerr C^128,False,3.83e-02,29.1x,1025.36
+F32_051,01. Solitons Kerr C^128,True,1.00e-13,26.9x,305.95
+F32_052,01. Solitons Kerr C^128,False,4.15e-02,24.6x,1029.67
+F32_053,01. Solitons Kerr C^128,False,2.36e-02,26.1x,1033.74
+F32_054,01. Solitons Kerr C^128,False,4.55e-02,27.6x,1031.86
+F32_055,01. Solitons Kerr C^128,False,4.35e-02,27.5x,1027.63
+F32_056,01. Solitons Kerr C^128,False,3.82e-02,24.2x,1031.49
+F32_057,01. Solitons Kerr C^128,False,3.13e-02,28.2x,1028.44
+F32_058,01. Solitons Kerr C^128,False,4.88e-02,31.2x,1058.95
+F32_059,01. Solitons Kerr C^128,False,4.71e-02,24.8x,1121.24
+F32_060,01. Solitons Kerr C^128,False,4.14e-02,27.6x,1078.41
+F32_061,01. Solitons Kerr C^128,False,3.72e-02,28.4x,1086.58
+F32_062,01. Solitons Kerr C^128,False,3.66e-02,26.5x,1097.50
+F32_063,01. Solitons Kerr C^128,True,4.55e-11,29.1x,64.45
+F32_064,01. Solitons Kerr C^128,False,3.40e-02,27.7x,1052.27
+F32_065,01. Solitons Kerr C^128,False,7.91e-01,25.8x,1081.98
+F32_066,01. Solitons Kerr C^128,False,6.85e-01,25.7x,1084.86
+F32_067,01. Solitons Kerr C^128,False,5.20e-02,29.2x,1044.84
+F32_068,01. Solitons Kerr C^128,True,6.16e-12,28.8x,60.92
+F32_069,01. Solitons Kerr C^128,False,3.76e-02,23.5x,1040.26
+F32_070,01. Solitons Kerr C^128,False,1.28e+00,28.7x,1072.06
+F32_071,01. Solitons Kerr C^128,False,4.89e-02,32.6x,1041.21
+F32_072,01. Solitons Kerr C^128,False,8.13e-02,25.8x,1040.53
+F32_073,01. Solitons Kerr C^128,False,4.42e-02,24.8x,1035.50
+F32_074,01. Solitons Kerr C^128,True,2.52e-14,28.4x,71.35
+F32_075,01. Solitons Kerr C^128,False,6.25e-02,26.3x,1037.27
+F32_076,01. Solitons Kerr C^128,False,5.77e-02,23.5x,1045.33
+F32_077,01. Solitons Kerr C^128,False,3.81e-02,28.4x,1036.41
+F32_078,01. Solitons Kerr C^128,False,4.66e-02,25.3x,1037.38
+F32_079,01. Solitons Kerr C^128,False,4.96e-02,31.2x,1040.69
+F32_080,01. Solitons Kerr C^128,False,4.22e-02,26.2x,1038.40
+F32_081,01. Solitons Kerr C^128,False,2.45e-02,25.9x,1046.45
+F32_082,01. Solitons Kerr C^128,False,8.46e-01,26.6x,1074.93
+F32_083,01. Solitons Kerr C^128,True,1.93e-14,27.2x,72.15
+F32_084,01. Solitons Kerr C^128,True,3.97e-13,30.9x,62.25
+F32_085,01. Solitons Kerr C^128,False,5.63e-02,25.2x,1043.58
+F32_086,01. Solitons Kerr C^128,False,4.68e-02,30.4x,1040.90
+F32_087,01. Solitons Kerr C^128,False,3.48e-02,24.0x,1039.35
+F32_088,01. Solitons Kerr C^128,False,2.01e-02,26.2x,1042.81
+F32_089,01. Solitons Kerr C^128,False,3.16e-02,28.2x,1041.90
+F32_090,01. Solitons Kerr C^128,False,4.00e-02,31.7x,1040.82
+F32_091,01. Solitons Kerr C^128,False,5.73e-02,27.5x,1038.57
+F32_092,01. Solitons Kerr C^128,False,3.84e-02,28.5x,1035.03
+F32_093,01. Solitons Kerr C^128,False,3.04e-02,25.8x,1050.11
+F32_094,01. Solitons Kerr C^128,True,1.45e-14,26.1x,82.87
+F32_095,01. Solitons Kerr C^128,False,3.94e-02,28.1x,1042.86
+F32_096,01. Solitons Kerr C^128,True,6.88e-13,27.3x,62.84
+F32_097,01. Solitons Kerr C^128,False,1.22e+00,27.5x,1097.79
+F32_098,01. Solitons Kerr C^128,False,4.61e-02,29.8x,1045.78
+F32_099,01. Solitons Kerr C^128,True,5.21e-12,26.0x,61.81
+F32_100,02. Essaim SE(3)^6 Spoof,True,6.28e-15,66.7% inliers,103.11
+F32_101,02. Essaim SE(3)^6 Spoof,False,7.08e+00,66.7% inliers,102.66
+F32_102,02. Essaim SE(3)^6 Spoof,True,7.49e-15,66.7% inliers,101.62
+F32_103,02. Essaim SE(3)^6 Spoof,False,6.03e+00,66.7% inliers,101.98
+F32_104,02. Essaim SE(3)^6 Spoof,False,6.62e+00,66.7% inliers,101.92
+F32_105,02. Essaim SE(3)^6 Spoof,False,6.34e+00,66.7% inliers,102.62
+F32_106,02. Essaim SE(3)^6 Spoof,False,6.17e+00,66.7% inliers,101.77
+F32_107,02. Essaim SE(3)^6 Spoof,True,6.94e-15,66.7% inliers,101.16
+F32_108,02. Essaim SE(3)^6 Spoof,False,6.41e+00,66.7% inliers,101.99
+F32_109,02. Essaim SE(3)^6 Spoof,True,6.42e-15,66.7% inliers,102.17
+F32_110,02. Essaim SE(3)^6 Spoof,False,6.13e+00,66.7% inliers,102.01
+F32_111,02. Essaim SE(3)^6 Spoof,False,6.89e+00,66.7% inliers,102.04
+F32_112,02. Essaim SE(3)^6 Spoof,True,4.35e-15,66.7% inliers,102.26
+F32_113,02. Essaim SE(3)^6 Spoof,False,6.65e+00,66.7% inliers,102.50
+F32_114,02. Essaim SE(3)^6 Spoof,False,5.36e+00,66.7% inliers,101.77
+F32_115,02. Essaim SE(3)^6 Spoof,False,6.20e+00,66.7% inliers,102.77
+F32_116,02. Essaim SE(3)^6 Spoof,False,6.05e+00,66.7% inliers,101.49
+F32_117,02. Essaim SE(3)^6 Spoof,False,5.95e+00,66.7% inliers,101.58
+F32_118,02. Essaim SE(3)^6 Spoof,False,5.83e+00,66.7% inliers,101.50
+F32_119,02. Essaim SE(3)^6 Spoof,False,6.54e+00,66.7% inliers,102.32
+F32_120,02. Essaim SE(3)^6 Spoof,True,3.32e-15,66.7% inliers,102.82
+F32_121,02. Essaim SE(3)^6 Spoof,False,6.32e+00,66.7% inliers,103.14
+F32_122,02. Essaim SE(3)^6 Spoof,False,7.49e+00,66.7% inliers,102.84
+F32_123,02. Essaim SE(3)^6 Spoof,True,6.03e-15,66.7% inliers,102.08
+F32_124,02. Essaim SE(3)^6 Spoof,True,1.99e-15,66.7% inliers,101.45
+F32_125,02. Essaim SE(3)^6 Spoof,False,7.01e+00,66.7% inliers,102.08
+F32_126,02. Essaim SE(3)^6 Spoof,False,7.43e+00,66.7% inliers,103.10
+F32_127,02. Essaim SE(3)^6 Spoof,True,4.07e-15,66.7% inliers,102.39
+F32_128,02. Essaim SE(3)^6 Spoof,True,3.61e-15,66.7% inliers,101.95
+F32_129,02. Essaim SE(3)^6 Spoof,False,6.49e+00,66.7% inliers,101.79
+F32_130,02. Essaim SE(3)^6 Spoof,False,8.21e+00,66.7% inliers,101.69
+F32_131,02. Essaim SE(3)^6 Spoof,False,5.58e+00,66.7% inliers,102.16
+F32_132,02. Essaim SE(3)^6 Spoof,False,6.39e+00,66.7% inliers,101.69
+F32_133,02. Essaim SE(3)^6 Spoof,True,3.55e-15,66.7% inliers,101.86
+F32_134,02. Essaim SE(3)^6 Spoof,False,5.62e+00,66.7% inliers,101.64
+F32_135,02. Essaim SE(3)^6 Spoof,False,7.92e+00,66.7% inliers,101.88
+F32_136,02. Essaim SE(3)^6 Spoof,True,4.55e-15,66.7% inliers,102.43
+F32_137,02. Essaim SE(3)^6 Spoof,True,3.27e-15,66.7% inliers,101.35
+F32_138,02. Essaim SE(3)^6 Spoof,False,6.78e+00,66.7% inliers,102.28
+F32_139,02. Essaim SE(3)^6 Spoof,True,2.84e-15,66.7% inliers,101.88
+F32_140,02. Essaim SE(3)^6 Spoof,False,6.37e+00,66.7% inliers,102.43
+F32_141,02. Essaim SE(3)^6 Spoof,True,3.55e-15,66.7% inliers,102.17
+F32_142,02. Essaim SE(3)^6 Spoof,False,5.21e+00,66.7% inliers,103.06
+F32_143,02. Essaim SE(3)^6 Spoof,True,7.73e-15,66.7% inliers,102.13
+F32_144,02. Essaim SE(3)^6 Spoof,False,6.39e+00,66.7% inliers,102.56
+F32_145,02. Essaim SE(3)^6 Spoof,True,2.51e-15,66.7% inliers,101.98
+F32_146,02. Essaim SE(3)^6 Spoof,False,5.58e+00,66.7% inliers,103.11
+F32_147,02. Essaim SE(3)^6 Spoof,False,6.79e+00,66.7% inliers,102.13
+F32_148,02. Essaim SE(3)^6 Spoof,False,6.69e+00,66.7% inliers,102.73
+F32_149,02. Essaim SE(3)^6 Spoof,False,6.40e+00,66.7% inliers,103.11
+F32_150,02. Essaim SE(3)^6 Spoof,True,3.77e-15,66.7% inliers,102.34
+F32_151,02. Essaim SE(3)^6 Spoof,False,6.64e+00,66.7% inliers,101.80
+F32_152,02. Essaim SE(3)^6 Spoof,True,6.10e-15,66.7% inliers,102.78
+F32_153,02. Essaim SE(3)^6 Spoof,True,5.33e-15,66.7% inliers,102.25
+F32_154,02. Essaim SE(3)^6 Spoof,True,8.06e-15,66.7% inliers,101.07
+F32_155,02. Essaim SE(3)^6 Spoof,False,7.81e+00,66.7% inliers,101.02
+F32_156,02. Essaim SE(3)^6 Spoof,True,4.07e-15,66.7% inliers,101.47
+F32_157,02. Essaim SE(3)^6 Spoof,True,1.84e-15,66.7% inliers,102.97
+F32_158,02. Essaim SE(3)^6 Spoof,True,1.99e-15,66.7% inliers,101.34
+F32_159,02. Essaim SE(3)^6 Spoof,False,7.63e+00,66.7% inliers,101.25
+F32_160,02. Essaim SE(3)^6 Spoof,False,5.72e+00,66.7% inliers,101.52
+F32_161,02. Essaim SE(3)^6 Spoof,False,7.23e+00,66.7% inliers,101.23
+F32_162,02. Essaim SE(3)^6 Spoof,False,6.75e+00,66.7% inliers,102.25
+F32_163,02. Essaim SE(3)^6 Spoof,True,2.66e-15,66.7% inliers,102.02
+F32_164,02. Essaim SE(3)^6 Spoof,True,3.66e-15,66.7% inliers,101.36
+F32_165,02. Essaim SE(3)^6 Spoof,False,7.42e+00,66.7% inliers,101.66
+F32_166,02. Essaim SE(3)^6 Spoof,False,6.15e+00,66.7% inliers,102.95
+F32_167,02. Essaim SE(3)^6 Spoof,True,5.69e-15,66.7% inliers,102.87
+F32_168,02. Essaim SE(3)^6 Spoof,True,3.85e-15,66.7% inliers,101.10
+F32_169,02. Essaim SE(3)^6 Spoof,False,6.70e+00,66.7% inliers,101.83
+F32_170,02. Essaim SE(3)^6 Spoof,False,7.90e+00,66.7% inliers,102.05
+F32_171,02. Essaim SE(3)^6 Spoof,False,6.12e+00,66.7% inliers,102.29
+F32_172,02. Essaim SE(3)^6 Spoof,True,2.16e-15,66.7% inliers,102.54
+F32_173,02. Essaim SE(3)^6 Spoof,False,6.73e+00,66.7% inliers,101.70
+F32_174,02. Essaim SE(3)^6 Spoof,True,3.61e-15,66.7% inliers,101.69
+F32_175,02. Essaim SE(3)^6 Spoof,False,5.35e+00,66.7% inliers,101.85
+F32_176,02. Essaim SE(3)^6 Spoof,True,3.97e-15,66.7% inliers,102.17
+F32_177,02. Essaim SE(3)^6 Spoof,True,2.77e-15,66.7% inliers,101.14
+F32_178,02. Essaim SE(3)^6 Spoof,True,5.25e-15,66.7% inliers,101.29
+F32_179,02. Essaim SE(3)^6 Spoof,True,3.66e-15,66.7% inliers,101.91
+F32_180,02. Essaim SE(3)^6 Spoof,False,6.59e+00,66.7% inliers,101.27
+F32_181,02. Essaim SE(3)^6 Spoof,True,6.47e-15,66.7% inliers,101.45
+F32_182,02. Essaim SE(3)^6 Spoof,True,9.10e-15,66.7% inliers,102.06
+F32_183,02. Essaim SE(3)^6 Spoof,False,6.18e+00,66.7% inliers,102.22
+F32_184,02. Essaim SE(3)^6 Spoof,False,5.84e+00,66.7% inliers,101.55
+F32_185,02. Essaim SE(3)^6 Spoof,False,6.54e+00,66.7% inliers,107.49
+F32_186,02. Essaim SE(3)^6 Spoof,True,3.32e-15,66.7% inliers,101.61
+F32_187,02. Essaim SE(3)^6 Spoof,True,7.34e-15,66.7% inliers,102.33
+F32_188,02. Essaim SE(3)^6 Spoof,False,7.69e+00,66.7% inliers,102.56
+F32_189,02. Essaim SE(3)^6 Spoof,True,1.88e-15,66.7% inliers,105.38
+F32_190,02. Essaim SE(3)^6 Spoof,True,2.22e-15,66.7% inliers,101.47
+F32_191,02. Essaim SE(3)^6 Spoof,False,6.55e+00,66.7% inliers,101.83
+F32_192,02. Essaim SE(3)^6 Spoof,True,5.69e-15,66.7% inliers,101.16
+F32_193,02. Essaim SE(3)^6 Spoof,True,3.62e-15,66.7% inliers,102.56
+F32_194,02. Essaim SE(3)^6 Spoof,True,3.59e-15,66.7% inliers,101.12
+F32_195,02. Essaim SE(3)^6 Spoof,True,1.78e-15,66.7% inliers,102.86
+F32_196,02. Essaim SE(3)^6 Spoof,False,6.43e+00,66.7% inliers,101.30
+F32_197,02. Essaim SE(3)^6 Spoof,False,6.63e+00,66.7% inliers,101.97
+F32_198,02. Essaim SE(3)^6 Spoof,True,3.79e-15,66.7% inliers,102.27
+F32_199,02. Essaim SE(3)^6 Spoof,False,6.06e+00,66.7% inliers,101.82
+F32_200,03. IRM Quantique C^144,True,1.48e-10,corr=99.49%,327.93
+F32_201,03. IRM Quantique C^144,True,6.24e-10,corr=99.32%,201.66
+F32_202,03. IRM Quantique C^144,True,8.71e-12,corr=99.82%,229.85
+F32_203,03. IRM Quantique C^144,True,3.14e-13,corr=99.33%,377.71
+F32_204,03. IRM Quantique C^144,True,3.63e-12,corr=99.40%,288.50
+F32_205,03. IRM Quantique C^144,True,1.30e-10,corr=99.42%,173.04
+F32_206,03. IRM Quantique C^144,True,5.55e-11,corr=99.55%,313.56
+F32_207,03. IRM Quantique C^144,True,3.72e-12,corr=99.28%,286.90
+F32_208,03. IRM Quantique C^144,True,4.32e-09,corr=99.43%,373.84
+F32_209,03. IRM Quantique C^144,True,8.17e-13,corr=99.67%,204.37
+F32_210,03. IRM Quantique C^144,True,1.31e-11,corr=99.60%,285.39
+F32_211,03. IRM Quantique C^144,True,2.58e-09,corr=99.70%,289.16
+F32_212,03. IRM Quantique C^144,True,2.45e-14,corr=99.78%,343.41
+F32_213,03. IRM Quantique C^144,True,9.01e-15,corr=99.70%,257.90
+F32_214,03. IRM Quantique C^144,True,6.52e-09,corr=99.54%,316.67
+F32_215,03. IRM Quantique C^144,True,3.25e-12,corr=99.66%,436.03
+F32_216,03. IRM Quantique C^144,True,4.44e-09,corr=99.75%,176.46
+F32_217,03. IRM Quantique C^144,True,1.97e-10,corr=99.81%,315.71
+F32_218,03. IRM Quantique C^144,True,1.16e-11,corr=99.93%,204.36
+F32_219,03. IRM Quantique C^144,True,1.27e-14,corr=99.76%,459.52
+F32_220,03. IRM Quantique C^144,True,1.61e-14,corr=99.63%,259.73
+F32_221,03. IRM Quantique C^144,True,5.08e-13,corr=98.48%,314.24
+F32_222,03. IRM Quantique C^144,True,5.32e-10,corr=99.68%,199.79
+F32_223,03. IRM Quantique C^144,True,3.15e-10,corr=99.68%,344.15
+F32_224,03. IRM Quantique C^144,True,2.66e-10,corr=97.93%,228.70
+F32_225,03. IRM Quantique C^144,True,1.69e-14,corr=99.68%,228.85
+F32_226,03. IRM Quantique C^144,True,7.70e-12,corr=99.26%,286.54
+F32_227,03. IRM Quantique C^144,True,9.38e-10,corr=98.13%,259.96
+F32_228,03. IRM Quantique C^144,True,1.98e-09,corr=99.83%,205.10
+F32_229,03. IRM Quantique C^144,True,1.67e-11,corr=99.59%,259.00
+F32_230,03. IRM Quantique C^144,True,2.99e-11,corr=98.97%,403.18
+F32_231,03. IRM Quantique C^144,True,1.05e-09,corr=98.82%,342.28
+F32_232,03. IRM Quantique C^144,True,7.49e-12,corr=99.35%,203.11
+F32_233,03. IRM Quantique C^144,True,5.74e-09,corr=99.82%,400.13
+F32_234,03. IRM Quantique C^144,True,2.30e-09,corr=99.32%,379.66
+F32_235,03. IRM Quantique C^144,True,4.17e-13,corr=99.71%,372.65
+F32_236,03. IRM Quantique C^144,True,1.22e-09,corr=98.98%,232.50
+F32_237,03. IRM Quantique C^144,True,2.28e-09,corr=99.80%,285.06
+F32_238,03. IRM Quantique C^144,True,4.43e-11,corr=99.82%,289.58
+F32_239,03. IRM Quantique C^144,True,3.52e-11,corr=98.96%,286.95
+F32_240,03. IRM Quantique C^144,True,1.53e-11,corr=99.63%,343.87
+F32_241,03. IRM Quantique C^144,True,6.41e-15,corr=99.46%,259.16
+F32_242,03. IRM Quantique C^144,True,4.51e-10,corr=99.77%,286.21
+F32_243,03. IRM Quantique C^144,True,1.50e-11,corr=98.05%,229.49
+F32_244,03. IRM Quantique C^144,True,6.28e-09,corr=99.71%,371.72
+F32_245,03. IRM Quantique C^144,True,2.12e-09,corr=99.82%,230.51
+F32_246,03. IRM Quantique C^144,True,5.97e-10,corr=99.77%,228.85
+F32_247,03. IRM Quantique C^144,True,9.13e-10,corr=99.75%,371.10
+F32_248,03. IRM Quantique C^144,True,1.68e-09,corr=99.01%,286.04
+F32_249,03. IRM Quantique C^144,True,1.60e-13,corr=99.67%,430.00
+F32_250,03. IRM Quantique C^144,True,7.19e-09,corr=99.47%,316.74
+F32_251,03. IRM Quantique C^144,True,1.68e-10,corr=99.14%,201.32
+F32_252,03. IRM Quantique C^144,True,5.01e-10,corr=99.78%,234.52
+F32_253,03. IRM Quantique C^144,True,2.18e-13,corr=99.57%,175.37
+F32_254,03. IRM Quantique C^144,True,1.13e-14,corr=99.72%,319.87
+F32_255,03. IRM Quantique C^144,True,1.72e-12,corr=99.48%,265.45
+F32_256,03. IRM Quantique C^144,True,7.35e-10,corr=99.56%,292.44
+F32_257,03. IRM Quantique C^144,True,6.68e-14,corr=99.55%,289.52
+F32_258,03. IRM Quantique C^144,True,1.51e-10,corr=99.57%,291.68
+F32_259,03. IRM Quantique C^144,True,2.92e-10,corr=99.81%,292.07
+F32_260,03. IRM Quantique C^144,True,1.48e-14,corr=99.40%,293.33
+F32_261,03. IRM Quantique C^144,True,1.62e-12,corr=99.42%,261.74
+F32_262,03. IRM Quantique C^144,True,3.04e-09,corr=99.43%,263.16
+F32_263,03. IRM Quantique C^144,True,3.85e-12,corr=99.87%,292.49
+F32_264,03. IRM Quantique C^144,True,5.61e-10,corr=99.72%,207.09
+F32_265,03. IRM Quantique C^144,True,2.88e-09,corr=99.67%,319.50
+F32_266,03. IRM Quantique C^144,True,6.32e-13,corr=98.91%,407.44
+F32_267,03. IRM Quantique C^144,True,2.96e-14,corr=99.61%,263.07
+F32_268,03. IRM Quantique C^144,True,7.50e-14,corr=98.93%,206.60
+F32_269,03. IRM Quantique C^144,True,4.85e-10,corr=99.79%,263.30
+F32_270,03. IRM Quantique C^144,True,2.38e-09,corr=99.56%,292.28
+F32_271,03. IRM Quantique C^144,True,2.40e-09,corr=99.03%,263.44
+F32_272,03. IRM Quantique C^144,True,4.99e-13,corr=99.59%,406.46
+F32_273,03. IRM Quantique C^144,True,5.05e-13,corr=99.72%,263.79
+F32_274,03. IRM Quantique C^144,True,2.07e-12,corr=99.74%,174.35
+F32_275,03. IRM Quantique C^144,True,5.18e-15,corr=99.37%,323.64
+F32_276,03. IRM Quantique C^144,True,1.53e-12,corr=99.76%,262.35
+F32_277,03. IRM Quantique C^144,True,2.02e-13,corr=99.82%,263.93
+F32_278,03. IRM Quantique C^144,True,3.48e-09,corr=99.41%,204.39
+F32_279,03. IRM Quantique C^144,True,1.81e-12,corr=99.77%,350.28
+F32_280,03. IRM Quantique C^144,True,7.42e-12,corr=99.30%,291.55
+F32_281,03. IRM Quantique C^144,True,4.16e-11,corr=99.68%,292.36
+F32_282,03. IRM Quantique C^144,True,7.87e-10,corr=99.71%,324.08
+F32_283,03. IRM Quantique C^144,True,5.44e-09,corr=99.77%,177.31
+F32_284,03. IRM Quantique C^144,True,1.85e-13,corr=99.86%,291.91
+F32_285,03. IRM Quantique C^144,True,2.72e-13,corr=99.47%,205.00
+F32_286,03. IRM Quantique C^144,True,3.70e-12,corr=99.50%,203.15
+F32_287,03. IRM Quantique C^144,True,3.05e-09,corr=99.21%,264.52
+F32_288,03. IRM Quantique C^144,True,1.22e-14,corr=99.26%,261.40
+F32_289,03. IRM Quantique C^144,True,8.39e-11,corr=98.34%,350.85
+F32_290,03. IRM Quantique C^144,True,3.77e-10,corr=99.07%,348.92
+F32_291,03. IRM Quantique C^144,True,9.76e-10,corr=99.41%,321.49
+F32_292,03. IRM Quantique C^144,True,3.20e-14,corr=99.21%,294.86
+F32_293,03. IRM Quantique C^144,True,9.67e-12,corr=99.37%,323.20
+F32_294,03. IRM Quantique C^144,True,5.20e-13,corr=97.97%,387.20
+F32_295,03. IRM Quantique C^144,True,8.97e-10,corr=98.98%,374.31
+F32_296,03. IRM Quantique C^144,True,8.65e-10,corr=99.67%,485.35
+F32_297,03. IRM Quantique C^144,True,4.67e-12,corr=99.41%,232.69
+F32_298,03. IRM Quantique C^144,True,1.48e-14,corr=99.17%,259.68
+F32_299,03. IRM Quantique C^144,True,2.71e-09,corr=99.70%,229.08
