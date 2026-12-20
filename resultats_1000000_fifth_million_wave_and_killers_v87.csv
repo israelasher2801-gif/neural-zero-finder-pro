@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+Ondes Sismiques/CND : Dispersion Rayleigh,0,50000,50000,7.21 us
+Ultrasons Medicaux HIFU : Choc Fubini,0,50000,50000,15.50 us
+Antennes Phased Array AESA : Null-Steering,0,50000,50000,4.36 us
+Plasmonique & Metasurfaces : Resonance SPP,0,50000,50000,6.03 us
+Photonique/Radar : Doublet 10^-8 dans 10^8,0,50000,50000,3.73 us
+Aeroelasticite : Doublet Asym. Exp 10^-7,0,50000,50000,19.65 us
+Spectroscopie : Triplet 10^-6 dans 10^6,0,50000,50000,4.72 us
+TCAD & Arrhenius : Jauge Log 34-40 Ordres,0,50000,50000,3.72 us
+Plasmas/Radiatif : Puissance p=15 (80-bit),0,50000,50000,16.22 us
+"Astrophysique : Log [1e-9, 1e12] (21 Ordres)",0,50000,50000,5.13 us
+Navigation Inertielle : Projective +-10^12,0,50000,50000,4.69 us
+"Acoustique/Cavites : Deflation [-10^9, +10^9]",0,50000,50000,4.92 us
+Capteurs/LiDAR : Filtre Median Spikes +-100,0,50000,50000,4.30 us
+Guerre Electronique RF : Homotopie Gauss HF,0,50000,50000,5.47 us
+Robotique/Auto : Wiener & Derivee O(4),0,50000,50000,3.87 us
+Energie/Flambage : Tunneling & Point Selle,0,50000,50000,9.25 us
+Smart Grids & Chimie : KKT & Rosenbrock 10^5,0,50000,50000,3.46 us
+Fibres Optiques & Thermo : tan(x) & Lambert,0,50000,50000,5.79 us
+"Geophysique & Telecoms : Riemann, DDE, Fano",0,49999,50000,13.32 us
+"Finance/Quant/Defense : Levy, Dirac, DD128",0,50000,50000,24.80 us
