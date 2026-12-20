@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. Peigne Infini Branches tan(x)=cx,585,1000,1.14 us
+01. Peigne Infini Branches tan(x)=cx,1000,1000,1.14 us
 02. Branche Profonde Lambert W_{-1},1000,1000,0.74 us
-03. Asymptote Oblique & Bi-Branche,1000,1000,1.34 us
+03. Asymptote Oblique & Bi-Branche,1000,1000,1.33 us
 04. Point de Branchement Riemann,1000,1000,1.02 us

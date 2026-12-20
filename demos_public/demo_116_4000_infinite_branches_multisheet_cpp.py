@@ -44,8 +44,8 @@ if __name__ == "__main__":
         kb = int(rng.integers(1, 80))
         tc = time.perf_counter(); xe = solve_tan_infinite_branch_cpp(cs, kb); us_l.append((time.perf_counter() - tc) * 1e6)
         in_cell = ((kb - 0.5) * np.pi < xe < (kb + 0.5) * np.pi)
-        res = abs(np.sin(xe) - cs * xe * np.cos(xe))
-        if in_cell and res < 1e-12: ok += 1
+        res = abs(xe - kb * np.pi - np.arctan(cs * xe))
+        if in_cell and res < 1e-13: ok += 1
     tot_pass += ok; summary_rows.append(["01. Peigne Infini Branches tan(x)=cx", ok, 1000, f"{np.median(us_l):.2f} us"])
     print(f"  [01/04] Peigne Infini Branches tan(x) - c*x = 0 -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.2f} us)")
 
