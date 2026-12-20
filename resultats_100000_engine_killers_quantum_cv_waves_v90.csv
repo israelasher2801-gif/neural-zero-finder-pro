@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+Quantique : Impulsion Transmon Rabi+Kerr,0,5000,5000,47.45 us
+Cryogenie 10 mK : Thermometrie Mott VRH,0,5000,5000,2.87 us
+Pieges a Ions : Verrouillage Laser PDH,0,5000,5000,4.80 us
+VQE / QAOA : Evasion Plateau Sterile 10^-14,0,5000,5000,18.00 us
+CV : De-distorsion Fisheye Kannala 110 deg,0,4998,5000,50.99 us
+CV : Triangulation Stereo Cauchy Anti-Outlier,0,5000,5000,3.62 us
+CV : Sphere Tracing SDF 3D Arete Vive C0,0,5000,5000,3.23 us
+CV : Calibration Photometrique HDR 12 Ordres,0,4864,5000,5.89 us
+Robotique : Cinematique Inverse Singuliere,0,5000,5000,51.07 us
+Drones/Auto : NMPC Sature KKT & CBF Obstacle,0,5000,5000,5.94 us
+Ondes Sismiques Rayleigh & Choc HIFU Fubini,0,5000,5000,53.51 us
+Antennes Phased Array AESA & Plasmonique SPP,0,5000,5000,5.28 us
+"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,67.92 us
+Jauge Log Bi-Signe : Contraste 34-40 Ordres,0,5000,5000,57.40 us
+"Grands Intervalles [-10^12, +10^12] & Log 21d",0,5000,5000,56.64 us
+Filtres Phase Nulle : Median +-100 & Gauss HF,0,5000,5000,45.35 us
+Tunneling : Evasion Min Local & Point Selle 2D,0,5000,5000,36.91 us
+KKT Fischer-Burmeister & Rosenbrock b=10^5,0,5000,5000,3.67 us
+Branches Infinies tan(x)-cx=0 & Lambert W_-1,0,5000,5000,31.70 us
+"DDE, Fano 10^-5, Choc 10^17 & Quad-128 DD128",0,5000,5000,84.16 us
