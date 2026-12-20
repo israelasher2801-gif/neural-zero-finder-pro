@@ -22,7 +22,7 @@ extern "C" {
 // Uniformisation exacte sans pole : sin(x) - c * x * cos(x) = 0 dans ((k - 0.4999)*pi, (k + 0.4999)*pi)
 int nzf_tan_infinite_branch_cpp(double c_slope, int k_branch, double* x_out) {
     const double PI = 3.14159265358979323846;
-    double lo = k_branch * PI;
+    double lo = (k_branch + 1e-8) * PI;
     double hi = (k_branch + 0.499999) * PI;
     // Sur chaque cellule, f_u(x) = sin(x) - c * x * cos(x) change strictement de signe de (-1)^k a (-1)^(k+1)
     double flo = std::sin(lo) - c_slope * lo * std::cos(lo);
