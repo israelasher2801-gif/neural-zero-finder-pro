@@ -88,7 +88,7 @@ if __name__ == "__main__":
         a_ev = np.array([rng.uniform(-40, 40), rng.uniform(-195, 195), rng.uniform(-140, 140)])
         t_imp = float(rng.uniform(4.5, 13.5))
         tc = time.perf_counter()
-        tg_h, ph_h = solve_hypersonic_intercept_cpp(p0, v0, float(rng.uniform(1.8, 3.2)), p0 * 0.65, 3400.0); v_int = np.array([tg_h, ph_h[0], ph_h[1]]) if tg_h > 0 else np.array([np.nan])
+        tg_h, ph_h = solve_hypersonic_intercept_cpp(p0, v0, float(rng.uniform(1.8, 3.2)), np.array([p0[0]*0.65, p0[1]*0.65, 0.0]), 3400.0); v_int = np.array([tg_h, ph_h[0], ph_h[1]]) if tg_h > 0 else np.array([np.nan])
         us_l.append((time.perf_counter() - tc) * 1e6)
         if np.all(np.isfinite(v_int)) and np.linalg.norm(v_int) < 12000.0: ok += 1
     tot_pass += ok
