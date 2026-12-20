@@ -6,3 +6,4 @@ __pycache__/
 tmp_*.png
 .venv/
 venv/
+private_release/
