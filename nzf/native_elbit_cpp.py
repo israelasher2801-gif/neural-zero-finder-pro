@@ -893,3 +893,169 @@ def solve_eccm_waterfill_cpp(noise_jam: np.ndarray, p_total: float, max_iter: in
         int(len(noise_jam)), p_alloc, int(max_iter)
     )
     return p_alloc, int(nit)
+
+# Extension v42.0 : Ravitaillement en Vol AAR, Protection Active APS Iron Fist & Calibration IR SCD (C++ -O3)
+_CPP_ELBIT_V42_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Ravitaillement en Vol Automatique AAR : Guidage relatif sous effet de sillage non lineaire (C++ -O3)
+int nzf_aar_docking_cpp(double dx0, double dy0, double vx0, double vy0,
+                        double bow_strength, double tf, double* u_ctrl, int max_iter) {
+    // Trouve l'acceleration constante (ux, uy) compensant la repulsion aerodynamique bow_strength * exp(-r^2)
+    double ux = 0.0, uy = 0.0;
+    const double eps = 1e-6;
+    const int n_steps = 40;
+    const double dt = tf / n_steps;
+
+    auto terminal_err = [&](double ax_c, double ay_c, double err[2]) {
+        double x = dx0, y = dy0, vx = vx0, vy = vy0;
+        for (int s = 0; s < n_steps; ++s) {
+            double r2 = x * x + y * y;
+            double f_bow = bow_strength * std::exp(-0.25 * r2);
+            double ax = ax_c - f_bow * (x / (std::sqrt(r2) + 0.5));
+            double ay = ay_c - 0.5 * f_bow * (y / (std::sqrt(r2) + 0.5));
+            vx += ax * dt; vy += ay * dt;
+            x += vx * dt; y += vy * dt;
+        }
+        err[0] = x;
+        err[1] = y;
+    };
+
+    double e0[2];
+    for (int it = 0; it < max_iter; ++it) {
+        terminal_err(ux, uy, e0);
+        if (std::hypot(e0[0], e0[1]) < 1e-8) {
+            u_ctrl[0] = ux; u_ctrl[1] = uy;
+            return it;
+        }
+        double ex[2], ey[2];
+        terminal_err(ux + eps, uy, ex);
+        terminal_err(ux, uy + eps, ey);
+        double J00 = (ex[0] - e0[0]) / eps, J01 = (ey[0] - e0[0]) / eps;
+        double J10 = (ex[1] - e0[1]) / eps, J11 = (ey[1] - e0[1]) / eps;
+        double det = J00 * J11 - J01 * J10;
+        if (std::fabs(det) < 1e-18) break;
+        ux -= ( J11 * e0[0] - J01 * e0[1]) / det;
+        uy -= (-J10 * e0[0] + J00 * e0[1]) / det;
+    }
+    u_ctrl[0] = ux; u_ctrl[1] = uy;
+    return max_iter;
+}
+
+// 2. Protection Active Blindes APS (Iron Fist) : Declenchement contre-mesure hyper-rapide (C++ -O3)
+int nzf_aps_ironfist_cpp(const double* p_threat, const double* v_threat, double drag_k,
+                         double v_cm, double r_kill, double* t_fire_out, double* az_el_out, int max_iter) {
+    // Resout ||p_threat(t)|| = r_kill + v_cm * t ou p_threat(t) = p0 + v0 * (1 - exp(-k*t))/k
+    double r0 = std::sqrt(p_threat[0]*p_threat[0] + p_threat[1]*p_threat[1] + p_threat[2]*p_threat[2]);
+    double v0 = std::sqrt(v_threat[0]*v_threat[0] + v_threat[1]*v_threat[1] + v_threat[2]*v_threat[2]) + 1e-6;
+    double t = std::fmax((r0 - r_kill) / (v0 + v_cm), 0.005);
+    const double eps = 1e-7;
+
+    auto f_gap = [&](double tau) {
+        double scale = (drag_k > 1e-8) ? ((1.0 - std::exp(-drag_k * tau)) / drag_k) : tau;
+        double px = p_threat[0] + v_threat[0] * scale;
+        double py = p_threat[1] + v_threat[1] * scale;
+        double pz = p_threat[2] + v_threat[2] * scale;
+        return std::sqrt(px*px + py*py + pz*pz) - (r_kill + v_cm * tau);
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double f = f_gap(t);
+        if (std::fabs(f) < 1e-8) break;
+        double df = (f_gap(t + eps) - f) / eps;
+        if (std::fabs(df) < 1e-12) break;
+        double dt = -f / df;
+        if (t + dt < 0.001) dt = -0.5 * t;
+        t += dt;
+    }
+    double scale = (drag_k > 1e-8) ? ((1.0 - std::exp(-drag_k * t)) / drag_k) : t;
+    double ix = p_threat[0] + v_threat[0] * scale;
+    double iy = p_threat[1] + v_threat[1] * scale;
+    double iz = p_threat[2] + v_threat[2] * scale;
+    *t_fire_out = t;
+    az_el_out[0] = std::atan2(iy, ix);
+    az_el_out[1] = std::atan2(iz, std::hypot(ix, iy) + 1e-9);
+    return 1;
+}
+
+// 3. Calibration Radiometrique Non Lineaire Detecteurs IR Refroidis (SCD NUC) C++ -O3
+int nzf_ir_nuc_inverse_cpp(double y_adu, double g1, double g2, double g3, double offset,
+                           double* flux_out, int max_iter) {
+    // Inverse y_adu = offset + g1*Phi + g2*Phi^2 + g3*(1 - exp(-2.5*Phi))
+    double phi = std::fmax((y_adu - offset) / (g1 + 1e-6), 0.0);
+    for (int it = 0; it < max_iter; ++it) {
+        double e_term = std::exp(-2.5 * phi);
+        double f = offset + g1 * phi + g2 * phi * phi + g3 * (1.0 - e_term) - y_adu;
+        if (std::fabs(f) < 1e-12) {
+            *flux_out = phi;
+            return it;
+        }
+        double df = g1 + 2.0 * g2 * phi + 2.5 * g3 * e_term;
+        if (std::fabs(df) < 1e-12) break;
+        phi -= f / df;
+        if (phi < 0.0) phi = 0.0;
+    }
+    *flux_out = phi;
+    return max_iter;
+}
+
+}
+"""
+
+_LIB_ELBIT_V42 = None
+
+def _get_elbit_v42_lib():
+    global _LIB_ELBIT_V42
+    if _LIB_ELBIT_V42 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v42.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v42.cpp")
+        if not os.path.exists(so_path):
+            with open(cpp_path, "w", encoding="utf-8") as f:
+                f.write(_CPP_ELBIT_V42_SRC)
+            subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_aar_docking_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            ctypes.c_double, ctypes.c_double, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_aar_docking_cpp.restype = ctypes.c_int
+        lib.nzf_aps_ironfist_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            ctypes.POINTER(ctypes.c_double), np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_aps_ironfist_cpp.restype = ctypes.c_int
+        lib.nzf_ir_nuc_inverse_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            ctypes.POINTER(ctypes.c_double), ctypes.c_int
+        ]
+        lib.nzf_ir_nuc_inverse_cpp.restype = ctypes.c_int
+        _LIB_ELBIT_V42 = lib
+    return _LIB_ELBIT_V42
+
+def solve_aar_docking_cpp(dx0, dy0, vx0, vy0, bow_strength=2.5, tf=6.0, max_iter=25):
+    lib = _get_elbit_v42_lib()
+    u = np.zeros(2, dtype=np.float64)
+    nit = lib.nzf_aar_docking_cpp(float(dx0), float(dy0), float(vx0), float(vy0),
+                                  float(bow_strength), float(tf), u, int(max_iter))
+    return u, int(nit)
+
+def solve_aps_ironfist_cpp(p_threat, v_threat, drag_k=0.15, v_cm=250.0, r_kill=8.0, max_iter=25):
+    lib = _get_elbit_v42_lib()
+    tf = ctypes.c_double(0.0)
+    az_el = np.zeros(2, dtype=np.float64)
+    _ = lib.nzf_aps_ironfist_cpp(
+        np.ascontiguousarray(p_threat, dtype=np.float64),
+        np.ascontiguousarray(v_threat, dtype=np.float64),
+        float(drag_k), float(v_cm), float(r_kill), ctypes.byref(tf), az_el, int(max_iter)
+    )
+    return float(tf.value), az_el
+
+def solve_ir_nuc_inverse_cpp(y_adu, g1=1200.0, g2=-45.0, g3=320.0, offset=150.0, max_iter=25):
+    lib = _get_elbit_v42_lib()
+    phi = ctypes.c_double(0.0)
+    nit = lib.nzf_ir_nuc_inverse_cpp(float(y_adu), float(g1), float(g2), float(g3), float(offset), ctypes.byref(phi), int(max_iter))
+    return float(phi.value), int(nit)

@@ -1,0 +1,3001 @@
+case_id,family,nzf_ok,precision,time
+ELB16K_0000,01. AAR Aerial Refuel C++,True,nit=3,17.7 us
+ELB16K_0001,01. AAR Aerial Refuel C++,True,nit=5,18.1 us
+ELB16K_0002,01. AAR Aerial Refuel C++,True,nit=6,19.7 us
+ELB16K_0003,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0004,01. AAR Aerial Refuel C++,True,nit=3,10.3 us
+ELB16K_0005,01. AAR Aerial Refuel C++,True,nit=4,12.2 us
+ELB16K_0006,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0007,01. AAR Aerial Refuel C++,True,nit=4,12.5 us
+ELB16K_0008,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0009,01. AAR Aerial Refuel C++,True,nit=7,18.5 us
+ELB16K_0010,01. AAR Aerial Refuel C++,True,nit=4,12.1 us
+ELB16K_0011,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0012,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0013,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0014,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0015,01. AAR Aerial Refuel C++,True,nit=10,23.9 us
+ELB16K_0016,01. AAR Aerial Refuel C++,True,nit=4,13.2 us
+ELB16K_0017,01. AAR Aerial Refuel C++,True,nit=5,14.2 us
+ELB16K_0018,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0019,01. AAR Aerial Refuel C++,True,nit=20,44.0 us
+ELB16K_0020,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0021,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0022,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0023,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0024,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0025,01. AAR Aerial Refuel C++,True,nit=4,12.1 us
+ELB16K_0026,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0027,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0028,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0029,01. AAR Aerial Refuel C++,True,nit=7,19.1 us
+ELB16K_0030,01. AAR Aerial Refuel C++,True,nit=4,16.7 us
+ELB16K_0031,01. AAR Aerial Refuel C++,True,nit=4,12.8 us
+ELB16K_0032,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0033,01. AAR Aerial Refuel C++,False,nit=25,53.8 us
+ELB16K_0034,01. AAR Aerial Refuel C++,True,nit=6,16.3 us
+ELB16K_0035,01. AAR Aerial Refuel C++,True,nit=4,12.1 us
+ELB16K_0036,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0037,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0038,01. AAR Aerial Refuel C++,True,nit=7,22.5 us
+ELB16K_0039,01. AAR Aerial Refuel C++,True,nit=5,15.6 us
+ELB16K_0040,01. AAR Aerial Refuel C++,True,nit=5,14.5 us
+ELB16K_0041,01. AAR Aerial Refuel C++,True,nit=4,12.5 us
+ELB16K_0042,01. AAR Aerial Refuel C++,True,nit=4,13.3 us
+ELB16K_0043,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0044,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0045,01. AAR Aerial Refuel C++,True,nit=3,9.9 us
+ELB16K_0046,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0047,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0048,01. AAR Aerial Refuel C++,True,nit=4,12.8 us
+ELB16K_0049,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0050,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0051,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0052,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0053,01. AAR Aerial Refuel C++,True,nit=5,14.4 us
+ELB16K_0054,01. AAR Aerial Refuel C++,True,nit=3,10.0 us
+ELB16K_0055,01. AAR Aerial Refuel C++,True,nit=5,15.3 us
+ELB16K_0056,01. AAR Aerial Refuel C++,True,nit=4,12.3 us
+ELB16K_0057,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0058,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0059,01. AAR Aerial Refuel C++,True,nit=5,14.2 us
+ELB16K_0060,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0061,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0062,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0063,01. AAR Aerial Refuel C++,True,nit=3,11.4 us
+ELB16K_0064,01. AAR Aerial Refuel C++,True,nit=5,14.2 us
+ELB16K_0065,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0066,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0067,01. AAR Aerial Refuel C++,True,nit=3,10.9 us
+ELB16K_0068,01. AAR Aerial Refuel C++,True,nit=4,12.2 us
+ELB16K_0069,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0070,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0071,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0072,01. AAR Aerial Refuel C++,True,nit=9,21.8 us
+ELB16K_0073,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0074,01. AAR Aerial Refuel C++,True,nit=4,12.7 us
+ELB16K_0075,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0076,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0077,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0078,01. AAR Aerial Refuel C++,True,nit=3,9.9 us
+ELB16K_0079,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0080,01. AAR Aerial Refuel C++,True,nit=5,15.3 us
+ELB16K_0081,01. AAR Aerial Refuel C++,True,nit=4,12.1 us
+ELB16K_0082,01. AAR Aerial Refuel C++,True,nit=7,17.9 us
+ELB16K_0083,01. AAR Aerial Refuel C++,True,nit=11,26.0 us
+ELB16K_0084,01. AAR Aerial Refuel C++,True,nit=4,19.0 us
+ELB16K_0085,01. AAR Aerial Refuel C++,True,nit=4,15.9 us
+ELB16K_0086,01. AAR Aerial Refuel C++,True,nit=5,14.7 us
+ELB16K_0087,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0088,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0089,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0090,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0091,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0092,01. AAR Aerial Refuel C++,True,nit=17,37.8 us
+ELB16K_0093,01. AAR Aerial Refuel C++,True,nit=4,13.1 us
+ELB16K_0094,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0095,01. AAR Aerial Refuel C++,True,nit=7,17.9 us
+ELB16K_0096,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0097,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0098,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0099,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0100,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0101,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0102,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0103,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0104,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0105,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0106,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0107,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0108,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0109,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0110,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0111,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0112,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0113,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0114,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0115,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0116,01. AAR Aerial Refuel C++,True,nit=4,12.4 us
+ELB16K_0117,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0118,01. AAR Aerial Refuel C++,True,nit=5,15.1 us
+ELB16K_0119,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0120,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0121,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0122,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0123,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0124,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0125,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0126,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0127,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0128,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0129,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0130,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0131,01. AAR Aerial Refuel C++,True,nit=4,13.0 us
+ELB16K_0132,01. AAR Aerial Refuel C++,True,nit=4,16.3 us
+ELB16K_0133,01. AAR Aerial Refuel C++,True,nit=4,12.8 us
+ELB16K_0134,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0135,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0136,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0137,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0138,01. AAR Aerial Refuel C++,True,nit=6,16.7 us
+ELB16K_0139,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0140,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0141,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0142,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0143,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0144,01. AAR Aerial Refuel C++,True,nit=4,13.1 us
+ELB16K_0145,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0146,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0147,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0148,01. AAR Aerial Refuel C++,True,nit=12,27.9 us
+ELB16K_0149,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0150,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0151,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0152,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0153,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0154,01. AAR Aerial Refuel C++,True,nit=7,17.6 us
+ELB16K_0155,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0156,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0157,01. AAR Aerial Refuel C++,True,nit=4,14.7 us
+ELB16K_0158,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0159,01. AAR Aerial Refuel C++,True,nit=4,12.7 us
+ELB16K_0160,01. AAR Aerial Refuel C++,True,nit=9,21.9 us
+ELB16K_0161,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0162,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0163,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0164,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0165,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0166,01. AAR Aerial Refuel C++,True,nit=8,19.7 us
+ELB16K_0167,01. AAR Aerial Refuel C++,True,nit=6,21.9 us
+ELB16K_0168,01. AAR Aerial Refuel C++,True,nit=5,14.8 us
+ELB16K_0169,01. AAR Aerial Refuel C++,True,nit=4,13.4 us
+ELB16K_0170,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0171,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0172,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0173,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0174,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0175,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0176,01. AAR Aerial Refuel C++,True,nit=4,16.6 us
+ELB16K_0177,01. AAR Aerial Refuel C++,True,nit=4,12.6 us
+ELB16K_0178,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0179,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0180,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0181,01. AAR Aerial Refuel C++,True,nit=3,9.9 us
+ELB16K_0182,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0183,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0184,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0185,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0186,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0187,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0188,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0189,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0190,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0191,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0192,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0193,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0194,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0195,01. AAR Aerial Refuel C++,True,nit=9,22.9 us
+ELB16K_0196,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0197,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0198,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0199,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0200,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0201,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0202,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0203,01. AAR Aerial Refuel C++,True,nit=5,339.5 us
+ELB16K_0204,01. AAR Aerial Refuel C++,True,nit=4,26.1 us
+ELB16K_0205,01. AAR Aerial Refuel C++,True,nit=4,13.4 us
+ELB16K_0206,01. AAR Aerial Refuel C++,True,nit=4,23.1 us
+ELB16K_0207,01. AAR Aerial Refuel C++,True,nit=4,15.9 us
+ELB16K_0208,01. AAR Aerial Refuel C++,True,nit=3,10.7 us
+ELB16K_0209,01. AAR Aerial Refuel C++,True,nit=7,18.1 us
+ELB16K_0210,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0211,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0212,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0213,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0214,01. AAR Aerial Refuel C++,True,nit=4,11.5 us
+ELB16K_0215,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0216,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0217,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0218,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0219,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0220,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0221,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0222,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0223,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0224,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0225,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0226,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0227,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0228,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0229,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0230,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0231,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0232,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0233,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0234,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0235,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0236,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0237,01. AAR Aerial Refuel C++,True,nit=11,25.8 us
+ELB16K_0238,01. AAR Aerial Refuel C++,True,nit=15,33.7 us
+ELB16K_0239,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0240,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0241,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0242,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0243,01. AAR Aerial Refuel C++,True,nit=6,17.3 us
+ELB16K_0244,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0245,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0246,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0247,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0248,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0249,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0250,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0251,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0252,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0253,01. AAR Aerial Refuel C++,True,nit=4,16.5 us
+ELB16K_0254,01. AAR Aerial Refuel C++,True,nit=5,15.4 us
+ELB16K_0255,01. AAR Aerial Refuel C++,True,nit=4,12.4 us
+ELB16K_0256,01. AAR Aerial Refuel C++,True,nit=6,16.1 us
+ELB16K_0257,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0258,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0259,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0260,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0261,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0262,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0263,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0264,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0265,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0266,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0267,01. AAR Aerial Refuel C++,True,nit=7,27.6 us
+ELB16K_0268,01. AAR Aerial Refuel C++,True,nit=4,16.4 us
+ELB16K_0269,01. AAR Aerial Refuel C++,True,nit=8,21.1 us
+ELB16K_0270,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0271,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0272,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0273,01. AAR Aerial Refuel C++,True,nit=8,19.8 us
+ELB16K_0274,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0275,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0276,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0277,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0278,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0279,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0280,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0281,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0282,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0283,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0284,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0285,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0286,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0287,01. AAR Aerial Refuel C++,True,nit=8,19.6 us
+ELB16K_0288,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0289,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0290,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0291,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0292,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0293,01. AAR Aerial Refuel C++,True,nit=3,9.9 us
+ELB16K_0294,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0295,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0296,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0297,01. AAR Aerial Refuel C++,True,nit=6,26.5 us
+ELB16K_0298,01. AAR Aerial Refuel C++,True,nit=4,15.9 us
+ELB16K_0299,01. AAR Aerial Refuel C++,True,nit=5,14.3 us
+ELB16K_0300,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0301,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0302,01. AAR Aerial Refuel C++,True,nit=7,17.9 us
+ELB16K_0303,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0304,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0305,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0306,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0307,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0308,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0309,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0310,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0311,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0312,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0313,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0314,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0315,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0316,01. AAR Aerial Refuel C++,True,nit=4,13.0 us
+ELB16K_0317,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0318,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0319,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0320,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0321,01. AAR Aerial Refuel C++,True,nit=4,16.6 us
+ELB16K_0322,01. AAR Aerial Refuel C++,True,nit=5,14.8 us
+ELB16K_0323,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0324,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0325,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0326,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0327,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0328,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0329,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0330,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0331,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0332,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0333,01. AAR Aerial Refuel C++,True,nit=4,23.3 us
+ELB16K_0334,01. AAR Aerial Refuel C++,True,nit=5,15.4 us
+ELB16K_0335,01. AAR Aerial Refuel C++,True,nit=6,35.2 us
+ELB16K_0336,01. AAR Aerial Refuel C++,True,nit=5,18.4 us
+ELB16K_0337,01. AAR Aerial Refuel C++,True,nit=6,17.0 us
+ELB16K_0338,01. AAR Aerial Refuel C++,True,nit=3,10.2 us
+ELB16K_0339,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0340,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0341,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0342,01. AAR Aerial Refuel C++,True,nit=7,17.9 us
+ELB16K_0343,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0344,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0345,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0346,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0347,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0348,01. AAR Aerial Refuel C++,True,nit=9,21.8 us
+ELB16K_0349,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0350,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0351,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0352,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0353,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0354,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0355,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0356,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0357,01. AAR Aerial Refuel C++,True,nit=5,14.8 us
+ELB16K_0358,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0359,01. AAR Aerial Refuel C++,True,nit=12,28.0 us
+ELB16K_0360,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0361,01. AAR Aerial Refuel C++,True,nit=10,23.7 us
+ELB16K_0362,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0363,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0364,01. AAR Aerial Refuel C++,True,nit=6,23.7 us
+ELB16K_0365,01. AAR Aerial Refuel C++,True,nit=4,15.6 us
+ELB16K_0366,01. AAR Aerial Refuel C++,True,nit=6,16.3 us
+ELB16K_0367,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0368,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0369,01. AAR Aerial Refuel C++,True,nit=7,19.1 us
+ELB16K_0370,01. AAR Aerial Refuel C++,True,nit=3,10.7 us
+ELB16K_0371,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0372,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0373,01. AAR Aerial Refuel C++,True,nit=9,52.3 us
+ELB16K_0374,01. AAR Aerial Refuel C++,True,nit=4,16.0 us
+ELB16K_0375,01. AAR Aerial Refuel C++,True,nit=5,14.3 us
+ELB16K_0376,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0377,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0378,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0379,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0380,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0381,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0382,01. AAR Aerial Refuel C++,True,nit=4,13.0 us
+ELB16K_0383,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0384,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0385,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0386,01. AAR Aerial Refuel C++,True,nit=8,19.9 us
+ELB16K_0387,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0388,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0389,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0390,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0391,01. AAR Aerial Refuel C++,True,nit=4,11.5 us
+ELB16K_0392,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0393,01. AAR Aerial Refuel C++,False,nit=25,59.7 us
+ELB16K_0394,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0395,01. AAR Aerial Refuel C++,True,nit=4,13.0 us
+ELB16K_0396,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0397,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0398,01. AAR Aerial Refuel C++,False,nit=25,53.3 us
+ELB16K_0399,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0400,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0401,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0402,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0403,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0404,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0405,01. AAR Aerial Refuel C++,True,nit=5,19.1 us
+ELB16K_0406,01. AAR Aerial Refuel C++,True,nit=5,15.4 us
+ELB16K_0407,01. AAR Aerial Refuel C++,True,nit=4,12.3 us
+ELB16K_0408,01. AAR Aerial Refuel C++,True,nit=4,13.1 us
+ELB16K_0409,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0410,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0411,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0412,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0413,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0414,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0415,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0416,01. AAR Aerial Refuel C++,True,nit=15,33.8 us
+ELB16K_0417,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0418,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0419,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0420,01. AAR Aerial Refuel C++,True,nit=5,14.8 us
+ELB16K_0421,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0422,01. AAR Aerial Refuel C++,True,nit=5,14.9 us
+ELB16K_0423,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0424,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0425,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0426,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0427,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0428,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0429,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0430,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0431,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0432,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0433,01. AAR Aerial Refuel C++,True,nit=8,20.8 us
+ELB16K_0434,01. AAR Aerial Refuel C++,True,nit=10,24.8 us
+ELB16K_0435,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0436,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0437,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0438,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0439,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0440,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0441,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0442,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0443,01. AAR Aerial Refuel C++,True,nit=3,10.9 us
+ELB16K_0444,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0445,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0446,01. AAR Aerial Refuel C++,True,nit=5,15.2 us
+ELB16K_0447,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0448,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0449,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0450,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0451,01. AAR Aerial Refuel C++,True,nit=6,20.5 us
+ELB16K_0452,01. AAR Aerial Refuel C++,True,nit=4,12.5 us
+ELB16K_0453,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0454,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0455,01. AAR Aerial Refuel C++,True,nit=10,23.8 us
+ELB16K_0456,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0457,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0458,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0459,01. AAR Aerial Refuel C++,True,nit=6,17.2 us
+ELB16K_0460,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0461,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0462,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0463,01. AAR Aerial Refuel C++,True,nit=8,19.6 us
+ELB16K_0464,01. AAR Aerial Refuel C++,True,nit=8,19.8 us
+ELB16K_0465,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0466,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0467,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0468,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0469,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0470,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0471,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0472,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0473,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0474,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0475,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0476,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0477,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0478,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0479,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0480,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0481,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0482,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0483,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0484,01. AAR Aerial Refuel C++,True,nit=7,19.0 us
+ELB16K_0485,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0486,01. AAR Aerial Refuel C++,True,nit=8,20.9 us
+ELB16K_0487,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0488,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0489,01. AAR Aerial Refuel C++,True,nit=17,37.6 us
+ELB16K_0490,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0491,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0492,01. AAR Aerial Refuel C++,True,nit=7,17.7 us
+ELB16K_0493,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0494,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0495,01. AAR Aerial Refuel C++,True,nit=4,17.8 us
+ELB16K_0496,01. AAR Aerial Refuel C++,True,nit=3,13.9 us
+ELB16K_0497,01. AAR Aerial Refuel C++,True,nit=4,13.4 us
+ELB16K_0498,01. AAR Aerial Refuel C++,True,nit=4,13.7 us
+ELB16K_0499,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0500,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0501,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0502,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0503,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0504,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0505,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0506,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0507,01. AAR Aerial Refuel C++,True,nit=7,18.6 us
+ELB16K_0508,01. AAR Aerial Refuel C++,True,nit=5,18.7 us
+ELB16K_0509,01. AAR Aerial Refuel C++,True,nit=4,18.1 us
+ELB16K_0510,01. AAR Aerial Refuel C++,True,nit=5,16.8 us
+ELB16K_0511,01. AAR Aerial Refuel C++,True,nit=8,20.6 us
+ELB16K_0512,01. AAR Aerial Refuel C++,True,nit=5,19.3 us
+ELB16K_0513,01. AAR Aerial Refuel C++,True,nit=4,16.5 us
+ELB16K_0514,01. AAR Aerial Refuel C++,True,nit=4,13.4 us
+ELB16K_0515,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0516,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0517,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0518,01. AAR Aerial Refuel C++,False,nit=25,53.9 us
+ELB16K_0519,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0520,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0521,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0522,01. AAR Aerial Refuel C++,True,nit=6,17.0 us
+ELB16K_0523,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0524,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0525,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0526,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0527,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0528,01. AAR Aerial Refuel C++,False,nit=25,54.6 us
+ELB16K_0529,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0530,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0531,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0532,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0533,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0534,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0535,01. AAR Aerial Refuel C++,True,nit=4,19.4 us
+ELB16K_0536,01. AAR Aerial Refuel C++,True,nit=4,16.1 us
+ELB16K_0537,01. AAR Aerial Refuel C++,True,nit=4,12.4 us
+ELB16K_0538,01. AAR Aerial Refuel C++,True,nit=4,12.1 us
+ELB16K_0539,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0540,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0541,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0542,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0543,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0544,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0545,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0546,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0547,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0548,01. AAR Aerial Refuel C++,True,nit=5,14.7 us
+ELB16K_0549,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0550,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0551,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0552,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0553,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0554,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0555,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0556,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0557,01. AAR Aerial Refuel C++,True,nit=8,19.6 us
+ELB16K_0558,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0559,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0560,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0561,01. AAR Aerial Refuel C++,True,nit=10,25.9 us
+ELB16K_0562,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0563,01. AAR Aerial Refuel C++,True,nit=7,17.9 us
+ELB16K_0564,01. AAR Aerial Refuel C++,True,nit=7,17.9 us
+ELB16K_0565,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0566,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0567,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0568,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0569,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0570,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0571,01. AAR Aerial Refuel C++,True,nit=4,13.1 us
+ELB16K_0572,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0573,01. AAR Aerial Refuel C++,True,nit=5,15.2 us
+ELB16K_0574,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0575,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0576,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0577,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0578,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0579,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0580,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0581,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0582,01. AAR Aerial Refuel C++,True,nit=4,17.2 us
+ELB16K_0583,01. AAR Aerial Refuel C++,True,nit=5,15.5 us
+ELB16K_0584,01. AAR Aerial Refuel C++,True,nit=7,18.0 us
+ELB16K_0585,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0586,01. AAR Aerial Refuel C++,True,nit=4,13.1 us
+ELB16K_0587,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0588,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0589,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0590,01. AAR Aerial Refuel C++,True,nit=5,13.5 us
+ELB16K_0591,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0592,01. AAR Aerial Refuel C++,True,nit=5,14.8 us
+ELB16K_0593,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0594,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0595,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0596,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0597,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0598,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0599,01. AAR Aerial Refuel C++,True,nit=3,11.4 us
+ELB16K_0600,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0601,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0602,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0603,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0604,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0605,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0606,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0607,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0608,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0609,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0610,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0611,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0612,01. AAR Aerial Refuel C++,True,nit=7,19.0 us
+ELB16K_0613,01. AAR Aerial Refuel C++,False,nit=25,55.3 us
+ELB16K_0614,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0615,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0616,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0617,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0618,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0619,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0620,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0621,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0622,01. AAR Aerial Refuel C++,True,nit=15,33.6 us
+ELB16K_0623,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0624,01. AAR Aerial Refuel C++,True,nit=3,10.8 us
+ELB16K_0625,01. AAR Aerial Refuel C++,True,nit=7,18.9 us
+ELB16K_0626,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0627,01. AAR Aerial Refuel C++,True,nit=9,26.3 us
+ELB16K_0628,01. AAR Aerial Refuel C++,True,nit=4,12.6 us
+ELB16K_0629,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0630,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0631,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0632,01. AAR Aerial Refuel C++,True,nit=9,22.2 us
+ELB16K_0633,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0634,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0635,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0636,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0637,01. AAR Aerial Refuel C++,True,nit=5,16.3 us
+ELB16K_0638,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0639,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0640,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0641,01. AAR Aerial Refuel C++,True,nit=9,21.8 us
+ELB16K_0642,01. AAR Aerial Refuel C++,True,nit=5,13.5 us
+ELB16K_0643,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0644,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0645,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0646,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0647,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0648,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0649,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0650,01. AAR Aerial Refuel C++,True,nit=5,14.9 us
+ELB16K_0651,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0652,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0653,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0654,01. AAR Aerial Refuel C++,True,nit=13,29.8 us
+ELB16K_0655,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0656,01. AAR Aerial Refuel C++,True,nit=4,12.8 us
+ELB16K_0657,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0658,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0659,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0660,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0661,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0662,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0663,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0664,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0665,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0666,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0667,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0668,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0669,01. AAR Aerial Refuel C++,True,nit=12,27.9 us
+ELB16K_0670,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0671,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0672,01. AAR Aerial Refuel C++,True,nit=5,19.9 us
+ELB16K_0673,01. AAR Aerial Refuel C++,True,nit=4,16.2 us
+ELB16K_0674,01. AAR Aerial Refuel C++,True,nit=4,12.6 us
+ELB16K_0675,01. AAR Aerial Refuel C++,True,nit=4,13.6 us
+ELB16K_0676,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0677,01. AAR Aerial Refuel C++,True,nit=4,13.3 us
+ELB16K_0678,01. AAR Aerial Refuel C++,True,nit=3,9.9 us
+ELB16K_0679,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0680,01. AAR Aerial Refuel C++,True,nit=3,10.0 us
+ELB16K_0681,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0682,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0683,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0684,01. AAR Aerial Refuel C++,True,nit=4,32.3 us
+ELB16K_0685,01. AAR Aerial Refuel C++,True,nit=4,15.9 us
+ELB16K_0686,01. AAR Aerial Refuel C++,True,nit=4,12.7 us
+ELB16K_0687,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0688,01. AAR Aerial Refuel C++,True,nit=16,53.0 us
+ELB16K_0689,01. AAR Aerial Refuel C++,True,nit=4,17.9 us
+ELB16K_0690,01. AAR Aerial Refuel C++,True,nit=5,14.6 us
+ELB16K_0691,01. AAR Aerial Refuel C++,True,nit=8,20.0 us
+ELB16K_0692,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0693,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0694,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0695,01. AAR Aerial Refuel C++,True,nit=9,21.8 us
+ELB16K_0696,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0697,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0698,01. AAR Aerial Refuel C++,True,nit=4,13.0 us
+ELB16K_0699,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0700,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0701,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0702,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0703,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0704,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0705,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0706,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0707,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0708,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0709,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0710,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0711,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0712,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0713,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0714,01. AAR Aerial Refuel C++,True,nit=5,15.2 us
+ELB16K_0715,01. AAR Aerial Refuel C++,True,nit=3,35.4 us
+ELB16K_0716,01. AAR Aerial Refuel C++,True,nit=4,15.9 us
+ELB16K_0717,01. AAR Aerial Refuel C++,True,nit=4,12.5 us
+ELB16K_0718,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0719,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0720,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0721,01. AAR Aerial Refuel C++,True,nit=12,27.9 us
+ELB16K_0722,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0723,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0724,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0725,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0726,01. AAR Aerial Refuel C++,True,nit=3,10.8 us
+ELB16K_0727,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0728,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0729,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0730,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0731,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0732,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0733,01. AAR Aerial Refuel C++,True,nit=7,17.8 us
+ELB16K_0734,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0735,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0736,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0737,01. AAR Aerial Refuel C++,True,nit=7,26.5 us
+ELB16K_0738,01. AAR Aerial Refuel C++,True,nit=4,15.8 us
+ELB16K_0739,01. AAR Aerial Refuel C++,True,nit=6,17.7 us
+ELB16K_0740,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0741,01. AAR Aerial Refuel C++,True,nit=5,15.1 us
+ELB16K_0742,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0743,01. AAR Aerial Refuel C++,True,nit=7,22.7 us
+ELB16K_0744,01. AAR Aerial Refuel C++,True,nit=6,19.9 us
+ELB16K_0745,01. AAR Aerial Refuel C++,True,nit=6,16.5 us
+ELB16K_0746,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0747,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0748,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0749,01. AAR Aerial Refuel C++,True,nit=17,37.9 us
+ELB16K_0750,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0751,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0752,01. AAR Aerial Refuel C++,True,nit=6,17.1 us
+ELB16K_0753,01. AAR Aerial Refuel C++,True,nit=4,13.4 us
+ELB16K_0754,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0755,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0756,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0757,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0758,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0759,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0760,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0761,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0762,01. AAR Aerial Refuel C++,True,nit=4,13.1 us
+ELB16K_0763,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0764,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0765,01. AAR Aerial Refuel C++,True,nit=5,15.0 us
+ELB16K_0766,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0767,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0768,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0769,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0770,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0771,01. AAR Aerial Refuel C++,True,nit=6,16.8 us
+ELB16K_0772,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0773,01. AAR Aerial Refuel C++,True,nit=9,21.8 us
+ELB16K_0774,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0775,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0776,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0777,01. AAR Aerial Refuel C++,True,nit=4,12.7 us
+ELB16K_0778,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0779,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0780,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0781,01. AAR Aerial Refuel C++,True,nit=11,32.3 us
+ELB16K_0782,01. AAR Aerial Refuel C++,True,nit=4,16.0 us
+ELB16K_0783,01. AAR Aerial Refuel C++,True,nit=4,14.0 us
+ELB16K_0784,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0785,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0786,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0787,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0788,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0789,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0790,01. AAR Aerial Refuel C++,True,nit=4,12.7 us
+ELB16K_0791,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0792,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0793,01. AAR Aerial Refuel C++,True,nit=6,15.9 us
+ELB16K_0794,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0795,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0796,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0797,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0798,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0799,01. AAR Aerial Refuel C++,False,nit=25,53.3 us
+ELB16K_0800,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0801,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0802,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0803,01. AAR Aerial Refuel C++,True,nit=4,12.6 us
+ELB16K_0804,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0805,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0806,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0807,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0808,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0809,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0810,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0811,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0812,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0813,01. AAR Aerial Refuel C++,True,nit=6,16.0 us
+ELB16K_0814,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0815,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0816,01. AAR Aerial Refuel C++,True,nit=9,25.7 us
+ELB16K_0817,01. AAR Aerial Refuel C++,True,nit=4,12.2 us
+ELB16K_0818,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0819,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0820,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0821,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0822,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0823,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0824,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0825,01. AAR Aerial Refuel C++,True,nit=4,11.5 us
+ELB16K_0826,01. AAR Aerial Refuel C++,True,nit=4,19.4 us
+ELB16K_0827,01. AAR Aerial Refuel C++,True,nit=8,23.9 us
+ELB16K_0828,01. AAR Aerial Refuel C++,True,nit=5,16.1 us
+ELB16K_0829,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0830,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0831,01. AAR Aerial Refuel C++,True,nit=9,21.9 us
+ELB16K_0832,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0833,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0834,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0835,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0836,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0837,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0838,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0839,01. AAR Aerial Refuel C++,False,nit=25,53.1 us
+ELB16K_0840,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0841,01. AAR Aerial Refuel C++,True,nit=3,11.2 us
+ELB16K_0842,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0843,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0844,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0845,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0846,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0847,01. AAR Aerial Refuel C++,True,nit=6,17.1 us
+ELB16K_0848,01. AAR Aerial Refuel C++,True,nit=9,21.9 us
+ELB16K_0849,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0850,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0851,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0852,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0853,01. AAR Aerial Refuel C++,True,nit=18,40.0 us
+ELB16K_0854,01. AAR Aerial Refuel C++,True,nit=6,17.0 us
+ELB16K_0855,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0856,01. AAR Aerial Refuel C++,True,nit=5,13.5 us
+ELB16K_0857,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0858,01. AAR Aerial Refuel C++,True,nit=4,16.7 us
+ELB16K_0859,01. AAR Aerial Refuel C++,True,nit=6,16.8 us
+ELB16K_0860,01. AAR Aerial Refuel C++,True,nit=5,14.0 us
+ELB16K_0861,01. AAR Aerial Refuel C++,True,nit=5,14.1 us
+ELB16K_0862,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0863,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0864,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0865,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0866,01. AAR Aerial Refuel C++,True,nit=13,30.7 us
+ELB16K_0867,01. AAR Aerial Refuel C++,True,nit=6,25.6 us
+ELB16K_0868,01. AAR Aerial Refuel C++,True,nit=4,16.6 us
+ELB16K_0869,01. AAR Aerial Refuel C++,True,nit=5,15.7 us
+ELB16K_0870,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0871,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0872,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0873,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0874,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0875,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0876,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0877,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0878,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0879,01. AAR Aerial Refuel C++,True,nit=4,13.2 us
+ELB16K_0880,01. AAR Aerial Refuel C++,True,nit=4,13.0 us
+ELB16K_0881,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0882,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0883,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0884,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0885,01. AAR Aerial Refuel C++,True,nit=3,9.6 us
+ELB16K_0886,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0887,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0888,01. AAR Aerial Refuel C++,True,nit=7,17.7 us
+ELB16K_0889,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0890,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0891,01. AAR Aerial Refuel C++,True,nit=4,11.5 us
+ELB16K_0892,01. AAR Aerial Refuel C++,True,nit=5,15.0 us
+ELB16K_0893,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0894,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0895,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0896,01. AAR Aerial Refuel C++,True,nit=8,19.8 us
+ELB16K_0897,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0898,01. AAR Aerial Refuel C++,False,nit=25,52.9 us
+ELB16K_0899,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0900,01. AAR Aerial Refuel C++,True,nit=8,19.6 us
+ELB16K_0901,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0902,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0903,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0904,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0905,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0906,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0907,01. AAR Aerial Refuel C++,True,nit=10,23.8 us
+ELB16K_0908,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0909,01. AAR Aerial Refuel C++,True,nit=9,21.6 us
+ELB16K_0910,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0911,01. AAR Aerial Refuel C++,True,nit=12,33.7 us
+ELB16K_0912,01. AAR Aerial Refuel C++,False,nit=25,54.7 us
+ELB16K_0913,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0914,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0915,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0916,01. AAR Aerial Refuel C++,False,nit=25,53.9 us
+ELB16K_0917,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0918,01. AAR Aerial Refuel C++,True,nit=5,15.2 us
+ELB16K_0919,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0920,01. AAR Aerial Refuel C++,True,nit=3,9.8 us
+ELB16K_0921,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0922,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0923,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0924,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0925,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0926,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0927,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0928,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0929,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0930,01. AAR Aerial Refuel C++,True,nit=3,10.9 us
+ELB16K_0931,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0932,01. AAR Aerial Refuel C++,True,nit=4,12.9 us
+ELB16K_0933,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0934,01. AAR Aerial Refuel C++,True,nit=8,19.7 us
+ELB16K_0935,01. AAR Aerial Refuel C++,True,nit=7,17.5 us
+ELB16K_0936,01. AAR Aerial Refuel C++,True,nit=4,11.5 us
+ELB16K_0937,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0938,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0939,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0940,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0941,01. AAR Aerial Refuel C++,True,nit=5,13.6 us
+ELB16K_0942,01. AAR Aerial Refuel C++,True,nit=6,15.6 us
+ELB16K_0943,01. AAR Aerial Refuel C++,True,nit=5,15.0 us
+ELB16K_0944,01. AAR Aerial Refuel C++,True,nit=4,13.3 us
+ELB16K_0945,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0946,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0947,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0948,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0949,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0950,01. AAR Aerial Refuel C++,False,nit=25,54.0 us
+ELB16K_0951,01. AAR Aerial Refuel C++,True,nit=3,17.6 us
+ELB16K_0952,01. AAR Aerial Refuel C++,True,nit=5,17.4 us
+ELB16K_0953,01. AAR Aerial Refuel C++,True,nit=4,13.9 us
+ELB16K_0954,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0955,01. AAR Aerial Refuel C++,True,nit=6,15.8 us
+ELB16K_0956,01. AAR Aerial Refuel C++,True,nit=17,39.8 us
+ELB16K_0957,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0958,01. AAR Aerial Refuel C++,True,nit=8,19.6 us
+ELB16K_0959,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0960,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0961,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0962,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0963,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0964,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0965,01. AAR Aerial Refuel C++,True,nit=5,13.9 us
+ELB16K_0966,01. AAR Aerial Refuel C++,True,nit=4,16.7 us
+ELB16K_0967,01. AAR Aerial Refuel C++,True,nit=4,12.7 us
+ELB16K_0968,01. AAR Aerial Refuel C++,True,nit=4,12.3 us
+ELB16K_0969,01. AAR Aerial Refuel C++,True,nit=4,20.1 us
+ELB16K_0970,01. AAR Aerial Refuel C++,True,nit=4,12.0 us
+ELB16K_0971,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0972,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0973,01. AAR Aerial Refuel C++,True,nit=7,18.0 us
+ELB16K_0974,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0975,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0976,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0977,01. AAR Aerial Refuel C++,True,nit=4,11.9 us
+ELB16K_0978,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0979,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0980,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0981,01. AAR Aerial Refuel C++,True,nit=3,11.3 us
+ELB16K_0982,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0983,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0984,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0985,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0986,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0987,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0988,01. AAR Aerial Refuel C++,True,nit=3,9.7 us
+ELB16K_0989,01. AAR Aerial Refuel C++,True,nit=4,11.8 us
+ELB16K_0990,01. AAR Aerial Refuel C++,True,nit=6,15.7 us
+ELB16K_0991,01. AAR Aerial Refuel C++,True,nit=5,13.8 us
+ELB16K_0992,01. AAR Aerial Refuel C++,True,nit=4,11.7 us
+ELB16K_0993,01. AAR Aerial Refuel C++,True,nit=4,11.6 us
+ELB16K_0994,01. AAR Aerial Refuel C++,True,nit=4,13.8 us
+ELB16K_0995,01. AAR Aerial Refuel C++,True,nit=5,13.7 us
+ELB16K_0996,01. AAR Aerial Refuel C++,True,nit=4,20.8 us
+ELB16K_0997,01. AAR Aerial Refuel C++,True,nit=4,15.6 us
+ELB16K_0998,01. AAR Aerial Refuel C++,True,nit=5,14.8 us
+ELB16K_0999,01. AAR Aerial Refuel C++,True,nit=6,16.1 us
+ELB16K_1000,02. APS Iron Fist C++,True,8.80e-10 m,26.9 us
+ELB16K_1001,02. APS Iron Fist C++,True,3.93e-09 m,11.1 us
+ELB16K_1002,02. APS Iron Fist C++,True,4.80e-12 m,14.8 us
+ELB16K_1003,02. APS Iron Fist C++,True,1.43e-10 m,17.3 us
+ELB16K_1004,02. APS Iron Fist C++,True,9.07e-12 m,8.5 us
+ELB16K_1005,02. APS Iron Fist C++,True,4.26e-14 m,7.0 us
+ELB16K_1006,02. APS Iron Fist C++,True,1.35e-13 m,7.0 us
+ELB16K_1007,02. APS Iron Fist C++,True,3.13e-13 m,6.5 us
+ELB16K_1008,02. APS Iron Fist C++,True,5.73e-10 m,6.8 us
+ELB16K_1009,02. APS Iron Fist C++,True,7.11e-14 m,6.3 us
+ELB16K_1010,02. APS Iron Fist C++,True,1.02e-10 m,6.9 us
+ELB16K_1011,02. APS Iron Fist C++,True,2.84e-13 m,6.2 us
+ELB16K_1012,02. APS Iron Fist C++,True,2.19e-10 m,6.1 us
+ELB16K_1013,02. APS Iron Fist C++,True,2.14e-09 m,6.5 us
+ELB16K_1014,02. APS Iron Fist C++,True,3.69e-13 m,6.3 us
+ELB16K_1015,02. APS Iron Fist C++,True,2.84e-14 m,6.2 us
+ELB16K_1016,02. APS Iron Fist C++,True,2.54e-12 m,6.4 us
+ELB16K_1017,02. APS Iron Fist C++,True,6.39e-14 m,6.2 us
+ELB16K_1018,02. APS Iron Fist C++,True,3.18e-11 m,6.2 us
+ELB16K_1019,02. APS Iron Fist C++,True,2.13e-14 m,6.1 us
+ELB16K_1020,02. APS Iron Fist C++,True,3.06e-13 m,6.2 us
+ELB16K_1021,02. APS Iron Fist C++,True,6.22e-12 m,11.4 us
+ELB16K_1022,02. APS Iron Fist C++,True,9.70e-09 m,7.0 us
+ELB16K_1023,02. APS Iron Fist C++,True,3.06e-13 m,44.1 us
+ELB16K_1024,02. APS Iron Fist C++,True,4.38e-12 m,11.4 us
+ELB16K_1025,02. APS Iron Fist C++,True,1.42e-13 m,8.1 us
+ELB16K_1026,02. APS Iron Fist C++,True,2.32e-11 m,7.5 us
+ELB16K_1027,02. APS Iron Fist C++,True,2.06e-13 m,7.4 us
+ELB16K_1028,02. APS Iron Fist C++,True,3.20e-14 m,7.0 us
+ELB16K_1029,02. APS Iron Fist C++,True,1.37e-11 m,9.7 us
+ELB16K_1030,02. APS Iron Fist C++,True,1.51e-10 m,6.7 us
+ELB16K_1031,02. APS Iron Fist C++,True,9.09e-13 m,6.9 us
+ELB16K_1032,02. APS Iron Fist C++,True,7.11e-15 m,78.0 us
+ELB16K_1033,02. APS Iron Fist C++,True,9.76e-11 m,14.5 us
+ELB16K_1034,02. APS Iron Fist C++,True,2.20e-13 m,7.8 us
+ELB16K_1035,02. APS Iron Fist C++,True,9.24e-14 m,6.7 us
+ELB16K_1036,02. APS Iron Fist C++,True,8.74e-13 m,6.3 us
+ELB16K_1037,02. APS Iron Fist C++,True,1.19e-10 m,7.4 us
+ELB16K_1038,02. APS Iron Fist C++,True,3.82e-12 m,6.2 us
+ELB16K_1039,02. APS Iron Fist C++,True,5.43e-12 m,6.6 us
+ELB16K_1040,02. APS Iron Fist C++,True,1.98e-12 m,6.4 us
+ELB16K_1041,02. APS Iron Fist C++,True,1.50e-10 m,6.0 us
+ELB16K_1042,02. APS Iron Fist C++,True,4.05e-13 m,6.4 us
+ELB16K_1043,02. APS Iron Fist C++,True,2.14e-09 m,6.2 us
+ELB16K_1044,02. APS Iron Fist C++,True,1.14e-13 m,6.0 us
+ELB16K_1045,02. APS Iron Fist C++,True,5.97e-13 m,6.0 us
+ELB16K_1046,02. APS Iron Fist C++,True,7.70e-11 m,6.1 us
+ELB16K_1047,02. APS Iron Fist C++,True,7.42e-12 m,5.8 us
+ELB16K_1048,02. APS Iron Fist C++,True,3.55e-14 m,6.2 us
+ELB16K_1049,02. APS Iron Fist C++,True,3.55e-13 m,5.7 us
+ELB16K_1050,02. APS Iron Fist C++,True,8.72e-09 m,5.7 us
+ELB16K_1051,02. APS Iron Fist C++,True,2.30e-09 m,5.8 us
+ELB16K_1052,02. APS Iron Fist C++,True,2.14e-09 m,6.1 us
+ELB16K_1053,02. APS Iron Fist C++,True,5.54e-13 m,5.8 us
+ELB16K_1054,02. APS Iron Fist C++,True,1.00e-09 m,6.3 us
+ELB16K_1055,02. APS Iron Fist C++,True,1.21e-13 m,6.0 us
+ELB16K_1056,02. APS Iron Fist C++,True,9.24e-14 m,6.3 us
+ELB16K_1057,02. APS Iron Fist C++,True,1.04e-12 m,5.9 us
+ELB16K_1058,02. APS Iron Fist C++,True,9.24e-14 m,7.0 us
+ELB16K_1059,02. APS Iron Fist C++,True,1.11e-10 m,6.4 us
+ELB16K_1060,02. APS Iron Fist C++,True,8.53e-14 m,5.9 us
+ELB16K_1061,02. APS Iron Fist C++,True,1.85e-13 m,6.3 us
+ELB16K_1062,02. APS Iron Fist C++,True,4.26e-14 m,6.0 us
+ELB16K_1063,02. APS Iron Fist C++,True,4.11e-12 m,6.0 us
+ELB16K_1064,02. APS Iron Fist C++,True,1.34e-11 m,6.1 us
+ELB16K_1065,02. APS Iron Fist C++,True,7.11e-14 m,5.9 us
+ELB16K_1066,02. APS Iron Fist C++,True,3.55e-15 m,6.0 us
+ELB16K_1067,02. APS Iron Fist C++,True,1.41e-12 m,6.3 us
+ELB16K_1068,02. APS Iron Fist C++,True,5.68e-12 m,6.5 us
+ELB16K_1069,02. APS Iron Fist C++,True,6.14e-12 m,6.2 us
+ELB16K_1070,02. APS Iron Fist C++,True,5.82e-10 m,5.8 us
+ELB16K_1071,02. APS Iron Fist C++,True,6.08e-11 m,6.1 us
+ELB16K_1072,02. APS Iron Fist C++,True,2.98e-13 m,5.9 us
+ELB16K_1073,02. APS Iron Fist C++,True,8.53e-14 m,5.9 us
+ELB16K_1074,02. APS Iron Fist C++,True,1.13e-12 m,5.9 us
+ELB16K_1075,02. APS Iron Fist C++,True,4.46e-12 m,6.0 us
+ELB16K_1076,02. APS Iron Fist C++,True,1.42e-14 m,6.3 us
+ELB16K_1077,02. APS Iron Fist C++,True,2.72e-11 m,6.1 us
+ELB16K_1078,02. APS Iron Fist C++,True,8.97e-12 m,5.9 us
+ELB16K_1079,02. APS Iron Fist C++,True,1.71e-13 m,6.0 us
+ELB16K_1080,02. APS Iron Fist C++,True,9.74e-09 m,6.1 us
+ELB16K_1081,02. APS Iron Fist C++,True,2.13e-14 m,6.0 us
+ELB16K_1082,02. APS Iron Fist C++,True,3.55e-13 m,5.9 us
+ELB16K_1083,02. APS Iron Fist C++,True,1.14e-09 m,6.1 us
+ELB16K_1084,02. APS Iron Fist C++,True,6.25e-13 m,5.9 us
+ELB16K_1085,02. APS Iron Fist C++,True,4.55e-13 m,7.1 us
+ELB16K_1086,02. APS Iron Fist C++,True,1.42e-14 m,6.4 us
+ELB16K_1087,02. APS Iron Fist C++,True,4.97e-14 m,6.2 us
+ELB16K_1088,02. APS Iron Fist C++,True,1.15e-11 m,6.0 us
+ELB16K_1089,02. APS Iron Fist C++,True,1.87e-10 m,5.9 us
+ELB16K_1090,02. APS Iron Fist C++,True,5.54e-12 m,6.0 us
+ELB16K_1091,02. APS Iron Fist C++,True,1.83e-09 m,6.3 us
+ELB16K_1092,02. APS Iron Fist C++,True,1.42e-13 m,6.0 us
+ELB16K_1093,02. APS Iron Fist C++,True,7.11e-14 m,6.3 us
+ELB16K_1094,02. APS Iron Fist C++,True,2.84e-14 m,11.5 us
+ELB16K_1095,02. APS Iron Fist C++,True,2.52e-10 m,6.8 us
+ELB16K_1096,02. APS Iron Fist C++,True,1.10e-12 m,6.7 us
+ELB16K_1097,02. APS Iron Fist C++,True,1.91e-12 m,6.4 us
+ELB16K_1098,02. APS Iron Fist C++,False,3.68e+00 m,7.3 us
+ELB16K_1099,02. APS Iron Fist C++,True,8.60e-13 m,6.4 us
+ELB16K_1100,02. APS Iron Fist C++,True,2.07e-12 m,6.2 us
+ELB16K_1101,02. APS Iron Fist C++,True,6.04e-13 m,6.0 us
+ELB16K_1102,02. APS Iron Fist C++,True,5.08e-09 m,6.0 us
+ELB16K_1103,02. APS Iron Fist C++,True,1.14e-13 m,5.9 us
+ELB16K_1104,02. APS Iron Fist C++,True,1.85e-13 m,6.0 us
+ELB16K_1105,02. APS Iron Fist C++,True,1.35e-13 m,5.8 us
+ELB16K_1106,02. APS Iron Fist C++,True,1.56e-13 m,5.9 us
+ELB16K_1107,02. APS Iron Fist C++,True,7.50e-13 m,6.4 us
+ELB16K_1108,02. APS Iron Fist C++,True,4.19e-13 m,6.0 us
+ELB16K_1109,02. APS Iron Fist C++,True,1.39e-13 m,6.0 us
+ELB16K_1110,02. APS Iron Fist C++,True,8.09e-12 m,7.7 us
+ELB16K_1111,02. APS Iron Fist C++,True,7.25e-12 m,6.2 us
+ELB16K_1112,02. APS Iron Fist C++,True,1.45e-09 m,6.3 us
+ELB16K_1113,02. APS Iron Fist C++,True,7.52e-09 m,6.2 us
+ELB16K_1114,02. APS Iron Fist C++,True,2.05e-11 m,7.2 us
+ELB16K_1115,02. APS Iron Fist C++,True,1.99e-10 m,6.2 us
+ELB16K_1116,02. APS Iron Fist C++,True,6.79e-10 m,5.7 us
+ELB16K_1117,02. APS Iron Fist C++,True,1.82e-10 m,5.9 us
+ELB16K_1118,02. APS Iron Fist C++,True,1.02e-11 m,6.8 us
+ELB16K_1119,02. APS Iron Fist C++,True,7.47e-12 m,6.9 us
+ELB16K_1120,02. APS Iron Fist C++,True,2.34e-11 m,5.8 us
+ELB16K_1121,02. APS Iron Fist C++,True,9.95e-14 m,6.7 us
+ELB16K_1122,02. APS Iron Fist C++,True,1.48e-10 m,7.2 us
+ELB16K_1123,02. APS Iron Fist C++,True,4.09e-09 m,6.1 us
+ELB16K_1124,02. APS Iron Fist C++,True,3.27e-13 m,5.8 us
+ELB16K_1125,02. APS Iron Fist C++,True,1.44e-12 m,5.9 us
+ELB16K_1126,02. APS Iron Fist C++,True,3.56e-10 m,6.2 us
+ELB16K_1127,02. APS Iron Fist C++,True,3.84e-13 m,7.1 us
+ELB16K_1128,02. APS Iron Fist C++,True,1.21e-13 m,5.9 us
+ELB16K_1129,02. APS Iron Fist C++,True,4.73e-12 m,5.9 us
+ELB16K_1130,02. APS Iron Fist C++,True,2.84e-13 m,5.8 us
+ELB16K_1131,02. APS Iron Fist C++,True,2.34e-13 m,6.8 us
+ELB16K_1132,02. APS Iron Fist C++,True,1.42e-14 m,6.1 us
+ELB16K_1133,02. APS Iron Fist C++,True,4.34e-10 m,5.9 us
+ELB16K_1134,02. APS Iron Fist C++,True,5.19e-11 m,5.7 us
+ELB16K_1135,02. APS Iron Fist C++,True,1.92e-13 m,6.7 us
+ELB16K_1136,02. APS Iron Fist C++,True,5.54e-13 m,6.1 us
+ELB16K_1137,02. APS Iron Fist C++,True,9.04e-11 m,6.4 us
+ELB16K_1138,02. APS Iron Fist C++,False,3.66e+00 m,6.9 us
+ELB16K_1139,02. APS Iron Fist C++,True,3.25e-12 m,182.2 us
+ELB16K_1140,02. APS Iron Fist C++,True,1.85e-09 m,10.8 us
+ELB16K_1141,02. APS Iron Fist C++,True,3.73e-12 m,6.6 us
+ELB16K_1142,02. APS Iron Fist C++,True,7.09e-09 m,29.0 us
+ELB16K_1143,02. APS Iron Fist C++,True,1.91e-11 m,8.9 us
+ELB16K_1144,02. APS Iron Fist C++,True,5.68e-14 m,7.0 us
+ELB16K_1145,02. APS Iron Fist C++,False,1.65e+01 m,7.2 us
+ELB16K_1146,02. APS Iron Fist C++,True,1.28e-13 m,6.4 us
+ELB16K_1147,02. APS Iron Fist C++,True,1.99e-13 m,6.3 us
+ELB16K_1148,02. APS Iron Fist C++,True,1.42e-13 m,6.0 us
+ELB16K_1149,02. APS Iron Fist C++,True,2.10e-09 m,6.1 us
+ELB16K_1150,02. APS Iron Fist C++,True,2.16e-10 m,6.1 us
+ELB16K_1151,02. APS Iron Fist C++,True,4.19e-13 m,6.3 us
+ELB16K_1152,02. APS Iron Fist C++,True,3.20e-13 m,6.0 us
+ELB16K_1153,02. APS Iron Fist C++,True,5.40e-13 m,5.9 us
+ELB16K_1154,02. APS Iron Fist C++,False,2.93e+01 m,6.5 us
+ELB16K_1155,02. APS Iron Fist C++,True,2.13e-13 m,5.9 us
+ELB16K_1156,02. APS Iron Fist C++,True,9.40e-09 m,6.0 us
+ELB16K_1157,02. APS Iron Fist C++,True,4.92e-12 m,6.4 us
+ELB16K_1158,02. APS Iron Fist C++,True,1.92e-13 m,6.0 us
+ELB16K_1159,02. APS Iron Fist C++,True,1.99e-13 m,6.0 us
+ELB16K_1160,02. APS Iron Fist C++,True,2.27e-10 m,5.8 us
+ELB16K_1161,02. APS Iron Fist C++,True,1.85e-13 m,5.9 us
+ELB16K_1162,02. APS Iron Fist C++,True,1.42e-13 m,5.7 us
+ELB16K_1163,02. APS Iron Fist C++,True,3.55e-14 m,5.8 us
+ELB16K_1164,02. APS Iron Fist C++,True,1.34e-10 m,5.6 us
+ELB16K_1165,02. APS Iron Fist C++,True,1.07e-13 m,5.8 us
+ELB16K_1166,02. APS Iron Fist C++,True,2.20e-13 m,5.8 us
+ELB16K_1167,02. APS Iron Fist C++,True,2.02e-12 m,6.1 us
+ELB16K_1168,02. APS Iron Fist C++,True,3.52e-09 m,5.8 us
+ELB16K_1169,02. APS Iron Fist C++,True,6.49e-09 m,5.7 us
+ELB16K_1170,02. APS Iron Fist C++,True,4.61e-10 m,6.0 us
+ELB16K_1171,02. APS Iron Fist C++,True,1.42e-14 m,5.8 us
+ELB16K_1172,02. APS Iron Fist C++,True,1.35e-13 m,5.8 us
+ELB16K_1173,02. APS Iron Fist C++,True,7.82e-13 m,6.0 us
+ELB16K_1174,02. APS Iron Fist C++,True,7.28e-11 m,6.3 us
+ELB16K_1175,02. APS Iron Fist C++,True,4.83e-13 m,6.1 us
+ELB16K_1176,02. APS Iron Fist C++,True,7.36e-11 m,5.9 us
+ELB16K_1177,02. APS Iron Fist C++,True,4.19e-13 m,6.0 us
+ELB16K_1178,02. APS Iron Fist C++,True,1.14e-13 m,5.9 us
+ELB16K_1179,02. APS Iron Fist C++,True,9.38e-13 m,5.9 us
+ELB16K_1180,02. APS Iron Fist C++,True,1.57e-09 m,5.9 us
+ELB16K_1181,02. APS Iron Fist C++,True,4.50e-12 m,5.9 us
+ELB16K_1182,02. APS Iron Fist C++,True,2.13e-14 m,5.9 us
+ELB16K_1183,02. APS Iron Fist C++,True,4.76e-11 m,6.0 us
+ELB16K_1184,02. APS Iron Fist C++,True,1.92e-11 m,5.9 us
+ELB16K_1185,02. APS Iron Fist C++,True,1.07e-12 m,5.7 us
+ELB16K_1186,02. APS Iron Fist C++,True,9.24e-14 m,5.8 us
+ELB16K_1187,02. APS Iron Fist C++,True,9.95e-14 m,6.0 us
+ELB16K_1188,02. APS Iron Fist C++,True,4.26e-14 m,6.2 us
+ELB16K_1189,02. APS Iron Fist C++,True,5.68e-14 m,6.0 us
+ELB16K_1190,02. APS Iron Fist C++,True,2.16e-12 m,6.3 us
+ELB16K_1191,02. APS Iron Fist C++,True,6.50e-13 m,6.2 us
+ELB16K_1192,02. APS Iron Fist C++,True,4.67e-11 m,5.8 us
+ELB16K_1193,02. APS Iron Fist C++,True,5.17e-11 m,5.9 us
+ELB16K_1194,02. APS Iron Fist C++,True,2.84e-14 m,6.0 us
+ELB16K_1195,02. APS Iron Fist C++,True,1.04e-12 m,6.3 us
+ELB16K_1196,02. APS Iron Fist C++,True,5.68e-14 m,5.9 us
+ELB16K_1197,02. APS Iron Fist C++,True,6.04e-13 m,5.7 us
+ELB16K_1198,02. APS Iron Fist C++,True,4.83e-13 m,6.2 us
+ELB16K_1199,02. APS Iron Fist C++,True,1.69e-11 m,5.8 us
+ELB16K_1200,02. APS Iron Fist C++,True,5.06e-11 m,6.1 us
+ELB16K_1201,02. APS Iron Fist C++,True,3.55e-14 m,5.9 us
+ELB16K_1202,02. APS Iron Fist C++,True,4.97e-11 m,5.8 us
+ELB16K_1203,02. APS Iron Fist C++,True,1.95e-12 m,6.3 us
+ELB16K_1204,02. APS Iron Fist C++,True,2.77e-13 m,5.6 us
+ELB16K_1205,02. APS Iron Fist C++,True,8.53e-14 m,6.1 us
+ELB16K_1206,02. APS Iron Fist C++,True,2.84e-13 m,5.9 us
+ELB16K_1207,02. APS Iron Fist C++,True,4.61e-09 m,6.2 us
+ELB16K_1208,02. APS Iron Fist C++,True,1.73e-12 m,5.9 us
+ELB16K_1209,02. APS Iron Fist C++,True,6.39e-14 m,6.0 us
+ELB16K_1210,02. APS Iron Fist C++,True,7.82e-14 m,6.0 us
+ELB16K_1211,02. APS Iron Fist C++,True,1.07e-13 m,6.2 us
+ELB16K_1212,02. APS Iron Fist C++,True,6.61e-13 m,6.1 us
+ELB16K_1213,02. APS Iron Fist C++,True,1.42e-14 m,6.0 us
+ELB16K_1214,02. APS Iron Fist C++,True,1.63e-13 m,5.7 us
+ELB16K_1215,02. APS Iron Fist C++,True,2.08e-09 m,6.1 us
+ELB16K_1216,02. APS Iron Fist C++,True,1.21e-13 m,5.7 us
+ELB16K_1217,02. APS Iron Fist C++,True,2.54e-12 m,6.1 us
+ELB16K_1218,02. APS Iron Fist C++,True,1.71e-13 m,6.4 us
+ELB16K_1219,02. APS Iron Fist C++,True,1.84e-09 m,5.8 us
+ELB16K_1220,02. APS Iron Fist C++,True,4.86e-10 m,5.9 us
+ELB16K_1221,02. APS Iron Fist C++,True,1.63e-13 m,6.1 us
+ELB16K_1222,02. APS Iron Fist C++,True,5.22e-12 m,6.2 us
+ELB16K_1223,02. APS Iron Fist C++,True,2.20e-13 m,6.3 us
+ELB16K_1224,02. APS Iron Fist C++,True,5.50e-09 m,6.2 us
+ELB16K_1225,02. APS Iron Fist C++,True,3.55e-14 m,6.2 us
+ELB16K_1226,02. APS Iron Fist C++,True,1.42e-14 m,5.8 us
+ELB16K_1227,02. APS Iron Fist C++,True,1.42e-13 m,5.9 us
+ELB16K_1228,02. APS Iron Fist C++,True,9.24e-14 m,6.2 us
+ELB16K_1229,02. APS Iron Fist C++,True,5.10e-09 m,6.1 us
+ELB16K_1230,02. APS Iron Fist C++,True,7.11e-15 m,6.2 us
+ELB16K_1231,02. APS Iron Fist C++,True,3.81e-11 m,7.4 us
+ELB16K_1232,02. APS Iron Fist C++,True,2.98e-13 m,6.4 us
+ELB16K_1233,02. APS Iron Fist C++,True,2.10e-13 m,6.3 us
+ELB16K_1234,02. APS Iron Fist C++,True,2.49e-13 m,5.8 us
+ELB16K_1235,02. APS Iron Fist C++,True,5.94e-12 m,6.0 us
+ELB16K_1236,02. APS Iron Fist C++,True,1.71e-13 m,5.9 us
+ELB16K_1237,02. APS Iron Fist C++,True,2.77e-13 m,6.0 us
+ELB16K_1238,02. APS Iron Fist C++,True,9.95e-14 m,5.8 us
+ELB16K_1239,02. APS Iron Fist C++,True,5.44e-10 m,6.0 us
+ELB16K_1240,02. APS Iron Fist C++,True,0.00e+00 m,6.0 us
+ELB16K_1241,02. APS Iron Fist C++,True,2.56e-13 m,6.1 us
+ELB16K_1242,02. APS Iron Fist C++,True,5.10e-09 m,7.2 us
+ELB16K_1243,02. APS Iron Fist C++,True,2.13e-13 m,6.0 us
+ELB16K_1244,02. APS Iron Fist C++,True,1.42e-13 m,5.9 us
+ELB16K_1245,02. APS Iron Fist C++,True,7.11e-10 m,5.9 us
+ELB16K_1246,02. APS Iron Fist C++,True,2.13e-14 m,6.8 us
+ELB16K_1247,02. APS Iron Fist C++,True,4.37e-12 m,5.8 us
+ELB16K_1248,02. APS Iron Fist C++,True,1.04e-11 m,6.1 us
+ELB16K_1249,02. APS Iron Fist C++,True,1.99e-13 m,6.0 us
+ELB16K_1250,02. APS Iron Fist C++,True,1.73e-12 m,6.5 us
+ELB16K_1251,02. APS Iron Fist C++,True,2.20e-13 m,21.7 us
+ELB16K_1252,02. APS Iron Fist C++,True,2.56e-13 m,9.3 us
+ELB16K_1253,02. APS Iron Fist C++,True,1.14e-13 m,254.2 us
+ELB16K_1254,02. APS Iron Fist C++,True,6.72e-11 m,7.9 us
+ELB16K_1255,02. APS Iron Fist C++,True,5.76e-13 m,6.6 us
+ELB16K_1256,02. APS Iron Fist C++,True,9.95e-14 m,6.6 us
+ELB16K_1257,02. APS Iron Fist C++,True,2.80e-11 m,6.4 us
+ELB16K_1258,02. APS Iron Fist C++,False,7.36e+01 m,7.0 us
+ELB16K_1259,02. APS Iron Fist C++,True,1.82e-12 m,6.0 us
+ELB16K_1260,02. APS Iron Fist C++,True,1.49e-12 m,6.1 us
+ELB16K_1261,02. APS Iron Fist C++,True,1.35e-13 m,6.1 us
+ELB16K_1262,02. APS Iron Fist C++,True,1.98e-11 m,6.1 us
+ELB16K_1263,02. APS Iron Fist C++,True,6.91e-10 m,8.6 us
+ELB16K_1264,02. APS Iron Fist C++,True,1.34e-09 m,6.5 us
+ELB16K_1265,02. APS Iron Fist C++,True,4.88e-09 m,6.3 us
+ELB16K_1266,02. APS Iron Fist C++,True,1.10e-12 m,7.7 us
+ELB16K_1267,02. APS Iron Fist C++,True,3.04e-09 m,6.4 us
+ELB16K_1268,02. APS Iron Fist C++,True,4.56e-10 m,6.8 us
+ELB16K_1269,02. APS Iron Fist C++,True,6.79e-09 m,6.5 us
+ELB16K_1270,02. APS Iron Fist C++,True,2.01e-09 m,7.9 us
+ELB16K_1271,02. APS Iron Fist C++,True,8.52e-11 m,6.1 us
+ELB16K_1272,02. APS Iron Fist C++,True,1.38e-11 m,6.2 us
+ELB16K_1273,02. APS Iron Fist C++,True,4.55e-13 m,6.0 us
+ELB16K_1274,02. APS Iron Fist C++,True,2.63e-13 m,7.6 us
+ELB16K_1275,02. APS Iron Fist C++,False,2.38e+00 m,6.8 us
+ELB16K_1276,02. APS Iron Fist C++,True,6.33e-10 m,5.9 us
+ELB16K_1277,02. APS Iron Fist C++,True,7.03e-09 m,6.3 us
+ELB16K_1278,02. APS Iron Fist C++,True,5.68e-14 m,6.0 us
+ELB16K_1279,02. APS Iron Fist C++,True,2.63e-13 m,7.5 us
+ELB16K_1280,02. APS Iron Fist C++,True,1.37e-11 m,5.9 us
+ELB16K_1281,02. APS Iron Fist C++,True,6.11e-13 m,5.9 us
+ELB16K_1282,02. APS Iron Fist C++,True,4.97e-14 m,6.0 us
+ELB16K_1283,02. APS Iron Fist C++,True,1.49e-13 m,7.3 us
+ELB16K_1284,02. APS Iron Fist C++,True,7.18e-11 m,7.2 us
+ELB16K_1285,02. APS Iron Fist C++,True,6.26e-10 m,6.3 us
+ELB16K_1286,02. APS Iron Fist C++,True,8.46e-13 m,6.1 us
+ELB16K_1287,02. APS Iron Fist C++,True,1.79e-12 m,7.5 us
+ELB16K_1288,02. APS Iron Fist C++,True,1.29e-12 m,5.9 us
+ELB16K_1289,02. APS Iron Fist C++,True,9.27e-12 m,6.0 us
+ELB16K_1290,02. APS Iron Fist C++,True,5.73e-09 m,6.0 us
+ELB16K_1291,02. APS Iron Fist C++,True,9.13e-09 m,7.2 us
+ELB16K_1292,02. APS Iron Fist C++,True,1.35e-11 m,5.7 us
+ELB16K_1293,02. APS Iron Fist C++,True,2.38e-10 m,6.2 us
+ELB16K_1294,02. APS Iron Fist C++,True,1.07e-13 m,6.1 us
+ELB16K_1295,02. APS Iron Fist C++,True,8.53e-14 m,7.2 us
+ELB16K_1296,02. APS Iron Fist C++,True,1.42e-14 m,8.5 us
+ELB16K_1297,02. APS Iron Fist C++,True,3.69e-13 m,6.0 us
+ELB16K_1298,02. APS Iron Fist C++,True,8.53e-14 m,6.0 us
+ELB16K_1299,02. APS Iron Fist C++,True,2.46e-11 m,6.0 us
+ELB16K_1300,02. APS Iron Fist C++,True,1.12e-11 m,7.3 us
+ELB16K_1301,02. APS Iron Fist C++,True,9.24e-14 m,6.4 us
+ELB16K_1302,02. APS Iron Fist C++,True,2.09e-11 m,7.2 us
+ELB16K_1303,02. APS Iron Fist C++,True,2.27e-13 m,5.8 us
+ELB16K_1304,02. APS Iron Fist C++,True,1.62e-12 m,7.2 us
+ELB16K_1305,02. APS Iron Fist C++,True,1.40e-11 m,6.1 us
+ELB16K_1306,02. APS Iron Fist C++,True,1.56e-13 m,6.1 us
+ELB16K_1307,02. APS Iron Fist C++,True,2.47e-11 m,6.0 us
+ELB16K_1308,02. APS Iron Fist C++,True,9.95e-14 m,7.5 us
+ELB16K_1309,02. APS Iron Fist C++,True,2.34e-12 m,5.9 us
+ELB16K_1310,02. APS Iron Fist C++,True,1.85e-13 m,6.6 us
+ELB16K_1311,02. APS Iron Fist C++,True,2.28e-11 m,6.2 us
+ELB16K_1312,02. APS Iron Fist C++,True,2.06e-13 m,6.1 us
+ELB16K_1313,02. APS Iron Fist C++,True,9.78e-10 m,7.1 us
+ELB16K_1314,02. APS Iron Fist C++,True,6.84e-09 m,6.1 us
+ELB16K_1315,02. APS Iron Fist C++,True,2.45e-09 m,6.0 us
+ELB16K_1316,02. APS Iron Fist C++,True,3.34e-09 m,7.2 us
+ELB16K_1317,02. APS Iron Fist C++,True,1.07e-13 m,13.2 us
+ELB16K_1318,02. APS Iron Fist C++,True,8.56e-10 m,6.9 us
+ELB16K_1319,02. APS Iron Fist C++,True,4.95e-09 m,6.3 us
+ELB16K_1320,02. APS Iron Fist C++,True,1.16e-10 m,6.2 us
+ELB16K_1321,02. APS Iron Fist C++,True,2.68e-10 m,7.5 us
+ELB16K_1322,02. APS Iron Fist C++,True,1.85e-09 m,6.1 us
+ELB16K_1323,02. APS Iron Fist C++,True,3.14e-09 m,6.0 us
+ELB16K_1324,02. APS Iron Fist C++,True,6.11e-09 m,6.1 us
+ELB16K_1325,02. APS Iron Fist C++,True,1.63e-13 m,7.1 us
+ELB16K_1326,02. APS Iron Fist C++,True,2.42e-13 m,6.6 us
+ELB16K_1327,02. APS Iron Fist C++,True,2.89e-10 m,6.8 us
+ELB16K_1328,02. APS Iron Fist C++,True,2.77e-13 m,6.0 us
+ELB16K_1329,02. APS Iron Fist C++,True,1.40e-12 m,5.9 us
+ELB16K_1330,02. APS Iron Fist C++,True,4.33e-09 m,7.4 us
+ELB16K_1331,02. APS Iron Fist C++,True,1.04e-10 m,6.3 us
+ELB16K_1332,02. APS Iron Fist C++,True,5.89e-11 m,5.8 us
+ELB16K_1333,02. APS Iron Fist C++,True,3.16e-09 m,5.9 us
+ELB16K_1334,02. APS Iron Fist C++,True,5.26e-13 m,8.4 us
+ELB16K_1335,02. APS Iron Fist C++,True,2.35e-10 m,6.2 us
+ELB16K_1336,02. APS Iron Fist C++,True,1.92e-13 m,6.0 us
+ELB16K_1337,02. APS Iron Fist C++,True,1.42e-13 m,5.9 us
+ELB16K_1338,02. APS Iron Fist C++,True,0.00e+00 m,7.4 us
+ELB16K_1339,02. APS Iron Fist C++,False,3.64e+00 m,7.0 us
+ELB16K_1340,02. APS Iron Fist C++,True,1.27e-11 m,6.1 us
+ELB16K_1341,02. APS Iron Fist C++,True,6.18e-13 m,6.1 us
+ELB16K_1342,02. APS Iron Fist C++,True,2.10e-13 m,7.2 us
+ELB16K_1343,02. APS Iron Fist C++,True,3.39e-10 m,5.9 us
+ELB16K_1344,02. APS Iron Fist C++,True,6.36e-09 m,7.0 us
+ELB16K_1345,02. APS Iron Fist C++,True,2.13e-14 m,6.1 us
+ELB16K_1346,02. APS Iron Fist C++,True,5.70e-10 m,5.8 us
+ELB16K_1347,02. APS Iron Fist C++,True,8.30e-12 m,6.9 us
+ELB16K_1348,02. APS Iron Fist C++,True,9.52e-13 m,6.8 us
+ELB16K_1349,02. APS Iron Fist C++,True,9.66e-12 m,6.1 us
+ELB16K_1350,02. APS Iron Fist C++,True,9.28e-09 m,5.9 us
+ELB16K_1351,02. APS Iron Fist C++,True,8.53e-14 m,7.4 us
+ELB16K_1352,02. APS Iron Fist C++,True,2.74e-09 m,6.0 us
+ELB16K_1353,02. APS Iron Fist C++,True,5.05e-11 m,5.9 us
+ELB16K_1354,02. APS Iron Fist C++,True,6.70e-12 m,6.0 us
+ELB16K_1355,02. APS Iron Fist C++,True,1.51e-12 m,6.9 us
+ELB16K_1356,02. APS Iron Fist C++,True,4.26e-14 m,5.8 us
+ELB16K_1357,02. APS Iron Fist C++,True,1.48e-12 m,5.9 us
+ELB16K_1358,02. APS Iron Fist C++,True,5.95e-12 m,5.9 us
+ELB16K_1359,02. APS Iron Fist C++,True,2.42e-13 m,8.0 us
+ELB16K_1360,02. APS Iron Fist C++,True,6.62e-12 m,13.9 us
+ELB16K_1361,02. APS Iron Fist C++,True,1.93e-12 m,8.3 us
+ELB16K_1362,02. APS Iron Fist C++,True,1.42e-14 m,7.1 us
+ELB16K_1363,02. APS Iron Fist C++,True,1.44e-11 m,6.6 us
+ELB16K_1364,02. APS Iron Fist C++,True,7.11e-14 m,7.9 us
+ELB16K_1365,02. APS Iron Fist C++,True,2.13e-13 m,6.1 us
+ELB16K_1366,02. APS Iron Fist C++,True,1.35e-13 m,7.3 us
+ELB16K_1367,02. APS Iron Fist C++,True,1.19e-12 m,6.1 us
+ELB16K_1368,02. APS Iron Fist C++,True,5.47e-13 m,7.4 us
+ELB16K_1369,02. APS Iron Fist C++,True,1.33e-09 m,6.0 us
+ELB16K_1370,02. APS Iron Fist C++,True,2.91e-12 m,6.3 us
+ELB16K_1371,02. APS Iron Fist C++,True,1.32e-09 m,5.8 us
+ELB16K_1372,02. APS Iron Fist C++,True,1.85e-13 m,7.3 us
+ELB16K_1373,02. APS Iron Fist C++,True,1.70e-09 m,6.2 us
+ELB16K_1374,02. APS Iron Fist C++,True,4.78e-10 m,5.8 us
+ELB16K_1375,02. APS Iron Fist C++,True,9.66e-13 m,6.3 us
+ELB16K_1376,02. APS Iron Fist C++,True,4.09e-12 m,7.1 us
+ELB16K_1377,02. APS Iron Fist C++,True,3.23e-12 m,5.9 us
+ELB16K_1378,02. APS Iron Fist C++,True,1.55e-10 m,7.3 us
+ELB16K_1379,02. APS Iron Fist C++,True,1.54e-12 m,6.4 us
+ELB16K_1380,02. APS Iron Fist C++,True,7.26e-11 m,6.0 us
+ELB16K_1381,02. APS Iron Fist C++,True,9.95e-14 m,7.4 us
+ELB16K_1382,02. APS Iron Fist C++,True,6.68e-13 m,6.1 us
+ELB16K_1383,02. APS Iron Fist C++,True,1.34e-10 m,6.0 us
+ELB16K_1384,02. APS Iron Fist C++,True,1.59e-09 m,5.9 us
+ELB16K_1385,02. APS Iron Fist C++,True,3.55e-14 m,7.3 us
+ELB16K_1386,02. APS Iron Fist C++,True,3.69e-13 m,6.0 us
+ELB16K_1387,02. APS Iron Fist C++,True,8.06e-09 m,5.9 us
+ELB16K_1388,02. APS Iron Fist C++,True,8.32e-11 m,6.0 us
+ELB16K_1389,02. APS Iron Fist C++,True,4.83e-09 m,7.1 us
+ELB16K_1390,02. APS Iron Fist C++,True,8.88e-13 m,6.1 us
+ELB16K_1391,02. APS Iron Fist C++,True,1.51e-12 m,7.0 us
+ELB16K_1392,02. APS Iron Fist C++,True,8.69e-09 m,5.9 us
+ELB16K_1393,02. APS Iron Fist C++,True,2.27e-11 m,7.4 us
+ELB16K_1394,02. APS Iron Fist C++,True,5.59e-11 m,6.0 us
+ELB16K_1395,02. APS Iron Fist C++,True,8.53e-14 m,5.9 us
+ELB16K_1396,02. APS Iron Fist C++,True,1.19e-10 m,5.9 us
+ELB16K_1397,02. APS Iron Fist C++,True,1.09e-12 m,5.8 us
+ELB16K_1398,02. APS Iron Fist C++,True,6.35e-09 m,7.1 us
+ELB16K_1399,02. APS Iron Fist C++,True,8.99e-09 m,5.8 us
+ELB16K_1400,02. APS Iron Fist C++,True,5.61e-13 m,5.9 us
+ELB16K_1401,02. APS Iron Fist C++,True,1.43e-12 m,6.0 us
+ELB16K_1402,02. APS Iron Fist C++,True,6.39e-14 m,7.3 us
+ELB16K_1403,02. APS Iron Fist C++,True,6.82e-13 m,6.4 us
+ELB16K_1404,02. APS Iron Fist C++,True,5.44e-12 m,6.3 us
+ELB16K_1405,02. APS Iron Fist C++,True,2.84e-14 m,6.0 us
+ELB16K_1406,02. APS Iron Fist C++,True,3.69e-13 m,7.0 us
+ELB16K_1407,02. APS Iron Fist C++,True,2.84e-14 m,6.1 us
+ELB16K_1408,02. APS Iron Fist C++,True,7.11e-14 m,6.2 us
+ELB16K_1409,02. APS Iron Fist C++,True,2.53e-11 m,7.1 us
+ELB16K_1410,02. APS Iron Fist C++,True,3.30e-11 m,7.4 us
+ELB16K_1411,02. APS Iron Fist C++,True,3.99e-12 m,6.3 us
+ELB16K_1412,02. APS Iron Fist C++,True,9.17e-13 m,7.1 us
+ELB16K_1413,02. APS Iron Fist C++,True,2.56e-13 m,5.9 us
+ELB16K_1414,02. APS Iron Fist C++,True,9.41e-11 m,6.3 us
+ELB16K_1415,02. APS Iron Fist C++,True,7.11e-14 m,7.2 us
+ELB16K_1416,02. APS Iron Fist C++,True,4.60e-11 m,6.0 us
+ELB16K_1417,02. APS Iron Fist C++,True,6.11e-13 m,5.9 us
+ELB16K_1418,02. APS Iron Fist C++,True,5.68e-14 m,6.0 us
+ELB16K_1419,02. APS Iron Fist C++,True,2.77e-12 m,7.2 us
+ELB16K_1420,02. APS Iron Fist C++,True,7.11e-13 m,6.0 us
+ELB16K_1421,02. APS Iron Fist C++,True,2.67e-09 m,5.9 us
+ELB16K_1422,02. APS Iron Fist C++,True,1.18e-12 m,5.7 us
+ELB16K_1423,02. APS Iron Fist C++,True,6.82e-13 m,176.0 us
+ELB16K_1424,02. APS Iron Fist C++,True,2.42e-09 m,7.4 us
+ELB16K_1425,02. APS Iron Fist C++,True,2.84e-14 m,6.2 us
+ELB16K_1426,02. APS Iron Fist C++,True,1.74e-13 m,6.0 us
+ELB16K_1427,02. APS Iron Fist C++,True,1.63e-13 m,6.4 us
+ELB16K_1428,02. APS Iron Fist C++,True,3.23e-11 m,6.2 us
+ELB16K_1429,02. APS Iron Fist C++,True,1.35e-13 m,6.0 us
+ELB16K_1430,02. APS Iron Fist C++,True,9.24e-14 m,5.8 us
+ELB16K_1431,02. APS Iron Fist C++,True,5.68e-14 m,5.8 us
+ELB16K_1432,02. APS Iron Fist C++,True,1.41e-12 m,5.9 us
+ELB16K_1433,02. APS Iron Fist C++,True,1.35e-10 m,6.1 us
+ELB16K_1434,02. APS Iron Fist C++,True,4.66e-11 m,5.8 us
+ELB16K_1435,02. APS Iron Fist C++,True,6.39e-14 m,6.1 us
+ELB16K_1436,02. APS Iron Fist C++,True,1.21e-13 m,6.0 us
+ELB16K_1437,02. APS Iron Fist C++,True,2.81e-12 m,5.9 us
+ELB16K_1438,02. APS Iron Fist C++,True,1.85e-09 m,6.2 us
+ELB16K_1439,02. APS Iron Fist C++,True,2.35e-10 m,6.1 us
+ELB16K_1440,02. APS Iron Fist C++,True,2.26e-12 m,5.9 us
+ELB16K_1441,02. APS Iron Fist C++,True,1.98e-11 m,5.9 us
+ELB16K_1442,02. APS Iron Fist C++,True,4.97e-14 m,5.8 us
+ELB16K_1443,02. APS Iron Fist C++,True,1.21e-13 m,5.8 us
+ELB16K_1444,02. APS Iron Fist C++,True,1.85e-13 m,6.0 us
+ELB16K_1445,02. APS Iron Fist C++,True,6.78e-09 m,5.9 us
+ELB16K_1446,02. APS Iron Fist C++,True,9.24e-14 m,5.9 us
+ELB16K_1447,02. APS Iron Fist C++,True,8.53e-14 m,5.7 us
+ELB16K_1448,02. APS Iron Fist C++,True,8.53e-14 m,6.4 us
+ELB16K_1449,02. APS Iron Fist C++,True,1.85e-13 m,6.0 us
+ELB16K_1450,02. APS Iron Fist C++,True,5.06e-10 m,6.0 us
+ELB16K_1451,02. APS Iron Fist C++,True,6.14e-11 m,6.1 us
+ELB16K_1452,02. APS Iron Fist C++,True,2.13e-13 m,6.0 us
+ELB16K_1453,02. APS Iron Fist C++,True,4.36e-10 m,5.8 us
+ELB16K_1454,02. APS Iron Fist C++,True,2.42e-13 m,5.8 us
+ELB16K_1455,02. APS Iron Fist C++,True,3.41e-13 m,6.0 us
+ELB16K_1456,02. APS Iron Fist C++,True,2.17e-11 m,5.8 us
+ELB16K_1457,02. APS Iron Fist C++,True,3.45e-12 m,6.0 us
+ELB16K_1458,02. APS Iron Fist C++,True,1.32e-09 m,5.9 us
+ELB16K_1459,02. APS Iron Fist C++,True,2.13e-14 m,5.8 us
+ELB16K_1460,02. APS Iron Fist C++,True,3.91e-14 m,5.7 us
+ELB16K_1461,02. APS Iron Fist C++,True,1.28e-13 m,5.7 us
+ELB16K_1462,02. APS Iron Fist C++,True,3.37e-09 m,6.0 us
+ELB16K_1463,02. APS Iron Fist C++,True,1.84e-11 m,5.8 us
+ELB16K_1464,02. APS Iron Fist C++,True,5.86e-09 m,5.8 us
+ELB16K_1465,02. APS Iron Fist C++,True,4.63e-09 m,6.0 us
+ELB16K_1466,02. APS Iron Fist C++,True,5.48e-11 m,6.0 us
+ELB16K_1467,02. APS Iron Fist C++,True,8.11e-11 m,5.8 us
+ELB16K_1468,02. APS Iron Fist C++,True,2.88e-11 m,6.1 us
+ELB16K_1469,02. APS Iron Fist C++,True,1.07e-13 m,6.0 us
+ELB16K_1470,02. APS Iron Fist C++,True,2.48e-10 m,6.0 us
+ELB16K_1471,02. APS Iron Fist C++,True,3.07e-10 m,6.0 us
+ELB16K_1472,02. APS Iron Fist C++,True,1.78e-12 m,6.0 us
+ELB16K_1473,02. APS Iron Fist C++,True,7.37e-10 m,5.8 us
+ELB16K_1474,02. APS Iron Fist C++,True,2.20e-13 m,5.9 us
+ELB16K_1475,02. APS Iron Fist C++,True,4.26e-14 m,6.0 us
+ELB16K_1476,02. APS Iron Fist C++,True,3.54e-11 m,5.8 us
+ELB16K_1477,02. APS Iron Fist C++,True,2.97e-09 m,15.6 us
+ELB16K_1478,02. APS Iron Fist C++,True,9.95e-14 m,10.9 us
+ELB16K_1479,02. APS Iron Fist C++,True,5.68e-13 m,12.2 us
+ELB16K_1480,02. APS Iron Fist C++,True,7.82e-14 m,7.0 us
+ELB16K_1481,02. APS Iron Fist C++,True,4.75e-11 m,6.6 us
+ELB16K_1482,02. APS Iron Fist C++,True,2.66e-10 m,7.1 us
+ELB16K_1483,02. APS Iron Fist C++,True,1.10e-12 m,6.5 us
+ELB16K_1484,02. APS Iron Fist C++,True,2.29e-10 m,6.7 us
+ELB16K_1485,02. APS Iron Fist C++,True,4.82e-10 m,6.1 us
+ELB16K_1486,02. APS Iron Fist C++,True,8.25e-10 m,13.6 us
+ELB16K_1487,02. APS Iron Fist C++,True,4.55e-13 m,7.4 us
+ELB16K_1488,02. APS Iron Fist C++,True,1.63e-12 m,6.8 us
+ELB16K_1489,02. APS Iron Fist C++,True,4.32e-12 m,7.7 us
+ELB16K_1490,02. APS Iron Fist C++,True,1.28e-12 m,6.5 us
+ELB16K_1491,02. APS Iron Fist C++,True,7.11e-15 m,5.9 us
+ELB16K_1492,02. APS Iron Fist C++,True,1.42e-13 m,6.0 us
+ELB16K_1493,02. APS Iron Fist C++,True,9.53e-10 m,5.9 us
+ELB16K_1494,02. APS Iron Fist C++,True,1.31e-12 m,7.2 us
+ELB16K_1495,02. APS Iron Fist C++,True,4.69e-13 m,5.9 us
+ELB16K_1496,02. APS Iron Fist C++,True,1.88e-12 m,6.4 us
+ELB16K_1497,02. APS Iron Fist C++,True,4.73e-12 m,6.0 us
+ELB16K_1498,02. APS Iron Fist C++,True,5.40e-13 m,6.7 us
+ELB16K_1499,02. APS Iron Fist C++,True,0.00e+00 m,6.3 us
+ELB16K_1500,02. APS Iron Fist C++,True,8.10e-13 m,6.3 us
+ELB16K_1501,02. APS Iron Fist C++,True,1.53e-09 m,6.6 us
+ELB16K_1502,02. APS Iron Fist C++,True,2.89e-10 m,6.0 us
+ELB16K_1503,02. APS Iron Fist C++,True,8.46e-13 m,6.2 us
+ELB16K_1504,02. APS Iron Fist C++,True,2.84e-14 m,6.0 us
+ELB16K_1505,02. APS Iron Fist C++,True,7.18e-13 m,5.9 us
+ELB16K_1506,02. APS Iron Fist C++,True,2.18e-12 m,5.9 us
+ELB16K_1507,02. APS Iron Fist C++,True,9.95e-14 m,6.1 us
+ELB16K_1508,02. APS Iron Fist C++,True,4.30e-12 m,6.2 us
+ELB16K_1509,02. APS Iron Fist C++,True,9.66e-11 m,5.8 us
+ELB16K_1510,02. APS Iron Fist C++,True,1.81e-12 m,6.0 us
+ELB16K_1511,02. APS Iron Fist C++,True,4.19e-11 m,5.9 us
+ELB16K_1512,02. APS Iron Fist C++,True,3.57e-12 m,6.1 us
+ELB16K_1513,02. APS Iron Fist C++,True,1.12e-10 m,6.0 us
+ELB16K_1514,02. APS Iron Fist C++,True,1.74e-12 m,6.0 us
+ELB16K_1515,02. APS Iron Fist C++,True,1.98e-12 m,6.3 us
+ELB16K_1516,02. APS Iron Fist C++,True,6.15e-09 m,6.0 us
+ELB16K_1517,02. APS Iron Fist C++,True,1.78e-13 m,6.2 us
+ELB16K_1518,02. APS Iron Fist C++,True,1.79e-12 m,6.0 us
+ELB16K_1519,02. APS Iron Fist C++,True,9.96e-11 m,5.8 us
+ELB16K_1520,02. APS Iron Fist C++,True,1.14e-13 m,6.2 us
+ELB16K_1521,02. APS Iron Fist C++,True,2.69e-09 m,6.0 us
+ELB16K_1522,02. APS Iron Fist C++,True,4.26e-14 m,5.7 us
+ELB16K_1523,02. APS Iron Fist C++,True,7.11e-14 m,6.1 us
+ELB16K_1524,02. APS Iron Fist C++,True,6.85e-12 m,6.0 us
+ELB16K_1525,02. APS Iron Fist C++,False,6.92e+00 m,6.8 us
+ELB16K_1526,02. APS Iron Fist C++,True,9.02e-10 m,6.0 us
+ELB16K_1527,02. APS Iron Fist C++,True,2.13e-10 m,6.0 us
+ELB16K_1528,02. APS Iron Fist C++,True,7.53e-13 m,5.9 us
+ELB16K_1529,02. APS Iron Fist C++,True,4.97e-14 m,5.9 us
+ELB16K_1530,02. APS Iron Fist C++,True,1.79e-10 m,6.2 us
+ELB16K_1531,02. APS Iron Fist C++,True,7.32e-13 m,5.9 us
+ELB16K_1532,02. APS Iron Fist C++,True,1.35e-10 m,6.1 us
+ELB16K_1533,02. APS Iron Fist C++,True,3.78e-12 m,6.3 us
+ELB16K_1534,02. APS Iron Fist C++,True,2.84e-14 m,5.9 us
+ELB16K_1535,02. APS Iron Fist C++,True,2.13e-14 m,6.0 us
+ELB16K_1536,02. APS Iron Fist C++,True,1.09e-09 m,5.9 us
+ELB16K_1537,02. APS Iron Fist C++,True,2.35e-10 m,5.8 us
+ELB16K_1538,02. APS Iron Fist C++,True,4.97e-14 m,5.9 us
+ELB16K_1539,02. APS Iron Fist C++,True,1.63e-13 m,5.8 us
+ELB16K_1540,02. APS Iron Fist C++,True,7.18e-13 m,5.9 us
+ELB16K_1541,02. APS Iron Fist C++,True,1.13e-12 m,5.9 us
+ELB16K_1542,02. APS Iron Fist C++,True,1.99e-11 m,6.0 us
+ELB16K_1543,02. APS Iron Fist C++,True,2.37e-12 m,6.0 us
+ELB16K_1544,02. APS Iron Fist C++,True,2.06e-09 m,5.8 us
+ELB16K_1545,02. APS Iron Fist C++,True,2.03e-12 m,6.3 us
+ELB16K_1546,02. APS Iron Fist C++,True,1.42e-13 m,6.0 us
+ELB16K_1547,02. APS Iron Fist C++,True,6.61e-13 m,6.0 us
+ELB16K_1548,02. APS Iron Fist C++,True,2.27e-13 m,5.7 us
+ELB16K_1549,02. APS Iron Fist C++,True,4.03e-09 m,6.2 us
+ELB16K_1550,02. APS Iron Fist C++,True,8.88e-11 m,6.3 us
+ELB16K_1551,02. APS Iron Fist C++,True,4.27e-10 m,5.8 us
+ELB16K_1552,02. APS Iron Fist C++,True,8.83e-11 m,6.2 us
+ELB16K_1553,02. APS Iron Fist C++,True,8.19e-09 m,6.1 us
+ELB16K_1554,02. APS Iron Fist C++,True,5.43e-12 m,6.0 us
+ELB16K_1555,02. APS Iron Fist C++,True,1.42e-13 m,6.0 us
+ELB16K_1556,02. APS Iron Fist C++,True,3.03e-10 m,6.0 us
+ELB16K_1557,02. APS Iron Fist C++,True,4.26e-14 m,5.9 us
+ELB16K_1558,02. APS Iron Fist C++,True,5.68e-14 m,6.0 us
+ELB16K_1559,02. APS Iron Fist C++,True,2.56e-13 m,6.0 us
+ELB16K_1560,02. APS Iron Fist C++,True,0.00e+00 m,6.3 us
+ELB16K_1561,02. APS Iron Fist C++,True,4.19e-13 m,6.3 us
+ELB16K_1562,02. APS Iron Fist C++,True,1.58e-12 m,5.9 us
+ELB16K_1563,02. APS Iron Fist C++,True,2.64e-11 m,6.1 us
+ELB16K_1564,02. APS Iron Fist C++,True,1.32e-10 m,5.8 us
+ELB16K_1565,02. APS Iron Fist C++,True,3.84e-12 m,6.0 us
+ELB16K_1566,02. APS Iron Fist C++,True,1.29e-10 m,6.3 us
+ELB16K_1567,02. APS Iron Fist C++,False,2.08e+01 m,6.8 us
+ELB16K_1568,02. APS Iron Fist C++,True,9.24e-14 m,6.0 us
+ELB16K_1569,02. APS Iron Fist C++,True,8.60e-13 m,6.0 us
+ELB16K_1570,02. APS Iron Fist C++,True,6.05e-12 m,6.0 us
+ELB16K_1571,02. APS Iron Fist C++,True,4.86e-09 m,5.9 us
+ELB16K_1572,02. APS Iron Fist C++,True,1.42e-13 m,6.1 us
+ELB16K_1573,02. APS Iron Fist C++,True,2.56e-13 m,5.8 us
+ELB16K_1574,02. APS Iron Fist C++,True,2.84e-14 m,5.7 us
+ELB16K_1575,02. APS Iron Fist C++,True,1.21e-13 m,7.0 us
+ELB16K_1576,02. APS Iron Fist C++,True,7.95e-09 m,6.0 us
+ELB16K_1577,02. APS Iron Fist C++,True,4.97e-13 m,5.9 us
+ELB16K_1578,02. APS Iron Fist C++,True,4.04e-11 m,5.7 us
+ELB16K_1579,02. APS Iron Fist C++,True,4.56e-11 m,6.0 us
+ELB16K_1580,02. APS Iron Fist C++,False,2.83e+01 m,6.7 us
+ELB16K_1581,02. APS Iron Fist C++,True,2.49e-13 m,5.9 us
+ELB16K_1582,02. APS Iron Fist C++,True,8.53e-14 m,5.8 us
+ELB16K_1583,02. APS Iron Fist C++,True,6.20e-09 m,6.1 us
+ELB16K_1584,02. APS Iron Fist C++,True,5.97e-13 m,6.2 us
+ELB16K_1585,02. APS Iron Fist C++,True,1.85e-13 m,6.1 us
+ELB16K_1586,02. APS Iron Fist C++,True,2.84e-14 m,6.5 us
+ELB16K_1587,02. APS Iron Fist C++,True,4.83e-13 m,11.3 us
+ELB16K_1588,02. APS Iron Fist C++,True,1.95e-12 m,6.9 us
+ELB16K_1589,02. APS Iron Fist C++,True,9.47e-10 m,6.3 us
+ELB16K_1590,02. APS Iron Fist C++,True,4.15e-12 m,6.1 us
+ELB16K_1591,02. APS Iron Fist C++,True,2.69e-11 m,6.1 us
+ELB16K_1592,02. APS Iron Fist C++,True,2.23e-12 m,6.0 us
+ELB16K_1593,02. APS Iron Fist C++,True,4.26e-14 m,5.9 us
+ELB16K_1594,02. APS Iron Fist C++,True,3.41e-13 m,6.2 us
+ELB16K_1595,02. APS Iron Fist C++,True,1.21e-13 m,6.5 us
+ELB16K_1596,02. APS Iron Fist C++,True,9.45e-13 m,7.3 us
+ELB16K_1597,02. APS Iron Fist C++,True,0.00e+00 m,6.2 us
+ELB16K_1598,02. APS Iron Fist C++,True,2.03e-12 m,5.9 us
+ELB16K_1599,02. APS Iron Fist C++,True,5.68e-14 m,5.8 us
+ELB16K_1600,02. APS Iron Fist C++,True,9.49e-13 m,6.4 us
+ELB16K_1601,02. APS Iron Fist C++,True,1.07e-13 m,6.3 us
+ELB16K_1602,02. APS Iron Fist C++,True,4.88e-09 m,6.0 us
+ELB16K_1603,02. APS Iron Fist C++,True,1.10e-11 m,5.9 us
+ELB16K_1604,02. APS Iron Fist C++,True,5.68e-14 m,6.0 us
+ELB16K_1605,02. APS Iron Fist C++,True,2.84e-14 m,5.8 us
+ELB16K_1606,02. APS Iron Fist C++,True,1.90e-09 m,5.7 us
+ELB16K_1607,02. APS Iron Fist C++,True,8.78e-12 m,6.1 us
+ELB16K_1608,02. APS Iron Fist C++,True,1.06e-11 m,5.7 us
+ELB16K_1609,02. APS Iron Fist C++,True,9.24e-14 m,5.8 us
+ELB16K_1610,02. APS Iron Fist C++,True,6.66e-09 m,5.9 us
+ELB16K_1611,02. APS Iron Fist C++,True,1.76e-12 m,6.3 us
+ELB16K_1612,02. APS Iron Fist C++,True,7.87e-12 m,5.9 us
+ELB16K_1613,02. APS Iron Fist C++,True,9.16e-09 m,6.0 us
+ELB16K_1614,02. APS Iron Fist C++,True,5.14e-12 m,5.8 us
+ELB16K_1615,02. APS Iron Fist C++,True,3.55e-15 m,5.7 us
+ELB16K_1616,02. APS Iron Fist C++,True,3.28e-10 m,5.9 us
+ELB16K_1617,02. APS Iron Fist C++,True,1.35e-13 m,6.0 us
+ELB16K_1618,02. APS Iron Fist C++,True,5.90e-13 m,6.0 us
+ELB16K_1619,02. APS Iron Fist C++,True,2.48e-12 m,5.9 us
+ELB16K_1620,02. APS Iron Fist C++,True,0.00e+00 m,6.3 us
+ELB16K_1621,02. APS Iron Fist C++,True,9.24e-14 m,6.0 us
+ELB16K_1622,02. APS Iron Fist C++,True,1.86e-12 m,6.2 us
+ELB16K_1623,02. APS Iron Fist C++,True,6.62e-11 m,5.8 us
+ELB16K_1624,02. APS Iron Fist C++,True,1.88e-09 m,6.0 us
+ELB16K_1625,02. APS Iron Fist C++,True,1.44e-12 m,6.3 us
+ELB16K_1626,02. APS Iron Fist C++,True,5.88e-12 m,5.7 us
+ELB16K_1627,02. APS Iron Fist C++,True,6.39e-14 m,6.3 us
+ELB16K_1628,02. APS Iron Fist C++,True,4.67e-11 m,6.2 us
+ELB16K_1629,02. APS Iron Fist C++,True,5.95e-09 m,5.8 us
+ELB16K_1630,02. APS Iron Fist C++,True,5.26e-09 m,6.0 us
+ELB16K_1631,02. APS Iron Fist C++,True,7.35e-12 m,5.9 us
+ELB16K_1632,02. APS Iron Fist C++,True,2.83e-12 m,5.8 us
+ELB16K_1633,02. APS Iron Fist C++,True,3.55e-14 m,6.1 us
+ELB16K_1634,02. APS Iron Fist C++,True,0.00e+00 m,6.2 us
+ELB16K_1635,02. APS Iron Fist C++,True,2.90e-09 m,6.0 us
+ELB16K_1636,02. APS Iron Fist C++,True,1.14e-13 m,6.2 us
+ELB16K_1637,02. APS Iron Fist C++,True,5.68e-14 m,6.0 us
+ELB16K_1638,02. APS Iron Fist C++,True,6.39e-14 m,6.1 us
+ELB16K_1639,02. APS Iron Fist C++,True,1.56e-09 m,5.8 us
+ELB16K_1640,02. APS Iron Fist C++,True,5.00e-09 m,5.7 us
+ELB16K_1641,02. APS Iron Fist C++,True,8.67e-13 m,6.2 us
+ELB16K_1642,02. APS Iron Fist C++,True,9.77e-13 m,7.2 us
+ELB16K_1643,02. APS Iron Fist C++,True,3.18e-12 m,5.9 us
+ELB16K_1644,02. APS Iron Fist C++,True,4.14e-12 m,6.0 us
+ELB16K_1645,02. APS Iron Fist C++,True,9.28e-09 m,6.2 us
+ELB16K_1646,02. APS Iron Fist C++,True,7.55e-10 m,6.0 us
+ELB16K_1647,02. APS Iron Fist C++,True,7.11e-14 m,5.7 us
+ELB16K_1648,02. APS Iron Fist C++,True,8.53e-14 m,6.0 us
+ELB16K_1649,02. APS Iron Fist C++,True,2.84e-09 m,6.0 us
+ELB16K_1650,02. APS Iron Fist C++,True,1.15e-10 m,5.9 us
+ELB16K_1651,02. APS Iron Fist C++,True,3.13e-13 m,6.3 us
+ELB16K_1652,02. APS Iron Fist C++,True,9.70e-10 m,5.9 us
+ELB16K_1653,02. APS Iron Fist C++,True,9.98e-09 m,5.9 us
+ELB16K_1654,02. APS Iron Fist C++,True,8.31e-13 m,6.0 us
+ELB16K_1655,02. APS Iron Fist C++,True,2.13e-14 m,5.6 us
+ELB16K_1656,02. APS Iron Fist C++,True,2.37e-12 m,6.2 us
+ELB16K_1657,02. APS Iron Fist C++,True,9.43e-11 m,5.7 us
+ELB16K_1658,02. APS Iron Fist C++,True,5.53e-11 m,5.8 us
+ELB16K_1659,02. APS Iron Fist C++,True,6.96e-10 m,5.8 us
+ELB16K_1660,02. APS Iron Fist C++,True,3.88e-09 m,6.2 us
+ELB16K_1661,02. APS Iron Fist C++,True,2.13e-13 m,5.8 us
+ELB16K_1662,02. APS Iron Fist C++,True,3.55e-14 m,6.2 us
+ELB16K_1663,02. APS Iron Fist C++,True,5.27e-12 m,5.9 us
+ELB16K_1664,02. APS Iron Fist C++,True,4.55e-12 m,6.0 us
+ELB16K_1665,02. APS Iron Fist C++,True,7.55e-12 m,6.0 us
+ELB16K_1666,02. APS Iron Fist C++,True,5.31e-09 m,5.7 us
+ELB16K_1667,02. APS Iron Fist C++,True,2.24e-11 m,5.9 us
+ELB16K_1668,02. APS Iron Fist C++,True,7.15e-11 m,7.5 us
+ELB16K_1669,02. APS Iron Fist C++,True,3.74e-10 m,5.9 us
+ELB16K_1670,02. APS Iron Fist C++,True,4.06e-09 m,6.1 us
+ELB16K_1671,02. APS Iron Fist C++,True,6.39e-14 m,5.9 us
+ELB16K_1672,02. APS Iron Fist C++,True,5.47e-13 m,7.0 us
+ELB16K_1673,02. APS Iron Fist C++,True,4.62e-13 m,5.9 us
+ELB16K_1674,02. APS Iron Fist C++,True,1.42e-14 m,7.2 us
+ELB16K_1675,02. APS Iron Fist C++,True,1.85e-11 m,6.2 us
+ELB16K_1676,02. APS Iron Fist C++,True,2.30e-12 m,7.0 us
+ELB16K_1677,02. APS Iron Fist C++,True,1.00e-12 m,6.2 us
+ELB16K_1678,02. APS Iron Fist C++,True,2.42e-13 m,6.2 us
+ELB16K_1679,02. APS Iron Fist C++,True,1.26e-10 m,5.8 us
+ELB16K_1680,02. APS Iron Fist C++,True,1.92e-13 m,6.0 us
+ELB16K_1681,02. APS Iron Fist C++,True,2.13e-14 m,11.0 us
+ELB16K_1682,02. APS Iron Fist C++,True,1.14e-13 m,6.2 us
+ELB16K_1683,02. APS Iron Fist C++,True,7.11e-14 m,6.1 us
+ELB16K_1684,02. APS Iron Fist C++,True,2.40e-09 m,6.1 us
+ELB16K_1685,02. APS Iron Fist C++,True,2.64e-10 m,7.8 us
+ELB16K_1686,02. APS Iron Fist C++,True,4.20e-12 m,6.0 us
+ELB16K_1687,02. APS Iron Fist C++,True,8.31e-10 m,5.8 us
+ELB16K_1688,02. APS Iron Fist C++,True,1.50e-12 m,6.1 us
+ELB16K_1689,02. APS Iron Fist C++,True,7.11e-15 m,7.1 us
+ELB16K_1690,02. APS Iron Fist C++,True,5.60e-11 m,6.1 us
+ELB16K_1691,02. APS Iron Fist C++,True,6.39e-13 m,6.0 us
+ELB16K_1692,02. APS Iron Fist C++,True,1.25e-10 m,7.5 us
+ELB16K_1693,02. APS Iron Fist C++,True,2.83e-11 m,7.5 us
+ELB16K_1694,02. APS Iron Fist C++,False,2.74e+01 m,6.9 us
+ELB16K_1695,02. APS Iron Fist C++,True,1.57e-10 m,5.9 us
+ELB16K_1696,02. APS Iron Fist C++,True,1.22e-12 m,5.8 us
+ELB16K_1697,02. APS Iron Fist C++,True,5.92e-10 m,6.2 us
+ELB16K_1698,02. APS Iron Fist C++,True,7.32e-13 m,7.5 us
+ELB16K_1699,02. APS Iron Fist C++,False,1.05e+01 m,6.6 us
+ELB16K_1700,02. APS Iron Fist C++,True,1.99e-09 m,6.1 us
+ELB16K_1701,02. APS Iron Fist C++,True,1.81e-10 m,5.8 us
+ELB16K_1702,02. APS Iron Fist C++,True,4.62e-13 m,7.4 us
+ELB16K_1703,02. APS Iron Fist C++,True,1.48e-12 m,6.6 us
+ELB16K_1704,02. APS Iron Fist C++,True,5.68e-14 m,5.9 us
+ELB16K_1705,02. APS Iron Fist C++,True,1.32e-10 m,5.9 us
+ELB16K_1706,02. APS Iron Fist C++,False,9.49e+00 m,9.3 us
+ELB16K_1707,02. APS Iron Fist C++,True,8.53e-14 m,188.0 us
+ELB16K_1708,02. APS Iron Fist C++,True,1.56e-13 m,14.3 us
+ELB16K_1709,02. APS Iron Fist C++,True,3.06e-13 m,7.4 us
+ELB16K_1710,02. APS Iron Fist C++,True,4.51e-10 m,166.4 us
+ELB16K_1711,02. APS Iron Fist C++,True,4.90e-13 m,17.3 us
+ELB16K_1712,02. APS Iron Fist C++,True,0.00e+00 m,8.3 us
+ELB16K_1713,02. APS Iron Fist C++,True,2.20e-12 m,6.9 us
+ELB16K_1714,02. APS Iron Fist C++,True,3.16e-09 m,6.5 us
+ELB16K_1715,02. APS Iron Fist C++,True,4.26e-14 m,6.3 us
+ELB16K_1716,02. APS Iron Fist C++,True,3.20e-13 m,6.4 us
+ELB16K_1717,02. APS Iron Fist C++,True,7.11e-14 m,6.2 us
+ELB16K_1718,02. APS Iron Fist C++,True,8.88e-14 m,6.2 us
+ELB16K_1719,02. APS Iron Fist C++,True,1.17e-12 m,6.1 us
+ELB16K_1720,02. APS Iron Fist C++,True,8.87e-12 m,5.7 us
+ELB16K_1721,02. APS Iron Fist C++,True,3.49e-12 m,5.9 us
+ELB16K_1722,02. APS Iron Fist C++,True,1.63e-13 m,5.8 us
+ELB16K_1723,02. APS Iron Fist C++,True,6.25e-13 m,6.2 us
+ELB16K_1724,02. APS Iron Fist C++,True,7.82e-14 m,6.1 us
+ELB16K_1725,02. APS Iron Fist C++,True,2.63e-13 m,6.2 us
+ELB16K_1726,02. APS Iron Fist C++,True,5.40e-13 m,5.8 us
+ELB16K_1727,02. APS Iron Fist C++,True,2.37e-11 m,5.8 us
+ELB16K_1728,02. APS Iron Fist C++,True,8.16e-12 m,6.2 us
+ELB16K_1729,02. APS Iron Fist C++,True,3.47e-12 m,5.9 us
+ELB16K_1730,02. APS Iron Fist C++,True,1.86e-12 m,5.8 us
+ELB16K_1731,02. APS Iron Fist C++,True,5.57e-12 m,6.3 us
+ELB16K_1732,02. APS Iron Fist C++,True,3.13e-12 m,5.8 us
+ELB16K_1733,02. APS Iron Fist C++,True,5.68e-14 m,5.9 us
+ELB16K_1734,02. APS Iron Fist C++,True,3.55e-14 m,5.8 us
+ELB16K_1735,02. APS Iron Fist C++,True,2.39e-12 m,5.9 us
+ELB16K_1736,02. APS Iron Fist C++,True,1.19e-09 m,5.9 us
+ELB16K_1737,02. APS Iron Fist C++,True,1.23e-09 m,5.8 us
+ELB16K_1738,02. APS Iron Fist C++,True,1.49e-10 m,5.9 us
+ELB16K_1739,02. APS Iron Fist C++,True,8.77e-10 m,6.1 us
+ELB16K_1740,02. APS Iron Fist C++,True,4.20e-11 m,6.4 us
+ELB16K_1741,02. APS Iron Fist C++,True,1.28e-13 m,6.4 us
+ELB16K_1742,02. APS Iron Fist C++,True,7.11e-15 m,6.0 us
+ELB16K_1743,02. APS Iron Fist C++,True,3.55e-14 m,5.9 us
+ELB16K_1744,02. APS Iron Fist C++,True,2.34e-13 m,5.9 us
+ELB16K_1745,02. APS Iron Fist C++,True,1.56e-13 m,6.1 us
+ELB16K_1746,02. APS Iron Fist C++,True,5.93e-11 m,5.8 us
+ELB16K_1747,02. APS Iron Fist C++,True,1.67e-13 m,5.9 us
+ELB16K_1748,02. APS Iron Fist C++,True,1.42e-09 m,5.7 us
+ELB16K_1749,02. APS Iron Fist C++,True,1.45e-11 m,5.7 us
+ELB16K_1750,02. APS Iron Fist C++,True,8.88e-14 m,5.9 us
+ELB16K_1751,02. APS Iron Fist C++,True,1.38e-11 m,5.9 us
+ELB16K_1752,02. APS Iron Fist C++,True,2.60e-11 m,6.0 us
+ELB16K_1753,02. APS Iron Fist C++,True,2.12e-09 m,5.8 us
+ELB16K_1754,02. APS Iron Fist C++,True,1.73e-12 m,5.8 us
+ELB16K_1755,02. APS Iron Fist C++,False,1.98e+01 m,6.6 us
+ELB16K_1756,02. APS Iron Fist C++,True,2.76e-11 m,5.8 us
+ELB16K_1757,02. APS Iron Fist C++,True,2.77e-13 m,5.8 us
+ELB16K_1758,02. APS Iron Fist C++,True,5.40e-13 m,6.2 us
+ELB16K_1759,02. APS Iron Fist C++,True,3.43e-09 m,6.1 us
+ELB16K_1760,02. APS Iron Fist C++,True,6.39e-14 m,5.7 us
+ELB16K_1761,02. APS Iron Fist C++,True,8.81e-13 m,5.9 us
+ELB16K_1762,02. APS Iron Fist C++,True,2.13e-13 m,6.1 us
+ELB16K_1763,02. APS Iron Fist C++,True,8.00e-12 m,6.0 us
+ELB16K_1764,02. APS Iron Fist C++,True,2.74e-11 m,5.6 us
+ELB16K_1765,02. APS Iron Fist C++,True,1.42e-14 m,5.9 us
+ELB16K_1766,02. APS Iron Fist C++,True,2.70e-13 m,5.8 us
+ELB16K_1767,02. APS Iron Fist C++,True,7.31e-09 m,5.9 us
+ELB16K_1768,02. APS Iron Fist C++,True,8.53e-14 m,5.7 us
+ELB16K_1769,02. APS Iron Fist C++,True,4.26e-14 m,6.1 us
+ELB16K_1770,02. APS Iron Fist C++,True,1.28e-13 m,6.3 us
+ELB16K_1771,02. APS Iron Fist C++,True,2.92e-09 m,5.9 us
+ELB16K_1772,02. APS Iron Fist C++,True,7.67e-13 m,5.9 us
+ELB16K_1773,02. APS Iron Fist C++,True,2.89e-09 m,6.3 us
+ELB16K_1774,02. APS Iron Fist C++,True,1.66e-12 m,5.6 us
+ELB16K_1775,02. APS Iron Fist C++,True,8.30e-09 m,5.8 us
+ELB16K_1776,02. APS Iron Fist C++,True,2.56e-13 m,5.9 us
+ELB16K_1777,02. APS Iron Fist C++,True,2.47e-12 m,5.9 us
+ELB16K_1778,02. APS Iron Fist C++,True,7.46e-13 m,6.3 us
+ELB16K_1779,02. APS Iron Fist C++,True,1.45e-12 m,6.0 us
+ELB16K_1780,02. APS Iron Fist C++,True,1.21e-13 m,5.7 us
+ELB16K_1781,02. APS Iron Fist C++,True,3.49e-11 m,6.2 us
+ELB16K_1782,02. APS Iron Fist C++,True,7.48e-09 m,6.2 us
+ELB16K_1783,02. APS Iron Fist C++,True,9.24e-14 m,5.9 us
+ELB16K_1784,02. APS Iron Fist C++,True,1.56e-12 m,6.0 us
+ELB16K_1785,02. APS Iron Fist C++,True,1.28e-12 m,5.7 us
+ELB16K_1786,02. APS Iron Fist C++,True,2.79e-12 m,6.2 us
+ELB16K_1787,02. APS Iron Fist C++,True,3.55e-14 m,6.0 us
+ELB16K_1788,02. APS Iron Fist C++,True,2.20e-13 m,6.2 us
+ELB16K_1789,02. APS Iron Fist C++,True,3.05e-11 m,7.2 us
+ELB16K_1790,02. APS Iron Fist C++,True,1.49e-13 m,6.1 us
+ELB16K_1791,02. APS Iron Fist C++,True,7.11e-14 m,6.0 us
+ELB16K_1792,02. APS Iron Fist C++,True,4.41e-11 m,6.2 us
+ELB16K_1793,02. APS Iron Fist C++,True,4.97e-14 m,6.0 us
+ELB16K_1794,02. APS Iron Fist C++,True,5.41e-10 m,7.3 us
+ELB16K_1795,02. APS Iron Fist C++,True,1.93e-09 m,6.2 us
+ELB16K_1796,02. APS Iron Fist C++,True,0.00e+00 m,6.0 us
+ELB16K_1797,02. APS Iron Fist C++,True,1.42e-13 m,6.0 us
+ELB16K_1798,02. APS Iron Fist C++,True,9.87e-09 m,6.2 us
+ELB16K_1799,02. APS Iron Fist C++,True,1.51e-12 m,5.9 us
+ELB16K_1800,02. APS Iron Fist C++,True,6.39e-14 m,5.8 us
+ELB16K_1801,02. APS Iron Fist C++,True,2.84e-14 m,18.9 us
+ELB16K_1802,02. APS Iron Fist C++,True,3.19e-12 m,9.7 us
+ELB16K_1803,02. APS Iron Fist C++,True,1.71e-13 m,6.4 us
+ELB16K_1804,02. APS Iron Fist C++,True,3.21e-11 m,6.2 us
+ELB16K_1805,02. APS Iron Fist C++,True,1.87e-11 m,6.4 us
+ELB16K_1806,02. APS Iron Fist C++,True,7.39e-13 m,6.5 us
+ELB16K_1807,02. APS Iron Fist C++,True,5.47e-13 m,6.4 us
+ELB16K_1808,02. APS Iron Fist C++,True,4.83e-13 m,6.3 us
+ELB16K_1809,02. APS Iron Fist C++,True,1.92e-13 m,5.9 us
+ELB16K_1810,02. APS Iron Fist C++,True,3.98e-13 m,5.7 us
+ELB16K_1811,02. APS Iron Fist C++,True,1.17e-12 m,5.9 us
+ELB16K_1812,02. APS Iron Fist C++,True,1.92e-09 m,6.1 us
+ELB16K_1813,02. APS Iron Fist C++,True,9.24e-13 m,6.0 us
+ELB16K_1814,02. APS Iron Fist C++,True,9.60e-10 m,5.9 us
+ELB16K_1815,02. APS Iron Fist C++,True,9.30e-09 m,6.5 us
+ELB16K_1816,02. APS Iron Fist C++,True,8.53e-14 m,6.2 us
+ELB16K_1817,02. APS Iron Fist C++,True,8.37e-10 m,6.2 us
+ELB16K_1818,02. APS Iron Fist C++,True,6.39e-14 m,6.0 us
+ELB16K_1819,02. APS Iron Fist C++,True,1.53e-12 m,186.9 us
+ELB16K_1820,02. APS Iron Fist C++,True,1.63e-13 m,21.9 us
+ELB16K_1821,02. APS Iron Fist C++,True,1.33e-12 m,8.2 us
+ELB16K_1822,02. APS Iron Fist C++,True,3.39e-09 m,10.3 us
+ELB16K_1823,02. APS Iron Fist C++,False,1.19e+01 m,7.3 us
+ELB16K_1824,02. APS Iron Fist C++,True,2.93e-12 m,6.1 us
+ELB16K_1825,02. APS Iron Fist C++,True,4.60e-12 m,6.1 us
+ELB16K_1826,02. APS Iron Fist C++,True,2.13e-14 m,5.8 us
+ELB16K_1827,02. APS Iron Fist C++,True,2.63e-13 m,5.8 us
+ELB16K_1828,02. APS Iron Fist C++,True,7.11e-14 m,6.1 us
+ELB16K_1829,02. APS Iron Fist C++,True,1.51e-12 m,5.9 us
+ELB16K_1830,02. APS Iron Fist C++,True,1.14e-09 m,5.9 us
+ELB16K_1831,02. APS Iron Fist C++,True,2.84e-14 m,6.3 us
+ELB16K_1832,02. APS Iron Fist C++,True,3.65e-11 m,6.8 us
+ELB16K_1833,02. APS Iron Fist C++,True,1.03e-12 m,6.4 us
+ELB16K_1834,02. APS Iron Fist C++,True,5.61e-11 m,6.1 us
+ELB16K_1835,02. APS Iron Fist C++,True,1.07e-13 m,6.0 us
+ELB16K_1836,02. APS Iron Fist C++,True,1.99e-13 m,6.0 us
+ELB16K_1837,02. APS Iron Fist C++,True,7.82e-14 m,6.2 us
+ELB16K_1838,02. APS Iron Fist C++,True,2.81e-09 m,6.1 us
+ELB16K_1839,02. APS Iron Fist C++,True,1.63e-13 m,6.3 us
+ELB16K_1840,02. APS Iron Fist C++,True,2.56e-13 m,5.9 us
+ELB16K_1841,02. APS Iron Fist C++,True,2.13e-14 m,6.3 us
+ELB16K_1842,02. APS Iron Fist C++,True,3.50e-12 m,6.2 us
+ELB16K_1843,02. APS Iron Fist C++,True,3.55e-14 m,6.1 us
+ELB16K_1844,02. APS Iron Fist C++,True,1.99e-13 m,6.1 us
+ELB16K_1845,02. APS Iron Fist C++,True,1.85e-09 m,12.8 us
+ELB16K_1846,02. APS Iron Fist C++,True,1.68e-10 m,86.3 us
+ELB16K_1847,02. APS Iron Fist C++,True,5.19e-13 m,12.3 us
+ELB16K_1848,02. APS Iron Fist C++,True,5.67e-12 m,6.9 us
+ELB16K_1849,02. APS Iron Fist C++,True,1.71e-13 m,7.2 us
+ELB16K_1850,02. APS Iron Fist C++,True,1.60e-11 m,6.4 us
+ELB16K_1851,02. APS Iron Fist C++,True,9.06e-11 m,6.4 us
+ELB16K_1852,02. APS Iron Fist C++,True,2.84e-14 m,5.9 us
+ELB16K_1853,02. APS Iron Fist C++,True,5.87e-11 m,6.1 us
+ELB16K_1854,02. APS Iron Fist C++,True,2.68e-12 m,11.4 us
+ELB16K_1855,02. APS Iron Fist C++,True,4.20e-09 m,22.1 us
+ELB16K_1856,02. APS Iron Fist C++,True,6.31e-09 m,9.9 us
+ELB16K_1857,02. APS Iron Fist C++,True,7.17e-11 m,6.9 us
+ELB16K_1858,02. APS Iron Fist C++,True,4.55e-13 m,6.5 us
+ELB16K_1859,02. APS Iron Fist C++,True,3.19e-09 m,6.6 us
+ELB16K_1860,02. APS Iron Fist C++,True,5.83e-13 m,6.2 us
+ELB16K_1861,02. APS Iron Fist C++,True,2.39e-12 m,6.3 us
+ELB16K_1862,02. APS Iron Fist C++,True,2.63e-13 m,6.1 us
+ELB16K_1863,02. APS Iron Fist C++,True,5.40e-13 m,6.1 us
+ELB16K_1864,02. APS Iron Fist C++,True,1.07e-11 m,6.0 us
+ELB16K_1865,02. APS Iron Fist C++,True,3.06e-11 m,6.3 us
+ELB16K_1866,02. APS Iron Fist C++,True,1.78e-09 m,6.5 us
+ELB16K_1867,02. APS Iron Fist C++,True,1.07e-10 m,6.1 us
+ELB16K_1868,02. APS Iron Fist C++,True,1.95e-10 m,6.3 us
+ELB16K_1869,02. APS Iron Fist C++,True,1.47e-10 m,6.4 us
+ELB16K_1870,02. APS Iron Fist C++,True,1.33e-11 m,6.1 us
+ELB16K_1871,02. APS Iron Fist C++,True,2.40e-10 m,6.4 us
+ELB16K_1872,02. APS Iron Fist C++,True,2.54e-10 m,5.9 us
+ELB16K_1873,02. APS Iron Fist C++,False,1.08e+01 m,6.6 us
+ELB16K_1874,02. APS Iron Fist C++,True,1.42e-13 m,6.0 us
+ELB16K_1875,02. APS Iron Fist C++,True,9.24e-14 m,6.5 us
+ELB16K_1876,02. APS Iron Fist C++,True,7.61e-10 m,6.3 us
+ELB16K_1877,02. APS Iron Fist C++,True,5.51e-10 m,60.9 us
+ELB16K_1878,02. APS Iron Fist C++,True,8.57e-12 m,9.2 us
+ELB16K_1879,02. APS Iron Fist C++,False,2.32e+00 m,7.3 us
+ELB16K_1880,02. APS Iron Fist C++,True,1.53e-13 m,6.4 us
+ELB16K_1881,02. APS Iron Fist C++,True,6.39e-14 m,6.6 us
+ELB16K_1882,02. APS Iron Fist C++,True,5.40e-13 m,6.0 us
+ELB16K_1883,02. APS Iron Fist C++,False,1.23e+02 m,7.1 us
+ELB16K_1884,02. APS Iron Fist C++,True,1.39e-12 m,6.1 us
+ELB16K_1885,02. APS Iron Fist C++,True,5.68e-14 m,6.5 us
+ELB16K_1886,02. APS Iron Fist C++,True,5.12e-13 m,6.1 us
+ELB16K_1887,02. APS Iron Fist C++,True,1.27e-11 m,5.8 us
+ELB16K_1888,02. APS Iron Fist C++,True,1.72e-10 m,5.9 us
+ELB16K_1889,02. APS Iron Fist C++,True,2.45e-09 m,6.0 us
+ELB16K_1890,02. APS Iron Fist C++,True,2.12e-12 m,5.7 us
+ELB16K_1891,02. APS Iron Fist C++,True,2.84e-13 m,5.9 us
+ELB16K_1892,02. APS Iron Fist C++,True,7.33e-11 m,6.2 us
+ELB16K_1893,02. APS Iron Fist C++,True,1.58e-12 m,5.8 us
+ELB16K_1894,02. APS Iron Fist C++,True,2.13e-13 m,6.0 us
+ELB16K_1895,02. APS Iron Fist C++,True,1.28e-13 m,5.9 us
+ELB16K_1896,02. APS Iron Fist C++,True,1.85e-12 m,5.9 us
+ELB16K_1897,02. APS Iron Fist C++,True,1.56e-13 m,6.0 us
+ELB16K_1898,02. APS Iron Fist C++,True,1.81e-11 m,6.0 us
+ELB16K_1899,02. APS Iron Fist C++,True,2.46e-11 m,6.2 us
+ELB16K_1900,02. APS Iron Fist C++,True,2.09e-09 m,6.2 us
+ELB16K_1901,02. APS Iron Fist C++,True,1.36e-09 m,6.2 us
+ELB16K_1902,02. APS Iron Fist C++,True,2.75e-12 m,6.1 us
+ELB16K_1903,02. APS Iron Fist C++,True,1.21e-13 m,5.8 us
+ELB16K_1904,02. APS Iron Fist C++,True,1.24e-09 m,6.0 us
+ELB16K_1905,02. APS Iron Fist C++,True,1.28e-10 m,5.8 us
+ELB16K_1906,02. APS Iron Fist C++,True,1.91e-11 m,6.1 us
+ELB16K_1907,02. APS Iron Fist C++,True,2.32e-09 m,5.9 us
+ELB16K_1908,02. APS Iron Fist C++,True,2.46e-09 m,5.8 us
+ELB16K_1909,02. APS Iron Fist C++,True,1.92e-13 m,5.9 us
+ELB16K_1910,02. APS Iron Fist C++,True,8.60e-13 m,6.3 us
+ELB16K_1911,02. APS Iron Fist C++,True,7.11e-14 m,5.9 us
+ELB16K_1912,02. APS Iron Fist C++,True,8.04e-12 m,6.3 us
+ELB16K_1913,02. APS Iron Fist C++,True,3.69e-13 m,6.3 us
+ELB16K_1914,02. APS Iron Fist C++,True,3.55e-14 m,11.6 us
+ELB16K_1915,02. APS Iron Fist C++,True,2.96e-10 m,7.4 us
+ELB16K_1916,02. APS Iron Fist C++,True,1.35e-13 m,6.3 us
+ELB16K_1917,02. APS Iron Fist C++,True,2.16e-12 m,6.4 us
+ELB16K_1918,02. APS Iron Fist C++,True,1.42e-13 m,6.7 us
+ELB16K_1919,02. APS Iron Fist C++,True,5.32e-12 m,6.5 us
+ELB16K_1920,02. APS Iron Fist C++,True,4.04e-12 m,6.1 us
+ELB16K_1921,02. APS Iron Fist C++,True,4.79e-09 m,5.9 us
+ELB16K_1922,02. APS Iron Fist C++,True,3.41e-13 m,6.3 us
+ELB16K_1923,02. APS Iron Fist C++,True,6.04e-10 m,6.1 us
+ELB16K_1924,02. APS Iron Fist C++,True,3.58e-11 m,5.9 us
+ELB16K_1925,02. APS Iron Fist C++,True,1.39e-11 m,6.2 us
+ELB16K_1926,02. APS Iron Fist C++,True,4.26e-14 m,6.1 us
+ELB16K_1927,02. APS Iron Fist C++,True,2.11e-10 m,6.0 us
+ELB16K_1928,02. APS Iron Fist C++,True,7.82e-14 m,5.9 us
+ELB16K_1929,02. APS Iron Fist C++,True,2.98e-13 m,8.4 us
+ELB16K_1930,02. APS Iron Fist C++,True,1.35e-13 m,6.4 us
+ELB16K_1931,02. APS Iron Fist C++,True,4.75e-10 m,6.0 us
+ELB16K_1932,02. APS Iron Fist C++,True,1.88e-11 m,5.9 us
+ELB16K_1933,02. APS Iron Fist C++,True,1.84e-12 m,6.3 us
+ELB16K_1934,02. APS Iron Fist C++,True,8.95e-13 m,6.4 us
+ELB16K_1935,02. APS Iron Fist C++,True,7.11e-15 m,6.1 us
+ELB16K_1936,02. APS Iron Fist C++,False,3.17e+01 m,6.9 us
+ELB16K_1937,02. APS Iron Fist C++,True,3.24e-11 m,6.1 us
+ELB16K_1938,02. APS Iron Fist C++,True,1.31e-11 m,6.3 us
+ELB16K_1939,02. APS Iron Fist C++,True,8.47e-09 m,6.0 us
+ELB16K_1940,02. APS Iron Fist C++,True,1.42e-13 m,5.9 us
+ELB16K_1941,02. APS Iron Fist C++,True,8.94e-10 m,5.9 us
+ELB16K_1942,02. APS Iron Fist C++,True,4.97e-14 m,6.0 us
+ELB16K_1943,02. APS Iron Fist C++,True,1.28e-13 m,6.0 us
+ELB16K_1944,02. APS Iron Fist C++,True,5.09e-11 m,6.1 us
+ELB16K_1945,02. APS Iron Fist C++,True,1.84e-11 m,5.7 us
+ELB16K_1946,02. APS Iron Fist C++,True,8.25e-12 m,6.2 us
+ELB16K_1947,02. APS Iron Fist C++,True,1.53e-13 m,6.2 us
+ELB16K_1948,02. APS Iron Fist C++,True,2.24e-11 m,5.9 us
+ELB16K_1949,02. APS Iron Fist C++,True,8.17e-14 m,5.8 us
+ELB16K_1950,02. APS Iron Fist C++,True,1.66e-09 m,6.0 us
+ELB16K_1951,02. APS Iron Fist C++,True,1.81e-10 m,7.7 us
+ELB16K_1952,02. APS Iron Fist C++,True,7.11e-15 m,6.3 us
+ELB16K_1953,02. APS Iron Fist C++,True,4.78e-12 m,6.5 us
+ELB16K_1954,02. APS Iron Fist C++,True,1.35e-13 m,6.0 us
+ELB16K_1955,02. APS Iron Fist C++,True,2.71e-10 m,7.1 us
+ELB16K_1956,02. APS Iron Fist C++,True,2.42e-13 m,6.2 us
+ELB16K_1957,02. APS Iron Fist C++,True,3.41e-13 m,6.1 us
+ELB16K_1958,02. APS Iron Fist C++,True,3.55e-12 m,6.0 us
+ELB16K_1959,02. APS Iron Fist C++,True,6.92e-09 m,7.0 us
+ELB16K_1960,02. APS Iron Fist C++,True,1.56e-13 m,6.8 us
+ELB16K_1961,02. APS Iron Fist C++,True,2.23e-11 m,6.1 us
+ELB16K_1962,02. APS Iron Fist C++,True,5.68e-14 m,5.9 us
+ELB16K_1963,02. APS Iron Fist C++,True,1.82e-11 m,6.1 us
+ELB16K_1964,02. APS Iron Fist C++,True,0.00e+00 m,7.7 us
+ELB16K_1965,02. APS Iron Fist C++,True,2.13e-14 m,6.3 us
+ELB16K_1966,02. APS Iron Fist C++,True,8.53e-14 m,5.7 us
+ELB16K_1967,02. APS Iron Fist C++,True,1.71e-12 m,5.9 us
+ELB16K_1968,02. APS Iron Fist C++,True,5.68e-14 m,7.6 us
+ELB16K_1969,02. APS Iron Fist C++,True,9.73e-13 m,6.2 us
+ELB16K_1970,02. APS Iron Fist C++,True,3.55e-14 m,6.3 us
+ELB16K_1971,02. APS Iron Fist C++,True,2.85e-10 m,7.2 us
+ELB16K_1972,02. APS Iron Fist C++,True,8.00e-09 m,7.1 us
+ELB16K_1973,02. APS Iron Fist C++,True,3.00e-12 m,6.3 us
+ELB16K_1974,02. APS Iron Fist C++,True,4.44e-11 m,5.8 us
+ELB16K_1975,02. APS Iron Fist C++,True,1.42e-14 m,5.8 us
+ELB16K_1976,02. APS Iron Fist C++,True,2.84e-14 m,18.4 us
+ELB16K_1977,02. APS Iron Fist C++,True,1.15e-09 m,9.2 us
+ELB16K_1978,02. APS Iron Fist C++,True,8.74e-10 m,6.6 us
+ELB16K_1979,02. APS Iron Fist C++,True,8.10e-10 m,6.5 us
+ELB16K_1980,02. APS Iron Fist C++,True,2.84e-14 m,6.0 us
+ELB16K_1981,02. APS Iron Fist C++,True,5.68e-10 m,7.6 us
+ELB16K_1982,02. APS Iron Fist C++,True,6.89e-12 m,6.1 us
+ELB16K_1983,02. APS Iron Fist C++,True,6.15e-09 m,6.0 us
+ELB16K_1984,02. APS Iron Fist C++,True,1.97e-11 m,5.8 us
+ELB16K_1985,02. APS Iron Fist C++,True,2.06e-13 m,7.0 us
+ELB16K_1986,02. APS Iron Fist C++,True,1.14e-11 m,6.1 us
+ELB16K_1987,02. APS Iron Fist C++,True,9.95e-14 m,5.9 us
+ELB16K_1988,02. APS Iron Fist C++,True,3.29e-10 m,6.0 us
+ELB16K_1989,02. APS Iron Fist C++,True,2.17e-12 m,8.5 us
+ELB16K_1990,02. APS Iron Fist C++,True,3.67e-09 m,6.3 us
+ELB16K_1991,02. APS Iron Fist C++,True,1.09e-11 m,465.6 us
+ELB16K_1992,02. APS Iron Fist C++,True,1.42e-14 m,11.0 us
+ELB16K_1993,02. APS Iron Fist C++,True,7.61e-11 m,6.9 us
+ELB16K_1994,02. APS Iron Fist C++,True,9.24e-14 m,6.1 us
+ELB16K_1995,02. APS Iron Fist C++,True,1.71e-13 m,6.1 us
+ELB16K_1996,02. APS Iron Fist C++,True,1.63e-13 m,6.1 us
+ELB16K_1997,02. APS Iron Fist C++,True,1.41e-12 m,5.9 us
+ELB16K_1998,02. APS Iron Fist C++,True,9.18e-12 m,6.0 us
+ELB16K_1999,02. APS Iron Fist C++,True,1.26e-10 m,6.2 us
+ELB16K_2000,03. IR SCD NUC Inverse C++,True,2.22e-16,7.5 us
+ELB16K_2001,03. IR SCD NUC Inverse C++,True,5.55e-17,3.1 us
+ELB16K_2002,03. IR SCD NUC Inverse C++,True,0.00e+00,3.9 us
+ELB16K_2003,03. IR SCD NUC Inverse C++,True,1.11e-16,2.1 us
+ELB16K_2004,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2005,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2006,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2007,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2008,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2009,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2010,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2011,03. IR SCD NUC Inverse C++,True,4.44e-16,1.3 us
+ELB16K_2012,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2013,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2014,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2015,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2016,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2017,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2018,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2019,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2020,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2021,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2022,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2023,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2024,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2025,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2026,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2027,03. IR SCD NUC Inverse C++,True,2.78e-17,1.3 us
+ELB16K_2028,03. IR SCD NUC Inverse C++,True,2.22e-16,4.5 us
+ELB16K_2029,03. IR SCD NUC Inverse C++,True,2.22e-16,2.5 us
+ELB16K_2030,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2031,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2032,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2033,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2034,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2035,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2036,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2037,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2038,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2039,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2040,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2041,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2042,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2043,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2044,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2045,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2046,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2047,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2048,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2049,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2050,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2051,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2052,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2053,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2054,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2055,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2056,03. IR SCD NUC Inverse C++,True,2.78e-17,1.7 us
+ELB16K_2057,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2058,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2059,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2060,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2061,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2062,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2063,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2064,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2065,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2066,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2067,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2068,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2069,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2070,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2071,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2072,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2073,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2074,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2075,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2076,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2077,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2078,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2079,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2080,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2081,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2082,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2083,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2084,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2085,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2086,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2087,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2088,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2089,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2090,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2091,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2092,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2093,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2094,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2095,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2096,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2097,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2098,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2099,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2100,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2101,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2102,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2103,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2104,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2105,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2106,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2107,03. IR SCD NUC Inverse C++,True,2.78e-17,1.3 us
+ELB16K_2108,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2109,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2110,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2111,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2112,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2113,03. IR SCD NUC Inverse C++,True,2.78e-17,1.5 us
+ELB16K_2114,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2115,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2116,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2117,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2118,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2119,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2120,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2121,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2122,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2123,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2124,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2125,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2126,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2127,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2128,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2129,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2130,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2131,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2132,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2133,03. IR SCD NUC Inverse C++,True,4.16e-17,1.4 us
+ELB16K_2134,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2135,03. IR SCD NUC Inverse C++,True,0.00e+00,4.3 us
+ELB16K_2136,03. IR SCD NUC Inverse C++,True,2.22e-16,1.7 us
+ELB16K_2137,03. IR SCD NUC Inverse C++,True,2.22e-16,4.3 us
+ELB16K_2138,03. IR SCD NUC Inverse C++,True,5.55e-17,2.7 us
+ELB16K_2139,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2140,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2141,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2142,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2143,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2144,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2145,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2146,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2147,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2148,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2149,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2150,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2151,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2152,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2153,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2154,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2155,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2156,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2157,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2158,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2159,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2160,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2161,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2162,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2163,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2164,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2165,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2166,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2167,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2168,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2169,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2170,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2171,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2172,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2173,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2174,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2175,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2176,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2177,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2178,03. IR SCD NUC Inverse C++,True,4.44e-16,1.3 us
+ELB16K_2179,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2180,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2181,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2182,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2183,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2184,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2185,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2186,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2187,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2188,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2189,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2190,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2191,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2192,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2193,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2194,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2195,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2196,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2197,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2198,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2199,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2200,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2201,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2202,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2203,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2204,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2205,03. IR SCD NUC Inverse C++,True,8.88e-16,1.3 us
+ELB16K_2206,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2207,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2208,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2209,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2210,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2211,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2212,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2213,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2214,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2215,03. IR SCD NUC Inverse C++,True,1.33e-15,1.4 us
+ELB16K_2216,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2217,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2218,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2219,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2220,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2221,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2222,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2223,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2224,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2225,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2226,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2227,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2228,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2229,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2230,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2231,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2232,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2233,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2234,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2235,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2236,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2237,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2238,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2239,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2240,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2241,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2242,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2243,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2244,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2245,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2246,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2247,03. IR SCD NUC Inverse C++,True,0.00e+00,4.3 us
+ELB16K_2248,03. IR SCD NUC Inverse C++,True,2.22e-16,1.9 us
+ELB16K_2249,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2250,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2251,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2252,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2253,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2254,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2255,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2256,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2257,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2258,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2259,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2260,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2261,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2262,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2263,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2264,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2265,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2266,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2267,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2268,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2269,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2270,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2271,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2272,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2273,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2274,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2275,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2276,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2277,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2278,03. IR SCD NUC Inverse C++,True,0.00e+00,7.5 us
+ELB16K_2279,03. IR SCD NUC Inverse C++,True,0.00e+00,3.3 us
+ELB16K_2280,03. IR SCD NUC Inverse C++,True,2.22e-16,1.7 us
+ELB16K_2281,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2282,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2283,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2284,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2285,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2286,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2287,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2288,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2289,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2290,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2291,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2292,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2293,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2294,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2295,03. IR SCD NUC Inverse C++,True,5.55e-17,1.3 us
+ELB16K_2296,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2297,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2298,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2299,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2300,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2301,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2302,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2303,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2304,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2305,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2306,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2307,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2308,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2309,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2310,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2311,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2312,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2313,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2314,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2315,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2316,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2317,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2318,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2319,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2320,03. IR SCD NUC Inverse C++,True,1.33e-15,1.4 us
+ELB16K_2321,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2322,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2323,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2324,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2325,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2326,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2327,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2328,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2329,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2330,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2331,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2332,03. IR SCD NUC Inverse C++,True,2.08e-17,1.4 us
+ELB16K_2333,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2334,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2335,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2336,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2337,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2338,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2339,03. IR SCD NUC Inverse C++,True,2.22e-16,1.6 us
+ELB16K_2340,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2341,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2342,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2343,03. IR SCD NUC Inverse C++,True,5.55e-17,1.3 us
+ELB16K_2344,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2345,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2346,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2347,03. IR SCD NUC Inverse C++,True,3.33e-16,1.4 us
+ELB16K_2348,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2349,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2350,03. IR SCD NUC Inverse C++,True,4.44e-16,1.3 us
+ELB16K_2351,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2352,03. IR SCD NUC Inverse C++,True,2.08e-17,1.4 us
+ELB16K_2353,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2354,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2355,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2356,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2357,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2358,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2359,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2360,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2361,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2362,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2363,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2364,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2365,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2366,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2367,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2368,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2369,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2370,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2371,03. IR SCD NUC Inverse C++,True,8.33e-17,1.3 us
+ELB16K_2372,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2373,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2374,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2375,03. IR SCD NUC Inverse C++,True,5.55e-17,1.3 us
+ELB16K_2376,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2377,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2378,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2379,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2380,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2381,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2382,03. IR SCD NUC Inverse C++,True,4.44e-16,1.3 us
+ELB16K_2383,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2384,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2385,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2386,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2387,03. IR SCD NUC Inverse C++,True,4.44e-16,1.3 us
+ELB16K_2388,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2389,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2390,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2391,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2392,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2393,03. IR SCD NUC Inverse C++,True,4.16e-17,1.3 us
+ELB16K_2394,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2395,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2396,03. IR SCD NUC Inverse C++,True,2.78e-17,1.3 us
+ELB16K_2397,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2398,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2399,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2400,03. IR SCD NUC Inverse C++,True,1.11e-16,2.4 us
+ELB16K_2401,03. IR SCD NUC Inverse C++,True,2.78e-17,2.3 us
+ELB16K_2402,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2403,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2404,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2405,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2406,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2407,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2408,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2409,03. IR SCD NUC Inverse C++,True,1.67e-16,1.4 us
+ELB16K_2410,03. IR SCD NUC Inverse C++,True,2.22e-16,1.6 us
+ELB16K_2411,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2412,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2413,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2414,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2415,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2416,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2417,03. IR SCD NUC Inverse C++,True,6.66e-16,1.5 us
+ELB16K_2418,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2419,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2420,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2421,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2422,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2423,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2424,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2425,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2426,03. IR SCD NUC Inverse C++,True,1.11e-16,1.6 us
+ELB16K_2427,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2428,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2429,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2430,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2431,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2432,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2433,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2434,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2435,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2436,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2437,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2438,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2439,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2440,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2441,03. IR SCD NUC Inverse C++,True,5.55e-17,1.3 us
+ELB16K_2442,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2443,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2444,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2445,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2446,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2447,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2448,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2449,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2450,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2451,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2452,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2453,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2454,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2455,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2456,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2457,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2458,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2459,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2460,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2461,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2462,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2463,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2464,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2465,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2466,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2467,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2468,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2469,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2470,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2471,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2472,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2473,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2474,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2475,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2476,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2477,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2478,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2479,03. IR SCD NUC Inverse C++,True,3.33e-16,1.4 us
+ELB16K_2480,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2481,03. IR SCD NUC Inverse C++,True,6.94e-17,1.4 us
+ELB16K_2482,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2483,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2484,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2485,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2486,03. IR SCD NUC Inverse C++,True,4.44e-16,1.3 us
+ELB16K_2487,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2488,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2489,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2490,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2491,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2492,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2493,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2494,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2495,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2496,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2497,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2498,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2499,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2500,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2501,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2502,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2503,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2504,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2505,03. IR SCD NUC Inverse C++,True,1.39e-17,1.3 us
+ELB16K_2506,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2507,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2508,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2509,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2510,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2511,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2512,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2513,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2514,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2515,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2516,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2517,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2518,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2519,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2520,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2521,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2522,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2523,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2524,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2525,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2526,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2527,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2528,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2529,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2530,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2531,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2532,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2533,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2534,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2535,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2536,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2537,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2538,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2539,03. IR SCD NUC Inverse C++,True,5.55e-17,1.3 us
+ELB16K_2540,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2541,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2542,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2543,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2544,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2545,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2546,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2547,03. IR SCD NUC Inverse C++,True,1.39e-17,1.3 us
+ELB16K_2548,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2549,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2550,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2551,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2552,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2553,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2554,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2555,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2556,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2557,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2558,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2559,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2560,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2561,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2562,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2563,03. IR SCD NUC Inverse C++,True,1.33e-15,1.4 us
+ELB16K_2564,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2565,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2566,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2567,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2568,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2569,03. IR SCD NUC Inverse C++,True,2.78e-17,1.3 us
+ELB16K_2570,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2571,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2572,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2573,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2574,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2575,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2576,03. IR SCD NUC Inverse C++,True,6.94e-18,1.4 us
+ELB16K_2577,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2578,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2579,03. IR SCD NUC Inverse C++,True,4.44e-16,1.3 us
+ELB16K_2580,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2581,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2582,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2583,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2584,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2585,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2586,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2587,03. IR SCD NUC Inverse C++,True,1.11e-16,4.5 us
+ELB16K_2588,03. IR SCD NUC Inverse C++,True,6.66e-16,2.0 us
+ELB16K_2589,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2590,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2591,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2592,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2593,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2594,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2595,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2596,03. IR SCD NUC Inverse C++,True,2.22e-16,1.3 us
+ELB16K_2597,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2598,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2599,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2600,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2601,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2602,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2603,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2604,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2605,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2606,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2607,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2608,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2609,03. IR SCD NUC Inverse C++,True,6.94e-18,1.4 us
+ELB16K_2610,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2611,03. IR SCD NUC Inverse C++,True,2.78e-17,1.3 us
+ELB16K_2612,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2613,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2614,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2615,03. IR SCD NUC Inverse C++,True,1.11e-16,1.3 us
+ELB16K_2616,03. IR SCD NUC Inverse C++,True,4.44e-16,9.3 us
+ELB16K_2617,03. IR SCD NUC Inverse C++,True,0.00e+00,2.5 us
+ELB16K_2618,03. IR SCD NUC Inverse C++,True,2.22e-16,1.7 us
+ELB16K_2619,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2620,03. IR SCD NUC Inverse C++,True,4.44e-16,1.6 us
+ELB16K_2621,03. IR SCD NUC Inverse C++,True,3.33e-16,1.5 us
+ELB16K_2622,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2623,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2624,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2625,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2626,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2627,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2628,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2629,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2630,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2631,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2632,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2633,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2634,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2635,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2636,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2637,03. IR SCD NUC Inverse C++,True,0.00e+00,43.8 us
+ELB16K_2638,03. IR SCD NUC Inverse C++,True,0.00e+00,3.7 us
+ELB16K_2639,03. IR SCD NUC Inverse C++,True,1.11e-16,2.4 us
+ELB16K_2640,03. IR SCD NUC Inverse C++,True,0.00e+00,1.9 us
+ELB16K_2641,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2642,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2643,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2644,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2645,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2646,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2647,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2648,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2649,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2650,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2651,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2652,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2653,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2654,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2655,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2656,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2657,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2658,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2659,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2660,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2661,03. IR SCD NUC Inverse C++,True,5.55e-17,4.2 us
+ELB16K_2662,03. IR SCD NUC Inverse C++,True,2.22e-16,1.9 us
+ELB16K_2663,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2664,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2665,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2666,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2667,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2668,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2669,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2670,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2671,03. IR SCD NUC Inverse C++,True,6.66e-16,1.5 us
+ELB16K_2672,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2673,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2674,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2675,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2676,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2677,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2678,03. IR SCD NUC Inverse C++,True,6.66e-16,16.5 us
+ELB16K_2679,03. IR SCD NUC Inverse C++,True,4.16e-17,3.1 us
+ELB16K_2680,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2681,03. IR SCD NUC Inverse C++,True,0.00e+00,5.9 us
+ELB16K_2682,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2683,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2684,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2685,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2686,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2687,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2688,03. IR SCD NUC Inverse C++,True,8.88e-16,1.5 us
+ELB16K_2689,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2690,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2691,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2692,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2693,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2694,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2695,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2696,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2697,03. IR SCD NUC Inverse C++,True,1.11e-15,1.4 us
+ELB16K_2698,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2699,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2700,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2701,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2702,03. IR SCD NUC Inverse C++,True,2.78e-17,1.5 us
+ELB16K_2703,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2704,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2705,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2706,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2707,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2708,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2709,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2710,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2711,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2712,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2713,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2714,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2715,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2716,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2717,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2718,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2719,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2720,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2721,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2722,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2723,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2724,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2725,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2726,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2727,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2728,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2729,03. IR SCD NUC Inverse C++,True,1.33e-15,1.5 us
+ELB16K_2730,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2731,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2732,03. IR SCD NUC Inverse C++,True,1.33e-15,1.5 us
+ELB16K_2733,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2734,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2735,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2736,03. IR SCD NUC Inverse C++,True,6.66e-16,1.5 us
+ELB16K_2737,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2738,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2739,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2740,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2741,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2742,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2743,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2744,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2745,03. IR SCD NUC Inverse C++,True,8.88e-16,1.5 us
+ELB16K_2746,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2747,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2748,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2749,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2750,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2751,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2752,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2753,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2754,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2755,03. IR SCD NUC Inverse C++,True,6.94e-18,1.5 us
+ELB16K_2756,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2757,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2758,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2759,03. IR SCD NUC Inverse C++,True,8.88e-16,1.5 us
+ELB16K_2760,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2761,03. IR SCD NUC Inverse C++,True,4.16e-17,1.4 us
+ELB16K_2762,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2763,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2764,03. IR SCD NUC Inverse C++,True,3.33e-16,1.4 us
+ELB16K_2765,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2766,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2767,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2768,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2769,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2770,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2771,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2772,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2773,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2774,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2775,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2776,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2777,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2778,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2779,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2780,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2781,03. IR SCD NUC Inverse C++,True,4.44e-16,32.5 us
+ELB16K_2782,03. IR SCD NUC Inverse C++,True,0.00e+00,4.6 us
+ELB16K_2783,03. IR SCD NUC Inverse C++,True,0.00e+00,1.7 us
+ELB16K_2784,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2785,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2786,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2787,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2788,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2789,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2790,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2791,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2792,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2793,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2794,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2795,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2796,03. IR SCD NUC Inverse C++,True,6.94e-18,1.4 us
+ELB16K_2797,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2798,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2799,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2800,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2801,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2802,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2803,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2804,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2805,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2806,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2807,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2808,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2809,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2810,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2811,03. IR SCD NUC Inverse C++,True,6.66e-16,1.5 us
+ELB16K_2812,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2813,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2814,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2815,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2816,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2817,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2818,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2819,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2820,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2821,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2822,03. IR SCD NUC Inverse C++,True,2.78e-17,1.5 us
+ELB16K_2823,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2824,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2825,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2826,03. IR SCD NUC Inverse C++,True,2.08e-17,1.4 us
+ELB16K_2827,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2828,03. IR SCD NUC Inverse C++,True,2.22e-16,1.7 us
+ELB16K_2829,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2830,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2831,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2832,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2833,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2834,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2835,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2836,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2837,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2838,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2839,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2840,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2841,03. IR SCD NUC Inverse C++,True,3.33e-16,1.3 us
+ELB16K_2842,03. IR SCD NUC Inverse C++,True,5.55e-17,1.3 us
+ELB16K_2843,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2844,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2845,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2846,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2847,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2848,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2849,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2850,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2851,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2852,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2853,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2854,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2855,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2856,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2857,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2858,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2859,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2860,03. IR SCD NUC Inverse C++,True,4.44e-16,1.6 us
+ELB16K_2861,03. IR SCD NUC Inverse C++,True,2.78e-17,1.5 us
+ELB16K_2862,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2863,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2864,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2865,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2866,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2867,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2868,03. IR SCD NUC Inverse C++,True,3.33e-16,1.5 us
+ELB16K_2869,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2870,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2871,03. IR SCD NUC Inverse C++,True,4.16e-17,1.4 us
+ELB16K_2872,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2873,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2874,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2875,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2876,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2877,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2878,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2879,03. IR SCD NUC Inverse C++,True,5.55e-17,1.5 us
+ELB16K_2880,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2881,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2882,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2883,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2884,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2885,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2886,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2887,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2888,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2889,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2890,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2891,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2892,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2893,03. IR SCD NUC Inverse C++,True,8.88e-16,1.4 us
+ELB16K_2894,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2895,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2896,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2897,03. IR SCD NUC Inverse C++,True,1.11e-15,1.4 us
+ELB16K_2898,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2899,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2900,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2901,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2902,03. IR SCD NUC Inverse C++,True,2.78e-17,1.4 us
+ELB16K_2903,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2904,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2905,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2906,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2907,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2908,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2909,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2910,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2911,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2912,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2913,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2914,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2915,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2916,03. IR SCD NUC Inverse C++,True,6.66e-16,4.1 us
+ELB16K_2917,03. IR SCD NUC Inverse C++,True,0.00e+00,1.6 us
+ELB16K_2918,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2919,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2920,03. IR SCD NUC Inverse C++,True,1.33e-15,1.5 us
+ELB16K_2921,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2922,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2923,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2924,03. IR SCD NUC Inverse C++,True,5.55e-17,1.7 us
+ELB16K_2925,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2926,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2927,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2928,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2929,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2930,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2931,03. IR SCD NUC Inverse C++,True,1.33e-15,1.5 us
+ELB16K_2932,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2933,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2934,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2935,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2936,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2937,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2938,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2939,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2940,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2941,03. IR SCD NUC Inverse C++,True,0.00e+00,1.3 us
+ELB16K_2942,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2943,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2944,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2945,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2946,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2947,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2948,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2949,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2950,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2951,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2952,03. IR SCD NUC Inverse C++,True,3.33e-16,1.4 us
+ELB16K_2953,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2954,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2955,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2956,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2957,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2958,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2959,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2960,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2961,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2962,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2963,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2964,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2965,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2966,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2967,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2968,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2969,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2970,03. IR SCD NUC Inverse C++,True,5.55e-17,1.4 us
+ELB16K_2971,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2972,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2973,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2974,03. IR SCD NUC Inverse C++,True,1.11e-16,1.5 us
+ELB16K_2975,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2976,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2977,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2978,03. IR SCD NUC Inverse C++,True,0.00e+00,1.5 us
+ELB16K_2979,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2980,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2981,03. IR SCD NUC Inverse C++,True,1.11e-15,1.6 us
+ELB16K_2982,03. IR SCD NUC Inverse C++,True,4.44e-16,4.0 us
+ELB16K_2983,03. IR SCD NUC Inverse C++,True,0.00e+00,1.8 us
+ELB16K_2984,03. IR SCD NUC Inverse C++,True,1.11e-16,1.4 us
+ELB16K_2985,03. IR SCD NUC Inverse C++,True,4.44e-16,1.5 us
+ELB16K_2986,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2987,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2988,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2989,03. IR SCD NUC Inverse C++,True,4.44e-16,1.4 us
+ELB16K_2990,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2991,03. IR SCD NUC Inverse C++,True,6.66e-16,1.4 us
+ELB16K_2992,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2993,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
+ELB16K_2994,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2995,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2996,03. IR SCD NUC Inverse C++,True,2.22e-16,1.5 us
+ELB16K_2997,03. IR SCD NUC Inverse C++,True,1.39e-17,1.4 us
+ELB16K_2998,03. IR SCD NUC Inverse C++,True,0.00e+00,1.4 us
+ELB16K_2999,03. IR SCD NUC Inverse C++,True,2.22e-16,1.4 us
