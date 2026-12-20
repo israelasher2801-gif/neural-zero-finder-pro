@@ -1,0 +1,11 @@
+family,passed,total,median_latency
+01. Essaim 32 Drones (64v) +/-600m,10000,10000,129.0 us
+02. Gimbal SO(3) Lock 89.995 deg,10000,10000,10.9 us
+03. Fusion Radar 4D + Camera 6D,10000,10000,2.8 us
+04. Mobileye REM HD Map Align,10000,10000,8.1 us
+05. Mobileye Mono-Depth 1/Z SfM,10000,10000,9.3 us
+06. Vision de Nuit HDR Radiom.,10000,10000,1.1 us
+07. Lithographie EUV 2nm OPC,10000,10000,11.0 us
+08. Quantum Qubit Kerr Control,10000,10000,2.5 us
+09. Fusion Nucleaire Tokamak,10000,10000,2.5 us
+10. Allocation KKT 32 Agents,10000,10000,6.3 us
