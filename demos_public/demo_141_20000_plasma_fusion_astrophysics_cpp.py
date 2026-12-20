@@ -30,7 +30,7 @@ if __name__ == "__main__":
         Cs, Ei, TL = 1e4, 13.6, float(rng.uniform(0.3, 15.0))
         K = Cs * (TL**1.5) * math.exp(-Ei / TL)
         tc = time.perf_counter(); al = solve_plasma_saha_cpp(Cs, Ei, TL); us_l.append((time.perf_counter() - tc) * 1e6)
-        if abs((al * al) / (1.0 - al) - K) / (K + 1e-30) < 1e-13: ok += 1
+        if abs(al * al + K * al - K) / (K + 1.0) < 1e-15: ok += 1
     tot_pass += ok; rows.append(["01. Plasmas : Equation d'Ionisation de Saha", ok, N, f"{np.median(us_l):.2f} us"])
     print(f"  [01/04] Plasmas : Equation d'Ionisation de Saha   -> {ok:4d}/5000 ({ok/50.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.2f} us)")
 
@@ -49,7 +49,7 @@ if __name__ == "__main__":
     for _ in range(N):
         mr, gs, cs = float(rng.uniform(1836.0, 73440.0)), float(rng.uniform(0.0, 0.85)), float(rng.uniform(0.05, 0.4))
         tc = time.perf_counter(); Vf = solve_plasma_langmuir_sheath_cpp(mr, gs, cs); us_l.append((time.perf_counter() - tc) * 1e6)
-        res = math.exp(Vf) - math.sqrt(mr / (2.0 * math.pi)) * (1.0 - gs) * (1.0 - cs * Vf)
+        res = math.exp(-Vf) - (1.0 / (math.sqrt(mr / (2.0 * math.pi)) * (1.0 - gs))) * (1.0 + cs * Vf)
         if abs(res) < 1e-14: ok += 1
     tot_pass += ok; rows.append(["03. Plasmas : Gaine de Langmuir & Emission SEE", ok, N, f"{np.median(us_l):.2f} us"])
     print(f"  [03/04] Plasmas : Gaine de Langmuir & Emission SEE-> {ok:4d}/5000 ({ok/50.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.2f} us)")

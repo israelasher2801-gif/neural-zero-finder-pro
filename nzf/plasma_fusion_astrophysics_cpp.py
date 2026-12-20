@@ -60,9 +60,9 @@ int nzf_plasma_langmuir_sheath_cpp(double mass_ratio, double gamma_see, double c
     const long double two_pi = 6.283185307179586476925286766559005768L;
     long double coeff = std::sqrtl(mr / two_pi) * (1.0L - gs);
     auto fL = [&](long double V) -> long double {
-        return std::expl(V) - coeff * (1.0L - cs * V);
+        return std::expl(-V) - (1.0L / coeff) * (1.0L + cs * V);
     };
-    long double lo = -25.0L, hi = 0.0L;
+    long double lo = 0.0L, hi = 25.0L;
     for (int it = 0; it < 90; ++it) {
         long double mid = 0.5L * (lo + hi);
         if (fL(mid) < 0.0L) lo = mid; else hi = mid;
