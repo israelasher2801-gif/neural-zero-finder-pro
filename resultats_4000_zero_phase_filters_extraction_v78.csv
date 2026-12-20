@@ -1,0 +1,5 @@
+family,passed,total,median_latency
+01. Savitzky-Golay Cubique Phase Nulle,1000,1000,25.49 us
+02. Filtre Median Glissant Anti-Spikes,0,1000,1.18 us
+03. Filtre Homotopique Gaussien + Brut,1000,1000,1.63 us
+04. Filtre Wiener / Derivee Ordre 4,1000,1000,0.97 us
