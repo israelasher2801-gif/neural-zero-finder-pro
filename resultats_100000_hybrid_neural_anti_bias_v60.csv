@@ -1,0 +1,11 @@
+family,passed,total,median_latency
+01. Neural Pilot Early-Warning,10000,10000,3.09 us
+02. Hybrid Neural-ExactAD 10^17,10000,10000,3.82 us
+03. Quad-Precision DD128 (<1e-28),10000,10000,1.33 us
+04. Deflation 3-Roots Discovery,10000,10000,2.91 us
+05. Arc-Length Singularity Cross,10000,10000,3.05 us
+06. Essaim 32 Drones (64v) +/-600m,10000,10000,127.6 us
+07. Gimbal SO(3) Lock 89.995 deg,10000,10000,10.7 us
+08. Lithographie EUV 2nm OPC,10000,10000,10.9 us
+09. Quantum Qubit Kerr Control,10000,10000,2.5 us
+10. Humanoid Contact-KKT 16pts,10000,10000,5.3 us
