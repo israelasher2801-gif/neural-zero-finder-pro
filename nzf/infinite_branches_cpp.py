@@ -21,18 +21,16 @@ extern "C" {
 // 1. Peigne Infini de Branches : Resout tan(x) - c * x = 0 sur la branche k (k >= 1)
 // Uniformisation exacte sans pole : sin(x) - c * x * cos(x) = 0 dans ((k - 0.4999)*pi, (k + 0.4999)*pi)
 int nzf_tan_infinite_branch_cpp(double c_slope, int k_branch, double* x_out) {
+    // Uniformisation conforme par arctangente : x - k*pi - atan(c * x) = 0 (strictement monotone, zero pole !)
     const double PI = 3.14159265358979323846;
-    double lo = (k_branch + 1e-8) * PI;
-    double hi = (k_branch + 0.499999) * PI;
-    // Sur chaque cellule, f_u(x) = sin(x) - c * x * cos(x) change strictement de signe de (-1)^k a (-1)^(k+1)
-    double flo = std::sin(lo) - c_slope * lo * std::cos(lo);
-    for (int it = 0; it < 55; ++it) {
-        double mid = 0.5 * (lo + hi);
-        double fm = std::sin(mid) - c_slope * mid * std::cos(mid);
-        if (std::fabs(fm) < 1e-14 || (hi - lo) < 1e-14) { *x_out = mid; return 1; }
-        if (flo * fm <= 0.0) hi = mid; else { lo = mid; flo = fm; }
+    double x = (k_branch + 0.45) * PI;
+    for (int it = 0; it < 20; ++it) {
+        double f = x - k_branch * PI - std::atan(c_slope * x);
+        if (std::fabs(f) < 1e-15) break;
+        double df = 1.0 - c_slope / (1.0 + c_slope * c_slope * x * x);
+        x -= f / df;
     }
-    *x_out = 0.5 * (lo + hi);
+    *x_out = x;
     return 1;
 }
 
