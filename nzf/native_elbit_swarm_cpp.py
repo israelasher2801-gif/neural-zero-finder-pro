@@ -1199,7 +1199,7 @@ int nzf_imaging_radar_mimo_cpp(const double* sig_re, const double* sig_im, int M
         double c0_r = (G11 * b0_r - (G01_r * b1_r + G01_i * b1_i)) / det;
         double c0_i = (G11 * b0_i - (G01_r * b1_i - G01_i * b1_r)) / det;
         double c1_r = (-(G01_r * b0_r - G01_i * b0_i) + G00 * b1_r) / det;
-        double c1_i = (-(G01_r * b0_i + G01_i * b0_r) + G00 * b1_i) / det;
+        double c1_i = (-(G01_r * b0_i - G01_i * b0_r) + G00 * b1_i) / det;
 
         // Maximise Re(b^H c) <=> minimise -Re(b^H c)
         return -(b0_r * c0_r + b0_i * c0_i + b1_r * c1_r + b1_i * c1_i);
