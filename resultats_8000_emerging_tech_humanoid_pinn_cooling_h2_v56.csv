@@ -1,0 +1,5 @@
+family,passed,total,median_latency
+01. Humanoid Contact-KKT (16 pts),2000,2000,5.3 us
+02. PINNs Physics AI Projector,2000,2000,6.4 us
+03. AI Datacenter Liquid Cooling,2000,2000,2.8 us
+04. Green H2 & V2G 32-Unit KKT,115,2000,427.3 us

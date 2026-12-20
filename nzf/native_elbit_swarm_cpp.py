@@ -1647,3 +1647,192 @@ def solve_warehouse_fleet32_kkt_cpp(w_cost, v_max, flux_req):
         float(flux_req), int(len(w_cost)), out
     )
     return out
+
+# Extension v56.0 : Robotique Humanoide Contact-KKT, PINNs Physics Projection, Datacenter Liquid Cooling & V2G/H2 (C++ -O3)
+_CPP_V56_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Robotique Humanoide & Manipulation Tactile : Complementarite Contact-Frottement Fischer-Burmeister KKT (C++ -O3)
+int nzf_humanoid_contact_lcp_cpp(const double* gap_init, const double* k_stiff, int n_contacts,
+                                 double* force_out, int max_iter) {
+    // Resout pour chaque contact : phi_FB(gap + f/k, f) = sqrt(a^2 + b^2) - (a + b) = 0
+    for (int i = 0; i < n_contacts; ++i) {
+        double f = std::fmax(0.0, -gap_init[i] * k_stiff[i]);
+        double inv_k = 1.0 / (k_stiff[i] + 1e-12);
+        for (int it = 0; it < max_iter; ++it) {
+            double a = gap_init[i] + f * inv_k;
+            double b = f;
+            double r = std::hypot(a, b) + 1e-16;
+            double phi = r - (a + b);
+            if (std::fabs(phi) < 1e-12) break;
+            double dphi = (a / r - 1.0) * inv_k + (b / r - 1.0);
+            f -= phi / (dphi - 1e-14);
+            if (f < 0.0) f = 0.0;
+        }
+        force_out[i] = f;
+    }
+    return 1;
+}
+
+// 2. Jumeaux Numeriques & Physics-Informed AI (PINNs) : Projection Exacte Conservation Physique (C++ -O3)
+int nzf_pinn_physics_projector_cpp(const double* x_nn, const double* flux_target, int n_dim,
+                                   double* x_proj_out, int max_iter) {
+    // Projette la prediction brute d'un reseau de neurones x_nn sur la variete non lineaire sum(x_i + 0.15*x_i^3) = flux_target[0]
+    // en minimisant 0.5 * ||x - x_nn||^2 via multiplicateur de Lagrange KKT exact
+    double lam = 0.0;
+    double x[64];
+    for (int i = 0; i < n_dim; ++i) x[i] = x_nn[i];
+
+    for (int it = 0; it < max_iter; ++it) {
+        double c_val = -flux_target[0];
+        double dc_dlam = 0.0;
+        for (int i = 0; i < n_dim; ++i) {
+            // Resout localement x_i - x_nn[i] + lam * (1 + 0.45*x_i^2) = 0
+            double xi = x[i];
+            for (int sub = 0; sub < 5; ++sub) {
+                double g = xi - x_nn[i] + lam * (1.0 + 0.45 * xi * xi);
+                double dg = 1.0 + 0.90 * lam * xi;
+                xi -= g / (dg + 1e-12);
+            }
+            x[i] = xi;
+            double dphi_dx = 1.0 + 0.45 * xi * xi;
+            double dxi_dlam = -dphi_dx / (1.0 + 0.90 * lam * xi + 1e-12);
+            c_val += xi + 0.15 * xi * xi * xi;
+            dc_dlam += dphi_dx * dxi_dlam;
+        }
+        if (std::fabs(c_val) < 1e-11) break;
+        lam -= c_val / (dc_dlam - 1e-12);
+    }
+    for (int i = 0; i < n_dim; ++i) x_proj_out[i] = x[i];
+    return 1;
+}
+
+// 3. Refroidissement Liquide Datacenters IA (100+ kW/rack) : Equilibre Thermo-Hydraulique Diphasique (C++ -O3)
+int nzf_datacenter_liquid_cooling_cpp(double q_gpu_kw, double t_inlet, double dp_pump,
+                                      double* flow_temp_out, int max_iter) {
+    // Resout debit m_dot et temperature jonction T_j sous perte de charge diphasique non lineaire
+    double mdot = 0.5, tj = t_inlet + 25.0;
+    for (int it = 0; it < max_iter; ++it) {
+        double vapor_frac = 1.0 / (1.0 + std::exp(-0.15 * (tj - 65.0)));
+        double f1 = mdot * mdot * (1.2 + 3.5 * vapor_frac) - dp_pump;
+        double f2 = mdot * 4.18 * (tj - t_inlet) * (1.0 + 0.4 * vapor_frac) - q_gpu_kw;
+        if (std::hypot(f1, f2) < 1e-10) break;
+        double dv_dt = 0.15 * vapor_frac * (1.0 - vapor_frac);
+        double J00 = 2.0 * mdot * (1.2 + 3.5 * vapor_frac);
+        double J01 = mdot * mdot * 3.5 * dv_dt;
+        double J10 = 4.18 * (tj - t_inlet) * (1.0 + 0.4 * vapor_frac);
+        double J11 = mdot * 4.18 * ((1.0 + 0.4 * vapor_frac) + (tj - t_inlet) * 0.4 * dv_dt);
+        double det = J00 * J11 - J01 * J10;
+        if (std::fabs(det) < 1e-15) break;
+        mdot -= ( J11 * f1 - J01 * f2) / det;
+        tj   -= (-J10 * f1 + J00 * f2) / det;
+        if (mdot < 0.02) mdot = 0.02;
+    }
+    flow_temp_out[0] = mdot;
+    flow_temp_out[1] = tj;
+    return 1;
+}
+
+// 4. Hydrogene Vert & Reseaux V2G : Allocation Electrochimique Butler-Volmer KKT (32 Unites) (C++ -O3)
+int nzf_green_h2_v2g_kkt_cpp(const double* alpha_bv, const double* i_max, double i_total_req,
+                             int n_units, double* i_unit_out) {
+    // Chaque unite suit surtension eta_i = alpha_i * asinh(I_i) => d(eta_i*I_i)/dI_i = lam
+    double lo = 0.0, hi = 500.0, lam = 5.0;
+    auto marg_cost = [](double a, double cur) {
+        return a * (std::asinh(cur) + cur / std::hypot(1.0, cur));
+    };
+    for (int it = 0; it < 55; ++it) {
+        double si = 0.0;
+        for (int k = 0; k < n_units; ++k) {
+            // Inversion locale monotone de marg_cost(alpha_k, I_k) = lam
+            double ik = 0.5 * i_max[k];
+            if (lam >= marg_cost(alpha_bv[k], i_max[k])) {
+                ik = i_max[k];
+            } else {
+                double l_i = 0.0, h_i = i_max[k];
+                for (int s = 0; s < 22; ++s) {
+                    double mid = 0.5 * (l_i + h_i);
+                    if (marg_cost(alpha_bv[k], mid) < lam) l_i = mid; else h_i = mid;
+                }
+                ik = 0.5 * (l_i + h_i);
+            }
+            i_unit_out[k] = ik;
+            si += ik;
+        }
+        double err = si - i_total_req;
+        if (std::fabs(err) < 1e-8 || (hi - lo) < 1e-11) break;
+        if (err < 0.0) lo = lam; else hi = lam;
+        lam = 0.5 * (lo + hi);
+    }
+    return 1;
+}
+
+}
+"""
+
+_LIB_V56 = None
+
+def _get_v56_lib():
+    global _LIB_V56
+    if _LIB_V56 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_v56.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_v56.cpp")
+        with open(cpp_path, "w", encoding="utf-8") as f:
+            f.write(_CPP_V56_SRC)
+        subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_humanoid_contact_lcp_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_humanoid_contact_lcp_cpp.restype = ctypes.c_int
+        lib.nzf_pinn_physics_projector_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_pinn_physics_projector_cpp.restype = ctypes.c_int
+        lib.nzf_datacenter_liquid_cooling_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_datacenter_liquid_cooling_cpp.restype = ctypes.c_int
+        lib.nzf_green_h2_v2g_kkt_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_double, ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64)
+        ]
+        lib.nzf_green_h2_v2g_kkt_cpp.restype = ctypes.c_int
+        _LIB_V56 = lib
+    return _LIB_V56
+
+def solve_humanoid_contact_lcp_cpp(gap_init, k_stiff):
+    lib = _get_v56_lib()
+    out = np.zeros(len(gap_init), dtype=np.float64)
+    lib.nzf_humanoid_contact_lcp_cpp(
+        np.ascontiguousarray(gap_init, dtype=np.float64), np.ascontiguousarray(k_stiff, dtype=np.float64),
+        int(len(gap_init)), out, 25
+    )
+    return out
+
+def solve_pinn_physics_projector_cpp(x_nn, flux_target):
+    lib = _get_v56_lib()
+    out = np.zeros(len(x_nn), dtype=np.float64)
+    ft = np.array([float(flux_target)], dtype=np.float64)
+    lib.nzf_pinn_physics_projector_cpp(np.ascontiguousarray(x_nn, dtype=np.float64), ft, int(len(x_nn)), out, 35)
+    return out
+
+def solve_datacenter_liquid_cooling_cpp(q_gpu_kw, t_inlet, dp_pump):
+    lib = _get_v56_lib()
+    out = np.zeros(2, dtype=np.float64)
+    lib.nzf_datacenter_liquid_cooling_cpp(float(q_gpu_kw), float(t_inlet), float(dp_pump), out, 40)
+    return out
+
+def solve_green_h2_v2g_kkt_cpp(alpha_bv, i_max, i_total_req):
+    lib = _get_v56_lib()
+    out = np.zeros(len(alpha_bv), dtype=np.float64)
+    lib.nzf_green_h2_v2g_kkt_cpp(
+        np.ascontiguousarray(alpha_bv, dtype=np.float64), np.ascontiguousarray(i_max, dtype=np.float64),
+        float(i_total_req), int(len(alpha_bv)), out
+    )
+    return out
