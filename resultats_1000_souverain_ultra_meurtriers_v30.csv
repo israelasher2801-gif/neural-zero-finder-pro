@@ -1,0 +1,1001 @@
+case_id,family,n_vars,scipy_ok,scipy_rel_err,scipy_ms,nzf_ok,nzf_rel_err,nzf_ms
+S0000,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,1.98,True,5.27e-15,503.81
+S0001,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,1.86,True,1.68e-11,584.09
+S0002,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,3.98,True,1.19e-13,571.61
+S0003,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,4.56,True,2.22e-16,556.01
+S0004,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,1.27,True,0.00e+00,615.47
+S0005,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,5.48,True,3.91e-12,502.42
+S0006,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,0.91,True,1.42e-10,560.08
+S0007,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,1.58,True,0.00e+00,498.94
+S0008,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.98,True,4.18e-12,519.77
+S0009,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,0.96,True,0.00e+00,530.94
+S0010,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.63,True,7.73e-10,523.76
+S0011,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,2.11,True,8.76e-10,466.92
+S0012,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,0.97,True,1.03e-13,560.83
+S0013,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,4.01,True,8.67e-19,31.38
+S0014,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,6.90,True,2.56e-11,654.66
+S0015,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,4.94,True,0.00e+00,549.32
+S0016,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.19e+00,6.99,True,5.43e-13,619.48
+S0017,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,4.38,True,0.00e+00,570.78
+S0018,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,3.64,True,0.00e+00,579.85
+S0019,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,3.29,True,1.22e-15,623.06
+S0020,01. TCAD Double-Exp Ultra-Raide (30v),30,False,8.51e-01,1.20,True,4.56e-12,544.12
+S0021,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,1.69,True,4.32e-10,529.70
+S0022,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.83,True,6.66e-16,581.42
+S0023,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,1.61,True,0.00e+00,576.61
+S0024,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,2.26,True,0.00e+00,442.03
+S0025,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,5.54,True,1.46e-10,562.88
+S0026,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,1.55,True,0.00e+00,571.38
+S0027,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,1.99,True,1.07e-09,544.38
+S0028,01. TCAD Double-Exp Ultra-Raide (30v),30,False,9.17e-01,1.22,True,3.01e-12,476.26
+S0029,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,0.93,True,3.37e-12,601.25
+S0030,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,0.92,True,3.52e-14,567.63
+S0031,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,6.37,True,0.00e+00,553.10
+S0032,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.20,True,7.82e-13,567.66
+S0033,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,1.32,True,2.59e-11,560.54
+S0034,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,5.68,True,4.34e-19,539.14
+S0035,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,2.89,True,7.55e-12,518.39
+S0036,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,1.60,True,3.78e-13,584.19
+S0037,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.26,True,0.00e+00,497.89
+S0038,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,1.90,True,4.44e-16,487.87
+S0039,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,3.87,True,0.00e+00,521.65
+S0040,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,1.78,True,0.00e+00,481.02
+S0041,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,2.26,True,8.99e-15,553.87
+S0042,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.25,True,7.33e-13,527.51
+S0043,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,2.89,True,8.67e-19,600.56
+S0044,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.21e+00,1.53,True,0.00e+00,520.65
+S0045,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,4.07,True,4.63e-10,576.41
+S0046,01. TCAD Double-Exp Ultra-Raide (30v),30,False,8.67e-01,1.23,True,0.00e+00,483.79
+S0047,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.28,True,1.67e-15,622.25
+S0048,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.63,True,0.00e+00,533.67
+S0049,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,2.50,True,7.63e-10,562.79
+S0050,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.29,True,0.00e+00,596.17
+S0051,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,4.71,True,2.99e-10,574.40
+S0052,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.84,True,0.00e+00,544.67
+S0053,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,1.80,True,9.34e-11,574.52
+S0054,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.48,True,0.00e+00,582.45
+S0055,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,2.91,True,0.00e+00,506.19
+S0056,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,5.96,True,0.00e+00,664.43
+S0057,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.30,True,5.13e-13,513.56
+S0058,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,1.20,True,0.00e+00,565.11
+S0059,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,2.22,True,1.04e-13,513.07
+S0060,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,6.37,True,0.00e+00,631.04
+S0061,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,2.86,True,0.00e+00,500.60
+S0062,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.26,True,4.11e-11,620.40
+S0063,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,0.92,True,2.25e-11,509.64
+S0064,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,1.51,True,0.00e+00,522.25
+S0065,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,1.53,True,4.57e-14,504.44
+S0066,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,7.39,True,0.00e+00,525.64
+S0067,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,5.34,True,3.15e-12,609.78
+S0068,01. TCAD Double-Exp Ultra-Raide (30v),30,False,7.88e-01,1.29,True,3.81e-14,487.36
+S0069,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.21e+00,3.03,True,1.60e-16,508.97
+S0070,01. TCAD Double-Exp Ultra-Raide (30v),30,False,7.27e-01,1.24,True,3.66e-15,592.14
+S0071,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,1.54,True,5.55e-16,506.58
+S0072,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,4.06,True,8.67e-19,552.85
+S0073,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,0.92,True,2.22e-16,562.24
+S0074,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,2.87,True,1.73e-18,566.06
+S0075,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,5.07,True,0.00e+00,545.78
+S0076,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.09,True,8.28e-14,583.33
+S0077,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,2.15,True,0.00e+00,552.67
+S0078,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.15e+00,1.57,True,1.11e-16,642.05
+S0079,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,1.76,True,2.67e-13,539.60
+S0080,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.21e+00,6.69,True,1.26e-13,563.96
+S0081,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,3.86,True,1.25e-11,587.82
+S0082,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,1.88,True,0.00e+00,619.14
+S0083,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.18e+00,2.72,True,1.32e-13,629.03
+S0084,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,2.60,True,0.00e+00,564.04
+S0085,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.21e+00,0.91,True,2.16e-14,598.06
+S0086,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,0.97,True,0.00e+00,556.32
+S0087,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.22e+00,1.03,True,2.12e-11,624.19
+S0088,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,0.96,True,4.11e-15,551.66
+S0089,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,3.14,True,0.00e+00,649.58
+S0090,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.28,True,2.65e-12,583.44
+S0091,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.21e+00,1.21,True,0.00e+00,577.77
+S0092,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.20e+00,1.80,True,8.67e-19,549.22
+S0093,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.21e+00,2.22,True,2.88e-10,474.19
+S0094,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,2.86,True,9.02e-12,562.21
+S0095,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.23e+00,1.74,True,9.19e-14,566.03
+S0096,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,2.84,True,0.00e+00,540.89
+S0097,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,4.04,True,8.67e-19,564.97
+S0098,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.24e+00,5.37,True,0.00e+00,612.44
+S0099,01. TCAD Double-Exp Ultra-Raide (30v),30,False,1.25e+00,0.92,True,0.00e+00,523.47
+S0100,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.40e-11,0.63,True,3.73e-11,3.38
+S0101,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.05e-11,0.77,True,1.07e-11,2.90
+S0102,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.68,True,6.31e-14,3.03
+S0103,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.43e-13,0.61,True,3.09e-12,2.88
+S0104,02. Radar AESA I/Q Complexe C^16 (32v),32,True,7.77e-16,0.82,True,2.28e-13,2.95
+S0105,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.05e-12,0.65,True,5.67e-11,2.93
+S0106,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.05e-14,1.18,True,1.27e-10,2.87
+S0107,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.78,True,1.55e-12,2.87
+S0108,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.06,True,1.09e-10,2.96
+S0109,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.44e-16,1.23,True,7.40e-12,2.93
+S0110,02. Radar AESA I/Q Complexe C^16 (32v),32,True,8.60e-16,0.61,True,2.22e-16,3.33
+S0111,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.92e-10,0.49,True,5.22e-13,2.89
+S0112,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.86,True,1.31e-11,2.89
+S0113,02. Radar AESA I/Q Complexe C^16 (32v),32,True,9.50e-10,0.66,True,2.84e-11,2.92
+S0114,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.95e-12,0.55,True,5.31e-11,2.88
+S0115,02. Radar AESA I/Q Complexe C^16 (32v),32,True,5.04e-12,0.55,True,1.48e-11,2.94
+S0116,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.44e-16,0.73,True,8.84e-13,2.90
+S0117,02. Radar AESA I/Q Complexe C^16 (32v),32,True,7.39e-13,0.55,True,2.22e-16,3.35
+S0118,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.44e-16,0.65,True,6.08e-11,2.94
+S0119,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.57e-11,0.76,True,4.95e-13,2.95
+S0120,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.70,True,1.52e-12,2.89
+S0121,02. Radar AESA I/Q Complexe C^16 (32v),32,True,7.86e-12,0.51,True,1.40e-11,2.95
+S0122,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.66e-13,0.66,True,6.19e-11,2.93
+S0123,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.33e-16,0.69,True,1.30e-12,2.89
+S0124,02. Radar AESA I/Q Complexe C^16 (32v),32,True,7.34e-12,0.88,True,1.23e-10,2.88
+S0125,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.11e-11,0.91,True,2.22e-16,3.37
+S0126,02. Radar AESA I/Q Complexe C^16 (32v),32,True,5.81e-11,0.74,True,6.72e-13,2.94
+S0127,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.17,True,9.01e-11,2.98
+S0128,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.67e-16,1.06,True,1.77e-09,3.05
+S0129,02. Radar AESA I/Q Complexe C^16 (32v),32,True,7.80e-13,0.65,True,2.27e-10,2.89
+S0130,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.06,True,1.95e-11,2.94
+S0131,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.78,True,5.17e-11,2.89
+S0132,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.11e-16,1.39,True,3.07e-12,2.94
+S0133,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.13e-13,0.68,True,2.41e-11,2.91
+S0134,02. Radar AESA I/Q Complexe C^16 (32v),32,True,7.47e-10,0.67,True,3.63e-11,2.92
+S0135,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.64,True,6.49e-11,2.88
+S0136,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.73e-12,0.53,True,1.75e-13,2.91
+S0137,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.63,True,3.32e-12,2.91
+S0138,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.54e-10,0.75,True,3.82e-12,2.92
+S0139,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.06,True,4.00e-12,2.94
+S0140,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.38e-12,0.52,True,1.77e-11,2.90
+S0141,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.62e-10,0.72,True,6.98e-10,2.88
+S0142,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.35e-10,0.53,True,1.79e-10,2.91
+S0143,02. Radar AESA I/Q Complexe C^16 (32v),32,True,5.60e-11,0.86,True,1.33e-11,2.93
+S0144,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.12e-11,0.55,True,6.93e-11,2.90
+S0145,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.68e-10,0.81,True,1.58e-11,2.94
+S0146,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.87e-12,0.54,True,7.18e-11,2.93
+S0147,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.78,True,2.46e-11,2.86
+S0148,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.20,True,1.92e-13,2.97
+S0149,02. Radar AESA I/Q Complexe C^16 (32v),32,True,9.66e-12,0.51,True,1.46e-12,2.88
+S0150,02. Radar AESA I/Q Complexe C^16 (32v),32,True,6.54e-10,0.68,True,1.16e-09,2.90
+S0151,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.33e-16,0.91,True,2.47e-10,2.93
+S0152,02. Radar AESA I/Q Complexe C^16 (32v),32,True,5.47e-11,0.51,True,3.64e-10,2.94
+S0153,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.17,True,5.71e-12,3.01
+S0154,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.09e-10,0.74,True,4.47e-13,2.89
+S0155,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.16e-11,0.50,True,3.91e-11,2.92
+S0156,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.23e-12,0.62,True,6.34e-13,2.94
+S0157,02. Radar AESA I/Q Complexe C^16 (32v),32,True,7.24e-10,0.72,True,9.14e-12,2.89
+S0158,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.33e-16,1.09,True,4.99e-13,2.95
+S0159,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.90e-11,0.47,True,4.49e-12,2.92
+S0160,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.46e-10,0.71,True,2.37e-12,2.89
+S0161,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.94e-15,0.71,True,3.24e-11,2.91
+S0162,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.17,True,1.12e-11,2.91
+S0163,02. Radar AESA I/Q Complexe C^16 (32v),32,True,6.87e-12,0.53,True,5.82e-12,2.97
+S0164,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.44e-16,1.64,True,1.12e-11,2.90
+S0165,02. Radar AESA I/Q Complexe C^16 (32v),32,True,6.66e-15,0.66,True,6.91e-12,2.91
+S0166,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.80,True,1.26e-10,2.88
+S0167,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.67e-09,0.85,True,1.10e-11,2.89
+S0168,02. Radar AESA I/Q Complexe C^16 (32v),32,True,6.73e-10,0.64,True,1.17e-13,3.00
+S0169,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.92,True,7.69e-12,2.86
+S0170,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.83,True,1.11e-11,2.91
+S0171,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.89e-13,0.59,True,2.37e-10,2.89
+S0172,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.16,True,1.45e-10,2.90
+S0173,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.84,True,3.05e-12,2.87
+S0174,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.40e-12,0.52,True,5.34e-11,2.94
+S0175,02. Radar AESA I/Q Complexe C^16 (32v),32,True,5.53e-12,0.53,True,7.44e-12,2.88
+S0176,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.93e-11,0.54,True,8.87e-11,2.91
+S0177,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.27e-09,0.76,True,3.24e-11,2.91
+S0178,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.34e-10,0.51,True,6.89e-12,2.90
+S0179,02. Radar AESA I/Q Complexe C^16 (32v),32,True,5.33e-12,0.54,True,1.84e-11,2.92
+S0180,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.88,True,6.64e-11,2.92
+S0181,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.78e-16,0.67,True,3.11e-15,2.89
+S0182,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.05,True,2.98e-12,2.94
+S0183,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.44e-09,0.63,True,6.72e-13,2.93
+S0184,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.06,True,2.58e-11,2.88
+S0185,02. Radar AESA I/Q Complexe C^16 (32v),32,True,6.87e-13,0.82,True,2.28e-13,2.91
+S0186,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.52e-09,0.70,True,6.21e-11,2.92
+S0187,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.87,True,1.27e-09,2.91
+S0188,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.75e-14,0.59,True,8.30e-11,2.93
+S0189,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.29e-12,0.85,True,9.39e-12,2.90
+S0190,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.79e-10,0.69,True,4.43e-12,2.88
+S0191,02. Radar AESA I/Q Complexe C^16 (32v),32,True,6.49e-13,0.53,True,8.77e-12,2.89
+S0192,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.77e-09,0.66,True,1.20e-11,2.93
+S0193,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,0.96,True,1.50e-12,2.86
+S0194,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.56e-11,0.86,True,1.57e-10,2.96
+S0195,02. Radar AESA I/Q Complexe C^16 (32v),32,True,4.03e-10,0.69,True,8.81e-12,2.88
+S0196,02. Radar AESA I/Q Complexe C^16 (32v),32,True,5.56e-10,0.74,True,1.69e-10,2.91
+S0197,02. Radar AESA I/Q Complexe C^16 (32v),32,True,1.14e-11,0.52,True,2.75e-11,2.89
+S0198,02. Radar AESA I/Q Complexe C^16 (32v),32,True,3.80e-11,0.51,True,8.30e-10,2.99
+S0199,02. Radar AESA I/Q Complexe C^16 (32v),32,True,2.22e-16,1.05,True,2.05e-13,2.92
+S0200,03. Choc 10^16 + Piege Oscillatoire,12,False,1.07e+00,18.27,True,0.00e+00,362.11
+S0201,03. Choc 10^16 + Piege Oscillatoire,12,False,1.11e+00,17.69,True,8.51e-14,378.40
+S0202,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+00,4.29,False,2.27e+00,552.74
+S0203,03. Choc 10^16 + Piege Oscillatoire,12,False,1.13e+00,2.05,True,0.00e+00,523.16
+S0204,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,1.06,True,2.00e-14,413.59
+S0205,03. Choc 10^16 + Piege Oscillatoire,12,False,2.15e+08,5.92,True,9.87e-15,449.40
+S0206,03. Choc 10^16 + Piege Oscillatoire,12,False,2.84e+00,4.74,False,4.34e+00,550.27
+S0207,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+00,17.70,True,0.00e+00,411.59
+S0208,03. Choc 10^16 + Piege Oscillatoire,12,False,7.16e+09,20.71,True,5.95e-12,611.70
+S0209,03. Choc 10^16 + Piege Oscillatoire,12,False,1.41e+10,5.36,True,0.00e+00,445.63
+S0210,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+00,0.58,False,3.16e+03,550.61
+S0211,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,17.40,False,1.49e+05,639.22
+S0212,03. Choc 10^16 + Piege Oscillatoire,12,False,1.08e+00,1.22,True,0.00e+00,618.94
+S0213,03. Choc 10^16 + Piege Oscillatoire,12,False,8.97e+00,1.46,True,5.15e-15,460.01
+S0214,03. Choc 10^16 + Piege Oscillatoire,12,False,6.28e+00,1.47,True,1.02e-14,484.72
+S0215,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,2.16,True,8.34e-08,632.80
+S0216,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+00,3.64,True,8.57e-15,438.99
+S0217,03. Choc 10^16 + Piege Oscillatoire,12,False,4.59e+04,2.18,True,0.00e+00,402.53
+S0218,03. Choc 10^16 + Piege Oscillatoire,12,True,0.00e+00,3.38,True,0.00e+00,6.68
+S0219,03. Choc 10^16 + Piege Oscillatoire,12,False,5.79e+07,4.06,False,1.73e+01,570.99
+S0220,03. Choc 10^16 + Piege Oscillatoire,12,False,1.60e+07,3.88,True,2.95e-14,340.81
+S0221,03. Choc 10^16 + Piege Oscillatoire,12,False,1.07e+00,8.28,False,7.69e-01,669.51
+S0222,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,0.72,True,0.00e+00,570.98
+S0223,03. Choc 10^16 + Piege Oscillatoire,12,False,1.09e+00,10.41,True,3.61e-13,509.73
+S0224,03. Choc 10^16 + Piege Oscillatoire,12,False,1.13e+00,17.46,True,0.00e+00,465.32
+S0225,03. Choc 10^16 + Piege Oscillatoire,12,False,1.26e+08,2.43,True,0.00e+00,423.79
+S0226,03. Choc 10^16 + Piege Oscillatoire,12,False,6.49e+08,10.47,True,0.00e+00,494.99
+S0227,03. Choc 10^16 + Piege Oscillatoire,12,False,1.05e+00,1.40,True,4.64e-13,428.76
+S0228,03. Choc 10^16 + Piege Oscillatoire,12,False,1.07e+00,0.69,False,7.46e+02,580.14
+S0229,03. Choc 10^16 + Piege Oscillatoire,12,False,4.05e+10,3.40,True,0.00e+00,414.17
+S0230,03. Choc 10^16 + Piege Oscillatoire,12,False,2.27e+10,11.48,True,4.99e-12,438.39
+S0231,03. Choc 10^16 + Piege Oscillatoire,12,False,2.17e+10,18.63,False,4.01e+00,588.09
+S0232,03. Choc 10^16 + Piege Oscillatoire,12,False,1.31e+10,7.76,True,0.00e+00,435.43
+S0233,03. Choc 10^16 + Piege Oscillatoire,12,False,3.25e+08,6.46,True,0.00e+00,366.13
+S0234,03. Choc 10^16 + Piege Oscillatoire,12,False,1.86e+08,3.03,True,2.00e-16,505.41
+S0235,03. Choc 10^16 + Piege Oscillatoire,12,False,2.49e+10,3.50,True,0.00e+00,384.07
+S0236,03. Choc 10^16 + Piege Oscillatoire,12,False,2.10e+09,3.65,True,8.81e-13,436.51
+S0237,03. Choc 10^16 + Piege Oscillatoire,12,False,1.10e+00,0.90,True,5.53e-13,387.90
+S0238,03. Choc 10^16 + Piege Oscillatoire,12,False,1.91e+01,3.95,True,5.08e-13,293.18
+S0239,03. Choc 10^16 + Piege Oscillatoire,12,False,5.22e+07,4.46,True,1.86e-09,343.05
+S0240,03. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,10.42,True,0.00e+00,479.66
+S0241,03. Choc 10^16 + Piege Oscillatoire,12,False,8.48e+05,19.21,True,0.00e+00,586.86
+S0242,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,2.29,True,2.15e-12,598.90
+S0243,03. Choc 10^16 + Piege Oscillatoire,12,False,4.27e+07,18.09,True,1.68e-16,336.46
+S0244,03. Choc 10^16 + Piege Oscillatoire,12,False,3.51e+05,1.96,True,0.00e+00,430.15
+S0245,03. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,1.85,False,1.54e+02,629.10
+S0246,03. Choc 10^16 + Piege Oscillatoire,12,False,1.24e+10,3.91,True,0.00e+00,439.51
+S0247,03. Choc 10^16 + Piege Oscillatoire,12,False,2.68e+08,3.54,False,2.34e+00,749.43
+S0248,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,17.44,True,0.00e+00,406.70
+S0249,03. Choc 10^16 + Piege Oscillatoire,12,False,1.02e+01,5.51,True,1.92e-13,6.65
+S0250,03. Choc 10^16 + Piege Oscillatoire,12,False,7.47e+00,2.63,True,0.00e+00,430.97
+S0251,03. Choc 10^16 + Piege Oscillatoire,12,False,6.50e+09,3.05,True,0.00e+00,438.66
+S0252,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+00,0.50,True,1.18e-16,391.90
+S0253,03. Choc 10^16 + Piege Oscillatoire,12,False,8.60e+09,18.95,True,8.37e-13,461.08
+S0254,03. Choc 10^16 + Piege Oscillatoire,12,False,1.30e+09,4.57,True,1.72e-15,285.09
+S0255,03. Choc 10^16 + Piege Oscillatoire,12,False,1.50e+02,1.79,False,7.80e-05,589.73
+S0256,03. Choc 10^16 + Piege Oscillatoire,12,False,7.51e+05,1.80,True,0.00e+00,346.58
+S0257,03. Choc 10^16 + Piege Oscillatoire,12,False,1.13e+00,3.48,True,0.00e+00,531.72
+S0258,03. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,0.55,True,0.00e+00,443.91
+S0259,03. Choc 10^16 + Piege Oscillatoire,12,False,3.06e+10,3.69,True,0.00e+00,415.79
+S0260,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,4.16,True,0.00e+00,363.06
+S0261,03. Choc 10^16 + Piege Oscillatoire,12,False,5.61e+06,9.87,True,1.75e-12,506.34
+S0262,03. Choc 10^16 + Piege Oscillatoire,12,False,1.93e+01,1.28,True,0.00e+00,7.58
+S0263,03. Choc 10^16 + Piege Oscillatoire,12,False,1.09e+00,17.30,True,0.00e+00,267.31
+S0264,03. Choc 10^16 + Piege Oscillatoire,12,False,1.09e+00,2.94,False,8.68e+00,645.69
+S0265,03. Choc 10^16 + Piege Oscillatoire,12,False,1.78e+09,19.56,False,3.70e+05,605.25
+S0266,03. Choc 10^16 + Piege Oscillatoire,12,False,1.13e+00,4.86,True,0.00e+00,367.55
+S0267,03. Choc 10^16 + Piege Oscillatoire,12,False,1.08e+00,18.13,True,4.14e-14,461.22
+S0268,03. Choc 10^16 + Piege Oscillatoire,12,False,3.36e+05,1.09,True,2.81e-13,274.89
+S0269,03. Choc 10^16 + Piege Oscillatoire,12,False,2.64e+09,3.58,True,0.00e+00,375.68
+S0270,03. Choc 10^16 + Piege Oscillatoire,12,False,1.13e+00,0.74,True,0.00e+00,392.27
+S0271,03. Choc 10^16 + Piege Oscillatoire,12,False,2.56e+07,15.06,True,0.00e+00,516.25
+S0272,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,1.42,True,2.53e-15,442.35
+S0273,03. Choc 10^16 + Piege Oscillatoire,12,False,2.68e+07,1.74,True,1.75e-16,350.65
+S0274,03. Choc 10^16 + Piege Oscillatoire,12,False,1.13e+00,1.88,True,2.85e-13,356.81
+S0275,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+08,12.38,True,0.00e+00,426.23
+S0276,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+00,0.65,True,0.00e+00,521.86
+S0277,03. Choc 10^16 + Piege Oscillatoire,12,False,1.11e+00,2.67,True,1.09e-16,624.38
+S0278,03. Choc 10^16 + Piege Oscillatoire,12,False,1.13e+00,3.82,False,1.41e+00,739.74
+S0279,03. Choc 10^16 + Piege Oscillatoire,12,False,1.12e+00,2.28,True,0.00e+00,451.94
+S0280,03. Choc 10^16 + Piege Oscillatoire,12,False,1.16e+01,2.06,True,2.05e-16,442.94
+S0281,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,8.56,True,0.00e+00,6.86
+S0282,03. Choc 10^16 + Piege Oscillatoire,12,False,8.57e+06,4.98,True,5.97e-14,475.09
+S0283,03. Choc 10^16 + Piege Oscillatoire,12,False,1.09e+00,8.55,True,1.95e-12,480.73
+S0284,03. Choc 10^16 + Piege Oscillatoire,12,False,1.32e+03,19.47,True,1.15e-13,508.80
+S0285,03. Choc 10^16 + Piege Oscillatoire,12,False,2.03e+10,5.29,False,1.75e+07,638.14
+S0286,03. Choc 10^16 + Piege Oscillatoire,12,False,8.45e+02,18.10,True,0.00e+00,576.59
+S0287,03. Choc 10^16 + Piege Oscillatoire,12,False,2.75e+04,17.55,True,0.00e+00,6.65
+S0288,03. Choc 10^16 + Piege Oscillatoire,12,False,1.08e+00,3.06,True,9.62e-15,557.64
+S0289,03. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,17.73,True,9.56e-17,403.18
+S0290,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,17.19,True,0.00e+00,536.27
+S0291,03. Choc 10^16 + Piege Oscillatoire,12,False,6.44e+00,17.07,True,0.00e+00,8.45
+S0292,03. Choc 10^16 + Piege Oscillatoire,12,False,5.82e+00,0.70,True,0.00e+00,444.52
+S0293,03. Choc 10^16 + Piege Oscillatoire,12,False,5.27e+01,1.00,True,7.94e-15,451.86
+S0294,03. Choc 10^16 + Piege Oscillatoire,12,False,1.14e+00,0.65,True,0.00e+00,319.73
+S0295,03. Choc 10^16 + Piege Oscillatoire,12,False,1.89e+10,18.00,False,3.27e+01,573.79
+S0296,03. Choc 10^16 + Piege Oscillatoire,12,False,3.75e+06,1.96,True,6.99e-14,358.15
+S0297,03. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,0.97,True,0.00e+00,496.29
+S0298,03. Choc 10^16 + Piege Oscillatoire,12,False,2.42e+01,2.46,False,1.94e-01,715.54
+S0299,03. Choc 10^16 + Piege Oscillatoire,12,False,1.15e+00,11.79,True,0.00e+00,453.93
+S0300,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,13.71,True,3.76e-11,8.50
+S0301,04. Defense Radar JPDA Clutter Dense,32,False,2.60e+00,69.65,True,3.09e-09,8.88
+S0302,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,71.49,True,8.92e-10,7.93
+S0303,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,49.48,True,1.05e-08,7.63
+S0304,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,72.74,True,1.13e-10,9.12
+S0305,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,70.22,True,2.94e-08,8.37
+S0306,04. Defense Radar JPDA Clutter Dense,32,False,2.95e+00,7.29,True,9.93e-09,7.57
+S0307,04. Defense Radar JPDA Clutter Dense,32,False,3.05e+00,70.43,True,1.53e-09,7.60
+S0308,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,28.83,True,1.09e-10,8.31
+S0309,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,14.56,True,2.44e-09,8.47
+S0310,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,12.50,True,3.29e-10,9.09
+S0311,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,71.01,True,4.52e-10,8.31
+S0312,04. Defense Radar JPDA Clutter Dense,32,False,1.97e+00,69.35,True,2.29e-10,9.13
+S0313,04. Defense Radar JPDA Clutter Dense,32,False,2.94e+00,68.79,True,6.51e-11,7.58
+S0314,04. Defense Radar JPDA Clutter Dense,32,False,3.02e+00,15.48,True,1.21e-09,8.30
+S0315,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,72.63,True,1.84e-09,8.34
+S0316,04. Defense Radar JPDA Clutter Dense,32,False,2.09e+00,72.32,True,3.30e-08,7.57
+S0317,04. Defense Radar JPDA Clutter Dense,32,False,2.98e+00,69.45,True,2.16e-10,7.57
+S0318,04. Defense Radar JPDA Clutter Dense,32,False,3.08e+00,8.79,True,1.99e-09,8.35
+S0319,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,70.70,True,4.36e-08,7.66
+S0320,04. Defense Radar JPDA Clutter Dense,32,False,2.94e+00,70.44,True,1.30e-09,8.35
+S0321,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,72.80,True,1.60e-10,8.32
+S0322,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,34.80,True,1.03e-07,9.11
+S0323,04. Defense Radar JPDA Clutter Dense,32,False,3.08e+00,32.37,True,1.20e-07,8.37
+S0324,04. Defense Radar JPDA Clutter Dense,32,True,1.13e-09,1.26,True,7.09e-10,7.47
+S0325,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,72.30,True,3.53e-11,8.28
+S0326,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,70.76,True,1.64e-10,9.17
+S0327,04. Defense Radar JPDA Clutter Dense,32,False,2.74e+00,70.42,True,1.25e-10,7.54
+S0328,04. Defense Radar JPDA Clutter Dense,32,False,2.59e+00,71.01,True,6.18e-11,8.33
+S0329,04. Defense Radar JPDA Clutter Dense,32,False,2.85e+00,70.91,True,5.01e-09,7.55
+S0330,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,8.24,True,2.35e-10,9.18
+S0331,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,58.73,True,6.83e-11,8.34
+S0332,04. Defense Radar JPDA Clutter Dense,32,False,3.00e+00,31.69,True,3.13e-09,8.32
+S0333,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,6.14,True,9.44e-11,8.31
+S0334,04. Defense Radar JPDA Clutter Dense,32,False,3.03e+00,69.65,True,3.78e-11,8.36
+S0335,04. Defense Radar JPDA Clutter Dense,32,False,3.03e+00,70.80,True,1.05e-09,7.56
+S0336,04. Defense Radar JPDA Clutter Dense,32,False,3.08e+00,25.80,True,1.81e-10,8.39
+S0337,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,12.93,True,1.98e-09,7.61
+S0338,04. Defense Radar JPDA Clutter Dense,32,False,1.94e+00,71.12,True,8.59e-09,7.57
+S0339,04. Defense Radar JPDA Clutter Dense,32,False,2.97e+00,70.76,True,8.07e-09,8.31
+S0340,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,71.23,True,3.02e-09,8.38
+S0341,04. Defense Radar JPDA Clutter Dense,32,False,3.02e+00,70.84,True,3.06e-10,8.45
+S0342,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,40.46,True,6.17e-07,7.57
+S0343,04. Defense Radar JPDA Clutter Dense,32,False,3.05e+00,15.38,True,1.94e-10,8.28
+S0344,04. Defense Radar JPDA Clutter Dense,32,False,3.05e+00,72.66,True,3.18e-09,7.60
+S0345,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,5.57,True,5.85e-09,8.37
+S0346,04. Defense Radar JPDA Clutter Dense,32,False,2.97e+00,70.32,True,1.13e-09,8.42
+S0347,04. Defense Radar JPDA Clutter Dense,32,False,3.03e+00,71.43,True,4.23e-09,8.61
+S0348,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,31.08,True,1.51e-10,8.43
+S0349,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,71.52,True,4.79e-10,8.50
+S0350,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,12.09,True,4.89e-11,8.60
+S0351,04. Defense Radar JPDA Clutter Dense,32,False,2.55e+00,70.62,True,2.12e-10,8.33
+S0352,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,71.98,True,9.11e-08,8.45
+S0353,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,9.13,True,4.12e-10,8.30
+S0354,04. Defense Radar JPDA Clutter Dense,32,False,2.41e+00,72.09,True,2.36e-10,8.34
+S0355,04. Defense Radar JPDA Clutter Dense,32,False,3.08e+00,42.22,True,9.36e-07,8.45
+S0356,04. Defense Radar JPDA Clutter Dense,32,False,2.96e+00,70.95,True,2.39e-09,8.41
+S0357,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,70.71,True,4.80e-10,7.67
+S0358,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,70.65,True,1.25e-10,7.56
+S0359,04. Defense Radar JPDA Clutter Dense,32,False,3.02e+00,5.43,True,4.23e-09,7.71
+S0360,04. Defense Radar JPDA Clutter Dense,32,False,3.05e+00,69.94,True,1.06e-10,8.38
+S0361,04. Defense Radar JPDA Clutter Dense,32,True,4.32e-10,6.52,True,2.22e-08,7.56
+S0362,04. Defense Radar JPDA Clutter Dense,32,False,2.92e+00,70.39,True,1.72e-10,8.37
+S0363,04. Defense Radar JPDA Clutter Dense,32,False,2.41e+00,72.07,True,1.11e-09,8.42
+S0364,04. Defense Radar JPDA Clutter Dense,32,False,1.77e+00,72.75,True,5.41e-11,8.41
+S0365,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,71.52,True,2.66e-10,8.45
+S0366,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,10.13,True,1.91e-08,8.27
+S0367,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,70.47,True,2.27e-09,8.51
+S0368,04. Defense Radar JPDA Clutter Dense,32,False,3.07e+00,71.09,True,2.71e-10,8.38
+S0369,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,71.19,True,5.69e-08,8.50
+S0370,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,70.62,True,1.49e-08,8.33
+S0371,04. Defense Radar JPDA Clutter Dense,32,False,3.02e-03,19.94,True,3.07e-10,7.67
+S0372,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,39.22,True,1.13e-10,9.13
+S0373,04. Defense Radar JPDA Clutter Dense,32,False,3.08e+00,70.61,True,5.47e-10,8.55
+S0374,04. Defense Radar JPDA Clutter Dense,32,False,2.93e+00,70.96,True,1.83e-10,8.33
+S0375,04. Defense Radar JPDA Clutter Dense,32,False,3.03e+00,42.35,True,1.27e-10,7.75
+S0376,04. Defense Radar JPDA Clutter Dense,32,False,3.05e+00,70.84,True,8.78e-11,8.37
+S0377,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,70.22,True,5.98e-09,7.76
+S0378,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,71.48,True,4.37e-10,8.32
+S0379,04. Defense Radar JPDA Clutter Dense,32,False,3.02e+00,71.30,True,5.40e-11,8.40
+S0380,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,22.49,True,2.29e-08,8.42
+S0381,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,19.37,True,1.41e-09,8.53
+S0382,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,11.00,True,1.38e-09,8.33
+S0383,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,70.57,True,2.22e-09,7.65
+S0384,04. Defense Radar JPDA Clutter Dense,32,False,3.02e+00,70.89,True,1.40e-08,7.67
+S0385,04. Defense Radar JPDA Clutter Dense,32,False,3.08e+00,70.65,True,1.21e-09,8.40
+S0386,04. Defense Radar JPDA Clutter Dense,32,True,5.68e-10,5.17,True,1.77e-10,7.58
+S0387,04. Defense Radar JPDA Clutter Dense,32,False,3.10e+00,8.90,True,1.62e-10,8.47
+S0388,04. Defense Radar JPDA Clutter Dense,32,False,3.02e+00,69.43,True,3.82e-08,6.89
+S0389,04. Defense Radar JPDA Clutter Dense,32,False,2.31e+00,70.83,True,8.47e-11,8.35
+S0390,04. Defense Radar JPDA Clutter Dense,32,False,2.87e+00,70.75,True,6.46e-11,8.36
+S0391,04. Defense Radar JPDA Clutter Dense,32,False,3.02e+00,71.37,True,4.59e-09,8.43
+S0392,04. Defense Radar JPDA Clutter Dense,32,False,3.09e+00,70.90,True,5.00e-10,8.41
+S0393,04. Defense Radar JPDA Clutter Dense,32,False,3.01e+00,34.31,True,4.34e-10,8.39
+S0394,04. Defense Radar JPDA Clutter Dense,32,False,3.04e+00,71.48,True,8.38e-08,7.60
+S0395,04. Defense Radar JPDA Clutter Dense,32,False,3.06e+00,71.41,True,6.00e-10,8.41
+S0396,04. Defense Radar JPDA Clutter Dense,32,False,2.21e+00,70.10,True,3.61e-10,8.31
+S0397,04. Defense Radar JPDA Clutter Dense,32,False,3.08e+00,70.46,True,5.12e-09,8.48
+S0398,04. Defense Radar JPDA Clutter Dense,32,True,1.17e-09,1.04,True,3.12e-10,7.59
+S0399,04. Defense Radar JPDA Clutter Dense,32,False,2.95e+00,70.64,True,2.16e-10,8.42
+S0400,05. Hydrogene PEM Arrhenius Diphasique,30,False,9.65e-01,2.58,True,1.49e-14,400.82
+S0401,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.13e+00,1.51,True,1.82e-14,400.75
+S0402,05. Hydrogene PEM Arrhenius Diphasique,30,False,7.89e+07,5.53,True,1.94e-15,404.48
+S0403,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.14e+00,1.42,True,1.13e-12,71.73
+S0404,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.03e+00,3.02,True,1.50e-15,290.78
+S0405,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,2.66,True,6.99e-15,428.98
+S0406,05. Hydrogene PEM Arrhenius Diphasique,30,False,9.52e-01,3.06,True,3.05e-11,71.60
+S0407,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,12.58,True,1.31e-13,422.47
+S0408,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,15.44,True,9.75e-14,444.29
+S0409,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,6.36,True,1.84e-13,483.96
+S0410,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,1.44,True,4.59e-14,476.29
+S0411,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.16e+00,1.64,True,5.75e-14,390.90
+S0412,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,1.36,True,3.94e-14,430.59
+S0413,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,3.65,True,4.35e-14,477.54
+S0414,05. Hydrogene PEM Arrhenius Diphasique,30,False,3.80e+00,3.70,True,1.55e-13,491.80
+S0415,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,10.68,True,2.50e-13,479.41
+S0416,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,3.41,True,1.08e-14,409.87
+S0417,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,8.47,True,1.28e-13,414.19
+S0418,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,7.29,True,8.31e-14,415.22
+S0419,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,4.90,True,4.60e-12,72.38
+S0420,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,2.74,True,9.94e-15,444.40
+S0421,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,8.21,True,6.42e-14,432.67
+S0422,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,6.29,True,2.55e-15,334.14
+S0423,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.22e+03,10.25,True,6.91e-15,431.03
+S0424,05. Hydrogene PEM Arrhenius Diphasique,30,False,4.11e+09,3.48,True,9.60e-15,364.01
+S0425,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.16e+00,3.87,True,2.72e-15,370.69
+S0426,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.15e+00,4.85,True,4.74e-14,430.89
+S0427,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,1.36,True,1.57e-11,69.95
+S0428,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,7.39,True,1.73e-13,457.60
+S0429,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,6.36,True,1.96e-13,455.22
+S0430,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.08e+04,6.16,True,1.09e-14,367.28
+S0431,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,1.95,True,2.04e-14,456.87
+S0432,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,8.24,True,3.26e-14,431.26
+S0433,05. Hydrogene PEM Arrhenius Diphasique,30,False,6.33e+04,6.18,True,6.92e-11,75.74
+S0434,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,2.40,True,1.35e-14,472.50
+S0435,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,3.20,True,2.23e-14,401.30
+S0436,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.16e+00,8.75,True,5.30e-14,420.64
+S0437,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,6.26,True,6.05e-14,60.71
+S0438,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,1.40,True,5.00e-10,69.79
+S0439,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,8.40,True,5.02e-14,417.62
+S0440,05. Hydrogene PEM Arrhenius Diphasique,30,False,8.78e+09,9.99,True,2.50e-12,74.93
+S0441,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.16e+00,1.13,True,5.62e-10,70.72
+S0442,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,8.11,True,1.64e-14,444.95
+S0443,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.12e+00,2.48,True,1.33e-13,452.89
+S0444,05. Hydrogene PEM Arrhenius Diphasique,30,False,8.51e-01,1.67,True,1.29e-14,406.28
+S0445,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,4.70,True,1.40e-13,473.94
+S0446,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,9.53,True,5.22e-15,351.42
+S0447,05. Hydrogene PEM Arrhenius Diphasique,30,False,6.36e+01,8.25,True,8.13e-15,363.59
+S0448,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,8.16,True,1.53e-13,499.91
+S0449,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,4.49,True,8.77e-14,448.08
+S0450,05. Hydrogene PEM Arrhenius Diphasique,30,False,9.96e-01,1.39,True,4.43e-15,429.80
+S0451,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,4.12,True,5.44e-14,472.82
+S0452,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.12e+00,1.96,True,6.16e-15,421.55
+S0453,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,7.42,True,9.21e-15,412.24
+S0454,05. Hydrogene PEM Arrhenius Diphasique,30,False,8.27e-01,8.34,True,1.31e-13,491.29
+S0455,05. Hydrogene PEM Arrhenius Diphasique,30,True,1.73e-18,8.19,True,1.96e-10,64.14
+S0456,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,1.89,True,2.19e-13,469.95
+S0457,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,2.38,True,2.44e-13,494.81
+S0458,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,7.66,True,7.50e-14,457.52
+S0459,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,9.83,True,2.22e-15,376.75
+S0460,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,1.36,True,5.77e-14,389.53
+S0461,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,2.17,True,1.80e-13,527.65
+S0462,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,8.13,True,1.22e-13,508.05
+S0463,05. Hydrogene PEM Arrhenius Diphasique,30,True,1.11e-16,7.94,True,1.11e-13,447.90
+S0464,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,50.15,True,1.49e-13,511.68
+S0465,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,16.42,True,2.08e-13,435.51
+S0466,05. Hydrogene PEM Arrhenius Diphasique,30,False,9.23e+06,3.30,True,2.28e-11,73.24
+S0467,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,3.85,True,8.60e-14,461.20
+S0468,05. Hydrogene PEM Arrhenius Diphasique,30,False,9.92e-01,1.37,True,0.00e+00,73.35
+S0469,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,7.66,True,7.83e-15,404.16
+S0470,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,4.46,True,4.25e-14,390.62
+S0471,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,1.52,True,3.78e-15,437.50
+S0472,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,2.81,True,1.22e-13,408.01
+S0473,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.10e+00,1.95,True,8.55e-15,421.79
+S0474,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,2.94,True,6.95e-14,516.59
+S0475,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,9.48,True,3.74e-14,421.05
+S0476,05. Hydrogene PEM Arrhenius Diphasique,30,False,8.37e-01,3.67,True,1.20e-13,418.92
+S0477,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,1.60,True,2.00e-15,414.15
+S0478,05. Hydrogene PEM Arrhenius Diphasique,30,False,7.61e+04,9.53,True,6.16e-15,342.82
+S0479,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,7.95,True,2.67e-10,62.59
+S0480,05. Hydrogene PEM Arrhenius Diphasique,30,False,2.15e+06,3.61,True,2.96e-15,394.91
+S0481,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,3.84,True,6.00e-14,422.72
+S0482,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,5.71,True,1.34e-13,486.77
+S0483,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,11.11,True,1.94e-15,414.91
+S0484,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,3.12,True,3.51e-12,62.06
+S0485,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,8.24,True,1.77e-14,359.86
+S0486,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,5.88,True,6.49e-14,485.97
+S0487,05. Hydrogene PEM Arrhenius Diphasique,30,False,3.91e+07,2.78,True,1.49e-13,73.53
+S0488,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,20.05,True,1.59e-13,498.06
+S0489,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,2.25,True,1.36e-13,468.35
+S0490,05. Hydrogene PEM Arrhenius Diphasique,30,False,2.37e+00,3.84,True,5.07e-14,446.44
+S0491,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,5.92,True,5.80e-14,480.22
+S0492,05. Hydrogene PEM Arrhenius Diphasique,30,False,2.85e+02,3.24,True,2.61e-15,377.47
+S0493,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,2.10,True,1.11e-15,69.01
+S0494,05. Hydrogene PEM Arrhenius Diphasique,30,True,5.55e-17,9.33,True,3.18e-14,478.99
+S0495,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.17e+00,2.18,True,9.15e-13,71.68
+S0496,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.20e+00,1.45,True,5.72e-15,453.23
+S0497,05. Hydrogene PEM Arrhenius Diphasique,30,True,0.00e+00,7.95,True,1.37e-13,469.56
+S0498,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.19e+00,5.98,True,8.60e-15,430.53
+S0499,05. Hydrogene PEM Arrhenius Diphasique,30,False,1.18e+00,2.15,True,9.15e-14,468.50
+S0500,06. Finance Leland Krach Non Lisse,30,False,1.15e+00,3.20,True,2.13e-09,80.70
+S0501,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,5.26,True,1.98e-09,785.69
+S0502,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.54,True,1.74e-09,696.94
+S0503,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,2.93,True,1.41e-09,758.00
+S0504,06. Finance Leland Krach Non Lisse,30,False,1.15e+00,3.41,True,1.19e-09,771.17
+S0505,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,2.31,True,9.37e-10,754.94
+S0506,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.07,True,3.00e-09,84.81
+S0507,06. Finance Leland Krach Non Lisse,30,False,1.16e+00,1.56,True,9.67e-10,80.93
+S0508,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,5.91,True,1.17e-09,811.23
+S0509,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,1.55,True,1.34e-09,726.46
+S0510,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.57,True,1.13e-09,100.84
+S0511,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.62,True,9.94e-10,82.10
+S0512,06. Finance Leland Krach Non Lisse,30,False,1.14e+00,2.67,True,2.05e-09,100.86
+S0513,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,4.10,True,3.06e-09,678.78
+S0514,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.79,True,9.08e-10,811.88
+S0515,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.72,True,1.46e-09,627.51
+S0516,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,12.08,True,2.33e-09,99.57
+S0517,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,4.33,True,1.56e-09,101.46
+S0518,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,2.63,True,1.34e-09,100.41
+S0519,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.35,True,2.17e-09,736.65
+S0520,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,2.64,True,7.78e-10,99.42
+S0521,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,1.76,True,7.14e-10,814.15
+S0522,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,25.38,True,1.57e-09,677.78
+S0523,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,4.59,True,8.33e-10,747.88
+S0524,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,6.07,True,9.91e-10,99.95
+S0525,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,7.49,True,9.89e-10,103.13
+S0526,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.77,True,1.02e-09,848.42
+S0527,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.29,True,1.93e-09,671.31
+S0528,06. Finance Leland Krach Non Lisse,30,False,1.16e+00,1.57,True,2.08e-09,98.61
+S0529,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.60,True,8.07e-10,731.61
+S0530,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,1.54,True,1.52e-09,81.97
+S0531,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.52,True,5.52e-10,761.35
+S0532,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,2.05,True,9.02e-10,786.46
+S0533,06. Finance Leland Krach Non Lisse,30,False,1.16e+00,4.11,True,1.01e-09,769.40
+S0534,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,2.26,True,1.09e-09,650.20
+S0535,06. Finance Leland Krach Non Lisse,30,False,1.16e+00,1.53,True,2.03e-09,843.38
+S0536,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.02,True,1.36e-09,714.52
+S0537,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.88,True,8.17e-10,764.40
+S0538,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.52,True,8.76e-10,711.85
+S0539,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,4.06,True,3.35e-09,724.61
+S0540,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,9.17,True,1.80e-09,672.74
+S0541,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.84,True,1.94e-09,715.59
+S0542,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,6.05,True,1.06e-09,635.63
+S0543,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,11.49,True,1.58e-09,816.70
+S0544,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.80,True,1.97e-09,769.13
+S0545,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,7.72,True,1.57e-09,82.58
+S0546,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.04,True,5.96e-10,792.84
+S0547,06. Finance Leland Krach Non Lisse,30,False,1.16e+00,17.73,True,9.00e-10,643.84
+S0548,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,2.02,True,7.02e-10,790.21
+S0549,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,7.23,True,1.73e-09,99.51
+S0550,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,8.50,True,1.07e-09,780.93
+S0551,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.91,True,2.16e-09,767.79
+S0552,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.29,True,1.17e-09,740.14
+S0553,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,1.77,True,8.88e-10,777.46
+S0554,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.58,True,1.27e-09,651.49
+S0555,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.57,True,1.13e-09,101.28
+S0556,06. Finance Leland Krach Non Lisse,30,False,1.15e+00,1.61,True,5.83e-10,742.40
+S0557,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,1.82,True,3.23e-09,741.57
+S0558,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,4.35,True,1.48e-09,726.67
+S0559,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.50,True,6.63e-10,824.63
+S0560,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,2.02,True,1.10e-09,694.91
+S0561,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.28,True,1.75e-09,89.33
+S0562,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.63,True,1.35e-09,796.65
+S0563,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,2.56,True,5.74e-10,728.71
+S0564,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.55,True,6.35e-10,99.91
+S0565,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.45,True,1.67e-09,103.44
+S0566,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,2.90,True,9.18e-10,781.79
+S0567,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,20.45,True,8.17e-10,664.15
+S0568,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.55,True,2.50e-09,100.95
+S0569,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,13.07,True,1.31e-09,103.46
+S0570,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.10,True,1.37e-09,623.34
+S0571,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,6.39,True,3.10e-09,730.94
+S0572,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,5.03,True,9.84e-10,100.37
+S0573,06. Finance Leland Krach Non Lisse,30,False,1.14e+00,11.01,True,1.93e-09,47.42
+S0574,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,5.23,True,1.64e-09,627.73
+S0575,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.78,True,1.58e-09,819.72
+S0576,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,1.52,True,7.40e-10,100.64
+S0577,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,3.00,True,1.02e-09,709.36
+S0578,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,3.66,True,1.43e-09,632.16
+S0579,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,3.25,True,1.09e-09,702.07
+S0580,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.45,True,1.26e-09,646.12
+S0581,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,2.34,True,1.38e-09,99.93
+S0582,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,1.60,True,1.68e-09,708.83
+S0583,06. Finance Leland Krach Non Lisse,30,False,1.18e+00,2.30,True,1.25e-09,746.18
+S0584,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.55,True,1.32e-09,582.34
+S0585,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,4.78,True,1.26e-09,84.75
+S0586,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,2.24,True,1.01e-09,733.75
+S0587,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,2.25,True,1.31e-09,85.77
+S0588,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.52,True,1.96e-09,811.32
+S0589,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,16.13,True,2.08e-09,98.58
+S0590,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,51.35,True,1.03e-09,720.11
+S0591,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.40,True,1.76e-09,80.12
+S0592,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,1.62,True,1.09e-09,668.76
+S0593,06. Finance Leland Krach Non Lisse,30,False,1.13e+00,1.81,True,1.43e-09,751.49
+S0594,06. Finance Leland Krach Non Lisse,30,False,1.14e+00,1.32,True,1.68e-09,691.16
+S0595,06. Finance Leland Krach Non Lisse,30,False,1.14e+00,2.99,True,2.13e-09,628.87
+S0596,06. Finance Leland Krach Non Lisse,30,False,1.20e+00,5.33,True,2.69e-09,99.06
+S0597,06. Finance Leland Krach Non Lisse,30,False,1.17e+00,8.48,True,1.44e-09,759.87
+S0598,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,3.03,True,3.13e-09,830.18
+S0599,06. Finance Leland Krach Non Lisse,30,False,1.19e+00,16.22,True,8.50e-10,757.23
+S0600,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,1.24,True,1.27e-12,29.01
+S0601,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.84,True,5.55e-16,432.50
+S0602,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.97,True,5.03e-14,453.42
+S0603,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,1.77,True,1.50e-09,26.06
+S0604,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.93,True,9.16e-16,28.44
+S0605,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.85,True,0.00e+00,28.72
+S0606,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,8.12,True,0.00e+00,441.26
+S0607,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.97,True,0.00e+00,32.28
+S0608,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.11e+00,0.86,True,1.03e-15,24.49
+S0609,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.85,True,0.00e+00,474.86
+S0610,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,5.13,True,4.25e-14,28.20
+S0611,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,0.93,True,2.22e-16,495.08
+S0612,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,0.94,True,5.90e-14,26.67
+S0613,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.91,True,1.54e-10,27.55
+S0614,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.88,True,1.11e-16,26.98
+S0615,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.89,True,0.00e+00,25.05
+S0616,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,0.85,True,1.70e-11,490.33
+S0617,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,1.19,True,6.93e-11,41.37
+S0618,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.93,True,7.77e-16,24.74
+S0619,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,1.00,True,3.19e-15,30.56
+S0620,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.93,True,3.43e-14,38.70
+S0621,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.87,True,5.55e-17,30.11
+S0622,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,1.71,True,1.78e-11,44.56
+S0623,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.11e+00,0.93,True,0.00e+00,24.12
+S0624,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.86,True,8.88e-16,505.22
+S0625,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.85,True,2.63e-13,472.32
+S0626,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.90,True,0.00e+00,23.36
+S0627,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.86,True,3.77e-15,28.57
+S0628,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,6.67,True,1.25e-13,31.87
+S0629,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.95,True,2.96e-14,25.91
+S0630,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,1.19,True,0.00e+00,38.21
+S0631,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.86,True,3.33e-15,453.37
+S0632,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.88,True,0.00e+00,428.03
+S0633,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,0.88,True,2.30e-09,500.94
+S0634,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.88,True,1.05e-09,463.11
+S0635,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.90,True,0.00e+00,470.01
+S0636,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.84,True,1.95e-09,31.41
+S0637,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.89,True,1.11e-16,452.05
+S0638,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.94,True,2.83e-12,30.82
+S0639,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.91,True,7.61e-14,22.39
+S0640,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.92,True,0.00e+00,29.95
+S0641,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.10e+00,0.89,True,5.97e-11,498.64
+S0642,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,5.55,True,8.70e-12,526.22
+S0643,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.91,True,1.35e-13,26.88
+S0644,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.87,True,5.68e-11,484.64
+S0645,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.93,True,0.00e+00,23.60
+S0646,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,36.83,True,0.00e+00,435.27
+S0647,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.95,True,1.77e-10,27.02
+S0648,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.89,True,1.99e-13,24.35
+S0649,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,3.72,True,3.77e-11,30.34
+S0650,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,2.33,True,1.01e-09,426.00
+S0651,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.96,True,2.22e-16,500.17
+S0652,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,0.94,True,1.53e-13,27.64
+S0653,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.93,True,9.53e-14,508.06
+S0654,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,1.04,True,1.03e-11,429.11
+S0655,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.10e+00,1.28,True,4.16e-16,21.32
+S0656,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.94,True,5.55e-17,31.07
+S0657,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.89,True,4.57e-12,27.14
+S0658,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.88,True,1.03e-09,480.75
+S0659,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,6.03,True,0.00e+00,32.20
+S0660,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.10e+00,0.90,True,0.00e+00,24.80
+S0661,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.11e+00,0.87,True,1.39e-17,25.97
+S0662,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,5.71,True,1.10e-11,35.32
+S0663,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,38.15,True,4.12e-13,29.90
+S0664,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.96,True,5.55e-17,40.01
+S0665,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.93,True,0.00e+00,459.01
+S0666,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.95,True,5.47e-13,45.82
+S0667,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.89,True,1.03e-13,466.69
+S0668,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,12.35,True,0.00e+00,30.82
+S0669,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,1.82,True,5.60e-13,32.61
+S0670,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.90,True,6.81e-12,435.85
+S0671,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.11e+00,0.96,True,0.00e+00,28.49
+S0672,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.88,True,0.00e+00,34.05
+S0673,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.88,True,1.39e-13,29.73
+S0674,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.89,True,1.03e-12,31.51
+S0675,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.87,True,0.00e+00,26.02
+S0676,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,4.89,True,0.00e+00,32.57
+S0677,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.92,True,5.75e-14,46.13
+S0678,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,3.12,True,9.20e-11,474.56
+S0679,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.88,True,0.00e+00,441.50
+S0680,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,1.36,True,0.00e+00,23.00
+S0681,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,4.17,True,0.00e+00,32.91
+S0682,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.90,True,1.11e-13,454.03
+S0683,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,0.88,True,8.99e-15,487.30
+S0684,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,4.46,True,2.71e-11,26.11
+S0685,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.94,True,4.02e-14,34.99
+S0686,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.94,True,2.78e-17,25.26
+S0687,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.88,True,7.42e-13,479.93
+S0688,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.97,True,2.94e-15,40.33
+S0689,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,0.89,True,0.00e+00,489.59
+S0690,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.87,True,0.00e+00,355.03
+S0691,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.15e+00,0.86,True,2.61e-15,29.21
+S0692,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.13e+00,6.09,True,3.76e-13,501.08
+S0693,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.12e+00,0.88,True,0.00e+00,33.96
+S0694,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.94,True,0.00e+00,27.31
+S0695,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.98,True,1.01e-10,31.73
+S0696,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,4.38,True,0.00e+00,479.98
+S0697,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.87,True,5.05e-15,516.89
+S0698,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.92,True,2.31e-11,455.53
+S0699,07. Plasma Troesch Hypersonique sinh(32u),30,False,1.14e+00,0.92,True,0.00e+00,468.87
+S0700,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,3.65,True,6.64e-11,39.06
+S0701,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.15e+00,2.91,True,2.84e-10,31.48
+S0702,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,1.21,True,3.59e-10,33.66
+S0703,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,5.16,True,1.09e-09,31.46
+S0704,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.11e+00,16.82,True,6.29e-11,33.59
+S0705,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,5.64,True,1.01e-15,35.23
+S0706,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,3.15,True,2.08e-17,34.71
+S0707,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,4.17,True,4.44e-16,34.87
+S0708,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,1.67,True,9.35e-11,11.03
+S0709,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.81,True,6.36e-10,34.35
+S0710,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,2.56,True,3.68e-10,32.21
+S0711,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.13e+00,3.59,True,3.87e-10,38.00
+S0712,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,6.69,True,1.53e-16,36.34
+S0713,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,2.77,True,1.07e-09,30.16
+S0714,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,1.30,True,2.55e-11,32.57
+S0715,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,38.96,True,1.03e-11,34.70
+S0716,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,9.72,True,1.52e-18,39.14
+S0717,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,4.87,True,7.32e-14,34.06
+S0718,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,3.58,True,1.11e-15,35.44
+S0719,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,1.93,True,6.09e-12,32.54
+S0720,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.05,True,3.53e-10,20.95
+S0721,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.68,True,1.73e-18,33.84
+S0722,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,3.13,True,6.02e-15,32.71
+S0723,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,3.64,True,2.78e-17,37.06
+S0724,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,6.13,True,3.22e-11,34.97
+S0725,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,3.98,True,2.78e-17,38.07
+S0726,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,6.11,True,5.68e-10,30.07
+S0727,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,3.60,True,2.48e-10,36.05
+S0728,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,6.01,True,2.78e-17,33.67
+S0729,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,42.59,True,1.85e-12,35.14
+S0730,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,3.37,True,4.36e-13,33.11
+S0731,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,2.24,True,5.66e-12,36.57
+S0732,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,3.24,True,3.47e-18,33.34
+S0733,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,4.73,True,7.26e-10,35.21
+S0734,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,3.98,True,4.93e-10,38.95
+S0735,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,3.61,True,2.67e-10,35.78
+S0736,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,42.47,True,2.43e-17,35.36
+S0737,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,2.40,True,1.39e-17,33.29
+S0738,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,3.80,True,2.22e-12,35.82
+S0739,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,2.36,True,4.40e-13,34.40
+S0740,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,2.31,True,4.79e-11,34.96
+S0741,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,5.89,True,1.24e-09,34.78
+S0742,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,4.19,True,8.02e-10,31.47
+S0743,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,4.72,True,1.36e-10,33.43
+S0744,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,1.15,True,5.45e-10,10.12
+S0745,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,12.32,True,6.75e-13,37.67
+S0746,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,18.64,True,0.00e+00,36.71
+S0747,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,2.97,True,0.00e+00,33.42
+S0748,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,11.71,True,1.35e-09,33.56
+S0749,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,4.42,True,8.55e-11,37.29
+S0750,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,1.24,True,1.73e-18,31.53
+S0751,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.42,True,1.39e-17,33.98
+S0752,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,4.76,True,2.78e-17,35.65
+S0753,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,11.64,True,5.00e-16,34.40
+S0754,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,5.86,True,2.82e-14,35.06
+S0755,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,7.48,True,2.58e-10,33.53
+S0756,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,3.99,True,5.48e-10,21.11
+S0757,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.00,True,8.73e-10,39.58
+S0758,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,3.33,True,2.22e-16,32.15
+S0759,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,3.60,True,3.37e-10,31.53
+S0760,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.15e+00,37.52,True,1.75e-11,33.07
+S0761,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.35,True,2.78e-17,34.34
+S0762,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,2.73,True,3.37e-10,37.93
+S0763,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,5.03,True,1.24e-09,35.98
+S0764,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,5.55,True,0.00e+00,38.02
+S0765,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.14e+00,5.04,True,2.78e-17,38.25
+S0766,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,2.96,True,6.98e-11,33.25
+S0767,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,4.81,True,1.39e-17,36.51
+S0768,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,2.61,True,3.47e-18,33.20
+S0769,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,4.02,True,8.67e-19,36.81
+S0770,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.59,True,8.92e-10,33.35
+S0771,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,42.22,True,3.61e-13,36.17
+S0772,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,4.56,True,3.25e-10,38.56
+S0773,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,5.38,True,0.00e+00,37.50
+S0774,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,12.19,True,4.47e-10,34.79
+S0775,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,10.50,True,3.09e-10,33.35
+S0776,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,1.53,True,6.94e-17,33.36
+S0777,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,6.71,True,2.03e-10,33.85
+S0778,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,2.71,True,3.47e-18,34.51
+S0779,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,3.57,True,2.28e-10,30.70
+S0780,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,5.00,True,3.01e-11,36.70
+S0781,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.13e+00,2.52,True,1.18e-09,35.32
+S0782,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,1.68,True,2.60e-18,37.09
+S0783,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,4.94,True,4.59e-10,31.04
+S0784,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,2.05,True,1.21e-14,35.90
+S0785,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.18e+00,5.85,True,2.04e-15,36.68
+S0786,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,2.32,True,1.73e-15,32.03
+S0787,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,3.49,True,1.55e-09,26.61
+S0788,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.56,True,2.78e-17,36.17
+S0789,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,7.98,True,2.41e-10,35.56
+S0790,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,5.41,True,2.21e-11,34.78
+S0791,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,16.70,True,4.16e-17,34.24
+S0792,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,4.25,True,7.89e-10,33.41
+S0793,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,1.88,True,1.22e-09,30.53
+S0794,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.20e+00,8.38,True,4.11e-10,35.01
+S0795,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.17e+00,2.60,True,3.67e-10,30.74
+S0796,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.14e+00,4.77,True,3.14e-13,36.49
+S0797,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.16e+00,5.44,True,2.23e-10,35.30
+S0798,08. Li-Ion Cryo -20C Butler-Volmer,25,False,1.19e+00,12.98,True,4.30e-16,33.70
+S0799,08. Li-Ion Cryo -20C Butler-Volmer,25,True,1.01e-09,1.19,True,1.51e-12,13.45
+S0800,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-16,0.12,True,1.11e-16,0.74
+S0801,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.21,True,7.02e-14,0.69
+S0802,09. Antenne AESA Beamforming Brouillage,1,True,1.53e-16,0.11,True,2.09e-11,0.46
+S0803,09. Antenne AESA Beamforming Brouillage,1,True,2.22e-16,0.22,True,0.00e+00,1.02
+S0804,09. Antenne AESA Beamforming Brouillage,1,True,3.55e-15,0.12,True,6.22e-15,0.80
+S0805,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.35,True,6.08e-14,0.57
+S0806,09. Antenne AESA Beamforming Brouillage,1,True,6.04e-14,0.13,True,0.00e+00,0.81
+S0807,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.34,True,0.00e+00,0.40
+S0808,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.13,True,4.44e-16,0.85
+S0809,09. Antenne AESA Beamforming Brouillage,1,True,2.62e-13,0.11,True,3.70e-13,0.79
+S0810,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.12,True,2.05e-10,0.98
+S0811,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-16,0.12,True,1.91e-12,0.48
+S0812,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.40,True,3.55e-15,0.59
+S0813,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.33,True,2.67e-12,0.40
+S0814,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.37,True,8.23e-12,0.59
+S0815,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.13,True,1.01e-12,0.80
+S0816,09. Antenne AESA Beamforming Brouillage,1,True,1.78e-14,0.12,True,4.44e-16,0.46
+S0817,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.17,True,4.77e-15,0.46
+S0818,09. Antenne AESA Beamforming Brouillage,1,True,4.44e-16,0.34,True,1.10e-09,0.44
+S0819,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.12,True,1.49e-14,0.44
+S0820,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.30,True,7.30e-12,0.46
+S0821,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.12,True,4.53e-11,0.81
+S0822,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.37,True,0.00e+00,0.55
+S0823,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.36,True,2.28e-13,0.67
+S0824,09. Antenne AESA Beamforming Brouillage,1,True,5.33e-15,0.11,True,3.62e-09,0.42
+S0825,09. Antenne AESA Beamforming Brouillage,1,True,5.50e-15,0.13,True,1.38e-12,0.72
+S0826,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.30,True,4.86e-12,0.56
+S0827,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.11,True,0.00e+00,0.75
+S0828,09. Antenne AESA Beamforming Brouillage,1,False,3.29e+01,0.15,True,8.08e-14,3.55
+S0829,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.34,True,8.88e-16,0.39
+S0830,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.13,True,0.00e+00,0.89
+S0831,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.11,True,8.88e-16,1.00
+S0832,09. Antenne AESA Beamforming Brouillage,1,True,2.22e-16,0.11,True,2.22e-16,0.78
+S0833,09. Antenne AESA Beamforming Brouillage,1,True,3.28e-15,0.10,True,1.77e-14,0.52
+S0834,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.40,True,2.22e-14,0.62
+S0835,09. Antenne AESA Beamforming Brouillage,1,True,1.02e-14,0.17,True,3.02e-14,0.47
+S0836,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.12,True,2.06e-09,0.86
+S0837,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.32,True,4.90e-13,0.56
+S0838,09. Antenne AESA Beamforming Brouillage,1,True,3.33e-16,0.25,True,2.20e-12,0.70
+S0839,09. Antenne AESA Beamforming Brouillage,1,True,1.33e-15,0.15,True,4.49e-14,1.01
+S0840,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.10,True,3.02e-09,0.57
+S0841,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-15,0.13,True,8.76e-11,2.14
+S0842,09. Antenne AESA Beamforming Brouillage,1,True,4.44e-16,0.33,True,3.05e-12,0.35
+S0843,09. Antenne AESA Beamforming Brouillage,1,True,6.94e-17,0.13,True,2.63e-09,0.87
+S0844,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.17,True,2.58e-09,0.53
+S0845,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-16,0.11,True,2.09e-10,1.39
+S0846,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.21,True,1.15e-09,0.72
+S0847,09. Antenne AESA Beamforming Brouillage,1,False,1.19e+00,0.25,True,1.49e-12,0.65
+S0848,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.33,True,3.55e-15,0.50
+S0849,09. Antenne AESA Beamforming Brouillage,1,True,2.22e-16,0.12,True,1.26e-11,0.78
+S0850,09. Antenne AESA Beamforming Brouillage,1,True,2.49e-14,0.12,True,1.90e-13,0.95
+S0851,09. Antenne AESA Beamforming Brouillage,1,False,3.12e+01,0.18,True,2.41e-09,3.73
+S0852,09. Antenne AESA Beamforming Brouillage,1,True,5.55e-17,0.09,True,2.45e-12,0.39
+S0853,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.11,True,5.13e-12,0.87
+S0854,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.12,True,9.77e-15,0.88
+S0855,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.13,True,4.41e-10,0.32
+S0856,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-16,0.17,True,4.88e-12,0.60
+S0857,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.21,True,1.78e-15,0.52
+S0858,09. Antenne AESA Beamforming Brouillage,1,False,3.32e+01,0.16,True,7.52e-13,3.76
+S0859,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-15,0.11,True,2.22e-16,0.55
+S0860,09. Antenne AESA Beamforming Brouillage,1,False,3.68e+01,0.15,True,2.72e-12,3.65
+S0861,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.30,True,2.22e-11,0.50
+S0862,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.32,True,2.24e-09,0.44
+S0863,09. Antenne AESA Beamforming Brouillage,1,True,4.44e-16,0.40,True,1.54e-09,0.63
+S0864,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.11,True,2.34e-09,0.57
+S0865,09. Antenne AESA Beamforming Brouillage,1,True,4.09e-14,0.13,True,4.44e-16,0.98
+S0866,09. Antenne AESA Beamforming Brouillage,1,True,5.55e-17,0.09,True,1.07e-09,0.34
+S0867,09. Antenne AESA Beamforming Brouillage,1,True,1.09e-14,0.11,True,1.75e-13,0.50
+S0868,09. Antenne AESA Beamforming Brouillage,1,True,4.44e-15,0.13,True,1.44e-11,0.84
+S0869,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.11,True,0.00e+00,0.70
+S0870,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.34,True,4.27e-10,0.51
+S0871,09. Antenne AESA Beamforming Brouillage,1,True,6.66e-16,0.12,True,1.53e-14,0.42
+S0872,09. Antenne AESA Beamforming Brouillage,1,True,1.78e-15,0.11,True,3.88e-10,0.76
+S0873,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.14,True,4.44e-16,0.92
+S0874,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-16,0.13,True,5.96e-12,0.51
+S0875,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.12,True,7.71e-11,0.78
+S0876,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-16,0.12,True,5.36e-13,0.57
+S0877,09. Antenne AESA Beamforming Brouillage,1,True,4.44e-16,0.36,True,4.82e-10,0.62
+S0878,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.14,True,3.77e-15,0.80
+S0879,09. Antenne AESA Beamforming Brouillage,1,True,1.94e-16,0.12,True,1.03e-12,0.43
+S0880,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.12,True,5.49e-10,0.83
+S0881,09. Antenne AESA Beamforming Brouillage,1,True,4.44e-16,0.11,True,1.59e-12,0.80
+S0882,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.08,True,3.62e-14,0.45
+S0883,09. Antenne AESA Beamforming Brouillage,1,False,4.77e+02,0.16,True,3.42e-14,10.01
+S0884,09. Antenne AESA Beamforming Brouillage,1,True,1.11e-16,0.14,True,8.44e-10,0.63
+S0885,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.11,True,2.15e-09,0.72
+S0886,09. Antenne AESA Beamforming Brouillage,1,True,4.44e-16,0.35,True,1.05e-12,0.50
+S0887,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.13,True,6.31e-12,0.62
+S0888,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.12,True,9.07e-13,0.47
+S0889,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.15,True,9.30e-10,0.90
+S0890,09. Antenne AESA Beamforming Brouillage,1,True,2.78e-16,0.20,True,1.67e-16,0.74
+S0891,09. Antenne AESA Beamforming Brouillage,1,True,2.04e-14,0.11,True,4.43e-09,0.77
+S0892,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.12,True,5.52e-10,0.62
+S0893,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-15,0.18,True,2.82e-11,0.38
+S0894,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.32,True,2.22e-15,0.35
+S0895,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.14,True,8.88e-16,1.01
+S0896,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.12,True,0.00e+00,0.89
+S0897,09. Antenne AESA Beamforming Brouillage,1,True,2.89e-14,0.10,True,5.33e-15,0.67
+S0898,09. Antenne AESA Beamforming Brouillage,1,True,8.88e-16,0.39,True,1.69e-14,0.61
+S0899,09. Antenne AESA Beamforming Brouillage,1,True,0.00e+00,0.15,True,2.34e-09,1.03
+S0900,10. Nash Multi-Agents KKT (20v),10,True,3.79e-10,0.32,True,2.01e-11,1.67
+S0901,10. Nash Multi-Agents KKT (20v),10,True,1.16e-09,0.41,True,2.20e-08,1.51
+S0902,10. Nash Multi-Agents KKT (20v),10,True,7.04e-11,0.32,True,2.08e-08,1.48
+S0903,10. Nash Multi-Agents KKT (20v),10,True,6.63e-11,0.32,True,9.68e-12,1.59
+S0904,10. Nash Multi-Agents KKT (20v),10,True,5.12e-11,0.32,True,2.17e-11,1.45
+S0905,10. Nash Multi-Agents KKT (20v),10,True,4.03e-10,0.31,True,1.37e-11,1.47
+S0906,10. Nash Multi-Agents KKT (20v),10,True,1.28e-09,0.43,True,1.14e-08,1.27
+S0907,10. Nash Multi-Agents KKT (20v),10,True,2.49e-10,0.33,True,2.18e-08,1.26
+S0908,10. Nash Multi-Agents KKT (20v),10,True,7.90e-10,0.30,True,1.36e-08,1.24
+S0909,10. Nash Multi-Agents KKT (20v),10,True,9.47e-11,0.28,True,2.92e-08,1.33
+S0910,10. Nash Multi-Agents KKT (20v),10,True,7.58e-10,0.30,True,2.33e-08,1.38
+S0911,10. Nash Multi-Agents KKT (20v),10,True,1.50e-09,0.31,True,2.14e-11,1.63
+S0912,10. Nash Multi-Agents KKT (20v),10,True,3.23e-10,0.29,True,1.28e-11,1.61
+S0913,10. Nash Multi-Agents KKT (20v),10,True,1.07e-11,0.32,True,2.30e-08,1.29
+S0914,10. Nash Multi-Agents KKT (20v),10,True,6.13e-11,0.30,True,1.40e-08,1.28
+S0915,10. Nash Multi-Agents KKT (20v),10,True,5.02e-09,0.29,True,1.54e-08,1.23
+S0916,10. Nash Multi-Agents KKT (20v),10,True,2.06e-10,0.29,True,4.04e-12,1.53
+S0917,10. Nash Multi-Agents KKT (20v),10,True,7.23e-12,0.32,True,1.82e-11,1.57
+S0918,10. Nash Multi-Agents KKT (20v),10,True,7.10e-10,0.30,True,1.08e-11,1.50
+S0919,10. Nash Multi-Agents KKT (20v),10,True,2.31e-10,0.32,True,2.39e-11,1.49
+S0920,10. Nash Multi-Agents KKT (20v),10,True,3.21e-09,0.41,True,3.19e-08,1.27
+S0921,10. Nash Multi-Agents KKT (20v),10,True,1.17e-11,0.47,True,1.70e-11,1.48
+S0922,10. Nash Multi-Agents KKT (20v),10,True,1.10e-09,0.33,True,2.20e-11,1.49
+S0923,10. Nash Multi-Agents KKT (20v),10,True,7.66e-11,0.30,True,1.91e-08,1.25
+S0924,10. Nash Multi-Agents KKT (20v),10,True,1.50e-09,0.31,True,1.83e-08,1.27
+S0925,10. Nash Multi-Agents KKT (20v),10,True,8.88e-11,0.30,True,7.41e-12,1.48
+S0926,10. Nash Multi-Agents KKT (20v),10,True,6.80e-10,0.44,True,2.64e-11,1.53
+S0927,10. Nash Multi-Agents KKT (20v),10,True,8.63e-13,0.37,True,2.03e-08,1.24
+S0928,10. Nash Multi-Agents KKT (20v),10,True,1.18e-11,0.41,True,1.02e-11,1.51
+S0929,10. Nash Multi-Agents KKT (20v),10,True,3.48e-10,0.33,True,2.56e-08,1.28
+S0930,10. Nash Multi-Agents KKT (20v),10,True,2.06e-09,0.31,True,5.28e-11,1.50
+S0931,10. Nash Multi-Agents KKT (20v),10,True,8.32e-09,0.33,True,1.55e-11,1.54
+S0932,10. Nash Multi-Agents KKT (20v),10,True,9.43e-10,0.31,True,1.10e-11,1.48
+S0933,10. Nash Multi-Agents KKT (20v),10,True,6.56e-10,0.30,True,1.60e-11,1.53
+S0934,10. Nash Multi-Agents KKT (20v),10,True,1.01e-10,0.30,True,5.49e-12,1.50
+S0935,10. Nash Multi-Agents KKT (20v),10,True,1.50e-09,0.34,True,5.71e-12,1.49
+S0936,10. Nash Multi-Agents KKT (20v),10,True,2.57e-09,0.30,True,2.49e-08,1.25
+S0937,10. Nash Multi-Agents KKT (20v),10,True,1.27e-09,0.32,True,3.23e-08,1.24
+S0938,10. Nash Multi-Agents KKT (20v),10,True,9.09e-12,0.32,True,2.92e-11,1.54
+S0939,10. Nash Multi-Agents KKT (20v),10,True,9.06e-11,0.31,True,2.74e-11,1.49
+S0940,10. Nash Multi-Agents KKT (20v),10,True,2.94e-11,0.30,True,2.32e-11,1.55
+S0941,10. Nash Multi-Agents KKT (20v),10,True,2.73e-10,0.33,True,4.25e-11,1.47
+S0942,10. Nash Multi-Agents KKT (20v),10,True,3.37e-10,0.30,True,5.79e-12,1.51
+S0943,10. Nash Multi-Agents KKT (20v),10,True,3.32e-10,0.30,True,2.32e-11,1.49
+S0944,10. Nash Multi-Agents KKT (20v),10,True,1.38e-09,0.33,True,2.69e-08,1.27
+S0945,10. Nash Multi-Agents KKT (20v),10,True,5.46e-10,0.30,True,2.13e-11,1.50
+S0946,10. Nash Multi-Agents KKT (20v),10,True,8.25e-10,0.30,True,1.55e-11,1.47
+S0947,10. Nash Multi-Agents KKT (20v),10,True,2.41e-09,0.31,True,3.17e-12,1.53
+S0948,10. Nash Multi-Agents KKT (20v),10,True,6.74e-09,0.29,True,2.75e-08,1.23
+S0949,10. Nash Multi-Agents KKT (20v),10,True,5.00e-09,0.28,True,2.32e-08,1.28
+S0950,10. Nash Multi-Agents KKT (20v),10,True,3.72e-10,0.31,True,1.12e-08,1.26
+S0951,10. Nash Multi-Agents KKT (20v),10,True,3.25e-09,0.31,True,8.98e-12,1.48
+S0952,10. Nash Multi-Agents KKT (20v),10,True,9.88e-10,0.31,True,1.55e-12,1.49
+S0953,10. Nash Multi-Agents KKT (20v),10,True,6.11e-10,0.32,True,1.47e-11,1.50
+S0954,10. Nash Multi-Agents KKT (20v),10,True,2.42e-12,0.30,True,2.14e-08,1.28
+S0955,10. Nash Multi-Agents KKT (20v),10,True,2.44e-11,0.30,True,1.85e-08,1.24
+S0956,10. Nash Multi-Agents KKT (20v),10,True,2.42e-10,0.31,True,4.20e-11,1.49
+S0957,10. Nash Multi-Agents KKT (20v),10,True,9.09e-10,0.28,True,2.30e-08,1.43
+S0958,10. Nash Multi-Agents KKT (20v),10,True,1.02e-11,0.32,True,1.61e-08,1.27
+S0959,10. Nash Multi-Agents KKT (20v),10,True,1.46e-09,0.34,True,2.91e-08,1.31
+S0960,10. Nash Multi-Agents KKT (20v),10,True,2.92e-11,0.30,True,2.38e-11,1.51
+S0961,10. Nash Multi-Agents KKT (20v),10,True,4.90e-09,0.29,True,1.63e-08,1.26
+S0962,10. Nash Multi-Agents KKT (20v),10,True,9.21e-10,0.32,True,2.01e-08,1.44
+S0963,10. Nash Multi-Agents KKT (20v),10,True,6.72e-11,0.66,True,7.63e-12,1.54
+S0964,10. Nash Multi-Agents KKT (20v),10,True,2.42e-10,0.33,True,1.85e-12,1.54
+S0965,10. Nash Multi-Agents KKT (20v),10,True,3.49e-11,0.64,True,1.28e-11,1.51
+S0966,10. Nash Multi-Agents KKT (20v),10,True,3.95e-12,0.36,True,2.45e-08,1.27
+S0967,10. Nash Multi-Agents KKT (20v),10,True,1.06e-09,0.30,True,1.48e-11,1.50
+S0968,10. Nash Multi-Agents KKT (20v),10,True,2.65e-10,0.31,True,1.49e-08,1.25
+S0969,10. Nash Multi-Agents KKT (20v),10,True,1.45e-10,0.34,True,1.97e-08,1.26
+S0970,10. Nash Multi-Agents KKT (20v),10,True,6.85e-11,0.31,True,6.25e-12,1.69
+S0971,10. Nash Multi-Agents KKT (20v),10,True,9.97e-10,0.30,True,3.04e-11,1.53
+S0972,10. Nash Multi-Agents KKT (20v),10,True,7.46e-11,0.32,True,2.40e-08,1.30
+S0973,10. Nash Multi-Agents KKT (20v),10,True,1.80e-09,0.29,True,9.56e-12,1.52
+S0974,10. Nash Multi-Agents KKT (20v),10,True,1.11e-09,0.30,True,7.41e-12,1.50
+S0975,10. Nash Multi-Agents KKT (20v),10,True,7.43e-11,0.31,True,5.52e-12,1.51
+S0976,10. Nash Multi-Agents KKT (20v),10,True,4.08e-10,0.30,True,1.32e-11,1.49
+S0977,10. Nash Multi-Agents KKT (20v),10,True,5.76e-11,0.30,True,1.19e-11,1.49
+S0978,10. Nash Multi-Agents KKT (20v),10,True,6.60e-10,0.32,True,1.23e-11,1.55
+S0979,10. Nash Multi-Agents KKT (20v),10,True,6.24e-09,0.32,True,2.11e-11,1.47
+S0980,10. Nash Multi-Agents KKT (20v),10,True,8.10e-12,0.29,True,3.48e-11,1.50
+S0981,10. Nash Multi-Agents KKT (20v),10,True,1.35e-11,0.31,True,2.91e-08,1.26
+S0982,10. Nash Multi-Agents KKT (20v),10,True,6.00e-11,0.31,True,1.87e-11,1.53
+S0983,10. Nash Multi-Agents KKT (20v),10,True,6.27e-11,0.29,True,3.64e-11,1.50
+S0984,10. Nash Multi-Agents KKT (20v),10,True,4.87e-11,0.29,True,1.90e-08,1.26
+S0985,10. Nash Multi-Agents KKT (20v),10,True,4.41e-10,0.32,True,1.42e-11,1.49
+S0986,10. Nash Multi-Agents KKT (20v),10,True,6.02e-10,0.30,True,3.43e-11,1.47
+S0987,10. Nash Multi-Agents KKT (20v),10,True,3.05e-11,0.30,True,3.36e-11,1.53
+S0988,10. Nash Multi-Agents KKT (20v),10,True,2.86e-09,0.31,True,1.22e-11,1.48
+S0989,10. Nash Multi-Agents KKT (20v),10,True,3.89e-10,0.31,True,1.02e-11,1.50
+S0990,10. Nash Multi-Agents KKT (20v),10,True,2.24e-10,0.30,True,1.22e-11,1.61
+S0991,10. Nash Multi-Agents KKT (20v),10,True,2.44e-10,0.31,True,1.54e-11,1.54
+S0992,10. Nash Multi-Agents KKT (20v),10,True,3.92e-10,0.31,True,2.92e-11,1.48
+S0993,10. Nash Multi-Agents KKT (20v),10,True,2.96e-09,0.30,True,5.11e-11,1.55
+S0994,10. Nash Multi-Agents KKT (20v),10,True,1.46e-09,0.31,True,3.60e-12,1.47
+S0995,10. Nash Multi-Agents KKT (20v),10,True,1.36e-09,0.29,True,3.09e-11,1.51
+S0996,10. Nash Multi-Agents KKT (20v),10,True,1.85e-10,0.30,True,2.10e-11,1.55
+S0997,10. Nash Multi-Agents KKT (20v),10,True,6.55e-10,0.32,True,2.17e-08,1.30
+S0998,10. Nash Multi-Agents KKT (20v),10,True,5.37e-12,0.30,True,7.79e-12,1.58
+S0999,10. Nash Multi-Agents KKT (20v),10,True,2.12e-10,0.29,True,2.27e-08,1.35
