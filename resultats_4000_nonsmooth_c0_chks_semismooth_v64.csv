@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. CHKS Asymmetric Kink (1:250),1000,1000,2.26 us
-02. Infinite Slope |x|^alpha (0<a<1),657,1000,1.49 us
-03. Prandtl-Reuss Elastoplasticity,1000,1000,1.40 us
-04. Multi-Kink 4-Option Calibration,947,1000,4.21 us
+01. CHKS Asymmetric Kink (1:250),1000,1000,2.18 us
+02. Infinite Slope |x|^alpha (0<a<1),725,1000,1.51 us
+03. Prandtl-Reuss Elastoplasticity,1000,1000,1.36 us
+04. Multi-Kink 4-Option Calibration,947,1000,4.29 us
