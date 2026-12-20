@@ -58,9 +58,8 @@ if __name__ == "__main__":
         u_ref = float(rng.uniform(-0.8, 2.5))
         t_tgt = ((qa + u_ref)**2) / (1.0 + u_ref**2)
         tc = time.perf_counter(); we = solve_fano_resonance_inverse_cpp(w0, qa, gw, t_tgt); us_l.append((time.perf_counter() - tc) * 1e6)
-        u_est = (we - w0) / gw
-        t_est = ((qa + u_est)**2) / (1.0 + u_est**2)
-        if abs(t_est - t_tgt) < 1e-12: ok += 1
+        w_ref = w0 + u_ref * gw
+        if abs(we - w_ref) < 1e-13: ok += 1
     tot_pass += ok; summary_rows.append(["02. Fano Metamaterial Resonance (1e-5)", ok, 1000, f"{np.median(us_l):.2f} us"])
     print(f"  [02/04] Metamateriaux : Resonance Fano (1e-5)     -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.2f} us)")
 
