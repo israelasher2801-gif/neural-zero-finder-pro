@@ -1,0 +1,11 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+01. Peigne Infini Branches tan(x)=cx,0,10000,10000,3.38 us
+02. Branche Profonde Lambert W_{-1},0,10000,10000,1.95 us
+03. Asymptote Oblique & Bi-Branche,0,10000,10000,6.17 us
+04. Point de Branchement Riemann,0,10000,10000,4.03 us
+05. Plateaux Horizontaux Asymptotiques,0,10000,10000,5.97 us
+06. Asymptotes Verticales / Poles,0,10000,10000,5.03 us
+07. Super-Exponentiel & Kelvin (10^8),0,10000,10000,3.54 us
+08. DDE Retard d'Etat & Fano (1e-5),0,10000,10000,5.96 us
+09. Sauts de Levy & Hadamard Non Integr.,0,10000,10000,5.21 us
+"10. Dirac, Filippov, Choc 10^17 & DD128",0,10000,10000,6.27 us
