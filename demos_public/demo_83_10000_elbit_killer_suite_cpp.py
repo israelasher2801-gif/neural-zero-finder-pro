@@ -49,7 +49,6 @@ if __name__ == "__main__":
     csv_rows = []
     summary = []
 
-    # Pre-chauffage complet de tous les noyaux C++ (-O3)
     _ = solve_terminal_guidance_cpp([0, 1000, 150, 0], [3000, 0, 10, 0], -1.2, 20.0)
     _ = solve_gimbal_so3_cpp(np.eye(3), np.zeros(3))
     _ = solve_aesa_mvdr_cpp(np.eye(16, dtype=np.complex128), np.ones(16, dtype=np.complex128)/4.0)
@@ -60,9 +59,7 @@ if __name__ == "__main__":
     _ = solve_ballistics_fire_cpp([15000.0, 100.0, 1200.0])
     _ = solve_sonar_ray_cpp(4000.0, 50.0, 250.0)
 
-    # ----------------------------------------------------------------------------------------------
     # 01. Guidage Terminal Munition Rodeuse C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     for k in range(1000):
@@ -88,9 +85,7 @@ if __name__ == "__main__":
     summary.append(("01. Guidage Terminal Munition Rodeuse [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [01/10] Guidage Terminal Munition C++ (-O3)  -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 02. Gimbal Optronique SO(3) C++ -O3 Zone Gimbal Lock 88°->89.99° (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     def fk_g(q):
         return _so3_exp(np.array([0, 0, q[0]])) @ _so3_exp(np.array([0, q[1], 0])) @ _so3_exp(np.array([q[2], 0, 0]))
     tf0 = time.perf_counter()
@@ -110,9 +105,7 @@ if __name__ == "__main__":
     summary.append(("02. Gimbal Optronique SO(3) Gimbal-Lock [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [02/10] Gimbal Optronique SO(3) C++ (-O3)    -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 03. Beamforming Adaptatif Anti-Brouillage AESA 16 Elements +45 dB C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     M_el = 16
@@ -138,9 +131,7 @@ if __name__ == "__main__":
     summary.append(("03. Beamforming AESA +45dB 4 Brouilleurs [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [03/10] Beamforming AESA +45dB C++ (-O3)     -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 04. Navigation Referentielle de Terrain sans GPS TRN C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     dx_s = np.linspace(-180.0, 180.0, 16)
@@ -162,9 +153,7 @@ if __name__ == "__main__":
     summary.append(("04. Navigation Terrain sans GPS TRN [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [04/10] Navigation Terrain TRN C++ (-O3)     -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 05. Tracking Casque Avionique Pilote 6-DDL SE(3) HMDS C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     p_hel = np.array([
@@ -186,9 +175,7 @@ if __name__ == "__main__":
     summary.append(("05. Tracking Casque Pilote HMDS SE(3) [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [05/10] Casque Avionique HMDS SE(3) C++ (-O3)-> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 06. Alignement Boresight Camera IR / IMU SO(3) C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     for k in range(1000):
@@ -207,9 +194,7 @@ if __name__ == "__main__":
     summary.append(("06. Alignement Boresight IR/IMU SO(3) [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [06/10] Boresight Camera IR/IMU SO(3) C++    -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 07. Radio Tactique SDR (E-LynX) Pre-Distorsion Non Lineaire Saleh C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     for k in range(1000):
@@ -227,9 +212,7 @@ if __name__ == "__main__":
     summary.append(("07. Radio Tactique SDR DPD Saleh [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [07/10] Radio Tactique SDR DPD C++ (-O3)     -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 08. Ballistique Exterieure 3D Artillerie C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     for k in range(1000):
@@ -247,9 +230,7 @@ if __name__ == "__main__":
     summary.append(("08. Ballistique Exterieure 3D [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [08/10] Ballistique Exterieure 3D C++ (-O3)  -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 09. Naval & Sous-Marin Sonar Ray-Tracing Guide d'Ondes SOFAR C++ -O3 (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     for k in range(1000):
@@ -266,9 +247,7 @@ if __name__ == "__main__":
     summary.append(("09. Naval Sonar Ray-Tracing SOFAR [C++ -O3]", ok, f"{np.median(lat):.1f} us"))
     print(f"  [09/10] Naval Sonar Ray-Tracing C++ (-O3)    -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:5.2f}s (med={np.median(lat):5.1f} us)")
 
-    # ----------------------------------------------------------------------------------------------
     # 10. Poursuite Radar / Optronique 3D Implicite IEKF Manœuvre 10g (1 000 cas)
-    # ----------------------------------------------------------------------------------------------
     tf0 = time.perf_counter()
     ok, lat = 0, []
     R_cov = np.diag([3.0**2, 0.0012**2, 0.0012**2, 1.0**2])
