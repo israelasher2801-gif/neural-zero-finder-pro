@@ -990,7 +990,7 @@ int nzf_mobileye_rem_align_cpp(const double* rel_obs, const double* anchor_xy, i
                 for (int c = 0; c < 4; ++c)
                     H[idx[r]*dim + idx[c]] += w * J[r] * J[c];
         }
-        if (max_r < 1e-9) break;
+        double max_g = 0.0; for (int i = 0; i < dim; ++i) if (std::fabs(g[i]) > max_g) max_g = std::fabs(g[i]); if (max_g < 1e-10) break;
         // Gauss pivot
         double A[32][33];
         for (int r = 0; r < dim; ++r) {
@@ -1071,7 +1071,7 @@ int nzf_mobileye_nash_merge_cpp(double gap_init, double v_ego, double v_other, d
     // dU1/da1 = -2*a1 - 15*exp(-0.15*(gap + (v_ego-v_other) + 0.5*(a1-a2))) + 4 = 0
     // dU2/da2 = -3*a2 + 12*exp(-0.15*(gap + (v_ego-v_other) + 0.5*(a1-a2))) = 0
     double a1 = 0.0, a2 = 0.0;
-    for (int it = 0; it < 25; ++it) {
+    for (int it = 0; it < 45; ++it) {
         double g_eff = gap_init + (v_ego - v_other) + 0.5 * (a1 - a2);
         double e = std::exp(-0.15 * g_eff);
         double f1 = -2.0 * a1 - 15.0 * e + 4.0;
