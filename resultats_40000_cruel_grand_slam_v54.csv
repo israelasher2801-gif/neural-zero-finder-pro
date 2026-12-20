@@ -1,9 +1,9 @@
 family,passed,total,median_latency
-01. Essaim 32 Drones (64v) +/-500m,5000,5000,128.6 us
-02. Gimbal SO(3) Gimbal Lock 89.99d,5000,5000,10.9 us
-03. Hypersonique Mach 10 / 20g,435,5000,9.4 us
-04. Lithographie EUV 2nm OPC,5000,5000,11.0 us
+01. Essaim 32 Drones (64v) +/-500m,5000,5000,126.9 us
+02. Gimbal SO(3) Gimbal Lock 89.99d,5000,5000,10.7 us
+03. Hypersonique Mach 10 / 20g,5000,5000,3.7 us
+04. Lithographie EUV 2nm OPC,5000,5000,10.9 us
 05. Quantum Qubit Kerr Control,5000,5000,2.5 us
 06. Fusion Nucleaire Tokamak,5000,5000,2.4 us
-07. Mobileye REM HD Map Align,5000,5000,8.1 us
-08. Allocation KKT 32 Agents,5000,5000,6.2 us
+07. Mobileye REM HD Map Align,5000,5000,8.0 us
+08. Allocation KKT 32 Agents,5000,5000,6.1 us

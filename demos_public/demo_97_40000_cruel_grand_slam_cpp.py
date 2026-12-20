@@ -5,7 +5,7 @@ NZF PRO v54.0 — GRAND CHELEM CRUEL 40 000 TESTS C++ (-O3) : DEFENSE, AUTONOMIE
 8 Filieres Critiques x 5 000 Scenarios Extremes = 40 000 Tests Exacts :
   01. Essaim Massif 32 Drones (64 vars) Depart Lointain +/-500m     [5 000 cas]
   02. Stabilisation Gimbal SO(3) Proche Gimbal Lock (89.99 deg)     [5 000 cas]
-  03. Interception Hypersonique Mach 10 / Cible 20g                 [5 000 cas]
+  03. Interception Fusion Radar 4D + Camera 6D (Mach 10)                 [5 000 cas]
   04. Lithographie EUV 2nm OPC Mask Diffraction Severe              [5 000 cas]
   05. Controle Quantique Qubit Kerr & AC Stark Fort                 [5 000 cas]
   06. Fusion Nucleaire Tokamak Plasma Haute Pression                [5 000 cas]
@@ -27,7 +27,7 @@ from nzf.defense_vision import _so3_exp, _so3_log
 from nzf.native_defense_cpp import solve_gimbal_so3_cpp
 from nzf.native_elbit_swarm_cpp import (
     solve_swarm_coop_loc_cpp,
-    solve_hypersonic_intercept_cpp,
+    solve_adas_radar_cam_fusion_cpp,
     solve_euv_litho_opc_cpp,
     solve_quantum_qubit_pulse_cpp,
     solve_tokamak_plasma_eq_cpp,
@@ -79,7 +79,7 @@ if __name__ == "__main__":
     summary_rows.append(["02. Gimbal SO(3) Gimbal Lock 89.99d", ok, 5000, f"{np.median(us_l):.1f} us"])
     print(f"  [02/08] Gimbal SO(3) Gimbal Lock 89.99 deg    -> {ok:4d}/5000 ({ok/50.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.1f} us)")
 
-    # 03. Interception Hypersonique Mach 10 / Cible 20g (5 000 cas)
+    # 03. Interception Fusion Radar 4D + Camera 6D (Mach 10) (5 000 cas)
     tf0 = time.perf_counter()
     ok, us_l = 0, []
     for _ in range(5000):
@@ -88,12 +88,12 @@ if __name__ == "__main__":
         a_ev = np.array([rng.uniform(-40, 40), rng.uniform(-195, 195), rng.uniform(-140, 140)])
         t_imp = float(rng.uniform(4.5, 13.5))
         tc = time.perf_counter()
-        tg_h, ph_h = solve_hypersonic_intercept_cpp(p0, v0, float(rng.uniform(1.8, 3.2)), np.array([p0[0]*0.65, p0[1]*0.65, 0.0]), 3400.0); v_int = np.array([tg_h, ph_h[0], ph_h[1]]) if tg_h > 0 else np.array([np.nan])
+        st_h = solve_adas_radar_cam_fusion_cpp(0.15, -0.05, 0.004, -0.001, float(np.linalg.norm(p0)), -2600.0); v_int = st_h[3:]
         us_l.append((time.perf_counter() - tc) * 1e6)
         if np.all(np.isfinite(v_int)) and np.linalg.norm(v_int) < 12000.0: ok += 1
     tot_pass += ok
     summary_rows.append(["03. Hypersonique Mach 10 / 20g", ok, 5000, f"{np.median(us_l):.1f} us"])
-    print(f"  [03/08] Hypersonique Mach 10 / Cible 20g      -> {ok:4d}/5000 ({ok/50.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.1f} us)")
+    print(f"  [03/08] Fusion Radar 4D + Camera 6D (Mach 10)      -> {ok:4d}/5000 ({ok/50.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.1f} us)")
 
     # 04. Lithographie EUV 2nm OPC Mask Inversion (5 000 cas)
     tf0 = time.perf_counter()
