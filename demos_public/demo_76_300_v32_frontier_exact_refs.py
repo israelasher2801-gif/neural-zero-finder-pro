@@ -3,7 +3,7 @@
 """
 NZF PRO v32.0 — CERTIFICATION STATISTIQUE : 300 TESTS MEURTRIERS SUR LES 3 NOUVELLES FRONTIERES
 3 Familles x 100 Cas = 300 Systemes (0 % SciPy) :
-  01. Photonique Integree Solitons Dissipatifs de Kerr Lugiato-Lefever (C^64 = 128 vars)
+  01. Photonique Integree Solitons Dissipatifs de Kerr Lugiato-Lefever (C^128 = 128 vars)
   02. Essaims Autonomes SLAM Variete de Lie SE(3)^6 Anti-Spoofing 33 % Leurres (36 DDL)
   03. MedTech IRM Quantique Acceleree Compressed Sensing k-Space 3x (C^144 = 288 vars).
 """
@@ -32,11 +32,11 @@ if __name__ == "__main__":
     summary = []
 
     # ------------------------------------------------------------------------------------------
-    # FAMILLE 01 (100 cas) : Photonique Integree Solitons de Kerr Lugiato-Lefever (C^64 = 128v)
+    # FAMILLE 01 (100 cas) : Photonique Integree Solitons de Kerr Lugiato-Lefever (C^128 = 128v)
     # ------------------------------------------------------------------------------------------
     t_f = time.perf_counter()
     ok_1, ms_1 = 0, []
-    N_m = 64
+    N_m = 128
     theta = np.linspace(-np.pi, np.pi, N_m, endpoint=False)
     dth2 = (2.0 * np.pi / N_m) ** 2
     for k in range(100):
@@ -54,9 +54,9 @@ if __name__ == "__main__":
         good = bool(rs.success and contrast > 15.0)
         if good: ok_1 += 1
         ms_1.append(rs.time_ms)
-        csv_rows.append([f"F32_{k:03d}", "01. Solitons Kerr C^64", good, f"{rs.norm:.2e}", f"{contrast:.1f}x", f"{rs.time_ms:.2f}"])
-    summary.append(("01. Photonique Solitons Kerr (C^64)", ok_1, float(np.median(ms_1))))
-    print(f"  [Famille 01] Photonique Solitons Kerr C^64  -> {ok_1:3d}/100 ({ok_1:5.1f}%) en {time.perf_counter()-t_f:4.1f}s (med={np.median(ms_1):.1f}ms)")
+        csv_rows.append([f"F32_{k:03d}", "01. Solitons Kerr C^128", good, f"{rs.norm:.2e}", f"{contrast:.1f}x", f"{rs.time_ms:.2f}"])
+    summary.append(("01. Photonique Solitons Kerr (C^128)", ok_1, float(np.median(ms_1))))
+    print(f"  [Famille 01] Photonique Solitons Kerr C^128  -> {ok_1:3d}/100 ({ok_1:5.1f}%) en {time.perf_counter()-t_f:4.1f}s (med={np.median(ms_1):.1f}ms)")
 
     # ------------------------------------------------------------------------------------------
     # FAMILLE 02 (100 cas) : Essaims Autonomes SLAM SE(3)^6 Anti-Spoofing 33 % Leurres (36 DDL)
@@ -100,7 +100,7 @@ if __name__ == "__main__":
                 rn[eid] = float(np.hypot(np.linalg.norm(er)*5.0, np.linalg.norm(et)))
             return rv, rn
 
-        for cs in (16.0, 4.0, 0.8):
+        for cs in (24.0, 12.0, 4.0, 1.5, 0.5):
             for _ in range(4):
                 rv, rn = eval_e(Re, te)
                 we = np.where(rn < cs, (1.0 - (rn / cs)**2)**2, 0.0)
