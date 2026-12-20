@@ -1036,14 +1036,14 @@ def _get_elbit_v42_lib():
         _LIB_ELBIT_V42 = lib
     return _LIB_ELBIT_V42
 
-def solve_aar_docking_cpp(dx0, dy0, vx0, vy0, bow_strength=2.5, tf=6.0, max_iter=25):
+def solve_aar_docking_cpp(dx0, dy0, vx0, vy0, bow_strength=2.5, tf=6.0, max_iter=45):
     lib = _get_elbit_v42_lib()
     u = np.zeros(2, dtype=np.float64)
     nit = lib.nzf_aar_docking_cpp(float(dx0), float(dy0), float(vx0), float(vy0),
                                   float(bow_strength), float(tf), u, int(max_iter))
     return u, int(nit)
 
-def solve_aps_ironfist_cpp(p_threat, v_threat, drag_k=0.15, v_cm=250.0, r_kill=8.0, max_iter=25):
+def solve_aps_ironfist_cpp(p_threat, v_threat, drag_k=0.15, v_cm=250.0, r_kill=8.0, max_iter=45):
     lib = _get_elbit_v42_lib()
     tf = ctypes.c_double(0.0)
     az_el = np.zeros(2, dtype=np.float64)
@@ -1094,7 +1094,7 @@ int nzf_c4i_wardrop_cpp(const double* t0, const double* cap, double demand_tot, 
     // Trouve le cout d'equilibre lambda tel que sum_i f_i(lambda) = demand_tot et f_i >= 0
     double lo = 1e18, hi = 0.0;
     for (int i = 0; i < n_paths; ++i) { if (t0[i] < lo) lo = t0[i]; if (t0[i] > hi) hi = t0[i]; }
-    hi = hi * 500.0 + 100.0;
+    hi = hi * 50000.0 + 5000.0;
     double lam = 0.5 * (lo + hi);
     for (int it = 0; it < 60; ++it) {
         double sum_f = 0.0;

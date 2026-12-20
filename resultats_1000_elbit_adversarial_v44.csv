@@ -1,0 +1,1001 @@
+case_id,family,nzf_ok,metric
+ADV_0000,01. Gimbal 89.995 deg,True,3.17e-09 urad
+ADV_0001,01. Gimbal 89.995 deg,True,2.70e-07 urad
+ADV_0002,01. Gimbal 89.995 deg,True,4.22e-08 urad
+ADV_0003,01. Gimbal 89.995 deg,True,5.18e-10 urad
+ADV_0004,01. Gimbal 89.995 deg,True,1.44e-08 urad
+ADV_0005,01. Gimbal 89.995 deg,True,1.82e-08 urad
+ADV_0006,01. Gimbal 89.995 deg,True,5.28e-10 urad
+ADV_0007,01. Gimbal 89.995 deg,True,2.32e-08 urad
+ADV_0008,01. Gimbal 89.995 deg,True,8.79e-08 urad
+ADV_0009,01. Gimbal 89.995 deg,True,2.30e-10 urad
+ADV_0010,01. Gimbal 89.995 deg,True,8.08e-10 urad
+ADV_0011,01. Gimbal 89.995 deg,True,1.52e-08 urad
+ADV_0012,01. Gimbal 89.995 deg,True,1.03e-07 urad
+ADV_0013,01. Gimbal 89.995 deg,True,1.64e-07 urad
+ADV_0014,01. Gimbal 89.995 deg,True,1.71e-07 urad
+ADV_0015,01. Gimbal 89.995 deg,True,1.63e-09 urad
+ADV_0016,01. Gimbal 89.995 deg,True,1.98e-07 urad
+ADV_0017,01. Gimbal 89.995 deg,True,1.75e-08 urad
+ADV_0018,01. Gimbal 89.995 deg,True,4.37e-07 urad
+ADV_0019,01. Gimbal 89.995 deg,True,8.03e-10 urad
+ADV_0020,01. Gimbal 89.995 deg,True,2.37e-07 urad
+ADV_0021,01. Gimbal 89.995 deg,True,4.83e-09 urad
+ADV_0022,01. Gimbal 89.995 deg,True,3.28e-10 urad
+ADV_0023,01. Gimbal 89.995 deg,True,1.82e-09 urad
+ADV_0024,01. Gimbal 89.995 deg,True,1.30e-07 urad
+ADV_0025,01. Gimbal 89.995 deg,True,2.37e-09 urad
+ADV_0026,01. Gimbal 89.995 deg,True,1.54e-09 urad
+ADV_0027,01. Gimbal 89.995 deg,True,1.94e-08 urad
+ADV_0028,01. Gimbal 89.995 deg,True,5.16e-08 urad
+ADV_0029,01. Gimbal 89.995 deg,True,3.02e-09 urad
+ADV_0030,01. Gimbal 89.995 deg,True,5.67e-09 urad
+ADV_0031,01. Gimbal 89.995 deg,True,3.64e-09 urad
+ADV_0032,01. Gimbal 89.995 deg,True,1.05e-08 urad
+ADV_0033,01. Gimbal 89.995 deg,True,1.21e-08 urad
+ADV_0034,01. Gimbal 89.995 deg,True,7.62e-09 urad
+ADV_0035,01. Gimbal 89.995 deg,True,1.37e-08 urad
+ADV_0036,01. Gimbal 89.995 deg,True,2.90e-07 urad
+ADV_0037,01. Gimbal 89.995 deg,True,3.69e-07 urad
+ADV_0038,01. Gimbal 89.995 deg,True,1.57e-08 urad
+ADV_0039,01. Gimbal 89.995 deg,True,8.45e-09 urad
+ADV_0040,01. Gimbal 89.995 deg,True,2.49e-09 urad
+ADV_0041,01. Gimbal 89.995 deg,True,1.06e-07 urad
+ADV_0042,01. Gimbal 89.995 deg,True,1.16e-07 urad
+ADV_0043,01. Gimbal 89.995 deg,True,3.27e-09 urad
+ADV_0044,01. Gimbal 89.995 deg,True,1.28e-07 urad
+ADV_0045,01. Gimbal 89.995 deg,True,9.64e-10 urad
+ADV_0046,01. Gimbal 89.995 deg,True,5.14e-07 urad
+ADV_0047,01. Gimbal 89.995 deg,True,1.27e-09 urad
+ADV_0048,01. Gimbal 89.995 deg,True,2.79e-08 urad
+ADV_0049,01. Gimbal 89.995 deg,True,1.63e-10 urad
+ADV_0050,01. Gimbal 89.995 deg,True,3.07e-09 urad
+ADV_0051,01. Gimbal 89.995 deg,True,5.80e-09 urad
+ADV_0052,01. Gimbal 89.995 deg,True,1.03e-09 urad
+ADV_0053,01. Gimbal 89.995 deg,True,3.05e-09 urad
+ADV_0054,01. Gimbal 89.995 deg,True,2.67e-09 urad
+ADV_0055,01. Gimbal 89.995 deg,True,1.56e-08 urad
+ADV_0056,01. Gimbal 89.995 deg,True,3.05e-10 urad
+ADV_0057,01. Gimbal 89.995 deg,True,1.78e-07 urad
+ADV_0058,01. Gimbal 89.995 deg,True,1.10e-07 urad
+ADV_0059,01. Gimbal 89.995 deg,True,2.23e-09 urad
+ADV_0060,01. Gimbal 89.995 deg,True,1.03e-07 urad
+ADV_0061,01. Gimbal 89.995 deg,True,4.83e-07 urad
+ADV_0062,01. Gimbal 89.995 deg,True,2.28e-08 urad
+ADV_0063,01. Gimbal 89.995 deg,True,7.17e-10 urad
+ADV_0064,01. Gimbal 89.995 deg,True,2.82e-08 urad
+ADV_0065,01. Gimbal 89.995 deg,True,1.91e-08 urad
+ADV_0066,01. Gimbal 89.995 deg,True,8.77e-08 urad
+ADV_0067,01. Gimbal 89.995 deg,True,2.78e-08 urad
+ADV_0068,01. Gimbal 89.995 deg,True,1.87e-08 urad
+ADV_0069,01. Gimbal 89.995 deg,True,2.26e-09 urad
+ADV_0070,01. Gimbal 89.995 deg,True,3.23e-10 urad
+ADV_0071,01. Gimbal 89.995 deg,True,2.65e-07 urad
+ADV_0072,01. Gimbal 89.995 deg,True,2.96e-09 urad
+ADV_0073,01. Gimbal 89.995 deg,True,5.35e-07 urad
+ADV_0074,01. Gimbal 89.995 deg,True,1.11e-08 urad
+ADV_0075,01. Gimbal 89.995 deg,True,2.02e-08 urad
+ADV_0076,01. Gimbal 89.995 deg,True,2.62e-07 urad
+ADV_0077,01. Gimbal 89.995 deg,True,1.18e-09 urad
+ADV_0078,01. Gimbal 89.995 deg,True,3.47e-07 urad
+ADV_0079,01. Gimbal 89.995 deg,True,1.95e-08 urad
+ADV_0080,01. Gimbal 89.995 deg,True,1.99e-07 urad
+ADV_0081,01. Gimbal 89.995 deg,True,2.06e-09 urad
+ADV_0082,01. Gimbal 89.995 deg,True,1.96e-07 urad
+ADV_0083,01. Gimbal 89.995 deg,True,1.34e-07 urad
+ADV_0084,01. Gimbal 89.995 deg,True,3.57e-07 urad
+ADV_0085,01. Gimbal 89.995 deg,True,5.26e-08 urad
+ADV_0086,01. Gimbal 89.995 deg,True,6.62e-07 urad
+ADV_0087,01. Gimbal 89.995 deg,True,5.16e-07 urad
+ADV_0088,01. Gimbal 89.995 deg,True,6.65e-08 urad
+ADV_0089,01. Gimbal 89.995 deg,True,6.31e-07 urad
+ADV_0090,01. Gimbal 89.995 deg,True,9.30e-10 urad
+ADV_0091,01. Gimbal 89.995 deg,True,3.71e-08 urad
+ADV_0092,01. Gimbal 89.995 deg,True,2.25e-08 urad
+ADV_0093,01. Gimbal 89.995 deg,True,1.29e-07 urad
+ADV_0094,01. Gimbal 89.995 deg,True,5.72e-07 urad
+ADV_0095,01. Gimbal 89.995 deg,True,7.67e-08 urad
+ADV_0096,01. Gimbal 89.995 deg,True,1.05e-08 urad
+ADV_0097,01. Gimbal 89.995 deg,True,2.74e-09 urad
+ADV_0098,01. Gimbal 89.995 deg,True,5.17e-10 urad
+ADV_0099,01. Gimbal 89.995 deg,True,4.08e-11 urad
+ADV_0100,01. Gimbal 89.995 deg,True,1.80e-08 urad
+ADV_0101,01. Gimbal 89.995 deg,True,3.20e-07 urad
+ADV_0102,01. Gimbal 89.995 deg,True,6.12e-08 urad
+ADV_0103,01. Gimbal 89.995 deg,True,2.48e-07 urad
+ADV_0104,01. Gimbal 89.995 deg,True,9.41e-09 urad
+ADV_0105,01. Gimbal 89.995 deg,True,2.39e-07 urad
+ADV_0106,01. Gimbal 89.995 deg,True,2.24e-07 urad
+ADV_0107,01. Gimbal 89.995 deg,True,2.94e-09 urad
+ADV_0108,01. Gimbal 89.995 deg,True,7.72e-08 urad
+ADV_0109,01. Gimbal 89.995 deg,True,7.89e-09 urad
+ADV_0110,01. Gimbal 89.995 deg,True,1.77e-10 urad
+ADV_0111,01. Gimbal 89.995 deg,True,3.57e-09 urad
+ADV_0112,01. Gimbal 89.995 deg,True,1.04e-08 urad
+ADV_0113,01. Gimbal 89.995 deg,True,1.35e-08 urad
+ADV_0114,01. Gimbal 89.995 deg,True,7.39e-10 urad
+ADV_0115,01. Gimbal 89.995 deg,True,1.52e-08 urad
+ADV_0116,01. Gimbal 89.995 deg,True,5.33e-07 urad
+ADV_0117,01. Gimbal 89.995 deg,True,4.15e-07 urad
+ADV_0118,01. Gimbal 89.995 deg,True,4.92e-08 urad
+ADV_0119,01. Gimbal 89.995 deg,True,6.22e-07 urad
+ADV_0120,01. Gimbal 89.995 deg,True,5.78e-07 urad
+ADV_0121,01. Gimbal 89.995 deg,True,2.73e-09 urad
+ADV_0122,01. Gimbal 89.995 deg,True,1.44e-07 urad
+ADV_0123,01. Gimbal 89.995 deg,True,6.93e-08 urad
+ADV_0124,01. Gimbal 89.995 deg,True,1.23e-09 urad
+ADV_0125,01. Gimbal 89.995 deg,True,1.32e-08 urad
+ADV_0126,01. Gimbal 89.995 deg,True,2.29e-10 urad
+ADV_0127,01. Gimbal 89.995 deg,True,2.61e-07 urad
+ADV_0128,01. Gimbal 89.995 deg,True,7.21e-10 urad
+ADV_0129,01. Gimbal 89.995 deg,True,2.53e-09 urad
+ADV_0130,01. Gimbal 89.995 deg,True,2.76e-09 urad
+ADV_0131,01. Gimbal 89.995 deg,True,6.54e-07 urad
+ADV_0132,01. Gimbal 89.995 deg,True,2.06e-08 urad
+ADV_0133,01. Gimbal 89.995 deg,True,3.50e-10 urad
+ADV_0134,01. Gimbal 89.995 deg,True,4.29e-08 urad
+ADV_0135,01. Gimbal 89.995 deg,True,2.68e-07 urad
+ADV_0136,01. Gimbal 89.995 deg,True,3.27e-10 urad
+ADV_0137,01. Gimbal 89.995 deg,True,2.79e-08 urad
+ADV_0138,01. Gimbal 89.995 deg,True,4.50e-07 urad
+ADV_0139,01. Gimbal 89.995 deg,True,6.02e-09 urad
+ADV_0140,01. Gimbal 89.995 deg,True,4.22e-07 urad
+ADV_0141,01. Gimbal 89.995 deg,True,7.68e-10 urad
+ADV_0142,01. Gimbal 89.995 deg,True,1.36e-08 urad
+ADV_0143,01. Gimbal 89.995 deg,True,7.26e-08 urad
+ADV_0144,01. Gimbal 89.995 deg,True,3.76e-08 urad
+ADV_0145,01. Gimbal 89.995 deg,True,4.65e-08 urad
+ADV_0146,01. Gimbal 89.995 deg,True,9.91e-07 urad
+ADV_0147,01. Gimbal 89.995 deg,True,9.94e-08 urad
+ADV_0148,01. Gimbal 89.995 deg,True,2.67e-07 urad
+ADV_0149,01. Gimbal 89.995 deg,True,7.02e-09 urad
+ADV_0150,01. Gimbal 89.995 deg,True,1.85e-09 urad
+ADV_0151,01. Gimbal 89.995 deg,True,7.83e-07 urad
+ADV_0152,01. Gimbal 89.995 deg,True,1.57e-08 urad
+ADV_0153,01. Gimbal 89.995 deg,True,3.42e-08 urad
+ADV_0154,01. Gimbal 89.995 deg,True,6.49e-09 urad
+ADV_0155,01. Gimbal 89.995 deg,True,6.93e-09 urad
+ADV_0156,01. Gimbal 89.995 deg,True,4.77e-07 urad
+ADV_0157,01. Gimbal 89.995 deg,True,1.69e-08 urad
+ADV_0158,01. Gimbal 89.995 deg,True,7.49e-08 urad
+ADV_0159,01. Gimbal 89.995 deg,True,4.51e-10 urad
+ADV_0160,01. Gimbal 89.995 deg,True,5.98e-10 urad
+ADV_0161,01. Gimbal 89.995 deg,True,6.10e-07 urad
+ADV_0162,01. Gimbal 89.995 deg,True,6.83e-08 urad
+ADV_0163,01. Gimbal 89.995 deg,True,3.49e-08 urad
+ADV_0164,01. Gimbal 89.995 deg,True,3.03e-09 urad
+ADV_0165,01. Gimbal 89.995 deg,True,1.04e-08 urad
+ADV_0166,01. Gimbal 89.995 deg,True,3.55e-07 urad
+ADV_0167,01. Gimbal 89.995 deg,True,5.56e-07 urad
+ADV_0168,01. Gimbal 89.995 deg,True,1.55e-07 urad
+ADV_0169,01. Gimbal 89.995 deg,True,1.52e-08 urad
+ADV_0170,01. Gimbal 89.995 deg,True,8.46e-08 urad
+ADV_0171,01. Gimbal 89.995 deg,True,1.50e-07 urad
+ADV_0172,01. Gimbal 89.995 deg,True,9.57e-08 urad
+ADV_0173,01. Gimbal 89.995 deg,True,3.28e-09 urad
+ADV_0174,01. Gimbal 89.995 deg,True,1.80e-09 urad
+ADV_0175,01. Gimbal 89.995 deg,True,8.01e-07 urad
+ADV_0176,01. Gimbal 89.995 deg,True,2.47e-07 urad
+ADV_0177,01. Gimbal 89.995 deg,True,1.28e-08 urad
+ADV_0178,01. Gimbal 89.995 deg,True,2.75e-07 urad
+ADV_0179,01. Gimbal 89.995 deg,True,9.04e-10 urad
+ADV_0180,01. Gimbal 89.995 deg,True,2.46e-09 urad
+ADV_0181,01. Gimbal 89.995 deg,True,2.35e-07 urad
+ADV_0182,01. Gimbal 89.995 deg,True,7.37e-08 urad
+ADV_0183,01. Gimbal 89.995 deg,True,2.00e-08 urad
+ADV_0184,01. Gimbal 89.995 deg,True,1.31e-07 urad
+ADV_0185,01. Gimbal 89.995 deg,True,2.39e-10 urad
+ADV_0186,01. Gimbal 89.995 deg,True,1.82e-07 urad
+ADV_0187,01. Gimbal 89.995 deg,True,5.19e-09 urad
+ADV_0188,01. Gimbal 89.995 deg,True,7.65e-10 urad
+ADV_0189,01. Gimbal 89.995 deg,True,7.75e-08 urad
+ADV_0190,01. Gimbal 89.995 deg,True,5.09e-10 urad
+ADV_0191,01. Gimbal 89.995 deg,True,2.49e-08 urad
+ADV_0192,01. Gimbal 89.995 deg,True,2.50e-09 urad
+ADV_0193,01. Gimbal 89.995 deg,True,5.79e-09 urad
+ADV_0194,01. Gimbal 89.995 deg,True,4.52e-09 urad
+ADV_0195,01. Gimbal 89.995 deg,True,2.94e-07 urad
+ADV_0196,01. Gimbal 89.995 deg,True,5.05e-07 urad
+ADV_0197,01. Gimbal 89.995 deg,True,1.05e-09 urad
+ADV_0198,01. Gimbal 89.995 deg,True,5.80e-07 urad
+ADV_0199,01. Gimbal 89.995 deg,True,3.69e-09 urad
+ADV_0200,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0201,02. Kepler ecc=0.998,True,2.78e-16 rad
+ADV_0202,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0203,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0204,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0205,02. Kepler ecc=0.998,True,1.11e-15 rad
+ADV_0206,02. Kepler ecc=0.998,True,1.11e-15 rad
+ADV_0207,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0208,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0209,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0210,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0211,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0212,02. Kepler ecc=0.998,True,1.33e-15 rad
+ADV_0213,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0214,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0215,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0216,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0217,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0218,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0219,02. Kepler ecc=0.998,True,6.11e-16 rad
+ADV_0220,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0221,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0222,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0223,02. Kepler ecc=0.998,True,1.03e-15 rad
+ADV_0224,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0225,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0226,02. Kepler ecc=0.998,True,1.60e-13 rad
+ADV_0227,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0228,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0229,02. Kepler ecc=0.998,True,5.55e-16 rad
+ADV_0230,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0231,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0232,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0233,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0234,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0235,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0236,02. Kepler ecc=0.998,True,9.44e-16 rad
+ADV_0237,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0238,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0239,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0240,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0241,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0242,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0243,02. Kepler ecc=0.998,True,3.33e-15 rad
+ADV_0244,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0245,02. Kepler ecc=0.998,True,4.44e-15 rad
+ADV_0246,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0247,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0248,02. Kepler ecc=0.998,True,2.50e-16 rad
+ADV_0249,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0250,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0251,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0252,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0253,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0254,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0255,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0256,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0257,02. Kepler ecc=0.998,True,4.44e-16 rad
+ADV_0258,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0259,02. Kepler ecc=0.998,True,8.88e-16 rad
+ADV_0260,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0261,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0262,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0263,02. Kepler ecc=0.998,True,5.55e-17 rad
+ADV_0264,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0265,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0266,02. Kepler ecc=0.998,True,3.55e-14 rad
+ADV_0267,02. Kepler ecc=0.998,True,6.66e-16 rad
+ADV_0268,02. Kepler ecc=0.998,True,3.55e-15 rad
+ADV_0269,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0270,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0271,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0272,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0273,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0274,02. Kepler ecc=0.998,True,2.00e-15 rad
+ADV_0275,02. Kepler ecc=0.998,True,8.88e-16 rad
+ADV_0276,02. Kepler ecc=0.998,True,7.84e-14 rad
+ADV_0277,02. Kepler ecc=0.998,True,7.22e-16 rad
+ADV_0278,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0279,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0280,02. Kepler ecc=0.998,True,5.55e-17 rad
+ADV_0281,02. Kepler ecc=0.998,True,5.00e-16 rad
+ADV_0282,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0283,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0284,02. Kepler ecc=0.998,True,5.55e-16 rad
+ADV_0285,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0286,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0287,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0288,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0289,02. Kepler ecc=0.998,True,8.05e-16 rad
+ADV_0290,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0291,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0292,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0293,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0294,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0295,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0296,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0297,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0298,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0299,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0300,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0301,02. Kepler ecc=0.998,True,3.61e-16 rad
+ADV_0302,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0303,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0304,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0305,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0306,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0307,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0308,02. Kepler ecc=0.998,True,2.26e-14 rad
+ADV_0309,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0310,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0311,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0312,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0313,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0314,02. Kepler ecc=0.998,True,2.44e-13 rad
+ADV_0315,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0316,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0317,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0318,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0319,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0320,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0321,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0322,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0323,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0324,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0325,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0326,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0327,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0328,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0329,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0330,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0331,02. Kepler ecc=0.998,True,1.91e-14 rad
+ADV_0332,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0333,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0334,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0335,02. Kepler ecc=0.998,True,1.18e-16 rad
+ADV_0336,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0337,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0338,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0339,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0340,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0341,02. Kepler ecc=0.998,True,8.74e-16 rad
+ADV_0342,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0343,02. Kepler ecc=0.998,True,4.44e-16 rad
+ADV_0344,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0345,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0346,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0347,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0348,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0349,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0350,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0351,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0352,02. Kepler ecc=0.998,True,1.20e-14 rad
+ADV_0353,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0354,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0355,02. Kepler ecc=0.998,True,1.42e-15 rad
+ADV_0356,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0357,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0358,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0359,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0360,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0361,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0362,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0363,02. Kepler ecc=0.998,True,5.13e-16 rad
+ADV_0364,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0365,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0366,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0367,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0368,02. Kepler ecc=0.998,True,5.55e-16 rad
+ADV_0369,02. Kepler ecc=0.998,True,4.44e-16 rad
+ADV_0370,02. Kepler ecc=0.998,True,2.75e-14 rad
+ADV_0371,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0372,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0373,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0374,02. Kepler ecc=0.998,True,4.44e-16 rad
+ADV_0375,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0376,02. Kepler ecc=0.998,True,2.78e-16 rad
+ADV_0377,02. Kepler ecc=0.998,True,2.22e-16 rad
+ADV_0378,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0379,02. Kepler ecc=0.998,True,1.31e-14 rad
+ADV_0380,02. Kepler ecc=0.998,True,2.78e-16 rad
+ADV_0381,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0382,02. Kepler ecc=0.998,True,5.51e-14 rad
+ADV_0383,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0384,02. Kepler ecc=0.998,True,6.71e-13 rad
+ADV_0385,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0386,02. Kepler ecc=0.998,True,3.33e-16 rad
+ADV_0387,02. Kepler ecc=0.998,True,8.88e-16 rad
+ADV_0388,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0389,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0390,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0391,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0392,02. Kepler ecc=0.998,True,1.11e-16 rad
+ADV_0393,02. Kepler ecc=0.998,True,2.44e-15 rad
+ADV_0394,02. Kepler ecc=0.998,True,7.23e-13 rad
+ADV_0395,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0396,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0397,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0398,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0399,02. Kepler ecc=0.998,True,0.00e+00 rad
+ADV_0400,03. C4I Congestion 100x,True,2.93e-12
+ADV_0401,03. C4I Congestion 100x,True,3.30e-12
+ADV_0402,03. C4I Congestion 100x,True,5.12e-13
+ADV_0403,03. C4I Congestion 100x,True,4.21e-12
+ADV_0404,03. C4I Congestion 100x,True,1.48e-12
+ADV_0405,03. C4I Congestion 100x,True,9.49e-12
+ADV_0406,03. C4I Congestion 100x,True,2.61e-12
+ADV_0407,03. C4I Congestion 100x,True,5.12e-13
+ADV_0408,03. C4I Congestion 100x,True,9.55e-12
+ADV_0409,03. C4I Congestion 100x,True,6.55e-12
+ADV_0410,03. C4I Congestion 100x,True,1.14e-13
+ADV_0411,03. C4I Congestion 100x,True,6.14e-12
+ADV_0412,03. C4I Congestion 100x,True,9.09e-13
+ADV_0413,03. C4I Congestion 100x,True,6.25e-13
+ADV_0414,03. C4I Congestion 100x,True,1.17e-12
+ADV_0415,03. C4I Congestion 100x,True,2.84e-12
+ADV_0416,03. C4I Congestion 100x,True,6.41e-12
+ADV_0417,03. C4I Congestion 100x,True,2.33e-12
+ADV_0418,03. C4I Congestion 100x,True,5.06e-12
+ADV_0419,03. C4I Congestion 100x,True,1.48e-11
+ADV_0420,03. C4I Congestion 100x,True,1.31e-12
+ADV_0421,03. C4I Congestion 100x,True,3.18e-12
+ADV_0422,03. C4I Congestion 100x,True,7.39e-13
+ADV_0423,03. C4I Congestion 100x,True,7.96e-13
+ADV_0424,03. C4I Congestion 100x,True,2.73e-12
+ADV_0425,03. C4I Congestion 100x,True,3.07e-12
+ADV_0426,03. C4I Congestion 100x,True,4.43e-12
+ADV_0427,03. C4I Congestion 100x,True,5.68e-13
+ADV_0428,03. C4I Congestion 100x,True,8.75e-12
+ADV_0429,03. C4I Congestion 100x,True,2.22e-12
+ADV_0430,03. C4I Congestion 100x,True,3.98e-12
+ADV_0431,03. C4I Congestion 100x,True,2.79e-12
+ADV_0432,03. C4I Congestion 100x,True,5.34e-12
+ADV_0433,03. C4I Congestion 100x,True,6.65e-12
+ADV_0434,03. C4I Congestion 100x,True,1.14e-12
+ADV_0435,03. C4I Congestion 100x,True,6.14e-12
+ADV_0436,03. C4I Congestion 100x,True,0.00e+00
+ADV_0437,03. C4I Congestion 100x,True,9.04e-12
+ADV_0438,03. C4I Congestion 100x,True,1.04e-11
+ADV_0439,03. C4I Congestion 100x,True,6.54e-13
+ADV_0440,03. C4I Congestion 100x,True,6.48e-12
+ADV_0441,03. C4I Congestion 100x,True,8.55e-12
+ADV_0442,03. C4I Congestion 100x,True,5.12e-13
+ADV_0443,03. C4I Congestion 100x,True,2.79e-12
+ADV_0444,03. C4I Congestion 100x,True,9.32e-12
+ADV_0445,03. C4I Congestion 100x,True,2.16e-12
+ADV_0446,03. C4I Congestion 100x,True,1.53e-12
+ADV_0447,03. C4I Congestion 100x,True,7.73e-12
+ADV_0448,03. C4I Congestion 100x,True,5.74e-12
+ADV_0449,03. C4I Congestion 100x,True,3.64e-12
+ADV_0450,03. C4I Congestion 100x,True,9.66e-13
+ADV_0451,03. C4I Congestion 100x,True,2.59e-12
+ADV_0452,03. C4I Congestion 100x,True,7.28e-12
+ADV_0453,03. C4I Congestion 100x,True,8.17e-12
+ADV_0454,03. C4I Congestion 100x,True,8.98e-12
+ADV_0455,03. C4I Congestion 100x,True,2.56e-12
+ADV_0456,03. C4I Congestion 100x,True,2.39e-12
+ADV_0457,03. C4I Congestion 100x,True,1.82e-12
+ADV_0458,03. C4I Congestion 100x,True,6.65e-12
+ADV_0459,03. C4I Congestion 100x,True,1.02e-12
+ADV_0460,03. C4I Congestion 100x,True,3.35e-12
+ADV_0461,03. C4I Congestion 100x,True,1.31e-12
+ADV_0462,03. C4I Congestion 100x,True,5.63e-12
+ADV_0463,03. C4I Congestion 100x,True,1.14e-13
+ADV_0464,03. C4I Congestion 100x,True,5.97e-12
+ADV_0465,03. C4I Congestion 100x,True,2.16e-12
+ADV_0466,03. C4I Congestion 100x,True,1.82e-12
+ADV_0467,03. C4I Congestion 100x,True,6.31e-12
+ADV_0468,03. C4I Congestion 100x,True,7.53e-13
+ADV_0469,03. C4I Congestion 100x,True,3.98e-12
+ADV_0470,03. C4I Congestion 100x,True,2.05e-12
+ADV_0471,03. C4I Congestion 100x,True,5.66e-12
+ADV_0472,03. C4I Congestion 100x,True,7.73e-12
+ADV_0473,03. C4I Congestion 100x,True,5.85e-12
+ADV_0474,03. C4I Congestion 100x,True,2.05e-12
+ADV_0475,03. C4I Congestion 100x,True,9.44e-12
+ADV_0476,03. C4I Congestion 100x,True,2.96e-12
+ADV_0477,03. C4I Congestion 100x,True,1.65e-12
+ADV_0478,03. C4I Congestion 100x,True,2.56e-12
+ADV_0479,03. C4I Congestion 100x,True,7.62e-12
+ADV_0480,03. C4I Congestion 100x,True,6.76e-12
+ADV_0481,03. C4I Congestion 100x,True,5.68e-13
+ADV_0482,03. C4I Congestion 100x,True,7.39e-13
+ADV_0483,03. C4I Congestion 100x,True,8.92e-12
+ADV_0484,03. C4I Congestion 100x,True,1.14e-12
+ADV_0485,03. C4I Congestion 100x,True,8.24e-12
+ADV_0486,03. C4I Congestion 100x,True,4.15e-12
+ADV_0487,03. C4I Congestion 100x,True,2.05e-12
+ADV_0488,03. C4I Congestion 100x,True,9.49e-12
+ADV_0489,03. C4I Congestion 100x,True,7.62e-12
+ADV_0490,03. C4I Congestion 100x,True,8.75e-12
+ADV_0491,03. C4I Congestion 100x,True,1.56e-12
+ADV_0492,03. C4I Congestion 100x,True,1.93e-12
+ADV_0493,03. C4I Congestion 100x,True,2.67e-12
+ADV_0494,03. C4I Congestion 100x,True,3.33e-12
+ADV_0495,03. C4I Congestion 100x,True,6.44e-12
+ADV_0496,03. C4I Congestion 100x,True,1.82e-12
+ADV_0497,03. C4I Congestion 100x,True,9.09e-12
+ADV_0498,03. C4I Congestion 100x,True,4.21e-12
+ADV_0499,03. C4I Congestion 100x,True,2.33e-12
+ADV_0500,03. C4I Congestion 100x,True,1.82e-12
+ADV_0501,03. C4I Congestion 100x,True,4.69e-12
+ADV_0502,03. C4I Congestion 100x,True,2.29e-10
+ADV_0503,03. C4I Congestion 100x,True,1.08e-12
+ADV_0504,03. C4I Congestion 100x,True,2.16e-12
+ADV_0505,03. C4I Congestion 100x,True,2.90e-12
+ADV_0506,03. C4I Congestion 100x,True,9.66e-12
+ADV_0507,03. C4I Congestion 100x,True,3.64e-12
+ADV_0508,03. C4I Congestion 100x,True,9.09e-12
+ADV_0509,03. C4I Congestion 100x,True,6.96e-12
+ADV_0510,03. C4I Congestion 100x,True,2.96e-12
+ADV_0511,03. C4I Congestion 100x,True,4.55e-13
+ADV_0512,03. C4I Congestion 100x,True,1.31e-12
+ADV_0513,03. C4I Congestion 100x,True,3.41e-12
+ADV_0514,03. C4I Congestion 100x,True,4.43e-12
+ADV_0515,03. C4I Congestion 100x,True,3.69e-12
+ADV_0516,03. C4I Congestion 100x,True,3.18e-12
+ADV_0517,03. C4I Congestion 100x,True,6.37e-12
+ADV_0518,03. C4I Congestion 100x,True,7.39e-13
+ADV_0519,03. C4I Congestion 100x,True,3.94e-11
+ADV_0520,03. C4I Congestion 100x,True,1.16e-09
+ADV_0521,03. C4I Congestion 100x,True,8.92e-12
+ADV_0522,03. C4I Congestion 100x,True,5.68e-13
+ADV_0523,03. C4I Congestion 100x,True,6.34e-12
+ADV_0524,03. C4I Congestion 100x,True,4.43e-12
+ADV_0525,03. C4I Congestion 100x,True,9.78e-12
+ADV_0526,03. C4I Congestion 100x,True,2.87e-12
+ADV_0527,03. C4I Congestion 100x,True,1.72e-12
+ADV_0528,03. C4I Congestion 100x,True,2.84e-14
+ADV_0529,03. C4I Congestion 100x,True,9.44e-12
+ADV_0530,03. C4I Congestion 100x,True,9.78e-12
+ADV_0531,03. C4I Congestion 100x,True,8.78e-12
+ADV_0532,03. C4I Congestion 100x,True,2.79e-12
+ADV_0533,03. C4I Congestion 100x,True,7.22e-12
+ADV_0534,03. C4I Congestion 100x,True,5.00e-12
+ADV_0535,03. C4I Congestion 100x,True,6.22e-12
+ADV_0536,03. C4I Congestion 100x,True,5.51e-12
+ADV_0537,03. C4I Congestion 100x,True,5.12e-12
+ADV_0538,03. C4I Congestion 100x,True,4.83e-12
+ADV_0539,03. C4I Congestion 100x,True,6.34e-12
+ADV_0540,03. C4I Congestion 100x,True,9.83e-12
+ADV_0541,03. C4I Congestion 100x,True,2.16e-12
+ADV_0542,03. C4I Congestion 100x,True,8.75e-12
+ADV_0543,03. C4I Congestion 100x,True,5.23e-12
+ADV_0544,03. C4I Congestion 100x,True,9.21e-12
+ADV_0545,03. C4I Congestion 100x,True,3.47e-12
+ADV_0546,03. C4I Congestion 100x,True,1.02e-12
+ADV_0547,03. C4I Congestion 100x,True,9.09e-13
+ADV_0548,03. C4I Congestion 100x,True,4.89e-12
+ADV_0549,03. C4I Congestion 100x,True,5.57e-12
+ADV_0550,03. C4I Congestion 100x,True,4.32e-12
+ADV_0551,03. C4I Congestion 100x,True,3.41e-13
+ADV_0552,03. C4I Congestion 100x,True,1.36e-12
+ADV_0553,03. C4I Congestion 100x,True,1.36e-12
+ADV_0554,03. C4I Congestion 100x,True,1.99e-10
+ADV_0555,03. C4I Congestion 100x,True,4.15e-12
+ADV_0556,03. C4I Congestion 100x,True,9.72e-12
+ADV_0557,03. C4I Congestion 100x,True,9.18e-12
+ADV_0558,03. C4I Congestion 100x,True,9.09e-13
+ADV_0559,03. C4I Congestion 100x,True,2.05e-12
+ADV_0560,03. C4I Congestion 100x,True,3.33e-12
+ADV_0561,03. C4I Congestion 100x,True,4.77e-12
+ADV_0562,03. C4I Congestion 100x,True,7.05e-12
+ADV_0563,03. C4I Congestion 100x,True,5.68e-12
+ADV_0564,03. C4I Congestion 100x,True,7.96e-13
+ADV_0565,03. C4I Congestion 100x,True,2.27e-13
+ADV_0566,03. C4I Congestion 100x,True,7.96e-12
+ADV_0567,03. C4I Congestion 100x,True,2.61e-12
+ADV_0568,03. C4I Congestion 100x,True,2.84e-12
+ADV_0569,03. C4I Congestion 100x,True,1.59e-12
+ADV_0570,03. C4I Congestion 100x,True,7.33e-12
+ADV_0571,03. C4I Congestion 100x,True,3.27e-12
+ADV_0572,03. C4I Congestion 100x,True,5.63e-12
+ADV_0573,03. C4I Congestion 100x,True,2.67e-12
+ADV_0574,03. C4I Congestion 100x,True,3.92e-12
+ADV_0575,03. C4I Congestion 100x,True,1.53e-11
+ADV_0576,03. C4I Congestion 100x,True,6.48e-12
+ADV_0577,03. C4I Congestion 100x,True,5.29e-12
+ADV_0578,03. C4I Congestion 100x,True,6.88e-12
+ADV_0579,03. C4I Congestion 100x,True,1.71e-13
+ADV_0580,03. C4I Congestion 100x,True,5.74e-12
+ADV_0581,03. C4I Congestion 100x,True,6.59e-12
+ADV_0582,03. C4I Congestion 100x,True,4.83e-12
+ADV_0583,03. C4I Congestion 100x,True,4.95e-12
+ADV_0584,03. C4I Congestion 100x,True,9.61e-12
+ADV_0585,03. C4I Congestion 100x,True,9.66e-13
+ADV_0586,03. C4I Congestion 100x,True,9.89e-12
+ADV_0587,03. C4I Congestion 100x,True,2.27e-13
+ADV_0588,03. C4I Congestion 100x,True,1.36e-12
+ADV_0589,03. C4I Congestion 100x,True,4.89e-12
+ADV_0590,03. C4I Congestion 100x,True,6.08e-12
+ADV_0591,03. C4I Congestion 100x,True,9.49e-12
+ADV_0592,03. C4I Congestion 100x,True,3.98e-12
+ADV_0593,03. C4I Congestion 100x,True,6.14e-12
+ADV_0594,03. C4I Congestion 100x,True,8.53e-13
+ADV_0595,03. C4I Congestion 100x,True,3.92e-12
+ADV_0596,03. C4I Congestion 100x,True,2.59e-12
+ADV_0597,03. C4I Congestion 100x,True,3.41e-12
+ADV_0598,03. C4I Congestion 100x,True,9.27e-12
+ADV_0599,03. C4I Congestion 100x,True,3.13e-13
+ADV_0600,04. AAR + APS Mach 4,True,tf=0.063s
+ADV_0601,04. AAR + APS Mach 4,True,tf=0.110s
+ADV_0602,04. AAR + APS Mach 4,True,tf=0.133s
+ADV_0603,04. AAR + APS Mach 4,True,tf=0.099s
+ADV_0604,04. AAR + APS Mach 4,True,tf=0.123s
+ADV_0605,04. AAR + APS Mach 4,True,tf=0.092s
+ADV_0606,04. AAR + APS Mach 4,True,tf=0.221s
+ADV_0607,04. AAR + APS Mach 4,True,tf=0.220s
+ADV_0608,04. AAR + APS Mach 4,True,tf=0.062s
+ADV_0609,04. AAR + APS Mach 4,True,tf=0.131s
+ADV_0610,04. AAR + APS Mach 4,True,tf=0.210s
+ADV_0611,04. AAR + APS Mach 4,True,tf=0.072s
+ADV_0612,04. AAR + APS Mach 4,True,tf=0.117s
+ADV_0613,04. AAR + APS Mach 4,True,tf=0.091s
+ADV_0614,04. AAR + APS Mach 4,True,tf=0.097s
+ADV_0615,04. AAR + APS Mach 4,True,tf=0.190s
+ADV_0616,04. AAR + APS Mach 4,True,tf=0.049s
+ADV_0617,04. AAR + APS Mach 4,True,tf=0.193s
+ADV_0618,04. AAR + APS Mach 4,True,tf=0.111s
+ADV_0619,04. AAR + APS Mach 4,True,tf=0.270s
+ADV_0620,04. AAR + APS Mach 4,True,tf=0.067s
+ADV_0621,04. AAR + APS Mach 4,True,tf=0.066s
+ADV_0622,04. AAR + APS Mach 4,True,tf=0.056s
+ADV_0623,04. AAR + APS Mach 4,True,tf=0.164s
+ADV_0624,04. AAR + APS Mach 4,True,tf=0.152s
+ADV_0625,04. AAR + APS Mach 4,True,tf=0.178s
+ADV_0626,04. AAR + APS Mach 4,True,tf=0.204s
+ADV_0627,04. AAR + APS Mach 4,True,tf=0.153s
+ADV_0628,04. AAR + APS Mach 4,True,tf=0.210s
+ADV_0629,04. AAR + APS Mach 4,True,tf=0.088s
+ADV_0630,04. AAR + APS Mach 4,True,tf=0.140s
+ADV_0631,04. AAR + APS Mach 4,True,tf=0.164s
+ADV_0632,04. AAR + APS Mach 4,True,tf=0.069s
+ADV_0633,04. AAR + APS Mach 4,True,tf=0.138s
+ADV_0634,04. AAR + APS Mach 4,True,tf=0.136s
+ADV_0635,04. AAR + APS Mach 4,True,tf=0.107s
+ADV_0636,04. AAR + APS Mach 4,True,tf=0.215s
+ADV_0637,04. AAR + APS Mach 4,True,tf=0.110s
+ADV_0638,04. AAR + APS Mach 4,True,tf=0.060s
+ADV_0639,04. AAR + APS Mach 4,True,tf=0.146s
+ADV_0640,04. AAR + APS Mach 4,True,tf=0.108s
+ADV_0641,04. AAR + APS Mach 4,True,tf=0.111s
+ADV_0642,04. AAR + APS Mach 4,True,tf=0.261s
+ADV_0643,04. AAR + APS Mach 4,True,tf=0.105s
+ADV_0644,04. AAR + APS Mach 4,True,tf=0.066s
+ADV_0645,04. AAR + APS Mach 4,True,tf=0.092s
+ADV_0646,04. AAR + APS Mach 4,True,tf=0.151s
+ADV_0647,04. AAR + APS Mach 4,True,tf=0.085s
+ADV_0648,04. AAR + APS Mach 4,True,tf=0.162s
+ADV_0649,04. AAR + APS Mach 4,True,tf=0.158s
+ADV_0650,04. AAR + APS Mach 4,True,tf=0.230s
+ADV_0651,04. AAR + APS Mach 4,True,tf=0.115s
+ADV_0652,04. AAR + APS Mach 4,True,tf=0.079s
+ADV_0653,04. AAR + APS Mach 4,True,tf=0.118s
+ADV_0654,04. AAR + APS Mach 4,True,tf=0.096s
+ADV_0655,04. AAR + APS Mach 4,True,tf=0.098s
+ADV_0656,04. AAR + APS Mach 4,True,tf=0.082s
+ADV_0657,04. AAR + APS Mach 4,True,tf=0.107s
+ADV_0658,04. AAR + APS Mach 4,True,tf=0.253s
+ADV_0659,04. AAR + APS Mach 4,True,tf=0.121s
+ADV_0660,04. AAR + APS Mach 4,True,tf=0.120s
+ADV_0661,04. AAR + APS Mach 4,True,tf=0.236s
+ADV_0662,04. AAR + APS Mach 4,True,tf=0.189s
+ADV_0663,04. AAR + APS Mach 4,True,tf=0.120s
+ADV_0664,04. AAR + APS Mach 4,True,tf=0.153s
+ADV_0665,04. AAR + APS Mach 4,True,tf=0.134s
+ADV_0666,04. AAR + APS Mach 4,True,tf=0.112s
+ADV_0667,04. AAR + APS Mach 4,True,tf=0.085s
+ADV_0668,04. AAR + APS Mach 4,True,tf=0.105s
+ADV_0669,04. AAR + APS Mach 4,True,tf=0.118s
+ADV_0670,04. AAR + APS Mach 4,True,tf=0.127s
+ADV_0671,04. AAR + APS Mach 4,True,tf=0.147s
+ADV_0672,04. AAR + APS Mach 4,True,tf=0.093s
+ADV_0673,04. AAR + APS Mach 4,True,tf=0.118s
+ADV_0674,04. AAR + APS Mach 4,True,tf=0.154s
+ADV_0675,04. AAR + APS Mach 4,True,tf=0.082s
+ADV_0676,04. AAR + APS Mach 4,True,tf=0.134s
+ADV_0677,04. AAR + APS Mach 4,True,tf=0.080s
+ADV_0678,04. AAR + APS Mach 4,True,tf=0.081s
+ADV_0679,04. AAR + APS Mach 4,True,tf=0.227s
+ADV_0680,04. AAR + APS Mach 4,True,tf=0.099s
+ADV_0681,04. AAR + APS Mach 4,True,tf=0.139s
+ADV_0682,04. AAR + APS Mach 4,True,tf=0.079s
+ADV_0683,04. AAR + APS Mach 4,True,tf=0.149s
+ADV_0684,04. AAR + APS Mach 4,True,tf=0.198s
+ADV_0685,04. AAR + APS Mach 4,True,tf=0.090s
+ADV_0686,04. AAR + APS Mach 4,True,tf=0.149s
+ADV_0687,04. AAR + APS Mach 4,True,tf=0.119s
+ADV_0688,04. AAR + APS Mach 4,True,tf=0.084s
+ADV_0689,04. AAR + APS Mach 4,True,tf=0.067s
+ADV_0690,04. AAR + APS Mach 4,False,tf=0.116s
+ADV_0691,04. AAR + APS Mach 4,True,tf=0.098s
+ADV_0692,04. AAR + APS Mach 4,True,tf=0.097s
+ADV_0693,04. AAR + APS Mach 4,True,tf=0.151s
+ADV_0694,04. AAR + APS Mach 4,True,tf=0.148s
+ADV_0695,04. AAR + APS Mach 4,True,tf=0.109s
+ADV_0696,04. AAR + APS Mach 4,True,tf=0.130s
+ADV_0697,04. AAR + APS Mach 4,True,tf=0.106s
+ADV_0698,04. AAR + APS Mach 4,True,tf=0.234s
+ADV_0699,04. AAR + APS Mach 4,True,tf=0.136s
+ADV_0700,04. AAR + APS Mach 4,True,tf=0.075s
+ADV_0701,04. AAR + APS Mach 4,True,tf=0.146s
+ADV_0702,04. AAR + APS Mach 4,True,tf=0.171s
+ADV_0703,04. AAR + APS Mach 4,True,tf=0.101s
+ADV_0704,04. AAR + APS Mach 4,True,tf=0.125s
+ADV_0705,04. AAR + APS Mach 4,True,tf=0.106s
+ADV_0706,04. AAR + APS Mach 4,True,tf=0.085s
+ADV_0707,04. AAR + APS Mach 4,True,tf=0.204s
+ADV_0708,04. AAR + APS Mach 4,True,tf=0.172s
+ADV_0709,04. AAR + APS Mach 4,True,tf=0.138s
+ADV_0710,04. AAR + APS Mach 4,True,tf=0.094s
+ADV_0711,04. AAR + APS Mach 4,True,tf=0.122s
+ADV_0712,04. AAR + APS Mach 4,True,tf=0.078s
+ADV_0713,04. AAR + APS Mach 4,True,tf=0.178s
+ADV_0714,04. AAR + APS Mach 4,True,tf=0.093s
+ADV_0715,04. AAR + APS Mach 4,True,tf=0.173s
+ADV_0716,04. AAR + APS Mach 4,True,tf=0.062s
+ADV_0717,04. AAR + APS Mach 4,True,tf=0.078s
+ADV_0718,04. AAR + APS Mach 4,False,tf=0.163s
+ADV_0719,04. AAR + APS Mach 4,True,tf=0.085s
+ADV_0720,04. AAR + APS Mach 4,True,tf=0.115s
+ADV_0721,04. AAR + APS Mach 4,True,tf=0.175s
+ADV_0722,04. AAR + APS Mach 4,True,tf=0.118s
+ADV_0723,04. AAR + APS Mach 4,True,tf=0.073s
+ADV_0724,04. AAR + APS Mach 4,True,tf=0.273s
+ADV_0725,04. AAR + APS Mach 4,True,tf=0.121s
+ADV_0726,04. AAR + APS Mach 4,True,tf=0.131s
+ADV_0727,04. AAR + APS Mach 4,True,tf=0.084s
+ADV_0728,04. AAR + APS Mach 4,True,tf=0.114s
+ADV_0729,04. AAR + APS Mach 4,True,tf=0.164s
+ADV_0730,04. AAR + APS Mach 4,True,tf=0.106s
+ADV_0731,04. AAR + APS Mach 4,True,tf=0.084s
+ADV_0732,04. AAR + APS Mach 4,True,tf=0.243s
+ADV_0733,04. AAR + APS Mach 4,True,tf=0.094s
+ADV_0734,04. AAR + APS Mach 4,True,tf=0.109s
+ADV_0735,04. AAR + APS Mach 4,True,tf=0.110s
+ADV_0736,04. AAR + APS Mach 4,False,tf=0.093s
+ADV_0737,04. AAR + APS Mach 4,True,tf=0.192s
+ADV_0738,04. AAR + APS Mach 4,True,tf=0.173s
+ADV_0739,04. AAR + APS Mach 4,True,tf=0.065s
+ADV_0740,04. AAR + APS Mach 4,False,tf=0.076s
+ADV_0741,04. AAR + APS Mach 4,True,tf=0.168s
+ADV_0742,04. AAR + APS Mach 4,True,tf=0.164s
+ADV_0743,04. AAR + APS Mach 4,True,tf=0.074s
+ADV_0744,04. AAR + APS Mach 4,True,tf=0.100s
+ADV_0745,04. AAR + APS Mach 4,True,tf=0.117s
+ADV_0746,04. AAR + APS Mach 4,True,tf=0.201s
+ADV_0747,04. AAR + APS Mach 4,True,tf=0.113s
+ADV_0748,04. AAR + APS Mach 4,True,tf=0.098s
+ADV_0749,04. AAR + APS Mach 4,True,tf=0.114s
+ADV_0750,04. AAR + APS Mach 4,True,tf=0.121s
+ADV_0751,04. AAR + APS Mach 4,True,tf=0.132s
+ADV_0752,04. AAR + APS Mach 4,True,tf=0.091s
+ADV_0753,04. AAR + APS Mach 4,True,tf=0.095s
+ADV_0754,04. AAR + APS Mach 4,True,tf=0.114s
+ADV_0755,04. AAR + APS Mach 4,True,tf=0.153s
+ADV_0756,04. AAR + APS Mach 4,True,tf=0.109s
+ADV_0757,04. AAR + APS Mach 4,True,tf=0.171s
+ADV_0758,04. AAR + APS Mach 4,True,tf=0.215s
+ADV_0759,04. AAR + APS Mach 4,True,tf=0.185s
+ADV_0760,04. AAR + APS Mach 4,True,tf=0.106s
+ADV_0761,04. AAR + APS Mach 4,True,tf=0.190s
+ADV_0762,04. AAR + APS Mach 4,True,tf=0.069s
+ADV_0763,04. AAR + APS Mach 4,True,tf=0.143s
+ADV_0764,04. AAR + APS Mach 4,True,tf=0.173s
+ADV_0765,04. AAR + APS Mach 4,True,tf=0.121s
+ADV_0766,04. AAR + APS Mach 4,True,tf=0.119s
+ADV_0767,04. AAR + APS Mach 4,True,tf=0.084s
+ADV_0768,04. AAR + APS Mach 4,True,tf=0.060s
+ADV_0769,04. AAR + APS Mach 4,True,tf=0.213s
+ADV_0770,04. AAR + APS Mach 4,True,tf=0.101s
+ADV_0771,04. AAR + APS Mach 4,True,tf=0.093s
+ADV_0772,04. AAR + APS Mach 4,True,tf=0.184s
+ADV_0773,04. AAR + APS Mach 4,True,tf=0.084s
+ADV_0774,04. AAR + APS Mach 4,True,tf=0.074s
+ADV_0775,04. AAR + APS Mach 4,True,tf=0.163s
+ADV_0776,04. AAR + APS Mach 4,True,tf=0.106s
+ADV_0777,04. AAR + APS Mach 4,True,tf=0.128s
+ADV_0778,04. AAR + APS Mach 4,True,tf=0.151s
+ADV_0779,04. AAR + APS Mach 4,True,tf=0.271s
+ADV_0780,04. AAR + APS Mach 4,True,tf=0.075s
+ADV_0781,04. AAR + APS Mach 4,True,tf=0.109s
+ADV_0782,04. AAR + APS Mach 4,True,tf=0.137s
+ADV_0783,04. AAR + APS Mach 4,True,tf=0.098s
+ADV_0784,04. AAR + APS Mach 4,True,tf=0.050s
+ADV_0785,04. AAR + APS Mach 4,True,tf=0.080s
+ADV_0786,04. AAR + APS Mach 4,True,tf=0.082s
+ADV_0787,04. AAR + APS Mach 4,True,tf=0.154s
+ADV_0788,04. AAR + APS Mach 4,True,tf=0.089s
+ADV_0789,04. AAR + APS Mach 4,True,tf=0.105s
+ADV_0790,04. AAR + APS Mach 4,True,tf=0.123s
+ADV_0791,04. AAR + APS Mach 4,True,tf=0.169s
+ADV_0792,04. AAR + APS Mach 4,True,tf=0.101s
+ADV_0793,04. AAR + APS Mach 4,True,tf=0.282s
+ADV_0794,04. AAR + APS Mach 4,True,tf=0.096s
+ADV_0795,04. AAR + APS Mach 4,True,tf=0.252s
+ADV_0796,04. AAR + APS Mach 4,True,tf=0.139s
+ADV_0797,04. AAR + APS Mach 4,True,tf=0.066s
+ADV_0798,04. AAR + APS Mach 4,True,tf=0.108s
+ADV_0799,04. AAR + APS Mach 4,True,tf=0.118s
+ADV_0800,05. EW DF Bruit Phase,True,0.017 deg
+ADV_0801,05. EW DF Bruit Phase,True,0.122 deg
+ADV_0802,05. EW DF Bruit Phase,True,0.044 deg
+ADV_0803,05. EW DF Bruit Phase,True,0.011 deg
+ADV_0804,05. EW DF Bruit Phase,True,0.143 deg
+ADV_0805,05. EW DF Bruit Phase,True,0.031 deg
+ADV_0806,05. EW DF Bruit Phase,True,0.001 deg
+ADV_0807,05. EW DF Bruit Phase,True,0.009 deg
+ADV_0808,05. EW DF Bruit Phase,True,0.039 deg
+ADV_0809,05. EW DF Bruit Phase,True,0.001 deg
+ADV_0810,05. EW DF Bruit Phase,True,0.195 deg
+ADV_0811,05. EW DF Bruit Phase,True,0.014 deg
+ADV_0812,05. EW DF Bruit Phase,True,0.053 deg
+ADV_0813,05. EW DF Bruit Phase,True,0.062 deg
+ADV_0814,05. EW DF Bruit Phase,True,0.048 deg
+ADV_0815,05. EW DF Bruit Phase,True,0.050 deg
+ADV_0816,05. EW DF Bruit Phase,True,0.053 deg
+ADV_0817,05. EW DF Bruit Phase,True,0.047 deg
+ADV_0818,05. EW DF Bruit Phase,True,0.004 deg
+ADV_0819,05. EW DF Bruit Phase,True,0.077 deg
+ADV_0820,05. EW DF Bruit Phase,True,0.051 deg
+ADV_0821,05. EW DF Bruit Phase,True,0.086 deg
+ADV_0822,05. EW DF Bruit Phase,True,0.018 deg
+ADV_0823,05. EW DF Bruit Phase,True,0.005 deg
+ADV_0824,05. EW DF Bruit Phase,True,0.020 deg
+ADV_0825,05. EW DF Bruit Phase,True,0.077 deg
+ADV_0826,05. EW DF Bruit Phase,True,0.063 deg
+ADV_0827,05. EW DF Bruit Phase,True,0.006 deg
+ADV_0828,05. EW DF Bruit Phase,True,0.157 deg
+ADV_0829,05. EW DF Bruit Phase,True,0.060 deg
+ADV_0830,05. EW DF Bruit Phase,True,0.015 deg
+ADV_0831,05. EW DF Bruit Phase,True,0.019 deg
+ADV_0832,05. EW DF Bruit Phase,True,0.003 deg
+ADV_0833,05. EW DF Bruit Phase,True,0.266 deg
+ADV_0834,05. EW DF Bruit Phase,True,0.061 deg
+ADV_0835,05. EW DF Bruit Phase,True,0.043 deg
+ADV_0836,05. EW DF Bruit Phase,True,0.050 deg
+ADV_0837,05. EW DF Bruit Phase,True,0.122 deg
+ADV_0838,05. EW DF Bruit Phase,True,0.003 deg
+ADV_0839,05. EW DF Bruit Phase,True,0.212 deg
+ADV_0840,05. EW DF Bruit Phase,True,0.040 deg
+ADV_0841,05. EW DF Bruit Phase,True,0.106 deg
+ADV_0842,05. EW DF Bruit Phase,True,0.035 deg
+ADV_0843,05. EW DF Bruit Phase,True,0.151 deg
+ADV_0844,05. EW DF Bruit Phase,True,0.012 deg
+ADV_0845,05. EW DF Bruit Phase,True,0.121 deg
+ADV_0846,05. EW DF Bruit Phase,True,0.007 deg
+ADV_0847,05. EW DF Bruit Phase,True,0.029 deg
+ADV_0848,05. EW DF Bruit Phase,True,0.178 deg
+ADV_0849,05. EW DF Bruit Phase,True,0.063 deg
+ADV_0850,05. EW DF Bruit Phase,True,0.012 deg
+ADV_0851,05. EW DF Bruit Phase,True,0.020 deg
+ADV_0852,05. EW DF Bruit Phase,True,0.062 deg
+ADV_0853,05. EW DF Bruit Phase,True,0.002 deg
+ADV_0854,05. EW DF Bruit Phase,True,0.075 deg
+ADV_0855,05. EW DF Bruit Phase,True,0.040 deg
+ADV_0856,05. EW DF Bruit Phase,True,0.001 deg
+ADV_0857,05. EW DF Bruit Phase,True,0.005 deg
+ADV_0858,05. EW DF Bruit Phase,True,0.005 deg
+ADV_0859,05. EW DF Bruit Phase,True,0.011 deg
+ADV_0860,05. EW DF Bruit Phase,True,0.088 deg
+ADV_0861,05. EW DF Bruit Phase,True,0.035 deg
+ADV_0862,05. EW DF Bruit Phase,True,0.068 deg
+ADV_0863,05. EW DF Bruit Phase,True,0.014 deg
+ADV_0864,05. EW DF Bruit Phase,True,0.040 deg
+ADV_0865,05. EW DF Bruit Phase,True,0.037 deg
+ADV_0866,05. EW DF Bruit Phase,True,0.014 deg
+ADV_0867,05. EW DF Bruit Phase,True,0.058 deg
+ADV_0868,05. EW DF Bruit Phase,True,0.021 deg
+ADV_0869,05. EW DF Bruit Phase,True,0.029 deg
+ADV_0870,05. EW DF Bruit Phase,True,0.071 deg
+ADV_0871,05. EW DF Bruit Phase,True,0.086 deg
+ADV_0872,05. EW DF Bruit Phase,True,0.024 deg
+ADV_0873,05. EW DF Bruit Phase,True,0.006 deg
+ADV_0874,05. EW DF Bruit Phase,True,0.075 deg
+ADV_0875,05. EW DF Bruit Phase,True,0.010 deg
+ADV_0876,05. EW DF Bruit Phase,True,0.022 deg
+ADV_0877,05. EW DF Bruit Phase,True,0.003 deg
+ADV_0878,05. EW DF Bruit Phase,True,0.003 deg
+ADV_0879,05. EW DF Bruit Phase,True,0.136 deg
+ADV_0880,05. EW DF Bruit Phase,True,0.026 deg
+ADV_0881,05. EW DF Bruit Phase,True,0.013 deg
+ADV_0882,05. EW DF Bruit Phase,True,0.044 deg
+ADV_0883,05. EW DF Bruit Phase,True,0.052 deg
+ADV_0884,05. EW DF Bruit Phase,True,0.004 deg
+ADV_0885,05. EW DF Bruit Phase,True,0.037 deg
+ADV_0886,05. EW DF Bruit Phase,True,0.045 deg
+ADV_0887,05. EW DF Bruit Phase,True,0.006 deg
+ADV_0888,05. EW DF Bruit Phase,True,0.080 deg
+ADV_0889,05. EW DF Bruit Phase,True,0.222 deg
+ADV_0890,05. EW DF Bruit Phase,True,0.034 deg
+ADV_0891,05. EW DF Bruit Phase,True,0.028 deg
+ADV_0892,05. EW DF Bruit Phase,True,0.055 deg
+ADV_0893,05. EW DF Bruit Phase,True,0.001 deg
+ADV_0894,05. EW DF Bruit Phase,True,0.003 deg
+ADV_0895,05. EW DF Bruit Phase,True,0.006 deg
+ADV_0896,05. EW DF Bruit Phase,True,0.059 deg
+ADV_0897,05. EW DF Bruit Phase,True,0.021 deg
+ADV_0898,05. EW DF Bruit Phase,True,0.022 deg
+ADV_0899,05. EW DF Bruit Phase,True,0.032 deg
+ADV_0900,05. EW DF Bruit Phase,True,0.099 deg
+ADV_0901,05. EW DF Bruit Phase,True,0.012 deg
+ADV_0902,05. EW DF Bruit Phase,True,0.096 deg
+ADV_0903,05. EW DF Bruit Phase,True,0.010 deg
+ADV_0904,05. EW DF Bruit Phase,True,0.009 deg
+ADV_0905,05. EW DF Bruit Phase,True,0.030 deg
+ADV_0906,05. EW DF Bruit Phase,True,0.002 deg
+ADV_0907,05. EW DF Bruit Phase,True,0.039 deg
+ADV_0908,05. EW DF Bruit Phase,True,0.121 deg
+ADV_0909,05. EW DF Bruit Phase,True,0.048 deg
+ADV_0910,05. EW DF Bruit Phase,True,0.033 deg
+ADV_0911,05. EW DF Bruit Phase,True,0.092 deg
+ADV_0912,05. EW DF Bruit Phase,True,0.005 deg
+ADV_0913,05. EW DF Bruit Phase,True,0.014 deg
+ADV_0914,05. EW DF Bruit Phase,True,0.004 deg
+ADV_0915,05. EW DF Bruit Phase,True,0.048 deg
+ADV_0916,05. EW DF Bruit Phase,True,0.021 deg
+ADV_0917,05. EW DF Bruit Phase,True,0.057 deg
+ADV_0918,05. EW DF Bruit Phase,True,0.099 deg
+ADV_0919,05. EW DF Bruit Phase,True,0.154 deg
+ADV_0920,05. EW DF Bruit Phase,True,0.013 deg
+ADV_0921,05. EW DF Bruit Phase,True,0.045 deg
+ADV_0922,05. EW DF Bruit Phase,True,0.038 deg
+ADV_0923,05. EW DF Bruit Phase,True,0.167 deg
+ADV_0924,05. EW DF Bruit Phase,True,0.049 deg
+ADV_0925,05. EW DF Bruit Phase,True,0.140 deg
+ADV_0926,05. EW DF Bruit Phase,True,0.013 deg
+ADV_0927,05. EW DF Bruit Phase,True,0.069 deg
+ADV_0928,05. EW DF Bruit Phase,True,0.054 deg
+ADV_0929,05. EW DF Bruit Phase,True,0.035 deg
+ADV_0930,05. EW DF Bruit Phase,True,0.050 deg
+ADV_0931,05. EW DF Bruit Phase,True,0.033 deg
+ADV_0932,05. EW DF Bruit Phase,True,0.025 deg
+ADV_0933,05. EW DF Bruit Phase,True,0.058 deg
+ADV_0934,05. EW DF Bruit Phase,True,0.033 deg
+ADV_0935,05. EW DF Bruit Phase,True,0.099 deg
+ADV_0936,05. EW DF Bruit Phase,True,0.000 deg
+ADV_0937,05. EW DF Bruit Phase,True,0.069 deg
+ADV_0938,05. EW DF Bruit Phase,True,0.008 deg
+ADV_0939,05. EW DF Bruit Phase,True,0.003 deg
+ADV_0940,05. EW DF Bruit Phase,True,0.040 deg
+ADV_0941,05. EW DF Bruit Phase,True,0.010 deg
+ADV_0942,05. EW DF Bruit Phase,True,0.043 deg
+ADV_0943,05. EW DF Bruit Phase,True,0.049 deg
+ADV_0944,05. EW DF Bruit Phase,True,0.003 deg
+ADV_0945,05. EW DF Bruit Phase,True,0.018 deg
+ADV_0946,05. EW DF Bruit Phase,True,0.154 deg
+ADV_0947,05. EW DF Bruit Phase,True,0.053 deg
+ADV_0948,05. EW DF Bruit Phase,True,0.020 deg
+ADV_0949,05. EW DF Bruit Phase,True,0.113 deg
+ADV_0950,05. EW DF Bruit Phase,True,0.072 deg
+ADV_0951,05. EW DF Bruit Phase,True,0.001 deg
+ADV_0952,05. EW DF Bruit Phase,True,0.013 deg
+ADV_0953,05. EW DF Bruit Phase,True,0.105 deg
+ADV_0954,05. EW DF Bruit Phase,True,0.093 deg
+ADV_0955,05. EW DF Bruit Phase,True,0.051 deg
+ADV_0956,05. EW DF Bruit Phase,True,0.018 deg
+ADV_0957,05. EW DF Bruit Phase,True,0.097 deg
+ADV_0958,05. EW DF Bruit Phase,True,0.021 deg
+ADV_0959,05. EW DF Bruit Phase,True,0.123 deg
+ADV_0960,05. EW DF Bruit Phase,True,0.012 deg
+ADV_0961,05. EW DF Bruit Phase,True,0.030 deg
+ADV_0962,05. EW DF Bruit Phase,True,0.060 deg
+ADV_0963,05. EW DF Bruit Phase,True,0.034 deg
+ADV_0964,05. EW DF Bruit Phase,True,0.020 deg
+ADV_0965,05. EW DF Bruit Phase,True,0.069 deg
+ADV_0966,05. EW DF Bruit Phase,True,0.030 deg
+ADV_0967,05. EW DF Bruit Phase,True,0.091 deg
+ADV_0968,05. EW DF Bruit Phase,True,0.000 deg
+ADV_0969,05. EW DF Bruit Phase,True,0.036 deg
+ADV_0970,05. EW DF Bruit Phase,True,0.066 deg
+ADV_0971,05. EW DF Bruit Phase,True,0.006 deg
+ADV_0972,05. EW DF Bruit Phase,True,0.030 deg
+ADV_0973,05. EW DF Bruit Phase,True,0.036 deg
+ADV_0974,05. EW DF Bruit Phase,True,0.015 deg
+ADV_0975,05. EW DF Bruit Phase,True,0.004 deg
+ADV_0976,05. EW DF Bruit Phase,True,0.228 deg
+ADV_0977,05. EW DF Bruit Phase,True,0.078 deg
+ADV_0978,05. EW DF Bruit Phase,True,0.146 deg
+ADV_0979,05. EW DF Bruit Phase,True,0.030 deg
+ADV_0980,05. EW DF Bruit Phase,True,0.070 deg
+ADV_0981,05. EW DF Bruit Phase,True,0.080 deg
+ADV_0982,05. EW DF Bruit Phase,True,0.007 deg
+ADV_0983,05. EW DF Bruit Phase,True,0.032 deg
+ADV_0984,05. EW DF Bruit Phase,True,0.077 deg
+ADV_0985,05. EW DF Bruit Phase,True,0.145 deg
+ADV_0986,05. EW DF Bruit Phase,True,0.044 deg
+ADV_0987,05. EW DF Bruit Phase,True,0.012 deg
+ADV_0988,05. EW DF Bruit Phase,True,0.038 deg
+ADV_0989,05. EW DF Bruit Phase,True,0.063 deg
+ADV_0990,05. EW DF Bruit Phase,True,0.030 deg
+ADV_0991,05. EW DF Bruit Phase,True,0.020 deg
+ADV_0992,05. EW DF Bruit Phase,True,0.030 deg
+ADV_0993,05. EW DF Bruit Phase,True,0.041 deg
+ADV_0994,05. EW DF Bruit Phase,True,0.099 deg
+ADV_0995,05. EW DF Bruit Phase,True,0.046 deg
+ADV_0996,05. EW DF Bruit Phase,True,0.007 deg
+ADV_0997,05. EW DF Bruit Phase,True,0.075 deg
+ADV_0998,05. EW DF Bruit Phase,True,0.025 deg
+ADV_0999,05. EW DF Bruit Phase,True,0.005 deg
