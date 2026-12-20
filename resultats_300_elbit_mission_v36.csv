@@ -1,0 +1,301 @@
+case_id,family,nzf_ok,precision,time
+ELB_000,01. Guidage Terminal C++,True,3.28e-12 m,8.8 us
+ELB_001,01. Guidage Terminal C++,True,2.39e-11 m,7.4 us
+ELB_002,01. Guidage Terminal C++,True,5.08e-13 m,6.1 us
+ELB_003,01. Guidage Terminal C++,True,6.43e-13 m,7.1 us
+ELB_004,01. Guidage Terminal C++,True,0.00e+00 m,5.1 us
+ELB_005,01. Guidage Terminal C++,True,5.50e-12 m,5.1 us
+ELB_006,01. Guidage Terminal C++,True,1.36e-12 m,5.3 us
+ELB_007,01. Guidage Terminal C++,True,0.00e+00 m,4.8 us
+ELB_008,01. Guidage Terminal C++,True,9.11e-13 m,4.7 us
+ELB_009,01. Guidage Terminal C++,True,0.00e+00 m,4.8 us
+ELB_010,01. Guidage Terminal C++,True,9.12e-13 m,4.6 us
+ELB_011,01. Guidage Terminal C++,True,5.68e-14 m,4.7 us
+ELB_012,01. Guidage Terminal C++,True,4.55e-13 m,4.4 us
+ELB_013,01. Guidage Terminal C++,True,4.55e-13 m,4.6 us
+ELB_014,01. Guidage Terminal C++,True,9.37e-13 m,4.5 us
+ELB_015,01. Guidage Terminal C++,True,0.00e+00 m,5.2 us
+ELB_016,01. Guidage Terminal C++,True,9.37e-13 m,6.1 us
+ELB_017,01. Guidage Terminal C++,True,1.82e-12 m,4.5 us
+ELB_018,01. Guidage Terminal C++,True,1.14e-13 m,5.6 us
+ELB_019,01. Guidage Terminal C++,True,5.68e-13 m,4.8 us
+ELB_020,01. Guidage Terminal C++,True,1.02e-12 m,4.5 us
+ELB_021,01. Guidage Terminal C++,True,5.08e-13 m,4.6 us
+ELB_022,01. Guidage Terminal C++,True,2.60e-11 m,4.3 us
+ELB_023,01. Guidage Terminal C++,True,8.53e-14 m,4.4 us
+ELB_024,01. Guidage Terminal C++,True,1.42e-11 m,4.2 us
+ELB_025,01. Guidage Terminal C++,True,3.06e-12 m,4.2 us
+ELB_026,01. Guidage Terminal C++,True,6.43e-12 m,4.1 us
+ELB_027,01. Guidage Terminal C++,True,4.55e-13 m,4.2 us
+ELB_028,01. Guidage Terminal C++,True,2.73e-12 m,4.5 us
+ELB_029,01. Guidage Terminal C++,True,2.42e-12 m,4.2 us
+ELB_030,01. Guidage Terminal C++,True,8.53e-14 m,5.4 us
+ELB_031,01. Guidage Terminal C++,True,2.27e-13 m,4.1 us
+ELB_032,01. Guidage Terminal C++,True,6.42e-12 m,4.1 us
+ELB_033,01. Guidage Terminal C++,True,1.48e-12 m,4.2 us
+ELB_034,01. Guidage Terminal C++,True,6.82e-13 m,4.4 us
+ELB_035,01. Guidage Terminal C++,True,1.83e-12 m,4.3 us
+ELB_036,01. Guidage Terminal C++,True,3.70e-12 m,4.2 us
+ELB_037,01. Guidage Terminal C++,True,1.14e-13 m,4.3 us
+ELB_038,01. Guidage Terminal C++,True,3.41e-13 m,5.5 us
+ELB_039,01. Guidage Terminal C++,True,5.15e-13 m,4.3 us
+ELB_040,01. Guidage Terminal C++,True,9.09e-12 m,4.3 us
+ELB_041,01. Guidage Terminal C++,True,5.68e-14 m,4.1 us
+ELB_042,01. Guidage Terminal C++,True,1.36e-12 m,4.5 us
+ELB_043,01. Guidage Terminal C++,True,5.68e-14 m,7.9 us
+ELB_044,01. Guidage Terminal C++,True,1.14e-13 m,4.3 us
+ELB_045,01. Guidage Terminal C++,True,9.17e-13 m,4.3 us
+ELB_046,01. Guidage Terminal C++,True,0.00e+00 m,4.1 us
+ELB_047,01. Guidage Terminal C++,True,1.64e-11 m,4.2 us
+ELB_048,01. Guidage Terminal C++,True,4.55e-13 m,4.5 us
+ELB_049,01. Guidage Terminal C++,True,0.00e+00 m,4.5 us
+ELB_050,01. Guidage Terminal C++,True,9.17e-13 m,4.2 us
+ELB_051,01. Guidage Terminal C++,True,2.73e-12 m,4.0 us
+ELB_052,01. Guidage Terminal C++,True,5.00e-12 m,5.0 us
+ELB_053,01. Guidage Terminal C++,True,5.08e-13 m,4.5 us
+ELB_054,01. Guidage Terminal C++,True,9.17e-13 m,4.6 us
+ELB_055,01. Guidage Terminal C++,True,6.82e-13 m,4.6 us
+ELB_056,01. Guidage Terminal C++,True,0.00e+00 m,4.8 us
+ELB_057,01. Guidage Terminal C++,True,2.46e-12 m,4.3 us
+ELB_058,01. Guidage Terminal C++,True,3.41e-13 m,4.4 us
+ELB_059,01. Guidage Terminal C++,True,9.37e-13 m,4.3 us
+ELB_060,01. Guidage Terminal C++,True,1.04e-12 m,4.2 us
+ELB_061,01. Guidage Terminal C++,True,1.02e-12 m,4.4 us
+ELB_062,01. Guidage Terminal C++,True,4.55e-13 m,4.3 us
+ELB_063,01. Guidage Terminal C++,True,9.37e-13 m,4.3 us
+ELB_064,01. Guidage Terminal C++,True,5.08e-13 m,4.3 us
+ELB_065,01. Guidage Terminal C++,True,5.08e-13 m,4.5 us
+ELB_066,01. Guidage Terminal C++,True,4.55e-13 m,4.2 us
+ELB_067,01. Guidage Terminal C++,True,9.37e-13 m,4.2 us
+ELB_068,01. Guidage Terminal C++,True,3.55e-12 m,4.3 us
+ELB_069,01. Guidage Terminal C++,True,8.20e-12 m,5.7 us
+ELB_070,01. Guidage Terminal C++,True,4.55e-13 m,5.9 us
+ELB_071,01. Guidage Terminal C++,True,1.10e-11 m,4.3 us
+ELB_072,01. Guidage Terminal C++,True,0.00e+00 m,4.0 us
+ELB_073,01. Guidage Terminal C++,True,9.37e-13 m,4.1 us
+ELB_074,01. Guidage Terminal C++,True,9.09e-13 m,4.2 us
+ELB_075,01. Guidage Terminal C++,True,9.17e-13 m,4.5 us
+ELB_076,01. Guidage Terminal C++,True,2.27e-13 m,4.3 us
+ELB_077,01. Guidage Terminal C++,True,1.02e-12 m,4.1 us
+ELB_078,01. Guidage Terminal C++,True,4.55e-13 m,4.3 us
+ELB_079,01. Guidage Terminal C++,True,4.69e-13 m,4.3 us
+ELB_080,01. Guidage Terminal C++,True,1.29e-12 m,4.0 us
+ELB_081,01. Guidage Terminal C++,True,6.43e-13 m,5.5 us
+ELB_082,01. Guidage Terminal C++,True,8.19e-12 m,10.0 us
+ELB_083,01. Guidage Terminal C++,True,1.83e-12 m,6.9 us
+ELB_084,01. Guidage Terminal C++,True,2.27e-13 m,5.3 us
+ELB_085,01. Guidage Terminal C++,True,7.96e-13 m,4.5 us
+ELB_086,01. Guidage Terminal C++,True,1.82e-12 m,4.2 us
+ELB_087,01. Guidage Terminal C++,True,1.14e-13 m,4.2 us
+ELB_088,01. Guidage Terminal C++,True,0.00e+00 m,4.3 us
+ELB_089,01. Guidage Terminal C++,True,1.14e-13 m,4.2 us
+ELB_090,01. Guidage Terminal C++,True,2.27e-13 m,4.5 us
+ELB_091,01. Guidage Terminal C++,True,6.82e-13 m,6.8 us
+ELB_092,01. Guidage Terminal C++,True,1.44e-12 m,4.5 us
+ELB_093,01. Guidage Terminal C++,True,4.55e-13 m,4.4 us
+ELB_094,01. Guidage Terminal C++,True,9.11e-13 m,5.7 us
+ELB_095,01. Guidage Terminal C++,True,7.78e-12 m,4.2 us
+ELB_096,01. Guidage Terminal C++,True,4.66e-12 m,4.4 us
+ELB_097,01. Guidage Terminal C++,True,1.82e-12 m,4.2 us
+ELB_098,01. Guidage Terminal C++,True,9.17e-13 m,4.2 us
+ELB_099,01. Guidage Terminal C++,True,9.09e-13 m,4.5 us
+ELB_100,02. AESA Beamforming C^16,True,Null=98.3 dB,1238.53 ms
+ELB_101,02. AESA Beamforming C^16,True,Null=109.8 dB,1104.04 ms
+ELB_102,02. AESA Beamforming C^16,True,Null=60.6 dB,1295.59 ms
+ELB_103,02. AESA Beamforming C^16,True,Null=99.5 dB,1234.11 ms
+ELB_104,02. AESA Beamforming C^16,True,Null=93.5 dB,1219.34 ms
+ELB_105,02. AESA Beamforming C^16,True,Null=88.5 dB,1284.64 ms
+ELB_106,02. AESA Beamforming C^16,True,Null=107.6 dB,1136.89 ms
+ELB_107,02. AESA Beamforming C^16,True,Null=89.9 dB,1248.64 ms
+ELB_108,02. AESA Beamforming C^16,True,Null=109.8 dB,1137.95 ms
+ELB_109,02. AESA Beamforming C^16,True,Null=110.9 dB,1186.72 ms
+ELB_110,02. AESA Beamforming C^16,True,Null=108.4 dB,1175.25 ms
+ELB_111,02. AESA Beamforming C^16,True,Null=109.2 dB,1203.34 ms
+ELB_112,02. AESA Beamforming C^16,True,Null=101.7 dB,1182.69 ms
+ELB_113,02. AESA Beamforming C^16,True,Null=111.4 dB,185.00 ms
+ELB_114,02. AESA Beamforming C^16,True,Null=97.7 dB,1256.64 ms
+ELB_115,02. AESA Beamforming C^16,True,Null=113.5 dB,1129.51 ms
+ELB_116,02. AESA Beamforming C^16,True,Null=110.7 dB,1190.30 ms
+ELB_117,02. AESA Beamforming C^16,True,Null=91.1 dB,1214.37 ms
+ELB_118,02. AESA Beamforming C^16,True,Null=108.9 dB,1263.36 ms
+ELB_119,02. AESA Beamforming C^16,True,Null=94.5 dB,1266.44 ms
+ELB_120,02. AESA Beamforming C^16,True,Null=107.4 dB,1227.08 ms
+ELB_121,02. AESA Beamforming C^16,True,Null=69.0 dB,1239.27 ms
+ELB_122,02. AESA Beamforming C^16,True,Null=105.4 dB,1190.70 ms
+ELB_123,02. AESA Beamforming C^16,True,Null=95.6 dB,1187.69 ms
+ELB_124,02. AESA Beamforming C^16,True,Null=105.0 dB,1161.55 ms
+ELB_125,02. AESA Beamforming C^16,True,Null=114.8 dB,1208.26 ms
+ELB_126,02. AESA Beamforming C^16,True,Null=111.4 dB,1162.48 ms
+ELB_127,02. AESA Beamforming C^16,True,Null=91.5 dB,1230.24 ms
+ELB_128,02. AESA Beamforming C^16,True,Null=92.1 dB,1239.41 ms
+ELB_129,02. AESA Beamforming C^16,True,Null=109.3 dB,1187.69 ms
+ELB_130,02. AESA Beamforming C^16,True,Null=109.0 dB,1167.34 ms
+ELB_131,02. AESA Beamforming C^16,True,Null=110.2 dB,1201.88 ms
+ELB_132,02. AESA Beamforming C^16,True,Null=105.1 dB,1264.36 ms
+ELB_133,02. AESA Beamforming C^16,True,Null=97.9 dB,1241.88 ms
+ELB_134,02. AESA Beamforming C^16,True,Null=102.6 dB,1158.55 ms
+ELB_135,02. AESA Beamforming C^16,True,Null=106.8 dB,1140.72 ms
+ELB_136,02. AESA Beamforming C^16,True,Null=107.9 dB,1167.93 ms
+ELB_137,02. AESA Beamforming C^16,True,Null=105.4 dB,1210.19 ms
+ELB_138,02. AESA Beamforming C^16,True,Null=109.3 dB,1187.46 ms
+ELB_139,02. AESA Beamforming C^16,True,Null=109.2 dB,1131.18 ms
+ELB_140,02. AESA Beamforming C^16,True,Null=109.4 dB,1212.42 ms
+ELB_141,02. AESA Beamforming C^16,True,Null=111.2 dB,1162.10 ms
+ELB_142,02. AESA Beamforming C^16,True,Null=97.8 dB,1236.41 ms
+ELB_143,02. AESA Beamforming C^16,True,Null=104.3 dB,1171.96 ms
+ELB_144,02. AESA Beamforming C^16,True,Null=108.0 dB,1300.25 ms
+ELB_145,02. AESA Beamforming C^16,True,Null=113.0 dB,1217.44 ms
+ELB_146,02. AESA Beamforming C^16,True,Null=83.9 dB,1106.35 ms
+ELB_147,02. AESA Beamforming C^16,True,Null=97.4 dB,1247.38 ms
+ELB_148,02. AESA Beamforming C^16,True,Null=94.4 dB,1283.69 ms
+ELB_149,02. AESA Beamforming C^16,True,Null=113.3 dB,1214.70 ms
+ELB_150,02. AESA Beamforming C^16,True,Null=113.1 dB,1236.95 ms
+ELB_151,02. AESA Beamforming C^16,True,Null=113.6 dB,1147.37 ms
+ELB_152,02. AESA Beamforming C^16,True,Null=69.5 dB,1322.70 ms
+ELB_153,02. AESA Beamforming C^16,True,Null=109.5 dB,1274.70 ms
+ELB_154,02. AESA Beamforming C^16,True,Null=94.3 dB,1175.49 ms
+ELB_155,02. AESA Beamforming C^16,True,Null=83.1 dB,1271.26 ms
+ELB_156,02. AESA Beamforming C^16,True,Null=96.7 dB,1155.91 ms
+ELB_157,02. AESA Beamforming C^16,True,Null=114.4 dB,1214.66 ms
+ELB_158,02. AESA Beamforming C^16,True,Null=110.5 dB,1102.51 ms
+ELB_159,02. AESA Beamforming C^16,True,Null=73.5 dB,1282.94 ms
+ELB_160,02. AESA Beamforming C^16,True,Null=115.8 dB,1258.79 ms
+ELB_161,02. AESA Beamforming C^16,True,Null=114.8 dB,1157.34 ms
+ELB_162,02. AESA Beamforming C^16,True,Null=108.1 dB,1184.79 ms
+ELB_163,02. AESA Beamforming C^16,True,Null=86.3 dB,1256.26 ms
+ELB_164,02. AESA Beamforming C^16,True,Null=98.0 dB,1175.74 ms
+ELB_165,02. AESA Beamforming C^16,True,Null=104.2 dB,1213.64 ms
+ELB_166,02. AESA Beamforming C^16,True,Null=110.6 dB,1126.01 ms
+ELB_167,02. AESA Beamforming C^16,True,Null=105.4 dB,1232.91 ms
+ELB_168,02. AESA Beamforming C^16,True,Null=107.4 dB,1154.01 ms
+ELB_169,02. AESA Beamforming C^16,True,Null=111.1 dB,1166.18 ms
+ELB_170,02. AESA Beamforming C^16,True,Null=111.7 dB,1157.37 ms
+ELB_171,02. AESA Beamforming C^16,True,Null=104.5 dB,1131.84 ms
+ELB_172,02. AESA Beamforming C^16,True,Null=97.6 dB,1148.47 ms
+ELB_173,02. AESA Beamforming C^16,True,Null=116.3 dB,1147.48 ms
+ELB_174,02. AESA Beamforming C^16,True,Null=109.1 dB,1236.92 ms
+ELB_175,02. AESA Beamforming C^16,True,Null=113.7 dB,1214.57 ms
+ELB_176,02. AESA Beamforming C^16,True,Null=103.4 dB,1153.57 ms
+ELB_177,02. AESA Beamforming C^16,True,Null=105.8 dB,1239.69 ms
+ELB_178,02. AESA Beamforming C^16,True,Null=100.8 dB,1209.41 ms
+ELB_179,02. AESA Beamforming C^16,True,Null=114.1 dB,1136.86 ms
+ELB_180,02. AESA Beamforming C^16,True,Null=102.3 dB,1219.99 ms
+ELB_181,02. AESA Beamforming C^16,True,Null=87.6 dB,1219.72 ms
+ELB_182,02. AESA Beamforming C^16,True,Null=98.9 dB,1179.56 ms
+ELB_183,02. AESA Beamforming C^16,True,Null=114.4 dB,1163.22 ms
+ELB_184,02. AESA Beamforming C^16,True,Null=113.0 dB,1167.92 ms
+ELB_185,02. AESA Beamforming C^16,True,Null=107.6 dB,1171.49 ms
+ELB_186,02. AESA Beamforming C^16,True,Null=106.9 dB,1243.00 ms
+ELB_187,02. AESA Beamforming C^16,True,Null=105.5 dB,1178.65 ms
+ELB_188,02. AESA Beamforming C^16,True,Null=105.0 dB,1197.42 ms
+ELB_189,02. AESA Beamforming C^16,True,Null=75.1 dB,1272.70 ms
+ELB_190,02. AESA Beamforming C^16,True,Null=108.5 dB,1216.02 ms
+ELB_191,02. AESA Beamforming C^16,True,Null=115.2 dB,1189.03 ms
+ELB_192,02. AESA Beamforming C^16,True,Null=109.4 dB,1132.13 ms
+ELB_193,02. AESA Beamforming C^16,True,Null=101.1 dB,1236.95 ms
+ELB_194,02. AESA Beamforming C^16,True,Null=110.8 dB,1222.62 ms
+ELB_195,02. AESA Beamforming C^16,True,Null=110.3 dB,1138.93 ms
+ELB_196,02. AESA Beamforming C^16,True,Null=110.9 dB,1130.53 ms
+ELB_197,02. AESA Beamforming C^16,True,Null=102.4 dB,1217.38 ms
+ELB_198,02. AESA Beamforming C^16,True,Null=109.9 dB,1150.01 ms
+ELB_199,02. AESA Beamforming C^16,True,Null=106.5 dB,1166.50 ms
+ELB_200,03. TRN Terrain Nav C++,True,0.00e+00 m,60.4 us
+ELB_201,03. TRN Terrain Nav C++,False,1.47e+02 m,35.5 us
+ELB_202,03. TRN Terrain Nav C++,True,1.14e-13 m,16.8 us
+ELB_203,03. TRN Terrain Nav C++,True,0.00e+00 m,15.0 us
+ELB_204,03. TRN Terrain Nav C++,True,2.27e-13 m,12.7 us
+ELB_205,03. TRN Terrain Nav C++,True,0.00e+00 m,14.2 us
+ELB_206,03. TRN Terrain Nav C++,True,1.14e-13 m,14.2 us
+ELB_207,03. TRN Terrain Nav C++,True,5.68e-14 m,13.1 us
+ELB_208,03. TRN Terrain Nav C++,True,4.55e-13 m,15.9 us
+ELB_209,03. TRN Terrain Nav C++,True,2.84e-14 m,14.3 us
+ELB_210,03. TRN Terrain Nav C++,True,5.68e-14 m,14.3 us
+ELB_211,03. TRN Terrain Nav C++,True,5.08e-13 m,14.5 us
+ELB_212,03. TRN Terrain Nav C++,True,0.00e+00 m,16.2 us
+ELB_213,03. TRN Terrain Nav C++,True,0.00e+00 m,15.2 us
+ELB_214,03. TRN Terrain Nav C++,True,0.00e+00 m,16.3 us
+ELB_215,03. TRN Terrain Nav C++,True,1.14e-13 m,13.7 us
+ELB_216,03. TRN Terrain Nav C++,False,1.06e+02 m,31.1 us
+ELB_217,03. TRN Terrain Nav C++,True,0.00e+00 m,15.2 us
+ELB_218,03. TRN Terrain Nav C++,True,0.00e+00 m,341.9 us
+ELB_219,03. TRN Terrain Nav C++,True,0.00e+00 m,22.5 us
+ELB_220,03. TRN Terrain Nav C++,True,0.00e+00 m,14.2 us
+ELB_221,03. TRN Terrain Nav C++,True,2.84e-14 m,13.8 us
+ELB_222,03. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB_223,03. TRN Terrain Nav C++,True,0.00e+00 m,13.8 us
+ELB_224,03. TRN Terrain Nav C++,True,0.00e+00 m,12.4 us
+ELB_225,03. TRN Terrain Nav C++,True,1.02e-12 m,14.2 us
+ELB_226,03. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB_227,03. TRN Terrain Nav C++,True,8.53e-14 m,12.0 us
+ELB_228,03. TRN Terrain Nav C++,True,7.11e-14 m,12.1 us
+ELB_229,03. TRN Terrain Nav C++,True,2.27e-13 m,11.7 us
+ELB_230,03. TRN Terrain Nav C++,True,0.00e+00 m,14.4 us
+ELB_231,03. TRN Terrain Nav C++,True,0.00e+00 m,14.5 us
+ELB_232,03. TRN Terrain Nav C++,True,0.00e+00 m,14.0 us
+ELB_233,03. TRN Terrain Nav C++,True,0.00e+00 m,24.3 us
+ELB_234,03. TRN Terrain Nav C++,True,0.00e+00 m,12.9 us
+ELB_235,03. TRN Terrain Nav C++,True,0.00e+00 m,14.1 us
+ELB_236,03. TRN Terrain Nav C++,True,0.00e+00 m,27.2 us
+ELB_237,03. TRN Terrain Nav C++,True,0.00e+00 m,15.3 us
+ELB_238,03. TRN Terrain Nav C++,True,0.00e+00 m,15.0 us
+ELB_239,03. TRN Terrain Nav C++,True,0.00e+00 m,16.0 us
+ELB_240,03. TRN Terrain Nav C++,True,2.27e-13 m,15.5 us
+ELB_241,03. TRN Terrain Nav C++,True,0.00e+00 m,14.3 us
+ELB_242,03. TRN Terrain Nav C++,True,0.00e+00 m,24.6 us
+ELB_243,03. TRN Terrain Nav C++,True,2.84e-14 m,18.8 us
+ELB_244,03. TRN Terrain Nav C++,True,0.00e+00 m,15.3 us
+ELB_245,03. TRN Terrain Nav C++,True,0.00e+00 m,16.2 us
+ELB_246,03. TRN Terrain Nav C++,True,0.00e+00 m,12.4 us
+ELB_247,03. TRN Terrain Nav C++,True,9.09e-13 m,14.0 us
+ELB_248,03. TRN Terrain Nav C++,True,0.00e+00 m,16.4 us
+ELB_249,03. TRN Terrain Nav C++,True,1.71e-13 m,11.5 us
+ELB_250,03. TRN Terrain Nav C++,True,0.00e+00 m,13.2 us
+ELB_251,03. TRN Terrain Nav C++,True,0.00e+00 m,15.0 us
+ELB_252,03. TRN Terrain Nav C++,True,0.00e+00 m,14.2 us
+ELB_253,03. TRN Terrain Nav C++,True,5.68e-14 m,14.0 us
+ELB_254,03. TRN Terrain Nav C++,True,0.00e+00 m,13.1 us
+ELB_255,03. TRN Terrain Nav C++,True,1.14e-13 m,13.7 us
+ELB_256,03. TRN Terrain Nav C++,True,1.14e-13 m,14.4 us
+ELB_257,03. TRN Terrain Nav C++,True,0.00e+00 m,15.2 us
+ELB_258,03. TRN Terrain Nav C++,True,0.00e+00 m,12.1 us
+ELB_259,03. TRN Terrain Nav C++,True,0.00e+00 m,12.4 us
+ELB_260,03. TRN Terrain Nav C++,True,0.00e+00 m,15.1 us
+ELB_261,03. TRN Terrain Nav C++,True,0.00e+00 m,14.9 us
+ELB_262,03. TRN Terrain Nav C++,True,0.00e+00 m,13.8 us
+ELB_263,03. TRN Terrain Nav C++,True,0.00e+00 m,12.6 us
+ELB_264,03. TRN Terrain Nav C++,True,2.27e-13 m,14.2 us
+ELB_265,03. TRN Terrain Nav C++,True,0.00e+00 m,13.5 us
+ELB_266,03. TRN Terrain Nav C++,True,0.00e+00 m,13.5 us
+ELB_267,03. TRN Terrain Nav C++,True,0.00e+00 m,16.1 us
+ELB_268,03. TRN Terrain Nav C++,True,2.27e-13 m,13.3 us
+ELB_269,03. TRN Terrain Nav C++,True,1.14e-13 m,15.6 us
+ELB_270,03. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB_271,03. TRN Terrain Nav C++,True,0.00e+00 m,16.7 us
+ELB_272,03. TRN Terrain Nav C++,True,1.14e-13 m,13.0 us
+ELB_273,03. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB_274,03. TRN Terrain Nav C++,True,0.00e+00 m,14.8 us
+ELB_275,03. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB_276,03. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB_277,03. TRN Terrain Nav C++,True,0.00e+00 m,12.5 us
+ELB_278,03. TRN Terrain Nav C++,True,0.00e+00 m,11.9 us
+ELB_279,03. TRN Terrain Nav C++,True,0.00e+00 m,13.9 us
+ELB_280,03. TRN Terrain Nav C++,True,1.42e-14 m,13.7 us
+ELB_281,03. TRN Terrain Nav C++,True,0.00e+00 m,12.8 us
+ELB_282,03. TRN Terrain Nav C++,True,0.00e+00 m,14.5 us
+ELB_283,03. TRN Terrain Nav C++,True,0.00e+00 m,14.6 us
+ELB_284,03. TRN Terrain Nav C++,True,0.00e+00 m,15.1 us
+ELB_285,03. TRN Terrain Nav C++,True,0.00e+00 m,13.3 us
+ELB_286,03. TRN Terrain Nav C++,True,7.11e-15 m,14.3 us
+ELB_287,03. TRN Terrain Nav C++,True,0.00e+00 m,15.0 us
+ELB_288,03. TRN Terrain Nav C++,True,0.00e+00 m,12.8 us
+ELB_289,03. TRN Terrain Nav C++,True,0.00e+00 m,15.9 us
+ELB_290,03. TRN Terrain Nav C++,True,0.00e+00 m,14.9 us
+ELB_291,03. TRN Terrain Nav C++,True,0.00e+00 m,13.4 us
+ELB_292,03. TRN Terrain Nav C++,True,6.43e-13 m,14.4 us
+ELB_293,03. TRN Terrain Nav C++,True,0.00e+00 m,11.1 us
+ELB_294,03. TRN Terrain Nav C++,True,0.00e+00 m,13.4 us
+ELB_295,03. TRN Terrain Nav C++,True,0.00e+00 m,14.2 us
+ELB_296,03. TRN Terrain Nav C++,True,2.27e-13 m,12.8 us
+ELB_297,03. TRN Terrain Nav C++,True,2.84e-14 m,12.3 us
+ELB_298,03. TRN Terrain Nav C++,True,0.00e+00 m,11.6 us
+ELB_299,03. TRN Terrain Nav C++,True,2.27e-13 m,15.9 us
