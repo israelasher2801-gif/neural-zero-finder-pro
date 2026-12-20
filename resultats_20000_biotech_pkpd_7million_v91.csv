@@ -1,0 +1,5 @@
+bio_pillar,passed,total,median_latency
+01. Biotech : Cinetique Hill Extreme n_H=12,4999,5000,54.20 us
+02. Pharma PK/PD : Michaelis-Menten 7 Ordres,5000,5000,1.70 us
+03. Biologie Systemes : Toggle Switch Bistable,5000,5000,23.16 us
+04. Immunologie : Equilibre Viral Seuil R0~1,5000,5000,1.57 us
