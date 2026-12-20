@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+Astrodynamique : Kepler Hyperbolique,0,5000,5000,38.17 us
+Propulsion : Tuyere de Laval Supersonique,0,5000,5000,14.96 us
+Hypersonique : Choc Oblique & Rentree Tw^4,0,5000,5000,7.94 us
+Batteries 10C (-30 C) : Butler-Volmer,0,5000,5000,54.54 us
+Batteries LFP OCV & Hydrogene Vert PEM/SOEC,0,5000,5000,12.69 us
+Solid-State Batteries : Seuil Dendrite Li,0,5000,5000,5.26 us
+Biotech Hill n_H=12 & Pharma PK/PD 7 Ordres,0,4997,5000,80.66 us
+Biologie Systemes : Toggle Switch & Seuil R0,0,5000,5000,15.32 us
+Quantique Transmon & Cryogenie 10 mK Mott VRH,0,5000,5000,52.98 us
+Pieges a Ions PDH & VQE Barren Plateau 10^-14,0,5000,5000,11.55 us
+"Computer Vision : Fisheye, Stereo & HDR 12d",0,4959,5000,56.64 us
+Robotique & Drones : IK Singuliere & NMPC,0,5000,5000,55.19 us
+"Ondes Completes : Rayleigh, HIFU, AESA, SPP",0,5000,5000,56.90 us
+"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,71.49 us
+Jauge Log Bi-Signe : Contraste 34-40 Ordres,0,5000,5000,59.08 us
+"Grands Intervalles [-10^12, +10^12] & Log 21d",0,5000,5000,50.79 us
+Filtres Phase Nulle : Median +-100 & Gauss HF,0,5000,5000,59.09 us
+Tunneling : Evasion Min Local & Point Selle 2D,0,5000,5000,56.40 us
+"KKT, Rosenbrock 10^5, tan(x) & Lambert W_-1",0,5000,5000,48.17 us
+"DDE, Fano 10^-5, Choc 10^17 & Quad-128 DD128",0,5000,5000,112.72 us
