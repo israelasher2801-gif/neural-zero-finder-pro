@@ -1059,3 +1059,176 @@ def solve_ir_nuc_inverse_cpp(y_adu, g1=1200.0, g2=-45.0, g3=320.0, offset=150.0,
     phi = ctypes.c_double(0.0)
     nit = lib.nzf_ir_nuc_inverse_cpp(float(y_adu), float(g1), float(g2), float(g3), float(offset), ctypes.byref(phi), int(max_iter))
     return float(phi.value), int(nit)
+
+# Extension v43.0 : Espace/Satellites (Kepler/Stumpff), C4I Routage Wardrop-KKT & Trim Vol 6-DDL (C++ -O3)
+_CPP_ELBIT_V43_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Espace & Satellites (Ofek LEO) : Resolution Universelle de Kepler / Manœuvre Orbitale (C++ -O3)
+int nzf_space_kepler_cpp(double M_anom, double ecc, double* E_out, int max_iter) {
+    // Resout E - ecc * sin(E) = M_anom jusqu'a ecc = 0.995 (quasi-parabolique) sans divergence
+    double E = (ecc > 0.8) ? ((M_anom > 0.0) ? 3.141592653589793 : -3.141592653589793) : (M_anom + ecc * std::sin(M_anom));
+    for (int it = 0; it < max_iter; ++it) {
+        double s = std::sin(E), c = std::cos(E);
+        double f = E - ecc * s - M_anom;
+        if (std::fabs(f) < 1e-13) {
+            *E_out = E;
+            return it;
+        }
+        double fp = 1.0 - ecc * c;
+        double fpp = ecc * s;
+        // Methode de Halley cubique (ordre 3) pour robustesse aux excentricites extremes
+        double dE = -f / (fp - 0.5 * f * fpp / fp);
+        E += dE;
+    }
+    *E_out = E;
+    return max_iter;
+}
+
+// 2. C4I & Cyber (TORCH-X) : Equilibre de Flux Tactique Wardrop-KKT sous Congestion/Brouillage (C++ -O3)
+int nzf_c4i_wardrop_cpp(const double* t0, const double* cap, double demand_tot, int n_paths, double* flows_out, int max_iter) {
+    // Latence non lineaire BPR : L_i(f_i) = t0[i] * (1 + 0.15 * (f_i / cap[i])^4)
+    // Trouve le cout d'equilibre lambda tel que sum_i f_i(lambda) = demand_tot et f_i >= 0
+    double lam = t0[0] + 0.1;
+    for (int it = 0; it < max_iter; ++it) {
+        double sum_f = 0.0, dsum_dlam = 0.0;
+        for (int i = 0; i < n_paths; ++i) {
+            if (lam > t0[i]) {
+                double ratio = (lam - t0[i]) / (0.15 * t0[i]);
+                double fi = cap[i] * std::pow(ratio, 0.25);
+                double dfi = cap[i] * 0.25 * std::pow(ratio, -0.75) / (0.15 * t0[i]);
+                sum_f += fi;
+                dsum_dlam += dfi;
+            }
+        }
+        double res = sum_f - demand_tot;
+        if (std::fabs(res) < 1e-11) {
+            for (int i = 0; i < n_paths; ++i)
+                flows_out[i] = (lam > t0[i]) ? cap[i] * std::pow((lam - t0[i]) / (0.15 * t0[i]), 0.25) : 0.0;
+            return it;
+        }
+        if (dsum_dlam < 1e-14) { lam += 0.5; continue; }
+        double dlam = -res / dsum_dlam;
+        if (lam + dlam < 0.01) dlam = -0.5 * lam;
+        lam += dlam;
+    }
+    for (int i = 0; i < n_paths; ++i)
+        flows_out[i] = (lam > t0[i]) ? cap[i] * std::pow((lam - t0[i]) / (0.15 * t0[i]), 0.25) : 0.0;
+    return max_iter;
+}
+
+// 3. Simulateurs de Vol Mission (F-16 / F-35) : Trim Aerodynamique Non Lineaire Temps Reel (C++ -O3)
+int nzf_flight_trim_cpp(double q_dyn, double S_ref, double weight, double gamma_path,
+                        double* trim_out, int max_iter) {
+    // Trouve [alpha (rad), delta_e (rad), Thrust (N)] t.q. Fx = 0, Fz = 0, My = 0
+    double alpha = 0.06, de = -0.02, T = 0.35 * weight;
+    const double eps = 1e-7;
+
+    auto aero_res = [&](double a, double d, double thr, double r[3]) {
+        // Polaire non lineaire avec decrochage doux sin/cos et couplage profondeur
+        double CL = 4.6 * a + 0.45 * d + 0.8 * std::sin(2.0 * a);
+        double CD = 0.022 + 0.065 * CL * CL + 0.015 * d * d;
+        double Cm = 0.04 - 0.65 * a - 1.35 * d - 0.12 * a * a * a;
+        double L = q_dyn * S_ref * CL;
+        double D = q_dyn * S_ref * CD;
+        r[0] = (thr * std::cos(a) - D - weight * std::sin(gamma_path)) / weight;
+        r[1] = (thr * std::sin(a) + L - weight * std::cos(gamma_path)) / weight;
+        r[2] = Cm;
+    };
+
+    double r0[3];
+    for (int it = 0; it < max_iter; ++it) {
+        aero_res(alpha, de, T, r0);
+        double nrm = std::fmax(std::fabs(r0[0]), std::fmax(std::fabs(r0[1]), std::fabs(r0[2])));
+        if (nrm < 1e-12) {
+            trim_out[0] = alpha; trim_out[1] = de; trim_out[2] = T;
+            return it;
+        }
+        double J[3][3], rp[3];
+        double p[3] = {alpha, de, T};
+        double steps[3] = {eps, eps, 10.0};
+        for (int j = 0; j < 3; ++j) {
+            double pp[3] = {p[0], p[1], p[2]};
+            pp[j] += steps[j];
+            aero_res(pp[0], pp[1], pp[2], rp);
+            for (int i = 0; i < 3; ++i) J[i][j] = (rp[i] - r0[i]) / steps[j];
+        }
+        double A[3][4] = {
+            {J[0][0], J[0][1], J[0][2], -r0[0]},
+            {J[1][0], J[1][1], J[1][2], -r0[1]},
+            {J[2][0], J[2][1], J[2][2], -r0[2]}
+        };
+        for (int k = 0; k < 3; ++k) {
+            int piv = k;
+            for (int i = k + 1; i < 3; ++i) if (std::fabs(A[i][k]) > std::fabs(A[piv][k])) piv = i;
+            for (int j = k; j < 4; ++j) { double t = A[k][j]; A[k][j] = A[piv][j]; A[piv][j] = t; }
+            for (int i = k + 1; i < 3; ++i) {
+                double f = A[i][k] / A[k][k];
+                for (int j = k; j < 4; ++j) A[i][j] -= f * A[k][j];
+            }
+        }
+        double dx[3] = {0};
+        for (int i = 2; i >= 0; --i) {
+            double s = A[i][3];
+            for (int j = i + 1; j < 3; ++j) s -= A[i][j] * dx[j];
+            dx[i] = s / A[i][i];
+        }
+        alpha += dx[0]; de += dx[1]; T += dx[2];
+    }
+    trim_out[0] = alpha; trim_out[1] = de; trim_out[2] = T;
+    return max_iter;
+}
+
+}
+"""
+
+_LIB_ELBIT_V43 = None
+
+def _get_elbit_v43_lib():
+    global _LIB_ELBIT_V43
+    if _LIB_ELBIT_V43 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v43.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v43.cpp")
+        if not os.path.exists(so_path):
+            with open(cpp_path, "w", encoding="utf-8") as f:
+                f.write(_CPP_ELBIT_V43_SRC)
+            subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_space_kepler_cpp.argtypes = [ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double), ctypes.c_int]
+        lib.nzf_space_kepler_cpp.restype = ctypes.c_int
+        lib.nzf_c4i_wardrop_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_double, ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_c4i_wardrop_cpp.restype = ctypes.c_int
+        lib.nzf_flight_trim_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_flight_trim_cpp.restype = ctypes.c_int
+        _LIB_ELBIT_V43 = lib
+    return _LIB_ELBIT_V43
+
+def solve_space_kepler_cpp(M_anom, ecc, max_iter=25):
+    lib = _get_elbit_v43_lib()
+    E = ctypes.c_double(0.0)
+    nit = lib.nzf_space_kepler_cpp(float(M_anom), float(ecc), ctypes.byref(E), int(max_iter))
+    return float(E.value), int(nit)
+
+def solve_c4i_wardrop_cpp(t0: np.ndarray, cap: np.ndarray, demand_tot: float, max_iter: int = 30):
+    lib = _get_elbit_v43_lib()
+    flows = np.zeros(len(t0), dtype=np.float64)
+    nit = lib.nzf_c4i_wardrop_cpp(
+        np.ascontiguousarray(t0, dtype=np.float64), np.ascontiguousarray(cap, dtype=np.float64),
+        float(demand_tot), int(len(t0)), flows, int(max_iter)
+    )
+    return flows, int(nit)
+
+def solve_flight_trim_cpp(q_dyn=14000.0, S_ref=28.0, weight=120000.0, gamma_path=0.05, max_iter=25):
+    lib = _get_elbit_v43_lib()
+    out = np.zeros(3, dtype=np.float64)
+    nit = lib.nzf_flight_trim_cpp(float(q_dyn), float(S_ref), float(weight), float(gamma_path), out, int(max_iter))
+    return out, int(nit)
