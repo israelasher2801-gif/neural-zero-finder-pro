@@ -1,0 +1,2001 @@
+case_id,family,nzf_ok,metric
+BIAS_0000,01. Far Cold-Start +/-350m,True,2.37e-12 m
+BIAS_0001,01. Far Cold-Start +/-350m,True,1.36e-11 m
+BIAS_0002,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0003,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0004,01. Far Cold-Start +/-350m,True,2.18e-11 m
+BIAS_0005,01. Far Cold-Start +/-350m,True,3.91e-11 m
+BIAS_0006,01. Far Cold-Start +/-350m,True,1.48e-12 m
+BIAS_0007,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0008,01. Far Cold-Start +/-350m,True,6.52e-12 m
+BIAS_0009,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0010,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0011,01. Far Cold-Start +/-350m,True,5.61e-12 m
+BIAS_0012,01. Far Cold-Start +/-350m,True,8.88e-13 m
+BIAS_0013,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0014,01. Far Cold-Start +/-350m,True,1.26e-12 m
+BIAS_0015,01. Far Cold-Start +/-350m,True,5.42e-11 m
+BIAS_0016,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0017,01. Far Cold-Start +/-350m,True,3.69e-11 m
+BIAS_0018,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0019,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0020,01. Far Cold-Start +/-350m,True,9.53e-13 m
+BIAS_0021,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0022,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0023,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0024,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0025,01. Far Cold-Start +/-350m,True,9.53e-13 m
+BIAS_0026,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0027,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0028,01. Far Cold-Start +/-350m,True,2.08e-12 m
+BIAS_0029,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0030,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0031,01. Far Cold-Start +/-350m,True,9.71e-13 m
+BIAS_0032,01. Far Cold-Start +/-350m,True,3.39e-12 m
+BIAS_0033,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0034,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0035,01. Far Cold-Start +/-350m,True,8.88e-13 m
+BIAS_0036,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0037,01. Far Cold-Start +/-350m,True,9.82e-12 m
+BIAS_0038,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0039,01. Far Cold-Start +/-350m,True,1.60e-11 m
+BIAS_0040,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0041,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0042,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0043,01. Far Cold-Start +/-350m,True,2.73e-12 m
+BIAS_0044,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0045,01. Far Cold-Start +/-350m,True,1.80e-12 m
+BIAS_0046,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0047,01. Far Cold-Start +/-350m,True,9.37e-13 m
+BIAS_0048,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0049,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0050,01. Far Cold-Start +/-350m,True,8.75e-12 m
+BIAS_0051,01. Far Cold-Start +/-350m,True,5.55e-11 m
+BIAS_0052,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0053,01. Far Cold-Start +/-350m,True,9.54e-13 m
+BIAS_0054,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0055,01. Far Cold-Start +/-350m,True,3.74e-12 m
+BIAS_0056,01. Far Cold-Start +/-350m,True,1.20e-12 m
+BIAS_0057,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0058,01. Far Cold-Start +/-350m,True,1.60e-11 m
+BIAS_0059,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0060,01. Far Cold-Start +/-350m,True,1.02e-11 m
+BIAS_0061,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0062,01. Far Cold-Start +/-350m,True,7.57e-11 m
+BIAS_0063,01. Far Cold-Start +/-350m,True,9.62e-13 m
+BIAS_0064,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0065,01. Far Cold-Start +/-350m,True,1.13e-11 m
+BIAS_0066,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0067,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0068,01. Far Cold-Start +/-350m,True,1.28e-12 m
+BIAS_0069,01. Far Cold-Start +/-350m,True,1.42e-12 m
+BIAS_0070,01. Far Cold-Start +/-350m,True,4.80e-12 m
+BIAS_0071,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0072,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0073,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0074,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0075,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0076,01. Far Cold-Start +/-350m,True,1.30e-11 m
+BIAS_0077,01. Far Cold-Start +/-350m,True,1.28e-12 m
+BIAS_0078,01. Far Cold-Start +/-350m,True,7.25e-11 m
+BIAS_0079,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0080,01. Far Cold-Start +/-350m,True,1.20e-12 m
+BIAS_0081,01. Far Cold-Start +/-350m,True,1.80e-12 m
+BIAS_0082,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0083,01. Far Cold-Start +/-350m,True,2.85e-12 m
+BIAS_0084,01. Far Cold-Start +/-350m,True,2.75e-12 m
+BIAS_0085,01. Far Cold-Start +/-350m,True,7.20e-12 m
+BIAS_0086,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0087,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0088,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0089,01. Far Cold-Start +/-350m,True,9.37e-13 m
+BIAS_0090,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0091,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0092,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0093,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0094,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0095,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0096,01. Far Cold-Start +/-350m,True,2.65e-12 m
+BIAS_0097,01. Far Cold-Start +/-350m,True,1.92e-11 m
+BIAS_0098,01. Far Cold-Start +/-350m,True,9.78e-13 m
+BIAS_0099,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0100,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0101,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0102,01. Far Cold-Start +/-350m,True,1.16e-11 m
+BIAS_0103,01. Far Cold-Start +/-350m,True,2.92e-11 m
+BIAS_0104,01. Far Cold-Start +/-350m,True,9.25e-13 m
+BIAS_0105,01. Far Cold-Start +/-350m,True,3.28e-12 m
+BIAS_0106,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0107,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0108,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0109,01. Far Cold-Start +/-350m,True,9.71e-13 m
+BIAS_0110,01. Far Cold-Start +/-350m,True,1.56e-11 m
+BIAS_0111,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0112,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0113,01. Far Cold-Start +/-350m,True,9.71e-13 m
+BIAS_0114,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0115,01. Far Cold-Start +/-350m,True,9.71e-13 m
+BIAS_0116,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0117,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0118,01. Far Cold-Start +/-350m,True,1.85e-12 m
+BIAS_0119,01. Far Cold-Start +/-350m,True,4.35e-12 m
+BIAS_0120,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0121,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0122,01. Far Cold-Start +/-350m,True,5.58e-12 m
+BIAS_0123,01. Far Cold-Start +/-350m,True,4.98e-12 m
+BIAS_0124,01. Far Cold-Start +/-350m,True,8.83e-13 m
+BIAS_0125,01. Far Cold-Start +/-350m,True,4.64e-12 m
+BIAS_0126,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0127,01. Far Cold-Start +/-350m,True,2.39e-11 m
+BIAS_0128,01. Far Cold-Start +/-350m,True,2.44e-11 m
+BIAS_0129,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0130,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0131,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0132,01. Far Cold-Start +/-350m,True,9.11e-13 m
+BIAS_0133,01. Far Cold-Start +/-350m,True,4.59e-12 m
+BIAS_0134,01. Far Cold-Start +/-350m,True,1.10e-12 m
+BIAS_0135,01. Far Cold-Start +/-350m,True,2.25e-11 m
+BIAS_0136,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0137,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0138,01. Far Cold-Start +/-350m,True,9.54e-12 m
+BIAS_0139,01. Far Cold-Start +/-350m,True,6.51e-12 m
+BIAS_0140,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0141,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0142,01. Far Cold-Start +/-350m,True,1.42e-12 m
+BIAS_0143,01. Far Cold-Start +/-350m,True,6.01e-12 m
+BIAS_0144,01. Far Cold-Start +/-350m,True,8.97e-12 m
+BIAS_0145,01. Far Cold-Start +/-350m,True,6.10e-12 m
+BIAS_0146,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0147,01. Far Cold-Start +/-350m,True,1.39e-12 m
+BIAS_0148,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0149,01. Far Cold-Start +/-350m,True,5.28e-11 m
+BIAS_0150,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0151,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0152,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0153,01. Far Cold-Start +/-350m,True,1.99e-12 m
+BIAS_0154,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0155,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0156,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0157,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0158,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0159,01. Far Cold-Start +/-350m,True,9.78e-13 m
+BIAS_0160,01. Far Cold-Start +/-350m,True,1.98e-11 m
+BIAS_0161,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0162,01. Far Cold-Start +/-350m,True,9.11e-13 m
+BIAS_0163,01. Far Cold-Start +/-350m,True,1.06e-12 m
+BIAS_0164,01. Far Cold-Start +/-350m,True,1.83e-12 m
+BIAS_0165,01. Far Cold-Start +/-350m,True,1.15e-12 m
+BIAS_0166,01. Far Cold-Start +/-350m,True,5.87e-12 m
+BIAS_0167,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0168,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0169,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0170,01. Far Cold-Start +/-350m,True,1.39e-12 m
+BIAS_0171,01. Far Cold-Start +/-350m,True,9.41e-13 m
+BIAS_0172,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0173,01. Far Cold-Start +/-350m,True,7.41e-12 m
+BIAS_0174,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0175,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0176,01. Far Cold-Start +/-350m,True,1.53e-12 m
+BIAS_0177,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0178,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0179,01. Far Cold-Start +/-350m,True,1.55e-12 m
+BIAS_0180,01. Far Cold-Start +/-350m,True,8.08e-12 m
+BIAS_0181,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0182,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0183,01. Far Cold-Start +/-350m,True,3.96e-11 m
+BIAS_0184,01. Far Cold-Start +/-350m,True,1.20e-11 m
+BIAS_0185,01. Far Cold-Start +/-350m,True,1.15e-12 m
+BIAS_0186,01. Far Cold-Start +/-350m,True,1.57e-11 m
+BIAS_0187,01. Far Cold-Start +/-350m,True,2.18e-11 m
+BIAS_0188,01. Far Cold-Start +/-350m,True,2.20e-12 m
+BIAS_0189,01. Far Cold-Start +/-350m,True,1.25e-12 m
+BIAS_0190,01. Far Cold-Start +/-350m,True,1.25e-12 m
+BIAS_0191,01. Far Cold-Start +/-350m,True,1.96e-12 m
+BIAS_0192,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0193,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0194,01. Far Cold-Start +/-350m,True,1.42e-12 m
+BIAS_0195,01. Far Cold-Start +/-350m,True,1.39e-12 m
+BIAS_0196,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0197,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0198,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0199,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0200,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0201,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0202,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0203,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0204,01. Far Cold-Start +/-350m,True,1.68e-11 m
+BIAS_0205,01. Far Cold-Start +/-350m,True,1.68e-12 m
+BIAS_0206,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0207,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0208,01. Far Cold-Start +/-350m,True,4.94e-12 m
+BIAS_0209,01. Far Cold-Start +/-350m,True,9.78e-13 m
+BIAS_0210,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0211,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0212,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0213,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0214,01. Far Cold-Start +/-350m,True,9.92e-13 m
+BIAS_0215,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0216,01. Far Cold-Start +/-350m,True,1.41e-12 m
+BIAS_0217,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0218,01. Far Cold-Start +/-350m,True,8.48e-12 m
+BIAS_0219,01. Far Cold-Start +/-350m,True,1.15e-12 m
+BIAS_0220,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0221,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0222,01. Far Cold-Start +/-350m,True,6.95e-12 m
+BIAS_0223,01. Far Cold-Start +/-350m,True,5.09e-12 m
+BIAS_0224,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0225,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0226,01. Far Cold-Start +/-350m,True,6.85e-12 m
+BIAS_0227,01. Far Cold-Start +/-350m,True,9.78e-13 m
+BIAS_0228,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0229,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0230,01. Far Cold-Start +/-350m,True,1.06e-12 m
+BIAS_0231,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0232,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0233,01. Far Cold-Start +/-350m,True,1.22e-11 m
+BIAS_0234,01. Far Cold-Start +/-350m,True,1.41e-12 m
+BIAS_0235,01. Far Cold-Start +/-350m,True,1.34e-12 m
+BIAS_0236,01. Far Cold-Start +/-350m,True,3.36e-11 m
+BIAS_0237,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0238,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0239,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0240,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0241,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0242,01. Far Cold-Start +/-350m,True,3.30e-12 m
+BIAS_0243,01. Far Cold-Start +/-350m,True,4.24e-11 m
+BIAS_0244,01. Far Cold-Start +/-350m,True,1.63e-11 m
+BIAS_0245,01. Far Cold-Start +/-350m,True,9.46e-13 m
+BIAS_0246,01. Far Cold-Start +/-350m,True,5.15e-12 m
+BIAS_0247,01. Far Cold-Start +/-350m,True,5.64e-12 m
+BIAS_0248,01. Far Cold-Start +/-350m,True,1.06e-12 m
+BIAS_0249,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0250,01. Far Cold-Start +/-350m,True,9.49e-12 m
+BIAS_0251,01. Far Cold-Start +/-350m,True,9.55e-13 m
+BIAS_0252,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0253,01. Far Cold-Start +/-350m,True,3.34e-12 m
+BIAS_0254,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0255,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0256,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0257,01. Far Cold-Start +/-350m,True,6.54e-11 m
+BIAS_0258,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0259,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0260,01. Far Cold-Start +/-350m,True,4.12e-11 m
+BIAS_0261,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0262,01. Far Cold-Start +/-350m,True,9.78e-13 m
+BIAS_0263,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0264,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0265,01. Far Cold-Start +/-350m,True,2.34e-12 m
+BIAS_0266,01. Far Cold-Start +/-350m,True,6.07e-11 m
+BIAS_0267,01. Far Cold-Start +/-350m,True,1.55e-12 m
+BIAS_0268,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0269,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0270,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0271,01. Far Cold-Start +/-350m,True,1.44e-12 m
+BIAS_0272,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0273,01. Far Cold-Start +/-350m,True,3.68e-11 m
+BIAS_0274,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0275,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0276,01. Far Cold-Start +/-350m,True,1.11e-11 m
+BIAS_0277,01. Far Cold-Start +/-350m,True,9.37e-13 m
+BIAS_0278,01. Far Cold-Start +/-350m,True,9.10e-13 m
+BIAS_0279,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0280,01. Far Cold-Start +/-350m,True,1.89e-11 m
+BIAS_0281,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0282,01. Far Cold-Start +/-350m,True,8.88e-13 m
+BIAS_0283,01. Far Cold-Start +/-350m,True,5.52e-12 m
+BIAS_0284,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0285,01. Far Cold-Start +/-350m,True,9.22e-12 m
+BIAS_0286,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0287,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0288,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0289,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0290,01. Far Cold-Start +/-350m,True,6.68e-12 m
+BIAS_0291,01. Far Cold-Start +/-350m,True,1.20e-11 m
+BIAS_0292,01. Far Cold-Start +/-350m,True,1.20e-12 m
+BIAS_0293,01. Far Cold-Start +/-350m,True,1.27e-11 m
+BIAS_0294,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0295,01. Far Cold-Start +/-350m,True,9.17e-13 m
+BIAS_0296,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0297,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0298,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0299,01. Far Cold-Start +/-350m,True,9.93e-12 m
+BIAS_0300,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0301,01. Far Cold-Start +/-350m,True,3.58e-12 m
+BIAS_0302,01. Far Cold-Start +/-350m,True,1.63e-11 m
+BIAS_0303,01. Far Cold-Start +/-350m,True,3.06e-12 m
+BIAS_0304,01. Far Cold-Start +/-350m,True,1.20e-12 m
+BIAS_0305,01. Far Cold-Start +/-350m,True,1.96e-11 m
+BIAS_0306,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0307,01. Far Cold-Start +/-350m,True,7.41e-12 m
+BIAS_0308,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0309,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0310,01. Far Cold-Start +/-350m,True,1.04e-12 m
+BIAS_0311,01. Far Cold-Start +/-350m,True,1.69e-12 m
+BIAS_0312,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0313,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0314,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0315,01. Far Cold-Start +/-350m,True,1.03e-11 m
+BIAS_0316,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0317,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0318,01. Far Cold-Start +/-350m,True,2.15e-11 m
+BIAS_0319,01. Far Cold-Start +/-350m,True,1.79e-11 m
+BIAS_0320,01. Far Cold-Start +/-350m,True,1.92e-11 m
+BIAS_0321,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0322,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0323,01. Far Cold-Start +/-350m,True,3.01e-11 m
+BIAS_0324,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0325,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0326,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0327,01. Far Cold-Start +/-350m,True,2.67e-11 m
+BIAS_0328,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0329,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0330,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0331,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0332,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0333,01. Far Cold-Start +/-350m,True,6.97e-11 m
+BIAS_0334,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0335,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0336,01. Far Cold-Start +/-350m,True,6.15e-12 m
+BIAS_0337,01. Far Cold-Start +/-350m,True,2.68e-11 m
+BIAS_0338,01. Far Cold-Start +/-350m,True,7.14e-12 m
+BIAS_0339,01. Far Cold-Start +/-350m,True,1.55e-12 m
+BIAS_0340,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0341,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0342,01. Far Cold-Start +/-350m,True,2.70e-11 m
+BIAS_0343,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0344,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0345,01. Far Cold-Start +/-350m,True,9.71e-13 m
+BIAS_0346,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0347,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0348,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0349,01. Far Cold-Start +/-350m,True,3.05e-11 m
+BIAS_0350,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0351,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0352,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0353,01. Far Cold-Start +/-350m,True,5.53e-12 m
+BIAS_0354,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0355,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0356,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0357,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0358,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0359,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0360,01. Far Cold-Start +/-350m,True,1.04e-12 m
+BIAS_0361,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0362,01. Far Cold-Start +/-350m,True,2.49e-12 m
+BIAS_0363,01. Far Cold-Start +/-350m,True,5.57e-12 m
+BIAS_0364,01. Far Cold-Start +/-350m,True,2.70e-12 m
+BIAS_0365,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0366,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0367,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0368,01. Far Cold-Start +/-350m,True,1.40e-12 m
+BIAS_0369,01. Far Cold-Start +/-350m,True,9.78e-13 m
+BIAS_0370,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0371,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0372,01. Far Cold-Start +/-350m,True,3.35e-11 m
+BIAS_0373,01. Far Cold-Start +/-350m,True,2.05e-12 m
+BIAS_0374,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0375,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0376,01. Far Cold-Start +/-350m,True,1.48e-12 m
+BIAS_0377,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0378,01. Far Cold-Start +/-350m,True,1.91e-11 m
+BIAS_0379,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0380,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0381,01. Far Cold-Start +/-350m,True,6.09e-11 m
+BIAS_0382,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0383,01. Far Cold-Start +/-350m,True,1.08e-11 m
+BIAS_0384,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0385,01. Far Cold-Start +/-350m,True,3.11e-12 m
+BIAS_0386,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0387,01. Far Cold-Start +/-350m,True,1.41e-12 m
+BIAS_0388,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0389,01. Far Cold-Start +/-350m,True,3.42e-12 m
+BIAS_0390,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0391,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0392,01. Far Cold-Start +/-350m,True,2.19e-12 m
+BIAS_0393,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0394,01. Far Cold-Start +/-350m,True,7.57e-12 m
+BIAS_0395,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0396,01. Far Cold-Start +/-350m,True,3.23e-11 m
+BIAS_0397,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0398,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0399,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0400,01. Far Cold-Start +/-350m,True,1.06e-12 m
+BIAS_0401,01. Far Cold-Start +/-350m,True,8.97e-12 m
+BIAS_0402,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0403,01. Far Cold-Start +/-350m,True,1.10e-12 m
+BIAS_0404,01. Far Cold-Start +/-350m,True,1.88e-12 m
+BIAS_0405,01. Far Cold-Start +/-350m,True,1.25e-12 m
+BIAS_0406,01. Far Cold-Start +/-350m,True,3.36e-12 m
+BIAS_0407,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0408,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0409,01. Far Cold-Start +/-350m,True,7.87e-12 m
+BIAS_0410,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0411,01. Far Cold-Start +/-350m,True,1.34e-11 m
+BIAS_0412,01. Far Cold-Start +/-350m,True,1.75e-11 m
+BIAS_0413,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0414,01. Far Cold-Start +/-350m,True,1.16e-12 m
+BIAS_0415,01. Far Cold-Start +/-350m,True,4.87e-12 m
+BIAS_0416,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0417,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0418,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0419,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0420,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0421,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0422,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0423,01. Far Cold-Start +/-350m,True,1.07e-12 m
+BIAS_0424,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0425,01. Far Cold-Start +/-350m,True,1.04e-12 m
+BIAS_0426,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0427,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0428,01. Far Cold-Start +/-350m,True,2.47e-12 m
+BIAS_0429,01. Far Cold-Start +/-350m,True,1.29e-12 m
+BIAS_0430,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0431,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0432,01. Far Cold-Start +/-350m,True,1.15e-12 m
+BIAS_0433,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0434,01. Far Cold-Start +/-350m,True,9.17e-13 m
+BIAS_0435,01. Far Cold-Start +/-350m,True,9.65e-13 m
+BIAS_0436,01. Far Cold-Start +/-350m,True,1.21e-12 m
+BIAS_0437,01. Far Cold-Start +/-350m,True,2.70e-12 m
+BIAS_0438,01. Far Cold-Start +/-350m,True,3.57e-12 m
+BIAS_0439,01. Far Cold-Start +/-350m,True,3.20e-12 m
+BIAS_0440,01. Far Cold-Start +/-350m,True,9.99e-12 m
+BIAS_0441,01. Far Cold-Start +/-350m,True,1.08e-12 m
+BIAS_0442,01. Far Cold-Start +/-350m,True,4.07e-11 m
+BIAS_0443,01. Far Cold-Start +/-350m,True,9.25e-13 m
+BIAS_0444,01. Far Cold-Start +/-350m,True,9.17e-13 m
+BIAS_0445,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0446,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0447,01. Far Cold-Start +/-350m,True,3.94e-12 m
+BIAS_0448,01. Far Cold-Start +/-350m,True,1.13e-12 m
+BIAS_0449,01. Far Cold-Start +/-350m,True,6.11e-11 m
+BIAS_0450,01. Far Cold-Start +/-350m,True,1.46e-11 m
+BIAS_0451,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0452,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0453,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0454,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0455,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0456,01. Far Cold-Start +/-350m,True,9.17e-13 m
+BIAS_0457,01. Far Cold-Start +/-350m,True,6.85e-12 m
+BIAS_0458,01. Far Cold-Start +/-350m,True,1.74e-12 m
+BIAS_0459,01. Far Cold-Start +/-350m,True,1.35e-11 m
+BIAS_0460,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0461,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0462,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0463,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0464,01. Far Cold-Start +/-350m,True,1.63e-12 m
+BIAS_0465,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0466,01. Far Cold-Start +/-350m,True,1.37e-12 m
+BIAS_0467,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0468,01. Far Cold-Start +/-350m,True,1.30e-12 m
+BIAS_0469,01. Far Cold-Start +/-350m,True,1.04e-12 m
+BIAS_0470,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0471,01. Far Cold-Start +/-350m,True,2.42e-11 m
+BIAS_0472,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0473,01. Far Cold-Start +/-350m,True,1.27e-12 m
+BIAS_0474,01. Far Cold-Start +/-350m,True,3.03e-11 m
+BIAS_0475,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0476,01. Far Cold-Start +/-350m,True,1.05e-12 m
+BIAS_0477,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0478,01. Far Cold-Start +/-350m,True,3.93e-11 m
+BIAS_0479,01. Far Cold-Start +/-350m,True,1.02e-12 m
+BIAS_0480,01. Far Cold-Start +/-350m,True,1.23e-12 m
+BIAS_0481,01. Far Cold-Start +/-350m,True,1.17e-12 m
+BIAS_0482,01. Far Cold-Start +/-350m,True,7.70e-12 m
+BIAS_0483,01. Far Cold-Start +/-350m,True,6.38e-11 m
+BIAS_0484,01. Far Cold-Start +/-350m,True,8.88e-13 m
+BIAS_0485,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0486,01. Far Cold-Start +/-350m,True,2.70e-12 m
+BIAS_0487,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0488,01. Far Cold-Start +/-350m,True,1.14e-12 m
+BIAS_0489,01. Far Cold-Start +/-350m,True,9.46e-13 m
+BIAS_0490,01. Far Cold-Start +/-350m,True,5.08e-11 m
+BIAS_0491,01. Far Cold-Start +/-350m,True,8.88e-13 m
+BIAS_0492,01. Far Cold-Start +/-350m,True,1.19e-12 m
+BIAS_0493,01. Far Cold-Start +/-350m,True,9.11e-13 m
+BIAS_0494,01. Far Cold-Start +/-350m,True,5.37e-11 m
+BIAS_0495,01. Far Cold-Start +/-350m,True,6.66e-11 m
+BIAS_0496,01. Far Cold-Start +/-350m,True,1.33e-12 m
+BIAS_0497,01. Far Cold-Start +/-350m,True,1.03e-12 m
+BIAS_0498,01. Far Cold-Start +/-350m,True,1.12e-12 m
+BIAS_0499,01. Far Cold-Start +/-350m,True,1.22e-12 m
+BIAS_0500,02. Noise + 25% Outliers,True,0.13 m
+BIAS_0501,02. Noise + 25% Outliers,True,0.49 m
+BIAS_0502,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0503,02. Noise + 25% Outliers,True,0.67 m
+BIAS_0504,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0505,02. Noise + 25% Outliers,True,1.08 m
+BIAS_0506,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0507,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0508,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0509,02. Noise + 25% Outliers,True,0.58 m
+BIAS_0510,02. Noise + 25% Outliers,True,0.56 m
+BIAS_0511,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0512,02. Noise + 25% Outliers,True,0.10 m
+BIAS_0513,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0514,02. Noise + 25% Outliers,True,0.99 m
+BIAS_0515,02. Noise + 25% Outliers,True,0.19 m
+BIAS_0516,02. Noise + 25% Outliers,True,0.60 m
+BIAS_0517,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0518,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0519,02. Noise + 25% Outliers,True,0.60 m
+BIAS_0520,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0521,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0522,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0523,02. Noise + 25% Outliers,True,0.79 m
+BIAS_0524,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0525,02. Noise + 25% Outliers,True,1.13 m
+BIAS_0526,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0527,02. Noise + 25% Outliers,True,0.18 m
+BIAS_0528,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0529,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0530,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0531,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0532,02. Noise + 25% Outliers,True,0.41 m
+BIAS_0533,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0534,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0535,02. Noise + 25% Outliers,True,0.04 m
+BIAS_0536,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0537,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0538,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0539,02. Noise + 25% Outliers,True,0.19 m
+BIAS_0540,02. Noise + 25% Outliers,True,0.21 m
+BIAS_0541,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0542,02. Noise + 25% Outliers,True,0.57 m
+BIAS_0543,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0544,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0545,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0546,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0547,02. Noise + 25% Outliers,True,0.70 m
+BIAS_0548,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0549,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0550,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0551,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0552,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0553,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0554,02. Noise + 25% Outliers,True,0.85 m
+BIAS_0555,02. Noise + 25% Outliers,True,0.71 m
+BIAS_0556,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0557,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0558,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0559,02. Noise + 25% Outliers,True,1.47 m
+BIAS_0560,02. Noise + 25% Outliers,True,0.46 m
+BIAS_0561,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0562,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0563,02. Noise + 25% Outliers,True,0.37 m
+BIAS_0564,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0565,02. Noise + 25% Outliers,True,0.48 m
+BIAS_0566,02. Noise + 25% Outliers,True,0.68 m
+BIAS_0567,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0568,02. Noise + 25% Outliers,True,0.41 m
+BIAS_0569,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0570,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0571,02. Noise + 25% Outliers,True,0.88 m
+BIAS_0572,02. Noise + 25% Outliers,True,0.04 m
+BIAS_0573,02. Noise + 25% Outliers,True,0.25 m
+BIAS_0574,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0575,02. Noise + 25% Outliers,True,0.65 m
+BIAS_0576,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0577,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0578,02. Noise + 25% Outliers,True,0.50 m
+BIAS_0579,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0580,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0581,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0582,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0583,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0584,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0585,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0586,02. Noise + 25% Outliers,True,0.75 m
+BIAS_0587,02. Noise + 25% Outliers,True,0.47 m
+BIAS_0588,02. Noise + 25% Outliers,True,0.76 m
+BIAS_0589,02. Noise + 25% Outliers,True,0.76 m
+BIAS_0590,02. Noise + 25% Outliers,True,0.56 m
+BIAS_0591,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0592,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0593,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0594,02. Noise + 25% Outliers,True,0.62 m
+BIAS_0595,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0596,02. Noise + 25% Outliers,True,0.18 m
+BIAS_0597,02. Noise + 25% Outliers,True,0.12 m
+BIAS_0598,02. Noise + 25% Outliers,True,0.72 m
+BIAS_0599,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0600,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0601,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0602,02. Noise + 25% Outliers,True,0.08 m
+BIAS_0603,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0604,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0605,02. Noise + 25% Outliers,True,0.69 m
+BIAS_0606,02. Noise + 25% Outliers,True,0.49 m
+BIAS_0607,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0608,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0609,02. Noise + 25% Outliers,True,0.72 m
+BIAS_0610,02. Noise + 25% Outliers,True,0.47 m
+BIAS_0611,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0612,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0613,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0614,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0615,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0616,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0617,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0618,02. Noise + 25% Outliers,True,0.21 m
+BIAS_0619,02. Noise + 25% Outliers,True,0.49 m
+BIAS_0620,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0621,02. Noise + 25% Outliers,True,0.68 m
+BIAS_0622,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0623,02. Noise + 25% Outliers,True,0.18 m
+BIAS_0624,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0625,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0626,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0627,02. Noise + 25% Outliers,True,0.46 m
+BIAS_0628,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0629,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0630,02. Noise + 25% Outliers,True,0.15 m
+BIAS_0631,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0632,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0633,02. Noise + 25% Outliers,True,0.78 m
+BIAS_0634,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0635,02. Noise + 25% Outliers,True,0.47 m
+BIAS_0636,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0637,02. Noise + 25% Outliers,True,0.86 m
+BIAS_0638,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0639,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0640,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0641,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0642,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0643,02. Noise + 25% Outliers,True,0.41 m
+BIAS_0644,02. Noise + 25% Outliers,True,0.67 m
+BIAS_0645,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0646,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0647,02. Noise + 25% Outliers,True,0.58 m
+BIAS_0648,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0649,02. Noise + 25% Outliers,True,0.54 m
+BIAS_0650,02. Noise + 25% Outliers,True,0.06 m
+BIAS_0651,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0652,02. Noise + 25% Outliers,True,0.57 m
+BIAS_0653,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0654,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0655,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0656,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0657,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0658,02. Noise + 25% Outliers,True,0.64 m
+BIAS_0659,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0660,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0661,02. Noise + 25% Outliers,True,0.25 m
+BIAS_0662,02. Noise + 25% Outliers,True,1.20 m
+BIAS_0663,02. Noise + 25% Outliers,True,0.77 m
+BIAS_0664,02. Noise + 25% Outliers,True,0.99 m
+BIAS_0665,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0666,02. Noise + 25% Outliers,True,0.19 m
+BIAS_0667,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0668,02. Noise + 25% Outliers,True,0.84 m
+BIAS_0669,02. Noise + 25% Outliers,True,0.15 m
+BIAS_0670,02. Noise + 25% Outliers,True,0.59 m
+BIAS_0671,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0672,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0673,02. Noise + 25% Outliers,True,0.25 m
+BIAS_0674,02. Noise + 25% Outliers,True,0.50 m
+BIAS_0675,02. Noise + 25% Outliers,True,0.41 m
+BIAS_0676,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0677,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0678,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0679,02. Noise + 25% Outliers,True,0.53 m
+BIAS_0680,02. Noise + 25% Outliers,True,0.19 m
+BIAS_0681,02. Noise + 25% Outliers,True,0.80 m
+BIAS_0682,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0683,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0684,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0685,02. Noise + 25% Outliers,True,0.63 m
+BIAS_0686,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0687,02. Noise + 25% Outliers,True,0.19 m
+BIAS_0688,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0689,02. Noise + 25% Outliers,True,0.71 m
+BIAS_0690,02. Noise + 25% Outliers,True,0.37 m
+BIAS_0691,02. Noise + 25% Outliers,True,0.56 m
+BIAS_0692,02. Noise + 25% Outliers,True,0.56 m
+BIAS_0693,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0694,02. Noise + 25% Outliers,True,1.06 m
+BIAS_0695,02. Noise + 25% Outliers,True,0.57 m
+BIAS_0696,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0697,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0698,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0699,02. Noise + 25% Outliers,True,0.46 m
+BIAS_0700,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0701,02. Noise + 25% Outliers,True,0.46 m
+BIAS_0702,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0703,02. Noise + 25% Outliers,True,0.21 m
+BIAS_0704,02. Noise + 25% Outliers,True,0.69 m
+BIAS_0705,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0706,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0707,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0708,02. Noise + 25% Outliers,True,0.37 m
+BIAS_0709,02. Noise + 25% Outliers,True,0.78 m
+BIAS_0710,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0711,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0712,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0713,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0714,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0715,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0716,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0717,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0718,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0719,02. Noise + 25% Outliers,True,0.79 m
+BIAS_0720,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0721,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0722,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0723,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0724,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0725,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0726,02. Noise + 25% Outliers,True,0.47 m
+BIAS_0727,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0728,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0729,02. Noise + 25% Outliers,True,1.15 m
+BIAS_0730,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0731,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0732,02. Noise + 25% Outliers,True,0.73 m
+BIAS_0733,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0734,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0735,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0736,02. Noise + 25% Outliers,True,0.57 m
+BIAS_0737,02. Noise + 25% Outliers,True,0.65 m
+BIAS_0738,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0739,02. Noise + 25% Outliers,True,0.60 m
+BIAS_0740,02. Noise + 25% Outliers,True,0.49 m
+BIAS_0741,02. Noise + 25% Outliers,True,1.14 m
+BIAS_0742,02. Noise + 25% Outliers,True,0.69 m
+BIAS_0743,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0744,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0745,02. Noise + 25% Outliers,True,0.67 m
+BIAS_0746,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0747,02. Noise + 25% Outliers,True,0.47 m
+BIAS_0748,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0749,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0750,02. Noise + 25% Outliers,True,0.83 m
+BIAS_0751,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0752,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0753,02. Noise + 25% Outliers,True,0.12 m
+BIAS_0754,02. Noise + 25% Outliers,True,0.68 m
+BIAS_0755,02. Noise + 25% Outliers,True,0.47 m
+BIAS_0756,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0757,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0758,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0759,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0760,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0761,02. Noise + 25% Outliers,True,0.25 m
+BIAS_0762,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0763,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0764,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0765,02. Noise + 25% Outliers,True,0.57 m
+BIAS_0766,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0767,02. Noise + 25% Outliers,True,0.28 m
+BIAS_0768,02. Noise + 25% Outliers,True,0.06 m
+BIAS_0769,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0770,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0771,02. Noise + 25% Outliers,True,0.58 m
+BIAS_0772,02. Noise + 25% Outliers,True,1.00 m
+BIAS_0773,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0774,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0775,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0776,02. Noise + 25% Outliers,True,0.48 m
+BIAS_0777,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0778,02. Noise + 25% Outliers,True,0.21 m
+BIAS_0779,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0780,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0781,02. Noise + 25% Outliers,True,0.66 m
+BIAS_0782,02. Noise + 25% Outliers,True,0.60 m
+BIAS_0783,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0784,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0785,02. Noise + 25% Outliers,True,0.78 m
+BIAS_0786,02. Noise + 25% Outliers,True,0.61 m
+BIAS_0787,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0788,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0789,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0790,02. Noise + 25% Outliers,True,0.08 m
+BIAS_0791,02. Noise + 25% Outliers,True,1.16 m
+BIAS_0792,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0793,02. Noise + 25% Outliers,True,0.67 m
+BIAS_0794,02. Noise + 25% Outliers,True,0.05 m
+BIAS_0795,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0796,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0797,02. Noise + 25% Outliers,True,1.04 m
+BIAS_0798,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0799,02. Noise + 25% Outliers,True,0.12 m
+BIAS_0800,02. Noise + 25% Outliers,True,0.80 m
+BIAS_0801,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0802,02. Noise + 25% Outliers,True,0.54 m
+BIAS_0803,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0804,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0805,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0806,02. Noise + 25% Outliers,True,0.64 m
+BIAS_0807,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0808,02. Noise + 25% Outliers,True,0.64 m
+BIAS_0809,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0810,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0811,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0812,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0813,02. Noise + 25% Outliers,True,0.49 m
+BIAS_0814,02. Noise + 25% Outliers,True,0.69 m
+BIAS_0815,02. Noise + 25% Outliers,True,0.14 m
+BIAS_0816,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0817,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0818,02. Noise + 25% Outliers,True,1.06 m
+BIAS_0819,02. Noise + 25% Outliers,True,0.37 m
+BIAS_0820,02. Noise + 25% Outliers,True,0.54 m
+BIAS_0821,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0822,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0823,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0824,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0825,02. Noise + 25% Outliers,True,0.72 m
+BIAS_0826,02. Noise + 25% Outliers,True,0.47 m
+BIAS_0827,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0828,02. Noise + 25% Outliers,True,0.64 m
+BIAS_0829,02. Noise + 25% Outliers,True,0.11 m
+BIAS_0830,02. Noise + 25% Outliers,True,0.50 m
+BIAS_0831,02. Noise + 25% Outliers,True,0.48 m
+BIAS_0832,02. Noise + 25% Outliers,True,0.61 m
+BIAS_0833,02. Noise + 25% Outliers,True,0.48 m
+BIAS_0834,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0835,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0836,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0837,02. Noise + 25% Outliers,True,0.65 m
+BIAS_0838,02. Noise + 25% Outliers,True,0.90 m
+BIAS_0839,02. Noise + 25% Outliers,True,0.31 m
+BIAS_0840,02. Noise + 25% Outliers,True,0.82 m
+BIAS_0841,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0842,02. Noise + 25% Outliers,True,0.39 m
+BIAS_0843,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0844,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0845,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0846,02. Noise + 25% Outliers,True,0.48 m
+BIAS_0847,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0848,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0849,02. Noise + 25% Outliers,True,0.85 m
+BIAS_0850,02. Noise + 25% Outliers,True,0.58 m
+BIAS_0851,02. Noise + 25% Outliers,True,0.64 m
+BIAS_0852,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0853,02. Noise + 25% Outliers,True,0.25 m
+BIAS_0854,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0855,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0856,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0857,02. Noise + 25% Outliers,True,0.25 m
+BIAS_0858,02. Noise + 25% Outliers,True,0.61 m
+BIAS_0859,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0860,02. Noise + 25% Outliers,True,0.65 m
+BIAS_0861,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0862,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0863,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0864,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0865,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0866,02. Noise + 25% Outliers,True,1.19 m
+BIAS_0867,02. Noise + 25% Outliers,True,0.63 m
+BIAS_0868,02. Noise + 25% Outliers,True,0.25 m
+BIAS_0869,02. Noise + 25% Outliers,True,0.14 m
+BIAS_0870,02. Noise + 25% Outliers,True,0.11 m
+BIAS_0871,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0872,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0873,02. Noise + 25% Outliers,True,0.58 m
+BIAS_0874,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0875,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0876,02. Noise + 25% Outliers,True,0.84 m
+BIAS_0877,02. Noise + 25% Outliers,True,0.18 m
+BIAS_0878,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0879,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0880,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0881,02. Noise + 25% Outliers,True,0.56 m
+BIAS_0882,02. Noise + 25% Outliers,True,0.66 m
+BIAS_0883,02. Noise + 25% Outliers,True,1.00 m
+BIAS_0884,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0885,02. Noise + 25% Outliers,True,0.86 m
+BIAS_0886,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0887,02. Noise + 25% Outliers,True,0.65 m
+BIAS_0888,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0889,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0890,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0891,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0892,02. Noise + 25% Outliers,True,0.37 m
+BIAS_0893,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0894,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0895,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0896,02. Noise + 25% Outliers,True,0.34 m
+BIAS_0897,02. Noise + 25% Outliers,True,0.58 m
+BIAS_0898,02. Noise + 25% Outliers,True,0.14 m
+BIAS_0899,02. Noise + 25% Outliers,True,0.43 m
+BIAS_0900,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0901,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0902,02. Noise + 25% Outliers,True,0.50 m
+BIAS_0903,02. Noise + 25% Outliers,True,0.66 m
+BIAS_0904,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0905,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0906,02. Noise + 25% Outliers,True,0.65 m
+BIAS_0907,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0908,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0909,02. Noise + 25% Outliers,True,0.37 m
+BIAS_0910,02. Noise + 25% Outliers,True,0.61 m
+BIAS_0911,02. Noise + 25% Outliers,True,0.69 m
+BIAS_0912,02. Noise + 25% Outliers,True,0.84 m
+BIAS_0913,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0914,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0915,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0916,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0917,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0918,02. Noise + 25% Outliers,True,0.68 m
+BIAS_0919,02. Noise + 25% Outliers,True,0.15 m
+BIAS_0920,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0921,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0922,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0923,02. Noise + 25% Outliers,True,0.19 m
+BIAS_0924,02. Noise + 25% Outliers,True,0.63 m
+BIAS_0925,02. Noise + 25% Outliers,True,0.11 m
+BIAS_0926,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0927,02. Noise + 25% Outliers,True,0.30 m
+BIAS_0928,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0929,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0930,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0931,02. Noise + 25% Outliers,True,0.18 m
+BIAS_0932,02. Noise + 25% Outliers,True,0.57 m
+BIAS_0933,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0934,02. Noise + 25% Outliers,True,0.54 m
+BIAS_0935,02. Noise + 25% Outliers,True,0.32 m
+BIAS_0936,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0937,02. Noise + 25% Outliers,True,0.27 m
+BIAS_0938,02. Noise + 25% Outliers,True,0.97 m
+BIAS_0939,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0940,02. Noise + 25% Outliers,True,0.41 m
+BIAS_0941,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0942,02. Noise + 25% Outliers,True,0.70 m
+BIAS_0943,02. Noise + 25% Outliers,True,0.20 m
+BIAS_0944,02. Noise + 25% Outliers,True,0.23 m
+BIAS_0945,02. Noise + 25% Outliers,True,0.67 m
+BIAS_0946,02. Noise + 25% Outliers,True,0.71 m
+BIAS_0947,02. Noise + 25% Outliers,True,0.88 m
+BIAS_0948,02. Noise + 25% Outliers,True,0.44 m
+BIAS_0949,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0950,02. Noise + 25% Outliers,True,0.71 m
+BIAS_0951,02. Noise + 25% Outliers,True,0.11 m
+BIAS_0952,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0953,02. Noise + 25% Outliers,True,0.48 m
+BIAS_0954,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0955,02. Noise + 25% Outliers,True,0.24 m
+BIAS_0956,02. Noise + 25% Outliers,True,0.48 m
+BIAS_0957,02. Noise + 25% Outliers,True,0.42 m
+BIAS_0958,02. Noise + 25% Outliers,True,0.53 m
+BIAS_0959,02. Noise + 25% Outliers,True,0.51 m
+BIAS_0960,02. Noise + 25% Outliers,True,0.36 m
+BIAS_0961,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0962,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0963,02. Noise + 25% Outliers,True,0.52 m
+BIAS_0964,02. Noise + 25% Outliers,True,0.16 m
+BIAS_0965,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0966,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0967,02. Noise + 25% Outliers,True,0.45 m
+BIAS_0968,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0969,02. Noise + 25% Outliers,True,1.99 m
+BIAS_0970,02. Noise + 25% Outliers,True,0.65 m
+BIAS_0971,02. Noise + 25% Outliers,True,0.13 m
+BIAS_0972,02. Noise + 25% Outliers,True,0.33 m
+BIAS_0973,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0974,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0975,02. Noise + 25% Outliers,True,0.50 m
+BIAS_0976,02. Noise + 25% Outliers,True,0.71 m
+BIAS_0977,02. Noise + 25% Outliers,True,0.54 m
+BIAS_0978,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0979,02. Noise + 25% Outliers,True,0.17 m
+BIAS_0980,02. Noise + 25% Outliers,True,0.59 m
+BIAS_0981,02. Noise + 25% Outliers,True,0.35 m
+BIAS_0982,02. Noise + 25% Outliers,True,0.71 m
+BIAS_0983,02. Noise + 25% Outliers,True,0.19 m
+BIAS_0984,02. Noise + 25% Outliers,True,0.29 m
+BIAS_0985,02. Noise + 25% Outliers,True,0.60 m
+BIAS_0986,02. Noise + 25% Outliers,True,0.40 m
+BIAS_0987,02. Noise + 25% Outliers,True,0.56 m
+BIAS_0988,02. Noise + 25% Outliers,True,0.41 m
+BIAS_0989,02. Noise + 25% Outliers,True,0.53 m
+BIAS_0990,02. Noise + 25% Outliers,True,0.38 m
+BIAS_0991,02. Noise + 25% Outliers,True,0.61 m
+BIAS_0992,02. Noise + 25% Outliers,True,0.57 m
+BIAS_0993,02. Noise + 25% Outliers,True,0.22 m
+BIAS_0994,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0995,02. Noise + 25% Outliers,True,0.50 m
+BIAS_0996,02. Noise + 25% Outliers,True,0.26 m
+BIAS_0997,02. Noise + 25% Outliers,True,0.09 m
+BIAS_0998,02. Noise + 25% Outliers,True,0.55 m
+BIAS_0999,02. Noise + 25% Outliers,True,0.46 m
+BIAS_1000,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1001,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1002,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1003,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1004,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1005,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1006,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1007,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1008,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1009,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1010,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1011,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1012,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1013,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1014,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1015,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1016,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1017,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1018,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1019,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1020,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1021,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1022,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1023,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1024,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1025,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1026,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1027,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1028,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1029,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1030,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1031,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1032,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1033,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1034,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1035,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1036,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1037,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1038,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1039,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1040,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1041,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1042,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1043,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1044,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1045,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1046,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1047,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1048,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1049,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1050,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1051,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1052,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1053,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1054,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1055,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1056,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1057,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1058,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1059,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1060,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1061,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1062,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1063,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1064,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1065,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1066,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1067,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1068,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1069,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1070,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1071,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1072,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1073,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1074,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1075,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1076,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1077,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1078,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1079,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1080,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1081,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1082,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1083,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1084,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1085,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1086,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1087,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1088,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1089,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1090,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1091,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1092,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1093,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1094,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1095,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1096,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1097,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1098,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1099,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1100,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1101,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1102,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1103,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1104,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1105,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1106,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1107,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1108,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1109,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1110,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1111,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1112,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1113,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1114,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1115,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1116,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1117,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1118,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1119,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1120,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1121,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1122,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1123,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1124,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1125,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1126,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1127,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1128,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1129,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1130,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1131,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1132,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1133,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1134,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1135,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1136,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1137,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1138,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1139,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1140,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1141,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1142,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1143,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1144,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1145,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1146,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1147,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1148,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1149,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1150,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1151,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1152,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1153,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1154,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1155,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1156,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1157,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1158,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1159,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1160,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1161,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1162,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1163,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1164,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1165,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1166,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1167,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1168,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1169,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1170,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1171,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1172,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1173,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1174,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1175,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1176,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1177,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1178,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1179,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1180,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1181,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1182,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1183,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1184,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1185,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1186,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1187,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1188,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1189,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1190,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1191,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1192,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1193,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1194,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1195,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1196,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1197,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1198,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1199,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1200,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1201,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1202,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1203,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1204,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1205,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1206,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1207,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1208,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1209,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1210,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1211,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1212,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1213,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1214,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1215,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1216,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1217,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1218,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1219,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1220,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1221,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1222,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1223,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1224,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1225,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1226,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1227,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1228,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1229,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1230,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1231,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1232,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1233,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1234,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1235,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1236,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1237,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1238,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1239,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1240,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1241,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1242,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1243,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1244,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1245,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1246,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1247,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1248,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1249,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1250,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1251,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1252,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1253,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1254,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1255,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1256,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1257,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1258,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1259,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1260,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1261,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1262,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1263,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1264,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1265,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1266,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1267,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1268,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1269,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1270,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1271,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1272,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1273,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1274,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1275,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1276,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1277,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1278,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1279,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1280,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1281,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1282,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1283,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1284,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1285,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1286,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1287,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1288,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1289,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1290,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1291,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1292,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1293,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1294,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1295,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1296,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1297,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1298,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1299,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1300,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1301,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1302,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1303,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1304,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1305,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1306,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1307,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1308,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1309,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1310,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1311,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1312,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1313,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1314,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1315,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1316,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1317,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1318,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1319,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1320,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1321,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1322,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1323,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1324,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1325,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1326,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1327,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1328,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1329,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1330,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1331,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1332,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1333,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1334,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1335,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1336,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1337,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1338,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1339,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1340,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1341,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1342,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1343,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1344,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1345,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1346,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1347,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1348,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1349,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1350,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1351,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1352,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1353,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1354,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1355,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1356,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1357,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1358,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1359,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1360,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1361,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1362,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1363,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1364,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1365,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1366,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1367,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1368,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1369,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1370,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1371,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1372,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1373,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1374,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1375,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1376,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1377,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1378,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1379,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1380,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1381,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1382,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1383,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1384,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1385,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1386,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1387,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1388,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1389,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1390,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1391,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1392,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1393,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1394,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1395,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1396,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1397,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1398,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1399,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1400,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1401,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1402,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1403,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1404,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1405,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1406,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1407,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1408,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1409,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1410,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1411,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1412,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1413,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1414,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1415,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1416,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1417,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1418,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1419,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1420,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1421,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1422,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1423,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1424,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1425,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1426,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1427,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1428,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1429,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1430,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1431,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1432,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1433,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1434,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1435,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1436,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1437,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1438,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1439,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1440,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1441,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1442,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1443,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1444,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1445,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1446,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1447,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1448,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1449,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1450,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1451,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1452,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1453,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1454,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1455,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1456,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1457,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1458,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1459,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1460,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1461,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1462,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1463,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1464,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1465,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1466,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1467,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1468,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1469,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1470,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1471,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1472,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1473,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1474,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1475,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1476,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1477,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1478,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1479,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1480,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1481,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1482,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1483,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1484,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1485,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1486,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1487,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1488,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1489,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1490,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1491,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1492,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1493,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1494,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1495,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1496,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1497,03. Blind Duel vs SciPy,True,NZF=True|SciPy=True
+BIAS_1498,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1499,03. Blind Duel vs SciPy,True,NZF=True|SciPy=False
+BIAS_1500,04. Negation / No False Pos,True,success=False
+BIAS_1501,04. Negation / No False Pos,True,success=False
+BIAS_1502,04. Negation / No False Pos,True,success=False
+BIAS_1503,04. Negation / No False Pos,True,success=False
+BIAS_1504,04. Negation / No False Pos,True,success=False
+BIAS_1505,04. Negation / No False Pos,True,success=False
+BIAS_1506,04. Negation / No False Pos,True,success=False
+BIAS_1507,04. Negation / No False Pos,True,success=False
+BIAS_1508,04. Negation / No False Pos,True,success=False
+BIAS_1509,04. Negation / No False Pos,True,success=False
+BIAS_1510,04. Negation / No False Pos,True,success=False
+BIAS_1511,04. Negation / No False Pos,True,success=False
+BIAS_1512,04. Negation / No False Pos,True,success=False
+BIAS_1513,04. Negation / No False Pos,True,success=False
+BIAS_1514,04. Negation / No False Pos,True,success=False
+BIAS_1515,04. Negation / No False Pos,True,success=False
+BIAS_1516,04. Negation / No False Pos,True,success=False
+BIAS_1517,04. Negation / No False Pos,True,success=False
+BIAS_1518,04. Negation / No False Pos,True,success=False
+BIAS_1519,04. Negation / No False Pos,True,success=False
+BIAS_1520,04. Negation / No False Pos,True,success=False
+BIAS_1521,04. Negation / No False Pos,True,success=False
+BIAS_1522,04. Negation / No False Pos,True,success=False
+BIAS_1523,04. Negation / No False Pos,True,success=False
+BIAS_1524,04. Negation / No False Pos,True,success=False
+BIAS_1525,04. Negation / No False Pos,True,success=False
+BIAS_1526,04. Negation / No False Pos,True,success=False
+BIAS_1527,04. Negation / No False Pos,True,success=False
+BIAS_1528,04. Negation / No False Pos,True,success=False
+BIAS_1529,04. Negation / No False Pos,True,success=False
+BIAS_1530,04. Negation / No False Pos,True,success=False
+BIAS_1531,04. Negation / No False Pos,True,success=False
+BIAS_1532,04. Negation / No False Pos,True,success=False
+BIAS_1533,04. Negation / No False Pos,True,success=False
+BIAS_1534,04. Negation / No False Pos,True,success=False
+BIAS_1535,04. Negation / No False Pos,True,success=False
+BIAS_1536,04. Negation / No False Pos,True,success=False
+BIAS_1537,04. Negation / No False Pos,True,success=False
+BIAS_1538,04. Negation / No False Pos,True,success=False
+BIAS_1539,04. Negation / No False Pos,True,success=False
+BIAS_1540,04. Negation / No False Pos,True,success=False
+BIAS_1541,04. Negation / No False Pos,True,success=False
+BIAS_1542,04. Negation / No False Pos,True,success=False
+BIAS_1543,04. Negation / No False Pos,True,success=False
+BIAS_1544,04. Negation / No False Pos,True,success=False
+BIAS_1545,04. Negation / No False Pos,True,success=False
+BIAS_1546,04. Negation / No False Pos,True,success=False
+BIAS_1547,04. Negation / No False Pos,True,success=False
+BIAS_1548,04. Negation / No False Pos,True,success=False
+BIAS_1549,04. Negation / No False Pos,True,success=False
+BIAS_1550,04. Negation / No False Pos,True,success=False
+BIAS_1551,04. Negation / No False Pos,True,success=False
+BIAS_1552,04. Negation / No False Pos,True,success=False
+BIAS_1553,04. Negation / No False Pos,True,success=False
+BIAS_1554,04. Negation / No False Pos,True,success=False
+BIAS_1555,04. Negation / No False Pos,True,success=False
+BIAS_1556,04. Negation / No False Pos,True,success=False
+BIAS_1557,04. Negation / No False Pos,True,success=False
+BIAS_1558,04. Negation / No False Pos,True,success=False
+BIAS_1559,04. Negation / No False Pos,True,success=False
+BIAS_1560,04. Negation / No False Pos,True,success=False
+BIAS_1561,04. Negation / No False Pos,True,success=False
+BIAS_1562,04. Negation / No False Pos,True,success=False
+BIAS_1563,04. Negation / No False Pos,True,success=False
+BIAS_1564,04. Negation / No False Pos,True,success=False
+BIAS_1565,04. Negation / No False Pos,True,success=False
+BIAS_1566,04. Negation / No False Pos,True,success=False
+BIAS_1567,04. Negation / No False Pos,True,success=False
+BIAS_1568,04. Negation / No False Pos,True,success=False
+BIAS_1569,04. Negation / No False Pos,True,success=False
+BIAS_1570,04. Negation / No False Pos,True,success=False
+BIAS_1571,04. Negation / No False Pos,True,success=False
+BIAS_1572,04. Negation / No False Pos,True,success=False
+BIAS_1573,04. Negation / No False Pos,True,success=False
+BIAS_1574,04. Negation / No False Pos,True,success=False
+BIAS_1575,04. Negation / No False Pos,True,success=False
+BIAS_1576,04. Negation / No False Pos,True,success=False
+BIAS_1577,04. Negation / No False Pos,True,success=False
+BIAS_1578,04. Negation / No False Pos,True,success=False
+BIAS_1579,04. Negation / No False Pos,True,success=False
+BIAS_1580,04. Negation / No False Pos,True,success=False
+BIAS_1581,04. Negation / No False Pos,True,success=False
+BIAS_1582,04. Negation / No False Pos,True,success=False
+BIAS_1583,04. Negation / No False Pos,True,success=False
+BIAS_1584,04. Negation / No False Pos,True,success=False
+BIAS_1585,04. Negation / No False Pos,True,success=False
+BIAS_1586,04. Negation / No False Pos,True,success=False
+BIAS_1587,04. Negation / No False Pos,True,success=False
+BIAS_1588,04. Negation / No False Pos,True,success=False
+BIAS_1589,04. Negation / No False Pos,True,success=False
+BIAS_1590,04. Negation / No False Pos,True,success=False
+BIAS_1591,04. Negation / No False Pos,True,success=False
+BIAS_1592,04. Negation / No False Pos,True,success=False
+BIAS_1593,04. Negation / No False Pos,True,success=False
+BIAS_1594,04. Negation / No False Pos,True,success=False
+BIAS_1595,04. Negation / No False Pos,True,success=False
+BIAS_1596,04. Negation / No False Pos,True,success=False
+BIAS_1597,04. Negation / No False Pos,True,success=False
+BIAS_1598,04. Negation / No False Pos,True,success=False
+BIAS_1599,04. Negation / No False Pos,True,success=False
+BIAS_1600,04. Negation / No False Pos,True,success=False
+BIAS_1601,04. Negation / No False Pos,True,success=False
+BIAS_1602,04. Negation / No False Pos,True,success=False
+BIAS_1603,04. Negation / No False Pos,True,success=False
+BIAS_1604,04. Negation / No False Pos,True,success=False
+BIAS_1605,04. Negation / No False Pos,True,success=False
+BIAS_1606,04. Negation / No False Pos,True,success=False
+BIAS_1607,04. Negation / No False Pos,True,success=False
+BIAS_1608,04. Negation / No False Pos,True,success=False
+BIAS_1609,04. Negation / No False Pos,True,success=False
+BIAS_1610,04. Negation / No False Pos,True,success=False
+BIAS_1611,04. Negation / No False Pos,True,success=False
+BIAS_1612,04. Negation / No False Pos,True,success=False
+BIAS_1613,04. Negation / No False Pos,True,success=False
+BIAS_1614,04. Negation / No False Pos,True,success=False
+BIAS_1615,04. Negation / No False Pos,True,success=False
+BIAS_1616,04. Negation / No False Pos,True,success=False
+BIAS_1617,04. Negation / No False Pos,True,success=False
+BIAS_1618,04. Negation / No False Pos,True,success=False
+BIAS_1619,04. Negation / No False Pos,True,success=False
+BIAS_1620,04. Negation / No False Pos,True,success=False
+BIAS_1621,04. Negation / No False Pos,True,success=False
+BIAS_1622,04. Negation / No False Pos,True,success=False
+BIAS_1623,04. Negation / No False Pos,True,success=False
+BIAS_1624,04. Negation / No False Pos,True,success=False
+BIAS_1625,04. Negation / No False Pos,True,success=False
+BIAS_1626,04. Negation / No False Pos,True,success=False
+BIAS_1627,04. Negation / No False Pos,True,success=False
+BIAS_1628,04. Negation / No False Pos,True,success=False
+BIAS_1629,04. Negation / No False Pos,True,success=False
+BIAS_1630,04. Negation / No False Pos,True,success=False
+BIAS_1631,04. Negation / No False Pos,True,success=False
+BIAS_1632,04. Negation / No False Pos,True,success=False
+BIAS_1633,04. Negation / No False Pos,True,success=False
+BIAS_1634,04. Negation / No False Pos,True,success=False
+BIAS_1635,04. Negation / No False Pos,True,success=False
+BIAS_1636,04. Negation / No False Pos,True,success=False
+BIAS_1637,04. Negation / No False Pos,True,success=False
+BIAS_1638,04. Negation / No False Pos,True,success=False
+BIAS_1639,04. Negation / No False Pos,True,success=False
+BIAS_1640,04. Negation / No False Pos,True,success=False
+BIAS_1641,04. Negation / No False Pos,True,success=False
+BIAS_1642,04. Negation / No False Pos,True,success=False
+BIAS_1643,04. Negation / No False Pos,True,success=False
+BIAS_1644,04. Negation / No False Pos,True,success=False
+BIAS_1645,04. Negation / No False Pos,True,success=False
+BIAS_1646,04. Negation / No False Pos,True,success=False
+BIAS_1647,04. Negation / No False Pos,True,success=False
+BIAS_1648,04. Negation / No False Pos,True,success=False
+BIAS_1649,04. Negation / No False Pos,True,success=False
+BIAS_1650,04. Negation / No False Pos,True,success=False
+BIAS_1651,04. Negation / No False Pos,True,success=False
+BIAS_1652,04. Negation / No False Pos,True,success=False
+BIAS_1653,04. Negation / No False Pos,True,success=False
+BIAS_1654,04. Negation / No False Pos,True,success=False
+BIAS_1655,04. Negation / No False Pos,True,success=False
+BIAS_1656,04. Negation / No False Pos,True,success=False
+BIAS_1657,04. Negation / No False Pos,True,success=False
+BIAS_1658,04. Negation / No False Pos,True,success=False
+BIAS_1659,04. Negation / No False Pos,True,success=False
+BIAS_1660,04. Negation / No False Pos,True,success=False
+BIAS_1661,04. Negation / No False Pos,True,success=False
+BIAS_1662,04. Negation / No False Pos,True,success=False
+BIAS_1663,04. Negation / No False Pos,True,success=False
+BIAS_1664,04. Negation / No False Pos,True,success=False
+BIAS_1665,04. Negation / No False Pos,True,success=False
+BIAS_1666,04. Negation / No False Pos,True,success=False
+BIAS_1667,04. Negation / No False Pos,True,success=False
+BIAS_1668,04. Negation / No False Pos,True,success=False
+BIAS_1669,04. Negation / No False Pos,True,success=False
+BIAS_1670,04. Negation / No False Pos,True,success=False
+BIAS_1671,04. Negation / No False Pos,True,success=False
+BIAS_1672,04. Negation / No False Pos,True,success=False
+BIAS_1673,04. Negation / No False Pos,True,success=False
+BIAS_1674,04. Negation / No False Pos,True,success=False
+BIAS_1675,04. Negation / No False Pos,True,success=False
+BIAS_1676,04. Negation / No False Pos,True,success=False
+BIAS_1677,04. Negation / No False Pos,True,success=False
+BIAS_1678,04. Negation / No False Pos,True,success=False
+BIAS_1679,04. Negation / No False Pos,True,success=False
+BIAS_1680,04. Negation / No False Pos,True,success=False
+BIAS_1681,04. Negation / No False Pos,True,success=False
+BIAS_1682,04. Negation / No False Pos,True,success=False
+BIAS_1683,04. Negation / No False Pos,True,success=False
+BIAS_1684,04. Negation / No False Pos,True,success=False
+BIAS_1685,04. Negation / No False Pos,True,success=False
+BIAS_1686,04. Negation / No False Pos,True,success=False
+BIAS_1687,04. Negation / No False Pos,True,success=False
+BIAS_1688,04. Negation / No False Pos,True,success=False
+BIAS_1689,04. Negation / No False Pos,True,success=False
+BIAS_1690,04. Negation / No False Pos,True,success=False
+BIAS_1691,04. Negation / No False Pos,True,success=False
+BIAS_1692,04. Negation / No False Pos,True,success=False
+BIAS_1693,04. Negation / No False Pos,True,success=False
+BIAS_1694,04. Negation / No False Pos,True,success=False
+BIAS_1695,04. Negation / No False Pos,True,success=False
+BIAS_1696,04. Negation / No False Pos,True,success=False
+BIAS_1697,04. Negation / No False Pos,True,success=False
+BIAS_1698,04. Negation / No False Pos,True,success=False
+BIAS_1699,04. Negation / No False Pos,True,success=False
+BIAS_1700,04. Negation / No False Pos,True,success=False
+BIAS_1701,04. Negation / No False Pos,True,success=False
+BIAS_1702,04. Negation / No False Pos,True,success=False
+BIAS_1703,04. Negation / No False Pos,True,success=False
+BIAS_1704,04. Negation / No False Pos,True,success=False
+BIAS_1705,04. Negation / No False Pos,True,success=False
+BIAS_1706,04. Negation / No False Pos,True,success=False
+BIAS_1707,04. Negation / No False Pos,True,success=False
+BIAS_1708,04. Negation / No False Pos,True,success=False
+BIAS_1709,04. Negation / No False Pos,True,success=False
+BIAS_1710,04. Negation / No False Pos,True,success=False
+BIAS_1711,04. Negation / No False Pos,True,success=False
+BIAS_1712,04. Negation / No False Pos,True,success=False
+BIAS_1713,04. Negation / No False Pos,True,success=False
+BIAS_1714,04. Negation / No False Pos,True,success=False
+BIAS_1715,04. Negation / No False Pos,True,success=False
+BIAS_1716,04. Negation / No False Pos,True,success=False
+BIAS_1717,04. Negation / No False Pos,True,success=False
+BIAS_1718,04. Negation / No False Pos,True,success=False
+BIAS_1719,04. Negation / No False Pos,True,success=False
+BIAS_1720,04. Negation / No False Pos,True,success=False
+BIAS_1721,04. Negation / No False Pos,True,success=False
+BIAS_1722,04. Negation / No False Pos,True,success=False
+BIAS_1723,04. Negation / No False Pos,True,success=False
+BIAS_1724,04. Negation / No False Pos,True,success=False
+BIAS_1725,04. Negation / No False Pos,True,success=False
+BIAS_1726,04. Negation / No False Pos,True,success=False
+BIAS_1727,04. Negation / No False Pos,True,success=False
+BIAS_1728,04. Negation / No False Pos,True,success=False
+BIAS_1729,04. Negation / No False Pos,True,success=False
+BIAS_1730,04. Negation / No False Pos,True,success=False
+BIAS_1731,04. Negation / No False Pos,True,success=False
+BIAS_1732,04. Negation / No False Pos,True,success=False
+BIAS_1733,04. Negation / No False Pos,True,success=False
+BIAS_1734,04. Negation / No False Pos,True,success=False
+BIAS_1735,04. Negation / No False Pos,True,success=False
+BIAS_1736,04. Negation / No False Pos,True,success=False
+BIAS_1737,04. Negation / No False Pos,True,success=False
+BIAS_1738,04. Negation / No False Pos,True,success=False
+BIAS_1739,04. Negation / No False Pos,True,success=False
+BIAS_1740,04. Negation / No False Pos,True,success=False
+BIAS_1741,04. Negation / No False Pos,True,success=False
+BIAS_1742,04. Negation / No False Pos,True,success=False
+BIAS_1743,04. Negation / No False Pos,True,success=False
+BIAS_1744,04. Negation / No False Pos,True,success=False
+BIAS_1745,04. Negation / No False Pos,True,success=False
+BIAS_1746,04. Negation / No False Pos,True,success=False
+BIAS_1747,04. Negation / No False Pos,True,success=False
+BIAS_1748,04. Negation / No False Pos,True,success=False
+BIAS_1749,04. Negation / No False Pos,True,success=False
+BIAS_1750,04. Negation / No False Pos,True,success=False
+BIAS_1751,04. Negation / No False Pos,True,success=False
+BIAS_1752,04. Negation / No False Pos,True,success=False
+BIAS_1753,04. Negation / No False Pos,True,success=False
+BIAS_1754,04. Negation / No False Pos,True,success=False
+BIAS_1755,04. Negation / No False Pos,True,success=False
+BIAS_1756,04. Negation / No False Pos,True,success=False
+BIAS_1757,04. Negation / No False Pos,True,success=False
+BIAS_1758,04. Negation / No False Pos,True,success=False
+BIAS_1759,04. Negation / No False Pos,True,success=False
+BIAS_1760,04. Negation / No False Pos,True,success=False
+BIAS_1761,04. Negation / No False Pos,True,success=False
+BIAS_1762,04. Negation / No False Pos,True,success=False
+BIAS_1763,04. Negation / No False Pos,True,success=False
+BIAS_1764,04. Negation / No False Pos,True,success=False
+BIAS_1765,04. Negation / No False Pos,True,success=False
+BIAS_1766,04. Negation / No False Pos,True,success=False
+BIAS_1767,04. Negation / No False Pos,True,success=False
+BIAS_1768,04. Negation / No False Pos,True,success=False
+BIAS_1769,04. Negation / No False Pos,True,success=False
+BIAS_1770,04. Negation / No False Pos,True,success=False
+BIAS_1771,04. Negation / No False Pos,True,success=False
+BIAS_1772,04. Negation / No False Pos,True,success=False
+BIAS_1773,04. Negation / No False Pos,True,success=False
+BIAS_1774,04. Negation / No False Pos,True,success=False
+BIAS_1775,04. Negation / No False Pos,True,success=False
+BIAS_1776,04. Negation / No False Pos,True,success=False
+BIAS_1777,04. Negation / No False Pos,True,success=False
+BIAS_1778,04. Negation / No False Pos,True,success=False
+BIAS_1779,04. Negation / No False Pos,True,success=False
+BIAS_1780,04. Negation / No False Pos,True,success=False
+BIAS_1781,04. Negation / No False Pos,True,success=False
+BIAS_1782,04. Negation / No False Pos,True,success=False
+BIAS_1783,04. Negation / No False Pos,True,success=False
+BIAS_1784,04. Negation / No False Pos,True,success=False
+BIAS_1785,04. Negation / No False Pos,True,success=False
+BIAS_1786,04. Negation / No False Pos,True,success=False
+BIAS_1787,04. Negation / No False Pos,True,success=False
+BIAS_1788,04. Negation / No False Pos,True,success=False
+BIAS_1789,04. Negation / No False Pos,True,success=False
+BIAS_1790,04. Negation / No False Pos,True,success=False
+BIAS_1791,04. Negation / No False Pos,True,success=False
+BIAS_1792,04. Negation / No False Pos,True,success=False
+BIAS_1793,04. Negation / No False Pos,True,success=False
+BIAS_1794,04. Negation / No False Pos,True,success=False
+BIAS_1795,04. Negation / No False Pos,True,success=False
+BIAS_1796,04. Negation / No False Pos,True,success=False
+BIAS_1797,04. Negation / No False Pos,True,success=False
+BIAS_1798,04. Negation / No False Pos,True,success=False
+BIAS_1799,04. Negation / No False Pos,True,success=False
+BIAS_1800,04. Negation / No False Pos,True,success=False
+BIAS_1801,04. Negation / No False Pos,True,success=False
+BIAS_1802,04. Negation / No False Pos,True,success=False
+BIAS_1803,04. Negation / No False Pos,True,success=False
+BIAS_1804,04. Negation / No False Pos,True,success=False
+BIAS_1805,04. Negation / No False Pos,True,success=False
+BIAS_1806,04. Negation / No False Pos,True,success=False
+BIAS_1807,04. Negation / No False Pos,True,success=False
+BIAS_1808,04. Negation / No False Pos,True,success=False
+BIAS_1809,04. Negation / No False Pos,True,success=False
+BIAS_1810,04. Negation / No False Pos,True,success=False
+BIAS_1811,04. Negation / No False Pos,True,success=False
+BIAS_1812,04. Negation / No False Pos,True,success=False
+BIAS_1813,04. Negation / No False Pos,True,success=False
+BIAS_1814,04. Negation / No False Pos,True,success=False
+BIAS_1815,04. Negation / No False Pos,True,success=False
+BIAS_1816,04. Negation / No False Pos,True,success=False
+BIAS_1817,04. Negation / No False Pos,True,success=False
+BIAS_1818,04. Negation / No False Pos,True,success=False
+BIAS_1819,04. Negation / No False Pos,True,success=False
+BIAS_1820,04. Negation / No False Pos,True,success=False
+BIAS_1821,04. Negation / No False Pos,True,success=False
+BIAS_1822,04. Negation / No False Pos,True,success=False
+BIAS_1823,04. Negation / No False Pos,True,success=False
+BIAS_1824,04. Negation / No False Pos,True,success=False
+BIAS_1825,04. Negation / No False Pos,True,success=False
+BIAS_1826,04. Negation / No False Pos,True,success=False
+BIAS_1827,04. Negation / No False Pos,True,success=False
+BIAS_1828,04. Negation / No False Pos,True,success=False
+BIAS_1829,04. Negation / No False Pos,True,success=False
+BIAS_1830,04. Negation / No False Pos,True,success=False
+BIAS_1831,04. Negation / No False Pos,True,success=False
+BIAS_1832,04. Negation / No False Pos,True,success=False
+BIAS_1833,04. Negation / No False Pos,True,success=False
+BIAS_1834,04. Negation / No False Pos,True,success=False
+BIAS_1835,04. Negation / No False Pos,True,success=False
+BIAS_1836,04. Negation / No False Pos,True,success=False
+BIAS_1837,04. Negation / No False Pos,True,success=False
+BIAS_1838,04. Negation / No False Pos,True,success=False
+BIAS_1839,04. Negation / No False Pos,True,success=False
+BIAS_1840,04. Negation / No False Pos,True,success=False
+BIAS_1841,04. Negation / No False Pos,True,success=False
+BIAS_1842,04. Negation / No False Pos,True,success=False
+BIAS_1843,04. Negation / No False Pos,True,success=False
+BIAS_1844,04. Negation / No False Pos,True,success=False
+BIAS_1845,04. Negation / No False Pos,True,success=False
+BIAS_1846,04. Negation / No False Pos,True,success=False
+BIAS_1847,04. Negation / No False Pos,True,success=False
+BIAS_1848,04. Negation / No False Pos,True,success=False
+BIAS_1849,04. Negation / No False Pos,True,success=False
+BIAS_1850,04. Negation / No False Pos,True,success=False
+BIAS_1851,04. Negation / No False Pos,True,success=False
+BIAS_1852,04. Negation / No False Pos,True,success=False
+BIAS_1853,04. Negation / No False Pos,True,success=False
+BIAS_1854,04. Negation / No False Pos,True,success=False
+BIAS_1855,04. Negation / No False Pos,True,success=False
+BIAS_1856,04. Negation / No False Pos,True,success=False
+BIAS_1857,04. Negation / No False Pos,True,success=False
+BIAS_1858,04. Negation / No False Pos,True,success=False
+BIAS_1859,04. Negation / No False Pos,True,success=False
+BIAS_1860,04. Negation / No False Pos,True,success=False
+BIAS_1861,04. Negation / No False Pos,True,success=False
+BIAS_1862,04. Negation / No False Pos,True,success=False
+BIAS_1863,04. Negation / No False Pos,True,success=False
+BIAS_1864,04. Negation / No False Pos,True,success=False
+BIAS_1865,04. Negation / No False Pos,True,success=False
+BIAS_1866,04. Negation / No False Pos,True,success=False
+BIAS_1867,04. Negation / No False Pos,True,success=False
+BIAS_1868,04. Negation / No False Pos,True,success=False
+BIAS_1869,04. Negation / No False Pos,True,success=False
+BIAS_1870,04. Negation / No False Pos,True,success=False
+BIAS_1871,04. Negation / No False Pos,True,success=False
+BIAS_1872,04. Negation / No False Pos,True,success=False
+BIAS_1873,04. Negation / No False Pos,True,success=False
+BIAS_1874,04. Negation / No False Pos,True,success=False
+BIAS_1875,04. Negation / No False Pos,True,success=False
+BIAS_1876,04. Negation / No False Pos,True,success=False
+BIAS_1877,04. Negation / No False Pos,True,success=False
+BIAS_1878,04. Negation / No False Pos,True,success=False
+BIAS_1879,04. Negation / No False Pos,True,success=False
+BIAS_1880,04. Negation / No False Pos,True,success=False
+BIAS_1881,04. Negation / No False Pos,True,success=False
+BIAS_1882,04. Negation / No False Pos,True,success=False
+BIAS_1883,04. Negation / No False Pos,True,success=False
+BIAS_1884,04. Negation / No False Pos,True,success=False
+BIAS_1885,04. Negation / No False Pos,True,success=False
+BIAS_1886,04. Negation / No False Pos,True,success=False
+BIAS_1887,04. Negation / No False Pos,True,success=False
+BIAS_1888,04. Negation / No False Pos,True,success=False
+BIAS_1889,04. Negation / No False Pos,True,success=False
+BIAS_1890,04. Negation / No False Pos,True,success=False
+BIAS_1891,04. Negation / No False Pos,True,success=False
+BIAS_1892,04. Negation / No False Pos,True,success=False
+BIAS_1893,04. Negation / No False Pos,True,success=False
+BIAS_1894,04. Negation / No False Pos,True,success=False
+BIAS_1895,04. Negation / No False Pos,True,success=False
+BIAS_1896,04. Negation / No False Pos,True,success=False
+BIAS_1897,04. Negation / No False Pos,True,success=False
+BIAS_1898,04. Negation / No False Pos,True,success=False
+BIAS_1899,04. Negation / No False Pos,True,success=False
+BIAS_1900,04. Negation / No False Pos,True,success=False
+BIAS_1901,04. Negation / No False Pos,True,success=False
+BIAS_1902,04. Negation / No False Pos,True,success=False
+BIAS_1903,04. Negation / No False Pos,True,success=False
+BIAS_1904,04. Negation / No False Pos,True,success=False
+BIAS_1905,04. Negation / No False Pos,True,success=False
+BIAS_1906,04. Negation / No False Pos,True,success=False
+BIAS_1907,04. Negation / No False Pos,True,success=False
+BIAS_1908,04. Negation / No False Pos,True,success=False
+BIAS_1909,04. Negation / No False Pos,True,success=False
+BIAS_1910,04. Negation / No False Pos,True,success=False
+BIAS_1911,04. Negation / No False Pos,True,success=False
+BIAS_1912,04. Negation / No False Pos,True,success=False
+BIAS_1913,04. Negation / No False Pos,True,success=False
+BIAS_1914,04. Negation / No False Pos,True,success=False
+BIAS_1915,04. Negation / No False Pos,True,success=False
+BIAS_1916,04. Negation / No False Pos,True,success=False
+BIAS_1917,04. Negation / No False Pos,True,success=False
+BIAS_1918,04. Negation / No False Pos,True,success=False
+BIAS_1919,04. Negation / No False Pos,True,success=False
+BIAS_1920,04. Negation / No False Pos,True,success=False
+BIAS_1921,04. Negation / No False Pos,True,success=False
+BIAS_1922,04. Negation / No False Pos,True,success=False
+BIAS_1923,04. Negation / No False Pos,True,success=False
+BIAS_1924,04. Negation / No False Pos,True,success=False
+BIAS_1925,04. Negation / No False Pos,True,success=False
+BIAS_1926,04. Negation / No False Pos,True,success=False
+BIAS_1927,04. Negation / No False Pos,True,success=False
+BIAS_1928,04. Negation / No False Pos,True,success=False
+BIAS_1929,04. Negation / No False Pos,True,success=False
+BIAS_1930,04. Negation / No False Pos,True,success=False
+BIAS_1931,04. Negation / No False Pos,True,success=False
+BIAS_1932,04. Negation / No False Pos,True,success=False
+BIAS_1933,04. Negation / No False Pos,True,success=False
+BIAS_1934,04. Negation / No False Pos,True,success=False
+BIAS_1935,04. Negation / No False Pos,True,success=False
+BIAS_1936,04. Negation / No False Pos,True,success=False
+BIAS_1937,04. Negation / No False Pos,True,success=False
+BIAS_1938,04. Negation / No False Pos,True,success=False
+BIAS_1939,04. Negation / No False Pos,True,success=False
+BIAS_1940,04. Negation / No False Pos,True,success=False
+BIAS_1941,04. Negation / No False Pos,True,success=False
+BIAS_1942,04. Negation / No False Pos,True,success=False
+BIAS_1943,04. Negation / No False Pos,True,success=False
+BIAS_1944,04. Negation / No False Pos,True,success=False
+BIAS_1945,04. Negation / No False Pos,True,success=False
+BIAS_1946,04. Negation / No False Pos,True,success=False
+BIAS_1947,04. Negation / No False Pos,True,success=False
+BIAS_1948,04. Negation / No False Pos,True,success=False
+BIAS_1949,04. Negation / No False Pos,True,success=False
+BIAS_1950,04. Negation / No False Pos,True,success=False
+BIAS_1951,04. Negation / No False Pos,True,success=False
+BIAS_1952,04. Negation / No False Pos,True,success=False
+BIAS_1953,04. Negation / No False Pos,True,success=False
+BIAS_1954,04. Negation / No False Pos,True,success=False
+BIAS_1955,04. Negation / No False Pos,True,success=False
+BIAS_1956,04. Negation / No False Pos,True,success=False
+BIAS_1957,04. Negation / No False Pos,True,success=False
+BIAS_1958,04. Negation / No False Pos,True,success=False
+BIAS_1959,04. Negation / No False Pos,True,success=False
+BIAS_1960,04. Negation / No False Pos,True,success=False
+BIAS_1961,04. Negation / No False Pos,True,success=False
+BIAS_1962,04. Negation / No False Pos,True,success=False
+BIAS_1963,04. Negation / No False Pos,True,success=False
+BIAS_1964,04. Negation / No False Pos,True,success=False
+BIAS_1965,04. Negation / No False Pos,True,success=False
+BIAS_1966,04. Negation / No False Pos,True,success=False
+BIAS_1967,04. Negation / No False Pos,True,success=False
+BIAS_1968,04. Negation / No False Pos,True,success=False
+BIAS_1969,04. Negation / No False Pos,True,success=False
+BIAS_1970,04. Negation / No False Pos,True,success=False
+BIAS_1971,04. Negation / No False Pos,True,success=False
+BIAS_1972,04. Negation / No False Pos,True,success=False
+BIAS_1973,04. Negation / No False Pos,True,success=False
+BIAS_1974,04. Negation / No False Pos,True,success=False
+BIAS_1975,04. Negation / No False Pos,True,success=False
+BIAS_1976,04. Negation / No False Pos,True,success=False
+BIAS_1977,04. Negation / No False Pos,True,success=False
+BIAS_1978,04. Negation / No False Pos,True,success=False
+BIAS_1979,04. Negation / No False Pos,True,success=False
+BIAS_1980,04. Negation / No False Pos,True,success=False
+BIAS_1981,04. Negation / No False Pos,True,success=False
+BIAS_1982,04. Negation / No False Pos,True,success=False
+BIAS_1983,04. Negation / No False Pos,True,success=False
+BIAS_1984,04. Negation / No False Pos,True,success=False
+BIAS_1985,04. Negation / No False Pos,True,success=False
+BIAS_1986,04. Negation / No False Pos,True,success=False
+BIAS_1987,04. Negation / No False Pos,True,success=False
+BIAS_1988,04. Negation / No False Pos,True,success=False
+BIAS_1989,04. Negation / No False Pos,True,success=False
+BIAS_1990,04. Negation / No False Pos,True,success=False
+BIAS_1991,04. Negation / No False Pos,True,success=False
+BIAS_1992,04. Negation / No False Pos,True,success=False
+BIAS_1993,04. Negation / No False Pos,True,success=False
+BIAS_1994,04. Negation / No False Pos,True,success=False
+BIAS_1995,04. Negation / No False Pos,True,success=False
+BIAS_1996,04. Negation / No False Pos,True,success=False
+BIAS_1997,04. Negation / No False Pos,True,success=False
+BIAS_1998,04. Negation / No False Pos,True,success=False
+BIAS_1999,04. Negation / No False Pos,True,success=False

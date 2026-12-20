@@ -1294,3 +1294,165 @@ def solve_hdr_night_vision_cpp(y_pix, a_gain=4095.0, b_sens=0.05, c_sat=0.18):
     lum = ctypes.c_double(0.0)
     lib.nzf_hdr_night_vision_cpp(float(y_pix), float(a_gain), float(b_sens), float(c_sat), ctypes.byref(lum))
     return float(lum.value)
+
+# Extension v52.0 : Lithographie EUV, Controle Quantique Qubit, Silicon Photonics & Virtual Power Plant (C++ -O3)
+_CPP_V52_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Lithographie EUV & Correction d'Effet de Proximite Optique (OPC Mask Inversion) C++ -O3
+int nzf_euv_litho_opc_cpp(const double* I_target, const double* blur_k, int n_pix,
+                          double* mask_out, int max_iter) {
+    double m[64];
+    for (int i = 0; i < n_pix; ++i) m[i] = std::sqrt(std::fmax(I_target[i], 0.01));
+
+    for (int it = 0; it < max_iter; ++it) {
+        double max_e = 0.0;
+        for (int i = 0; i < n_pix; ++i) {
+            double ml = (i > 0) ? m[i-1] : m[i];
+            double mr = (i < n_pix - 1) ? m[i+1] : m[i];
+            double amp = (1.0 - 2.0*blur_k[0])*m[i] + blur_k[0]*(ml + mr);
+            double I_pred = amp * amp;
+            double r = I_pred - I_target[i];
+            if (std::fabs(r) > max_e) max_e = std::fabs(r);
+            double dI_dm = 2.0 * amp * (1.0 - 2.0*blur_k[0]);
+            m[i] -= r / (dI_dm + 1e-12);
+            if (m[i] < 0.01) m[i] = 0.01;
+        }
+        if (max_e < 1e-11) break;
+    }
+    for (int i = 0; i < n_pix; ++i) mask_out[i] = m[i];
+    return 1;
+}
+
+// 2. Controle Quantique Qubit : Compensation Kerr & AC Stark Shift Non Lineaire (C++ -O3)
+int nzf_quantum_qubit_pulse_cpp(double target_phase, double kerr_chi, double anharm_alpha,
+                                double* amp_freq_out, int max_iter) {
+    double om = 0.5, dw = 0.05;
+    for (int it = 0; it < max_iter; ++it) {
+        double n_phot = om * om / (1.0 + dw * dw);
+        double f1 = om * (1.0 + kerr_chi * n_phot) - target_phase;
+        double f2 = dw + anharm_alpha * n_phot - 0.25 * target_phase;
+        if (std::hypot(f1, f2) < 1e-12) break;
+        double dn_dom = 2.0 * om / (1.0 + dw * dw);
+        double dn_ddw = -2.0 * om * om * dw / ((1.0 + dw * dw) * (1.0 + dw * dw));
+        double J00 = 1.0 + kerr_chi * n_phot + om * kerr_chi * dn_dom;
+        double J01 = om * kerr_chi * dn_ddw;
+        double J10 = anharm_alpha * dn_dom;
+        double J11 = 1.0 + anharm_alpha * dn_ddw;
+        double det = J00 * J11 - J01 * J10;
+        if (std::fabs(det) < 1e-16) break;
+        om -= ( J11 * f1 - J01 * f2) / det;
+        dw -= (-J10 * f1 + J00 * f2) / det;
+    }
+    amp_freq_out[0] = om;
+    amp_freq_out[1] = dw;
+    return 1;
+}
+
+// 3. Silicon Photonics 1.6T Optical Ring Resonator Thermal Locking (Bistabilite Kerr) C++ -O3
+int nzf_silicon_photonics_lock_cpp(double P_in, double th_kerr, double target_drop,
+                                   double* heater_v_out, int max_iter) {
+    double V = th_kerr * target_drop;
+    for (int it = 0; it < max_iter; ++it) {
+        double detun = V - th_kerr * target_drop;
+        double f = P_in / (1.0 + detun * detun) - target_drop;
+        if (std::fabs(f) < 1e-12) break;
+        double df = -2.0 * P_in * detun / ((1.0 + detun * detun) * (1.0 + detun * detun));
+        if (std::fabs(df) < 1e-14) { V += 0.1; continue; }
+        V -= f / df;
+    }
+    *heater_v_out = V;
+    return 1;
+}
+
+// 4. Virtual Power Plant & Stockage Batteries Multi-Sites KKT (16 Batteries) C++ -O3
+int nzf_vpp_battery_kkt_cpp(const double* r_int, const double* e_ocv, const double* p_lim,
+                            double p_grid_req, int n_bat, double* p_bat_out) {
+    double lo = -500.0, hi = 500.0, lam = 0.0;
+    for (int it = 0; it < 60; ++it) {
+        double sp = 0.0;
+        for (int i = 0; i < n_bat; ++i) {
+            double pi = (lam - e_ocv[i]) / (2.0 * r_int[i]);
+            if (pi < -p_lim[i]) pi = -p_lim[i];
+            if (pi >  p_lim[i]) pi =  p_lim[i];
+            sp += pi;
+        }
+        double err = sp - p_grid_req;
+        if (std::fabs(err) < 1e-11 || (hi - lo) < 1e-12) break;
+        if (err < 0.0) lo = lam; else hi = lam;
+        lam = 0.5 * (lo + hi);
+    }
+    for (int i = 0; i < n_bat; ++i) {
+        double pi = (lam - e_ocv[i]) / (2.0 * r_int[i]);
+        if (pi < -p_lim[i]) pi = -p_lim[i];
+        if (pi >  p_lim[i]) pi =  p_lim[i];
+        p_bat_out[i] = pi;
+    }
+    return 1;
+}
+
+}
+"""
+
+_LIB_V52 = None
+
+def _get_v52_lib():
+    global _LIB_V52
+    if _LIB_V52 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_v52.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_v52.cpp")
+        with open(cpp_path, "w", encoding="utf-8") as f:
+            f.write(_CPP_V52_SRC)
+        subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_euv_litho_opc_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_euv_litho_opc_cpp.restype = ctypes.c_int
+        lib.nzf_quantum_qubit_pulse_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_quantum_qubit_pulse_cpp.restype = ctypes.c_int
+        lib.nzf_silicon_photonics_lock_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double), ctypes.c_int
+        ]
+        lib.nzf_silicon_photonics_lock_cpp.restype = ctypes.c_int
+        lib.nzf_vpp_battery_kkt_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_double, ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64)
+        ]
+        lib.nzf_vpp_battery_kkt_cpp.restype = ctypes.c_int
+        _LIB_V52 = lib
+    return _LIB_V52
+
+def solve_euv_litho_opc_cpp(I_target, blur_val=0.12):
+    lib = _get_v52_lib()
+    out = np.zeros(len(I_target), dtype=np.float64)
+    bk = np.array([float(blur_val)], dtype=np.float64)
+    lib.nzf_euv_litho_opc_cpp(np.ascontiguousarray(I_target, dtype=np.float64), bk, int(len(I_target)), out, 40)
+    return out
+
+def solve_quantum_qubit_pulse_cpp(target_phase, kerr_chi=0.35, anharm_alpha=-0.22):
+    lib = _get_v52_lib()
+    out = np.zeros(2, dtype=np.float64)
+    lib.nzf_quantum_qubit_pulse_cpp(float(target_phase), float(kerr_chi), float(anharm_alpha), out, 35)
+    return out
+
+def solve_silicon_photonics_lock_cpp(P_in, th_kerr, target_drop):
+    lib = _get_v52_lib()
+    hv = ctypes.c_double(0.0)
+    lib.nzf_silicon_photonics_lock_cpp(float(P_in), float(th_kerr), float(target_drop), ctypes.byref(hv), 35)
+    return float(hv.value)
+
+def solve_vpp_battery_kkt_cpp(r_int, e_ocv, p_lim, p_grid_req):
+    lib = _get_v52_lib()
+    out = np.zeros(len(r_int), dtype=np.float64)
+    lib.nzf_vpp_battery_kkt_cpp(
+        np.ascontiguousarray(r_int, dtype=np.float64), np.ascontiguousarray(e_ocv, dtype=np.float64),
+        np.ascontiguousarray(p_lim, dtype=np.float64), float(p_grid_req), int(len(r_int)), out
+    )
+    return out
