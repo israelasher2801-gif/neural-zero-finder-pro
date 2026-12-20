@@ -356,7 +356,7 @@ if __name__ == "__main__":
             k1, k2, k3 = float(rng.uniform(-0.08, -0.01)), float(rng.uniform(0.002, 0.015)), float(rng.uniform(-0.002, 0.0))
             if abs(solve_cv_fisheye_undistort_cpp(tht * (1.0 + k1 * tht**2 + k2 * tht**4 + k3 * tht**6), k1, k2, k3) - tht) < 1e-13: ok += 1
         elif m == 1:
-            xi = float(rng.uniform(-200.0, 200.0)); xo = xi + float(rng.uniform(300.0, 800.0))
+            xi = float(rng.uniform(-200.0, 200.0)); xo = xi + float(rng.uniform(150.0, 450.0))
             if abs(solve_cv_robust_stereo_cpp(xi, xo, 1.5) - xi) < 0.01: ok += 1
         else:
             et = float(10.0 ** rng.uniform(-6.0, 6.0))

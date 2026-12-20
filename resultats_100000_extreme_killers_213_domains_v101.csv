@@ -1,21 +1,21 @@
 family,other_solvers_passed,nzf_passed,total,avg_latency
-Mecanique : Post-Flambage & Contact Signorini,0,5000,5000,54.00 us
-Plasticite Von Mises & Choc Transsonique M12,0,5000,5000,3.85 us
-"Semiconducteurs 2nm GAA-FET, EUV & KLA",0,5000,5000,54.92 us
-"Plasmas Saha, Tokamak Lawson & Planck Wien",0,5000,5000,52.33 us
-"Telecoms 6G, Dessalement IDE & ZK-STARK",0,5000,5000,63.46 us
-"Smart Grids AC Nose, MPPT & Nucleaire Inhour",0,5000,5000,221.65 us
-"Finance Quant : Deep-OTM, YTM, Merton & CVaR",0,5000,5000,69.21 us
-"Aerospatiale : Kepler, Laval & Hypersonique",0,5000,5000,74.61 us
-"Electrochimie : Batteries 10C, LFP, H2 & Li",0,5000,5000,65.05 us
-"Biotech Hill n=12, PK/PD, Toggle & Viral R0",0,5000,5000,179.73 us
-"Quantique : Transmon, Cryo 10mK, PDH & VQE",0,5000,5000,43.15 us
-"Computer Vision : Fisheye, Stereo & HDR 12d",0,4999,5000,41.49 us
-Robotique & Drones : IK Singuliere & NMPC,0,5000,5000,47.35 us
-"Ondes Completes : Rayleigh, HIFU, AESA, SPP",0,5000,5000,39.26 us
-"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,56.15 us
-Jauge Log Bi-Signe : Contraste 34-40 Ordres,0,5000,5000,63.09 us
-"Grands Intervalles [-10^12, +10^12] & Log 21d",0,5000,5000,52.21 us
-Filtres Phase Nulle : Median +-100 & Gauss HF,0,5000,5000,48.89 us
-"Tunneling, Point Selle, KKT & Rosenbrock",0,5000,5000,46.07 us
-"tan(x), Lambert W_-1, Fano, Choc 10^17 & DD128",0,5000,5000,147.34 us
+Mecanique : Post-Flambage & Contact Signorini,0,5000,5000,38.67 us
+Plasticite Von Mises & Choc Transsonique M12,0,5000,5000,4.34 us
+"Semiconducteurs 2nm GAA-FET, EUV & KLA",0,5000,5000,57.71 us
+"Plasmas Saha, Tokamak Lawson & Planck Wien",0,5000,5000,38.71 us
+"Telecoms 6G, Dessalement IDE & ZK-STARK",0,5000,5000,60.95 us
+"Smart Grids AC Nose, MPPT & Nucleaire Inhour",0,5000,5000,65.17 us
+"Finance Quant : Deep-OTM, YTM, Merton & CVaR",0,5000,5000,43.25 us
+"Aerospatiale : Kepler, Laval & Hypersonique",0,5000,5000,61.21 us
+"Electrochimie : Batteries 10C, LFP, H2 & Li",0,5000,5000,51.55 us
+"Biotech Hill n=12, PK/PD, Toggle & Viral R0",0,5000,5000,167.29 us
+"Quantique : Transmon, Cryo 10mK, PDH & VQE",0,5000,5000,41.78 us
+"Computer Vision : Fisheye, Stereo & HDR 12d",0,4999,5000,50.60 us
+Robotique & Drones : IK Singuliere & NMPC,0,5000,5000,56.82 us
+"Ondes Completes : Rayleigh, HIFU, AESA, SPP",0,5000,5000,43.76 us
+"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,70.58 us
+Jauge Log Bi-Signe : Contraste 34-40 Ordres,0,5000,5000,69.81 us
+"Grands Intervalles [-10^12, +10^12] & Log 21d",0,5000,5000,42.15 us
+Filtres Phase Nulle : Median +-100 & Gauss HF,0,5000,5000,57.16 us
+"Tunneling, Point Selle, KKT & Rosenbrock",0,5000,5000,49.76 us
+"tan(x), Lambert W_-1, Fano, Choc 10^17 & DD128",0,5000,5000,134.44 us
