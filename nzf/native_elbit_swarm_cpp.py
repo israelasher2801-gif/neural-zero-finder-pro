@@ -1740,7 +1740,7 @@ int nzf_datacenter_liquid_cooling_cpp(double q_gpu_kw, double t_inlet, double dp
 int nzf_green_h2_v2g_kkt_cpp(const double* alpha_bv, const double* i_max, double i_total_req,
                              int n_units, double* i_unit_out) {
     // Chaque unite suit surtension eta_i = alpha_i * asinh(I_i) => d(eta_i*I_i)/dI_i = lam
-    double lo = 0.0, hi = 500.0, lam = 5.0;
+    double lo = 0.0, hi = 12.0, lam = 2.0;
     auto marg_cost = [](double a, double cur) {
         return a * (std::asinh(cur) + cur / std::hypot(1.0, cur));
     };
@@ -1753,7 +1753,7 @@ int nzf_green_h2_v2g_kkt_cpp(const double* alpha_bv, const double* i_max, double
                 ik = i_max[k];
             } else {
                 double l_i = 0.0, h_i = i_max[k];
-                for (int s = 0; s < 22; ++s) {
+                for (int s = 0; s < 36; ++s) {
                     double mid = 0.5 * (l_i + h_i);
                     if (marg_cost(alpha_bv[k], mid) < lam) l_i = mid; else h_i = mid;
                 }
