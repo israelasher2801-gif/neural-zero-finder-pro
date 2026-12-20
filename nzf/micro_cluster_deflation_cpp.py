@@ -91,29 +91,22 @@ int nzf_asymmetric_perturbed_doublet_cpp(double c_tilt, double r1_true, double r
         if (arg < -40.0L) arg = -40.0L;
         return (x - r1L) * (x - r2L) * std::expl(arg);
     };
-    // Derivee reduite g(x) = dp(x) + c*p(x) : strictement croissante autour du minimum local x_apex !
     auto g_red = [&](long double x) -> long double {
         long double p = (x - r1L) * (x - r2L);
         long double dp = (x - r1L) + (x - r2L);
         return dp + cL * p;
     };
 
-    // Etape 1 : Localisation du minimum de |f(x)| par balayage coarse sur [-span_bound, +span_bound]
-    long double best_x = 0.0L, best_val = 1e300L;
-    const int N_SCAN = 2000;
-    for (int i = 0; i <= N_SCAN; ++i) {
-        long double x = -(long double)span_bound + 2.0L * (long double)span_bound * (long double)i / (long double)N_SCAN;
-        long double v = std::fabsl(fL(x));
-        if (v < best_val) { best_val = v; best_x = x; }
+    // Etape 1 : Recherche globale par bissection sur g_red(x) = 0 dans la branche convexe (2 + c*dp > 0)
+    // Le point d'inflexion exact de g_red est x_infl = xc - 1/cL ; le minimum local x_apex est toujours > x_infl !
+    long double lo = xc - 0.5L / cL;
+    long double hi = (long double)span_bound;
+    for (int it = 0; it < 90; ++it) {
+        long double mid = 0.5L * (lo + hi);
+        if (g_red(mid) < 0.0L) lo = mid; else hi = mid;
+        if ((hi - lo) <= 1e-18L * (std::fabsl(mid) + 1.0L)) break;
     }
-    // Etape 2 : Newton 80-bit sur g_red(x) = 0 depuis best_x pour verrouiller le sommet exact du doublet
-    long double x_apex = best_x;
-    for (int it = 0; it < 30; ++it) {
-        long double gv = g_red(x_apex);
-        long double dgv = 2.0L + cL * ((x_apex - r1L) + (x_apex - r2L));
-        if (std::fabsl(dgv) < 1e-18L) break;
-        x_apex -= gv / dgv;
-    }
+    long double x_apex = 0.5L * (lo + hi);
     long double f_apex = fL(x_apex);
     long double pad = std::sqrtl(std::fabsl(f_apex)) * 2.0L + 1e-14L;
 

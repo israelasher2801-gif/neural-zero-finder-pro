@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-"01. Doublet delta=10^-8 dans [-10^8, +10^8]",1000,1000,2.46 us
-02. Doublet Asymetrique Exp delta=10^-7,0,1000,101.73 us
-"03. Triplet Ultra-Serre delta=10^-6 [-1e6, 1e6]",1000,1000,3.44 us
-"04. Doublet Sub-Micro delta=10^-9 [-1e6, 1e6]",1000,1000,2.49 us
+"01. Doublet delta=10^-8 dans [-10^8, +10^8]",1000,1000,2.47 us
+02. Doublet Asymetrique Exp delta=10^-7,1000,1000,17.48 us
+"03. Triplet Ultra-Serre delta=10^-6 [-1e6, 1e6]",1000,1000,3.48 us
+"04. Doublet Sub-Micro delta=10^-9 [-1e6, 1e6]",1000,1000,2.46 us
