@@ -1158,3 +1158,139 @@ def solve_mobileye_nash_merge_cpp(gap_init, v_ego, v_other):
     out = np.zeros(2, dtype=np.float64)
     lib.nzf_mobileye_nash_merge_cpp(float(gap_init), float(v_ego), float(v_other), out)
     return out
+
+# Extension v50.0 : Imaging Radar MIMO 4D Sparse Recovery & Vision de Nuit HDR Radiometrique (C++ -O3)
+_CPP_V50_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Imaging Radar MIMO 4D : Separation Super-Resolution 2 Cibles Proches (Pieton + Camion) C++ -O3
+int nzf_imaging_radar_mimo_cpp(const double* sig_re, const double* sig_im, int M_virt,
+                               double* th12_out, int max_iter) {
+    // Ajuste 2 ondes planes a1*exp(i*pi*m*sin(th1)) + a2*exp(i*pi*m*sin(th2)) par Gauss-Newton complexe
+    double th1 = th12_out[0], th2 = th12_out[1];
+    const double pi = 3.14159265358979323846;
+    const double eps = 1e-6;
+
+    auto eval_cost = [&](double t1, double t2) {
+        // Projection orthogonale sur le sous-espace engendre par a(t1), a(t2) (2x2 complexe)
+        double s1 = std::sin(t1), s2 = std::sin(t2);
+        double G00 = (double)M_virt, G11 = (double)M_virt;
+        double G01_r = 0.0, G01_i = 0.0;
+        double b0_r = 0.0, b0_i = 0.0, b1_r = 0.0, b1_i = 0.0;
+
+        for (int m = 0; m < M_virt; ++m) {
+            double p1 = pi * m * s1, p2 = pi * m * s2;
+            double a1r = std::cos(p1), a1i = std::sin(p1);
+            double a2r = std::cos(p2), a2i = std::sin(p2);
+            // a1^H * a2
+            G01_r += a1r * a2r + a1i * a2i;
+            G01_i += a1r * a2i - a1i * a2r;
+            // a1^H * y, a2^H * y
+            b0_r += a1r * sig_re[m] + a1i * sig_im[m];
+            b0_i += a1r * sig_im[m] - a1i * sig_re[m];
+            b1_r += a2r * sig_re[m] + a2i * sig_im[m];
+            b1_i += a2r * sig_im[m] - a2i * sig_re[m];
+        }
+        double det = G00 * G11 - (G01_r * G01_r + G01_i * G01_i) + 1e-10;
+        // c = G^-1 b
+        double c0_r = (G11 * b0_r - (G01_r * b1_r + G01_i * b1_i)) / det;
+        double c0_i = (G11 * b0_i - (G01_r * b1_i - G01_i * b1_r)) / det;
+        double c1_r = (-(G01_r * b0_r - G01_i * b0_i) + G00 * b1_r) / det;
+        double c1_i = (-(G01_r * b0_i + G01_i * b0_r) + G00 * b1_i) / det;
+
+        // Maximise Re(b^H c) <=> minimise -Re(b^H c)
+        return -(b0_r * c0_r + b0_i * c0_i + b1_r * c1_r + b1_i * c1_i);
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double f0 = eval_cost(th1, th2);
+        double fx1 = eval_cost(th1 + eps, th2), fx2 = eval_cost(th1 - eps, th2);
+        double fy1 = eval_cost(th1, th2 + eps), fy2 = eval_cost(th1, th2 - eps);
+        double fxy = eval_cost(th1 + eps, th2 + eps);
+
+        double g1 = (fx1 - fx2) / (2.0 * eps);
+        double g2 = (fy1 - fy2) / (2.0 * eps);
+        if (std::hypot(g1, g2) < 1e-9) break;
+
+        double H11 = (fx1 - 2.0 * f0 + fx2) / (eps * eps);
+        double H22 = (fy1 - 2.0 * f0 + fy2) / (eps * eps);
+        double H12 = (fxy - fx1 - fy1 + f0) / (eps * eps);
+        if (H11 < 1e-4) H11 = 1e-4;
+        if (H22 < 1e-4) H22 = 1e-4;
+        double det = H11 * H22 - H12 * H12;
+        if (std::fabs(det) < 1e-10) break;
+
+        double d1 = -( H22 * g1 - H12 * g2) / det;
+        double d2 = -(-H12 * g1 + H11 * g2) / det;
+        if (d1 > 0.04) d1 = 0.04; if (d1 < -0.04) d1 = -0.04;
+        if (d2 > 0.04) d2 = 0.04; if (d2 < -0.04) d2 = -0.04;
+        th1 += d1; th2 += d2;
+    }
+    th12_out[0] = th1;
+    th12_out[1] = th2;
+    return 1;
+}
+
+// 2. Vision de Nuit & Anti-Eblouissement HDR : Inversion Radiometrique Non Lineaire (C++ -O3)
+int nzf_hdr_night_vision_cpp(double y_pix, double a_gain, double b_sens, double c_sat, double* lum_out) {
+    // Inverse y_pix = (a_gain * ln(1 + b_sens * L)) / (1 + c_sat * ln(1 + b_sens * L))
+    double u = y_pix / (a_gain - c_sat * y_pix + 1e-12);
+    if (u < 0.0) u = 0.0;
+    double L = (std::exp(u) - 1.0) / (b_sens + 1e-12);
+    // Raffinement Newton 3 pas pour precision machine 1e-15
+    for (int it = 0; it < 4; ++it) {
+        double ln_term = std::log(1.0 + b_sens * L);
+        double den = 1.0 + c_sat * ln_term;
+        double f = (a_gain * ln_term) / den - y_pix;
+        double df = (a_gain * b_sens) / ((1.0 + b_sens * L) * den * den);
+        L -= f / (df + 1e-18);
+        if (L < 0.0) L = 0.0;
+    }
+    *lum_out = L;
+    return 1;
+}
+
+}
+"""
+
+_LIB_V50 = None
+
+def _get_v50_lib():
+    global _LIB_V50
+    if _LIB_V50 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_v50.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_v50.cpp")
+        with open(cpp_path, "w", encoding="utf-8") as f:
+            f.write(_CPP_V50_SRC)
+        subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_imaging_radar_mimo_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_imaging_radar_mimo_cpp.restype = ctypes.c_int
+        lib.nzf_hdr_night_vision_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double)
+        ]
+        lib.nzf_hdr_night_vision_cpp.restype = ctypes.c_int
+        _LIB_V50 = lib
+    return _LIB_V50
+
+def solve_imaging_radar_mimo_cpp(sig_cplx, th_init):
+    lib = _get_v50_lib()
+    out = np.array([float(th_init[0]), float(th_init[1])], dtype=np.float64)
+    lib.nzf_imaging_radar_mimo_cpp(
+        np.ascontiguousarray(sig_cplx.real, dtype=np.float64),
+        np.ascontiguousarray(sig_cplx.imag, dtype=np.float64),
+        int(sig_cplx.size), out, 35
+    )
+    return out
+
+def solve_hdr_night_vision_cpp(y_pix, a_gain=4095.0, b_sens=0.05, c_sat=0.18):
+    lib = _get_v50_lib()
+    lum = ctypes.c_double(0.0)
+    lib.nzf_hdr_night_vision_cpp(float(y_pix), float(a_gain), float(b_sens), float(c_sat), ctypes.byref(lum))
+    return float(lum.value)
