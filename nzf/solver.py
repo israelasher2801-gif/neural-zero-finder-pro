@@ -255,7 +255,7 @@ def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
     best_x, best_fx, best_nr, tot_nit = x, fx, nr if np.isfinite(nr) else float("inf"), nit
     x0_arr = np.asarray(x0, dtype=float)
     n = len(x0_arr)
-    if method == "auto" and jac is None and precond is None and 0 < n <= 80:
+    if "method" in locals() and method == "auto" and jac is None and precond is None and 0 < n <= 80:
         fp = try_fast_newton_broyden(F, x0_arr, tol=tol)
         if fp is not None and fp[2]:
             return NZFResult(
@@ -445,7 +445,7 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
             if np.all(np.isfinite(f0_vec)) and float(np.linalg.norm(f0_vec)) > 0.0:
                 xh = x0_arr.copy()
                 hom_ok = True
-                for tau in (0.05, 0.15, 0.35, 0.65, 1.0):
+                for tau in (0.12, 0.45, 1.0):
                     t_tol = tol if tau == 1.0 else max(tol * 100.0, 1e-5)
                     t_it = iters if tau == 1.0 else 30
                     xh, fxh, okh, nrh, nith = _solve_dense_v24(
