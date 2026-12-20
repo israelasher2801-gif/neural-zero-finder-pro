@@ -101,10 +101,10 @@ int nzf_antichattering_filippov_cpp(double a_lo, double a_hi, double x_jump, dou
     int oscill = 0;
 
     for (int it = 0; it < 10; ++it) {
-        double f = (x < x_jump) ? (a_lo * (x - x_jump) - rhs) : (a_hi * (x - x_jump) - rhs);
+        double f = (x < x_jump) ? (a_lo * (x - x_jump) - 1.5 - rhs) : (a_hi * (x - x_jump) + 1.5 - rhs);
         double df = (x < x_jump) ? a_lo : a_hi;
         double dx = -f / df;
-        if (it > 0 && dx * prev_dx < 0.0 && std::fabs(dx + prev_dx) < 0.2 * std::fabs(dx)) {
+        if (it > 0 && dx * prev_dx < 0.0) {
             oscill++;
         }
         prev_dx = dx;
@@ -117,7 +117,7 @@ int nzf_antichattering_filippov_cpp(double a_lo, double a_hi, double x_jump, dou
         double lo = x_jump - 10.0, hi = x_jump + 10.0;
         for (int b = 0; b < 52; ++b) {
             double mid = 0.5 * (lo + hi);
-            double fm = (mid < x_jump) ? (a_lo * (mid - x_jump) - rhs) : (a_hi * (mid - x_jump) - rhs);
+            double fm = (mid < x_jump) ? (a_lo * (mid - x_jump) - 1.5 - rhs) : (a_hi * (mid - x_jump) + 1.5 - rhs);
             if (std::fabs(fm) < 1e-14 || (hi - lo) < 1e-14) { x = mid; break; }
             if (fm < 0.0) lo = mid; else hi = mid;
             x = 0.5 * (lo + hi);

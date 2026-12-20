@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. Heaviside & Filippov Sliding,1000,1000,1.76 us
-02. Coulomb Dry Friction Stick-Slip,1000,1000,2.77 us
-03. Power Converter Ideal Switching,1000,1000,1.20 us
-04. Anti-Chattering Filippov Guard,0,1000,1.39 us
+01. Heaviside & Filippov Sliding,1000,1000,1.80 us
+02. Coulomb Dry Friction Stick-Slip,1000,1000,2.68 us
+03. Power Converter Ideal Switching,1000,1000,1.21 us
+04. Anti-Chattering Filippov Guard,1000,1000,1.47 us
