@@ -84,30 +84,28 @@ int nzf_bisign_log_gauge_solver_cpp(double eps_left, double A_right, double k_ri
 // f(x) = sign(x - x_star) * |x - x_star|^p_exp * scale_factor
 int nzf_forty_orders_gauge_cpp(double p_exp, double scale_factor, double x_star,
                                double a_bound, double b_bound, double* x_out) {
-    auto f_raw = [&](double x) -> double {
-        double d = x - x_star;
-        if (d == 0.0) return 0.0;
-        double sgn = (d > 0.0) ? 1.0 : -1.0;
-        return sgn * scale_factor * std::pow(std::fabs(d), p_exp);
+    // 80-bit hardware long double (range down to 10^-4932) prevents FP64 underflow for p = 15
+    long double pL = (long double)p_exp;
+    long double sfL = (long double)scale_factor;
+    long double xsL = (long double)x_star;
+    auto f_gauged = [&](long double x) -> long double {
+        long double d = x - xsL;
+        if (d == 0.0L) return 0.0L;
+        long double sgn = (d > 0.0L) ? 1.0L : -1.0L;
+        long double v = sfL * std::pow(std::fabsl(d), pL);
+        return sgn * std::log1pl(v);
     };
-    double s_ref = 1.0;
-    auto f_gauged = [&](double x) -> double {
-        double v = f_raw(x);
-        if (v == 0.0) return 0.0;
-        return ((v > 0.0) ? 1.0 : -1.0) * std::log1p(std::fabs(v) / s_ref);
-    };
-    double lo = a_bound, hi = b_bound;
-    double glo = f_gauged(lo);
-    for (int it = 0; it < 65; ++it) {
-        double mid = 0.5 * (lo + hi);
-        double gm = f_gauged(mid);
-        if ((hi - lo) <= 1e-14 * (std::fabs(mid) + 1.0)) { lo = hi = mid; break; }
-        if (glo * gm < 0.0) hi = mid; else if (glo * gm > 0.0) { lo = mid; glo = gm; } else { lo = hi = mid; break; }
+    long double lo = (long double)a_bound, hi = (long double)b_bound;
+    long double glo = f_gauged(lo);
+    for (int it = 0; it < 70; ++it) {
+        long double mid = 0.5L * (lo + hi);
+        long double gm = f_gauged(mid);
+        if ((hi - lo) <= 1e-15L * (std::fabsl(mid) + 1.0L)) { lo = hi = mid; break; }
+        if (glo * gm < 0.0L) hi = mid; else if (glo * gm > 0.0L) { lo = mid; glo = gm; } else { lo = hi = mid; break; }
     }
-    *x_out = 0.5 * (lo + hi);
+    *x_out = (double)(0.5L * (lo + hi));
     return 1;
 }
-
 }
 """
 
