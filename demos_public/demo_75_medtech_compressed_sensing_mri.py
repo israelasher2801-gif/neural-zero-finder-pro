@@ -38,7 +38,7 @@ def run_compressed_sensing_mri_demo():
     kspace_full = np.fft.fft2(img_true)
     mask_k = np.zeros((nx, ny), dtype=np.float64)
     # Centre de basse frequence toujours echantillonne + lignes haute frequence aleatoires (25 % au total)
-    mask_k[6:10, 6:10] = 1.0
+    mask_k[:3, :3] = 1.0; mask_k[-2:, :3] = 1.0; mask_k[:3, -2:] = 1.0; mask_k[-2:, -2:] = 1.0
     extra_idx = rng.choice(n_pix, size=int(0.25 * n_pix), replace=False)
     mask_k.ravel()[extra_idx] = 1.0
     accel_factor = n_pix / float(np.sum(mask_k))
@@ -51,7 +51,7 @@ def run_compressed_sensing_mri_demo():
     psnr_zf = 20.0 * np.log10(np.max(np.abs(img_true)) / max(float(np.sqrt(np.mean(np.abs(img_zf - img_true)**2))), 1e-12))
 
     # 3. Reconstruction Compressed Sensing MRI via nzf.solve_complex (C^256 = 512 variables reelles)
-    lam_tv = 1.5e-4
+    lam_tv = 2.5e-3
     def F_cs_mri(x_flat):
         X_img = x_flat.reshape((nx, ny))
         # Fidelite aux donnees k-space sous-echantillonnees : F^H (M * F(X) - y_kspace)
@@ -62,10 +62,10 @@ def run_compressed_sensing_mri_demo():
         wx = 1.0 / np.sqrt(np.abs(gx)**2 + 1e-3)
         wy = 1.0 / np.sqrt(np.abs(gy)**2 + 1e-3)
         div_tv = np.zeros_like(X_img)
-        div_tv[:-1, :] -= wx * gx
-        div_tv[1:, :] += wx * gx
-        div_tv[:, :-1] -= wy * gy
-        div_tv[:, 1:] += wy * gy
+        div_tv[:-1, :] += wx * gx
+        div_tv[1:, :] -= wx * gx
+        div_tv[:, :-1] += wy * gy
+        div_tv[:, 1:] -= wy * gy
         return (res_k + lam_tv * div_tv).ravel()
 
     res_mri = nzf.solve_complex(F_cs_mri, img_zf.ravel(), tol=1e-9, max_iter=50)
