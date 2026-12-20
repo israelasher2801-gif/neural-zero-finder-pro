@@ -1,0 +1,5 @@
+echem_pillar,passed,total,median_latency
+01. Batteries 10C (-30 C) : Butler-Volmer,5000,5000,5.86 us
+02. Batteries LFP/Si : Inversion OCV Plateau,0,5000,5.56 us
+03. Hydrogene Vert PEM/SOEC : Surtension Bulles,5000,5000,15.54 us
+04. Solid-State Batteries : Seuil Dendrite Li,5000,5000,3.98 us
