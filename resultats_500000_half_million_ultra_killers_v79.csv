@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+Filtre Median Glissant (Spikes +-100),0,25000,25000,4.19 us
+Filtre Homotopique Gaussien + Brut (HF),0,25000,25000,5.34 us
+Filtre Wiener / Derivee Centrale O(4),0,25000,25000,3.78 us
+Tunneling Evasion Minimum Local (Puits),0,25000,25000,3.46 us
+Evasion Point Selle Degenere 2D (Col),0,25000,25000,6.01 us
+Continuation KKT Fischer-Burmeister,0,25000,25000,4.02 us
+Vallee Rosenbrock Ultra-Raide (b=10^5),0,25000,25000,2.65 us
+Peigne Infini Branches tan(x) - c*x = 0,0,25000,25000,3.39 us
+Branche Profonde Lambert W_{-1}(y),0,25000,25000,1.98 us
+Asymptote Oblique & Hyperbole Bi-Branche,0,25000,25000,6.12 us
+Point de Branchement Riemann cbrt(x-xb),0,25000,25000,3.98 us
+Plateaux Horizontaux Asymptotiques,0,25000,25000,5.79 us
+Asymptotes Verticales / Poles 1/(x-xp),0,24999,25000,5.02 us
+Explosion Super-Exponentielle exp(exp),0,25000,25000,3.10 us
+Racines Lointaines Kelvin (x* ~ 10^8),0,25000,25000,4.04 us
+Telecoms/Radar : DDE Retard d'Etat tau(x),0,25000,25000,6.92 us
+Metamateriaux : Resonance Fano (1e-5),0,25000,25000,4.36 us
+Sauts de Levy & Hadamard Non Integrable,0,25000,25000,5.23 us
+"Dirac delta, Doublets delta' & Filippov",0,25000,25000,4.67 us
+Choc 10^17 Neural-AD & Quad-128 DD128,0,25000,25000,7.61 us
