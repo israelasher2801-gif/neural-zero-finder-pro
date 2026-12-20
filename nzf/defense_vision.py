@@ -368,3 +368,93 @@ def solve_se3_pose_graph(poses_init, edges, max_iter=20, tol=1e-9):
         "time_ms": (time.perf_counter() - t0) * 1000.0,
         "backend": "nzf-v30.0-se3-lie-slam",
     }
+
+def solve_vio_preintegrated(imu_preint_factors, vision_obs, x_init, tol=1e-9):
+    """
+    Brique v30.1 : Fusion Inertielle-Visuelle Pre-Integree (VIO / Navigation sans GPS).
+    Estime simultanement sur K keyframes (15*K variables couplees) :
+      - Orientation 3D (omega_k in R^3 via Rodrigues SO(3))
+      - Position 3D p_k et vitesse v_k (R^6)
+      - Biais gyroscope b_g,k et biais accelerometre b_a,k (R^6)
+    100 % Souverain (0 % SciPy).
+    """
+    t0 = time.perf_counter()
+    x0 = np.asarray(x_init, dtype=np.float64).ravel()
+    K = x0.size // 15
+    g_vec = np.array([0.0, 0.0, -9.80665])
+
+    def F_vio(x):
+        S = x.reshape((K, 15))
+        res_list = []
+
+        # 1. Ancrage initial (keyframe 0)
+        res_list.append(10.0 * (S[0, :9] - x0[:9]))
+
+        # 2. Facteurs inertiels pre-integres entre k et k+1 (Forster manifold preintegration)
+        for k, fac in enumerate(imu_preint_factors):
+            dt = fac["dt"]
+            dR_meas = fac["dR"]
+            dv_meas = fac["dv"]
+            dp_meas = fac["dp"]
+            J_bg_R = fac["J_bg_R"]
+            J_bg_v = fac["J_bg_v"]
+            J_ba_v = fac["J_ba_v"]
+            J_bg_p = fac["J_bg_p"]
+            J_ba_p = fac["J_ba_p"]
+
+            Rk = _so3_exp(S[k, 0:3])
+            pk, vk = S[k, 3:6], S[k, 6:9]
+            bg_k, ba_k = S[k, 9:12], S[k, 12:15]
+
+            Rk1 = _so3_exp(S[k + 1, 0:3])
+            pk1, vk1 = S[k + 1, 3:6], S[k + 1, 6:9]
+            bg_k1, ba_k1 = S[k + 1, 9:12], S[k + 1, 12:15]
+
+            dR_corr = dR_meas @ _so3_exp(J_bg_R @ bg_k)
+            dv_corr = dv_meas + J_bg_v @ bg_k + J_ba_v @ ba_k
+            dp_corr = dp_meas + J_bg_p @ bg_k + J_ba_p @ ba_k
+
+            r_R = _so3_log(dR_corr.T @ (Rk.T @ Rk1))
+            r_v = Rk.T @ (vk1 - vk - g_vec * dt) - dv_corr
+            r_p = Rk.T @ (pk1 - pk - vk * dt - 0.5 * g_vec * (dt * dt)) - dp_corr
+            r_bg = 5.0 * (bg_k1 - bg_k)
+            r_ba = 5.0 * (ba_k1 - ba_k)
+            res_list.append(np.concatenate([20.0 * r_R, 10.0 * r_p, 10.0 * r_v, r_bg, r_ba]))
+
+        # 3. Observations visuelles / amers 3D aux keyframes
+        for obs in vision_obs:
+            kf = obs["kf"]
+            Rk = _so3_exp(S[kf, 0:3])
+            pk = S[kf, 3:6]
+            Pc = Rk.T @ (obs["pt_w"] - pk)
+            uv_pred = Pc[:2] / max(Pc[2], 0.25)
+            res_list.append(15.0 * (uv_pred - obs["uv"]))
+
+        return np.concatenate(res_list)
+
+    x_curr = x0.copy()
+    r = F_vio(x_curr)
+    norm_r = float(np.linalg.norm(r, ord=np.inf))
+    eps = 1e-6
+    for _ in range(25):
+        if norm_r <= tol:
+            break
+        J = np.zeros((r.size, x_curr.size), dtype=np.float64)
+        for j in range(x_curr.size):
+            xh = x_curr.copy()
+            xh[j] += eps
+            J[:, j] = (F_vio(xh) - r) / eps
+        H = J.T @ J + 1e-9 * np.eye(x_curr.size)
+        g = J.T @ r
+        dx = np.linalg.solve(H, -g)
+        x_curr = x_curr + dx
+        r = F_vio(x_curr)
+        norm_r = float(np.linalg.norm(r, ord=np.inf))
+
+    return {
+        "states": x_curr.reshape((K, 15)),
+        "success": bool(norm_r <= tol * 100.0),
+        "norm": norm_r,
+        "time_ms": (time.perf_counter() - t0) * 1000.0,
+        "backend": "nzf-v30.1-vio-manifold-preintegration",
+    }
