@@ -54,7 +54,7 @@ int nzf_state_dependent_dde_cpp(double a, double k_delay, double tau0, double be
 // T(w) = (q + (w - w0)/gamma)^2 / (1 + ((w - w0)/gamma)^2) = T_target, gamma = 1e-5
 // Zero exact de transmission T(w) = 0 en w_zero = w0 - q * gamma
 int nzf_fano_resonance_inverse_cpp(double w0, double q_asym, double gamma_w, double t_target,
-                                   double* w_out) {
+                                   double w_init, double* w_out) {
     // Branche gauche du dip de Fano : w in [w0 - (|q| + 5)*gamma, w0 - q*gamma]
     // Continuation d'echelle sur gamma : 1e-1 -> gamma_w pour ne jamais rater la resonance etroite
     double u = -q_asym; // variable normalisee u = (w - w0) / gamma
@@ -147,7 +147,7 @@ def _get_v70_lib():
         ]
         lib.nzf_state_dependent_dde_cpp.restype = ctypes.c_int
         lib.nzf_fano_resonance_inverse_cpp.argtypes = [
-            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double)
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double)
         ]
         lib.nzf_fano_resonance_inverse_cpp.restype = ctypes.c_int
         lib.nzf_levy_jump_equilibrium_cpp.argtypes = [
@@ -167,10 +167,11 @@ def solve_state_dependent_dde_cpp(a, k_delay, tau0, beta, rhs):
     lib.nzf_state_dependent_dde_cpp(float(a), float(k_delay), float(tau0), float(beta), float(rhs), ctypes.byref(xo))
     return float(xo.value)
 
-def solve_fano_resonance_inverse_cpp(w0, q_asym, gamma_w, t_target):
+def solve_fano_resonance_inverse_cpp(w0, q_asym, gamma_w, t_target, w_init=None):
     lib = _get_v70_lib()
     wo = ctypes.c_double(0.0)
-    lib.nzf_fano_resonance_inverse_cpp(float(w0), float(q_asym), float(gamma_w), float(t_target), ctypes.byref(wo))
+    wi = float(w0) if w_init is None else float(w_init)
+    lib.nzf_fano_resonance_inverse_cpp(float(w0), float(q_asym), float(gamma_w), float(t_target), wi, ctypes.byref(wo))
     return float(wo.value)
 
 def solve_levy_jump_equilibrium_cpp(r_rate, lambda_jump, k_j, c_levy, mu_drift):
