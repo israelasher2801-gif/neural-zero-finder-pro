@@ -107,7 +107,7 @@ int nzf_kkt_fischer_burmeister_cpp(double x_unc, double k_quad, double x_min,
     for (int s = 0; s < 6; ++s) {
         double eps = eps_sched[s];
         for (int it = 0; it < 15; ++it) {
-            double g = x - x_unc;
+            double g = x - x_min;
             double f1 = (1.0 + k_quad) * x - x_unc - lam;
             double f2 = std::sqrt(g * g + lam * lam + eps * eps) - (g + lam);
             if (std::fabs(f1) + std::fabs(f2) < 1e-14) break;

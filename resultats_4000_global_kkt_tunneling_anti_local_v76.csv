@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. Tunneling Evasion Minimum Local,1000,1000,1.50 us
-02. Evasion Point Selle Degenere 2D,1000,1000,1.54 us
-03. Continuation KKT Fischer-Burmeister,523,1000,1.46 us
-04. Vallee Rosenbrock Raide (b=10^5),1000,1000,1.47 us
+01. Tunneling Evasion Minimum Local,1000,1000,1.46 us
+02. Evasion Point Selle Degenere 2D,1000,1000,1.53 us
+03. Continuation KKT Fischer-Burmeister,1000,1000,1.66 us
+04. Vallee Rosenbrock Raide (b=10^5),1000,1000,1.50 us
