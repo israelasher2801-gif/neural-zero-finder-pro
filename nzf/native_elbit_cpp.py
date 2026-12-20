@@ -515,7 +515,7 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
     double th_base = std::atan2(z_target - z_source, r_target);
     double th = th_base;
     double best_e = 1e18;
-    for (int b = -25; b <= 25; ++b) {
+    for (int b = -55; b <= 55; ++b) {
         double cand = th_base + 0.02 * b;
         double e = std::fabs(trace_z_err(cand));
         if (e < best_e) { best_e = e; th = cand; }
@@ -531,8 +531,8 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
         double df = (fp - f) / eps;
         if (std::fabs(df) < 1e-15) break;
         double dth = -f / df;
-        if (dth > 0.1) dth = 0.1;
-        if (dth < -0.1) dth = -0.1;
+        if (dth > 0.04) dth = 0.04;
+        if (dth < -0.04) dth = -0.04;
         th += dth;
     }
     *theta0_out = th;
