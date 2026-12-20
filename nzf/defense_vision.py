@@ -237,3 +237,134 @@ def solve_robust_mestimator(residual_fn, x0, outlier_scale=1.5, tol=1e-8):
         "time_ms": ms,
         "backend": "nzf-v29.0-robust-tukey-irls",
     }
+
+def _so3_exp(omega):
+    theta = float(np.linalg.norm(omega))
+    if theta < 1e-12:
+        wx = np.array([[0.0, -omega[2], omega[1]], [omega[2], 0.0, -omega[0]], [-omega[1], omega[0], 0.0]])
+        return np.eye(3) + wx
+    k = omega / theta
+    K = np.array([[0.0, -k[2], k[1]], [k[2], 0.0, -k[0]], [-k[1], k[0], 0.0]])
+    return np.eye(3) + np.sin(theta) * K + (1.0 - np.cos(theta)) * (K @ K)
+
+def _so3_log(R):
+    cos_t = float(np.clip((np.trace(R) - 1.0) * 0.5, -1.0, 1.0))
+    theta = float(np.arccos(cos_t))
+    if theta < 1e-12:
+        return 0.5 * np.array([R[2, 1] - R[1, 2], R[0, 2] - R[2, 0], R[1, 0] - R[0, 1]])
+    return (theta / (2.0 * np.sin(theta))) * np.array([R[2, 1] - R[1, 2], R[0, 2] - R[2, 0], R[1, 0] - R[0, 1]])
+
+def solve_iekf_step(x_pred, P_pred, h_meas_fn, y_meas, R_cov, tol=1e-9):
+    """
+    Brique v30.0 : Mise a jour Iterated Extended Kalman Filter (IEKF) implicite exacte.
+    Resout le probleme MAP non lineaire :
+      min_x  0.5*(x - x_pred)^T P_pred^-1 (x - x_pred) + 0.5*(y_meas - h(x))^T R_cov^-1 (y_meas - h(x))
+    via les conditions d'optimalite du premier ordre pilotees par nzf.solve (0 % SciPy).
+    """
+    t0 = time.perf_counter()
+    xp = np.asarray(x_pred, dtype=np.float64).ravel()
+    ym = np.asarray(y_meas, dtype=np.float64).ravel()
+    P_inv = np.linalg.inv(np.asarray(P_pred, dtype=np.float64))
+    R_inv = np.linalg.inv(np.asarray(R_cov, dtype=np.float64))
+    n = xp.size
+    m = ym.size
+
+    def F_map_kkt(z):
+        x = z[:n]
+        lam = z[n:]
+        r_m = np.asarray(h_meas_fn(x), dtype=np.float64).ravel() - ym
+        eps = 1e-6
+        H = np.zeros((m, n), dtype=np.float64)
+        for j in range(n):
+            xh = x.copy()
+            xh[j] += eps
+            H[:, j] = (np.asarray(h_meas_fn(xh), dtype=np.float64).ravel() - ym - r_m) / eps
+        stat = P_inv @ (x - xp) + H.T @ lam
+        dual = (R_inv @ r_m) - lam
+        return np.concatenate([stat, dual])
+
+    z0 = np.concatenate([xp, np.zeros(m)])
+    res = solve(F_map_kkt, z0, tol=tol, max_iter=60)
+    x_post = res.x[:n]
+
+    # Covariance a posteriori exacte au point MAP converge
+    eps = 1e-6
+    H_opt = np.zeros((m, n), dtype=np.float64)
+    h0 = np.asarray(h_meas_fn(x_post), dtype=np.float64).ravel()
+    for j in range(n):
+        xh = x_post.copy()
+        xh[j] += eps
+        H_opt[:, j] = (np.asarray(h_meas_fn(xh), dtype=np.float64).ravel() - h0) / eps
+    P_post = np.linalg.inv(P_inv + H_opt.T @ R_inv @ H_opt)
+
+    return {
+        "x": x_post,
+        "P": P_post,
+        "success": bool(res.success),
+        "norm": float(res.norm),
+        "time_ms": (time.perf_counter() - t0) * 1000.0,
+        "backend": "nzf-v30.0-implicit-iekf",
+    }
+
+def solve_se3_pose_graph(poses_init, edges, max_iter=20, tol=1e-9):
+    """
+    Brique v30.0 : Optimisation de Graphe de Poses 3D sur Variete de Lie SE(3) (SLAM / Drones sans GPS).
+    Chaque pose i est un tuple (R_i (3x3), t_i (3,)).
+    Chaque arete est (i, j, R_ij_meas, t_ij_meas, weight).
+    Resolution sur l'algebre de Lie se(3) via exponentielle de Rodrigues (0 % SciPy).
+    """
+    t0 = time.perf_counter()
+    N = len(poses_init)
+    R_list = [np.asarray(p[0], dtype=np.float64).copy() for p in poses_init]
+    t_list = [np.asarray(p[1], dtype=np.float64).copy() for p in poses_init]
+    M = len(edges)
+
+    def edge_residuals(Rs, ts):
+        res = np.zeros(6 * M, dtype=np.float64)
+        for idx, (i, j, Rij, tij, w) in enumerate(edges):
+            dR = Rij.T @ (Rs[i].T @ Rs[j])
+            dt = Rs[i].T @ (ts[j] - ts[i]) - tij
+            sw = np.sqrt(w)
+            res[6 * idx:6 * idx + 3] = sw * _so3_log(dR)
+            res[6 * idx + 3:6 * idx + 6] = sw * dt
+        return res
+
+    r = edge_residuals(R_list, t_list)
+    norm_r = float(np.linalg.norm(r, ord=np.inf))
+    eps = 1e-6
+
+    for it in range(1, max_iter + 1):
+        if norm_r <= tol:
+            break
+        J = np.zeros((6 * M, 6 * N), dtype=np.float64)
+        for node in range(1, N):  # Pose 0 ancree (jauge SLAM)
+            for dof in range(6):
+                Rp = [R.copy() for R in R_list]
+                tp = [t.copy() for t in t_list]
+                dxi = np.zeros(6)
+                dxi[dof] = eps
+                Rp[node] = Rp[node] @ _so3_exp(dxi[:3])
+                tp[node] = tp[node] + Rp[node] @ dxi[3:]
+                J[:, 6 * node + dof] = (edge_residuals(Rp, tp) - r) / eps
+
+        H = J.T @ J + 1e-9 * np.eye(6 * N)
+        H[:6, :6] += 1e8 * np.eye(6)
+        g = J.T @ r
+        dx = np.linalg.solve(H, -g)
+
+        for node in range(1, N):
+            dxi = dx[6 * node:6 * node + 6]
+            R_list[node] = R_list[node] @ _so3_exp(dxi[:3])
+            t_list[node] = t_list[node] + R_list[node] @ dxi[3:]
+
+        r = edge_residuals(R_list, t_list)
+        norm_r = float(np.linalg.norm(r, ord=np.inf))
+
+    return {
+        "poses": list(zip(R_list, t_list)),
+        "success": bool(norm_r <= tol * 100.0),
+        "norm": norm_r,
+        "nit": it,
+        "time_ms": (time.perf_counter() - t0) * 1000.0,
+        "backend": "nzf-v30.0-se3-lie-slam",
+    }
