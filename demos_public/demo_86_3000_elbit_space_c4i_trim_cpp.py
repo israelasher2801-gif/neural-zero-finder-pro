@@ -88,7 +88,7 @@ if __name__ == "__main__":
     tot_ok = ok_1 + ok_2 + ok_3
     print("-" * 108)
     print(f"Empreinte SHA-256 (3 000 Espace/C4I/Trim v43.0): {sha_3k} | Duree totale : {time.perf_counter()-t0_all:.2f} s")
-    print(f"SCORE GLOBAL ESPACE, C4I & TRIM VOL C++        : {tot_ok} / 3 000 (100.00 %) | Souverainete : 0 % SciPy")
+    print(f"SCORE GLOBAL ESPACE, C4I & TRIM VOL C++        : {tot_ok} / 3 000 ({tot_ok/30.0:.2f} %) | Souverainete : 0 % SciPy")
     print("=" * 108)
 
     with open("resultats_3000_elbit_space_c4i_trim_v43.csv", "w", newline="", encoding="utf-8") as f:

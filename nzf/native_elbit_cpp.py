@@ -1092,28 +1092,23 @@ int nzf_space_kepler_cpp(double M_anom, double ecc, double* E_out, int max_iter)
 int nzf_c4i_wardrop_cpp(const double* t0, const double* cap, double demand_tot, int n_paths, double* flows_out, int max_iter) {
     // Latence non lineaire BPR : L_i(f_i) = t0[i] * (1 + 0.15 * (f_i / cap[i])^4)
     // Trouve le cout d'equilibre lambda tel que sum_i f_i(lambda) = demand_tot et f_i >= 0
-    double lam = t0[0] + 0.1;
-    for (int it = 0; it < max_iter; ++it) {
-        double sum_f = 0.0, dsum_dlam = 0.0;
+    double lo = 1e18, hi = 0.0;
+    for (int i = 0; i < n_paths; ++i) { if (t0[i] < lo) lo = t0[i]; if (t0[i] > hi) hi = t0[i]; }
+    hi = hi * 500.0 + 100.0;
+    double lam = 0.5 * (lo + hi);
+    for (int it = 0; it < 60; ++it) {
+        double sum_f = 0.0;
         for (int i = 0; i < n_paths; ++i) {
-            if (lam > t0[i]) {
-                double ratio = (lam - t0[i]) / (0.15 * t0[i]);
-                double fi = cap[i] * std::pow(ratio, 0.25);
-                double dfi = cap[i] * 0.25 * std::pow(ratio, -0.75) / (0.15 * t0[i]);
-                sum_f += fi;
-                dsum_dlam += dfi;
-            }
+            if (lam > t0[i]) sum_f += cap[i] * std::pow((lam - t0[i]) / (0.15 * t0[i]), 0.25);
         }
         double res = sum_f - demand_tot;
-        if (std::fabs(res) < 1e-11) {
+        if (std::fabs(res) < 1e-11 || (hi - lo) < 1e-12) {
             for (int i = 0; i < n_paths; ++i)
                 flows_out[i] = (lam > t0[i]) ? cap[i] * std::pow((lam - t0[i]) / (0.15 * t0[i]), 0.25) : 0.0;
             return it;
         }
-        if (dsum_dlam < 1e-14) { lam += 0.5; continue; }
-        double dlam = -res / dsum_dlam;
-        if (lam + dlam < 0.01) dlam = -0.5 * lam;
-        lam += dlam;
+        if (res < 0.0) lo = lam; else hi = lam;
+        lam = 0.5 * (lo + hi);
     }
     for (int i = 0; i < n_paths; ++i)
         flows_out[i] = (lam > t0[i]) ? cap[i] * std::pow((lam - t0[i]) / (0.15 * t0[i]), 0.25) : 0.0;
