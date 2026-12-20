@@ -438,6 +438,13 @@ def solve(F, x0, jac=None, precond=None, tol=1e-9, max_iter=None, method="auto")
         backend = "nzf-v24.8-krylov-auto-tridiag"
     else:
         iters = (120 if n > 150 else 350) if max_iter is None else max_iter
+        col_sc = np.where(np.abs(x0_arr) > 1e-12, np.abs(x0_arr), 1.0)
+    if jac is None and float(np.max(col_sc) / np.min(col_sc)) > 1e4:
+        F_col = lambda u: F(u * col_sc)
+        u_sol, fx, ok, nr, nit = _solve_dense_v24(F_col, x0_arr / col_sc, jac=None, tol=tol, max_iter=iters)
+        x = u_sol * col_sc
+        backend = "nzf-v31.1-scaled-sinkhorn-trust"
+    else:
         x, fx, ok, nr, nit = _solve_dense_v24(F, x0_arr, jac=jac, tol=tol, max_iter=iters)
         if not ok and jac is None and n <= 120:
             # 1. Continuation homotopique universelle de Newton : G(x, tau) = F(x) - (1 - tau)*F(x0) = 0
