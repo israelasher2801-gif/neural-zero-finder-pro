@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. Dirac Delta Impulse (sigma=1e-4),813,1000,3.35 us
-02. Dirac Doublet Derivative delta',63,1000,3.19 us
-03. Narrow Rectangular Pulse Pi_tau,0,1000,4.11 us
-04. Sawtooth Periodic Unwrapping,1000,1000,1.21 us
+01. Dirac Delta Impulse (sigma=1e-4),1000,1000,1.37 us
+02. Dirac Doublet Derivative delta',1000,1000,1.06 us
+03. Narrow Rectangular Pulse Pi_tau,1000,1000,1.48 us
+04. Sawtooth Periodic Unwrapping,1000,1000,1.24 us

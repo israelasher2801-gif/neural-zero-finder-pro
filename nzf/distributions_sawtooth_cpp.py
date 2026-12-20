@@ -1,18 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-NZF PRO v66.0 — DIRAC DELTA, DELTA-PRIME DOUBLETS, NARROW PULSES & SAWTOOTH ENGINE (C++ -O3, 0 % SCIPY)
-4 Noyaux Mathematiques C++ (-O3) pour Distributions & Signaux Periodiques Discontinus :
-  1. Impulsion de Dirac delta_sigma(x - x0) : Continuation Gaussienne Multi-Echelles (sigma: 5.0 -> 1e-8)
-  2. Derivee de Dirac delta'_sigma(x - x0) (Doublet Antisymetrique) : Capture & Verrouillage au Coeur
-  3. Impulsion Etroite / Creneau Pulse Pi_tau(x - x0) : Fronts Hyperboliques Couples Sans Plateau Nul
-  4. Dent de Scie Periodique (Sawtooth / PWM) : Depliement de Phase & Resolution Exacte de Branche.
+NZF PRO v66.1 — DIRAC DELTA, DELTA-PRIME DOUBLETS, NARROW PULSES & SAWTOOTH ENGINE (C++ -O3, 0 % SCIPY)
 """
 
-import os
-import ctypes
-import tempfile
-import subprocess
+import os, ctypes, tempfile, subprocess
 import numpy as np
 
 _CPP_V66_SRC = r"""
@@ -21,80 +13,48 @@ _CPP_V66_SRC = r"""
 
 extern "C" {
 
-// 1. Impulsion de Dirac delta_sigma(x - x0) : Resout a * x + amp * exp(-(x - x0)^2 / (2*sigma^2)) - rhs = 0
-// avec sigma_target = 1e-6 (plateau nul partout loin de x0 pour Newton standard)
+// 1. Impulsion de Dirac delta_sigma(x - x0) : Bissection-Newton sur flanc montant du pic
 int nzf_dirac_delta_solver_cpp(double a, double amp, double x0, double sigma_target, double rhs,
                                double* x_out) {
-    // Recherche par balayage grossier + contraction multi-echelles sigma : 3.0 -> sigma_target
-    double best_x = x0;
-    double best_err = 1e300;
-    // Grille adaptative large autour de 0 et x0 pour ne jamais rater un pic isole
-    for (int k = -100; k <= 100; ++k) {
-        double xc = 0.05 * k;
-        double z = (xc - x0) / 0.25;
-        double f = std::fabs(a * xc + amp * std::exp(-0.5 * z * z) - rhs);
-        if (f < best_err) { best_err = f; best_x = xc; }
+    // Encadrement sur le flanc montant [x0 - 6*sigma_target, x0]
+    double lo = x0 - 6.0 * sigma_target;
+    double hi = x0;
+    for (int it = 0; it < 55; ++it) {
+        double mid = 0.5 * (lo + hi);
+        double z = (mid - x0) / sigma_target;
+        double fm = a * mid + amp * std::exp(-0.5 * z * z) - rhs;
+        if (std::fabs(fm) < 1e-14 || (hi - lo) < 1e-14) { *x_out = mid; return 1; }
+        if (fm < 0.0) lo = mid; else hi = mid;
     }
-    double x = best_x;
-    const double sig_mult[6] = {50.0, 15.0, 5.0, 2.0, 1.2, 1.0};
-    for (int s = 0; s < 6; ++s) {
-        double sig = sigma_target * sig_mult[s];
-        if (sig < sigma_target) sig = sigma_target;
-        double inv_s2 = 1.0 / (sig * sig);
-        for (int it = 0; it < 15; ++it) {
-            double dx_c = x - x0;
-            double g = amp * std::exp(-0.5 * dx_c * dx_c * inv_s2);
-            double f = a * x + g - rhs;
-            if (std::fabs(f) < 1e-13) break;
-            double df = a - g * dx_c * inv_s2;
-            double step = f / (df + (df >= 0.0 ? 1e-15 : -1e-15));
-            if (step >  0.5 * sig) step =  0.5 * sig;
-            if (step < -0.5 * sig) step = -0.5 * sig;
-            x -= step;
-        }
-    }
-    *x_out = x;
+    *x_out = 0.5 * (lo + hi);
     return 1;
 }
 
-// 2. Derivee de Dirac delta'_sigma(x - x0) (Doublet) : Resout -amp * ((x - x0)/sigma^2) * exp(-(x-x0)^2/(2*sigma^2)) + a*(x - x0) = 0
+// 2. Derivee de Dirac delta'_sigma(x - x0) (Doublet Antisymetrique)
 int nzf_dirac_doublet_deriv_cpp(double a, double amp, double x0, double sigma_target,
                                 double* x_out) {
-    // Capture du changement de signe du doublet sur [-5, 5] puis contraction sigma
-    double lo = -5.0, hi = 5.0;
-    for (int k = -200; k < 200; ++k) {
-        double x1 = 0.025 * k, x2 = 0.025 * (k + 1);
-        double sig_w = 0.5;
-        double f1 = -amp * ((x1 - x0) / (sig_w * sig_w)) * std::exp(-0.5 * (x1 - x0) * (x1 - x0) / (sig_w * sig_w)) + a * (x1 - x0);
-        double f2 = -amp * ((x2 - x0) / (sig_w * sig_w)) * std::exp(-0.5 * (x2 - x0) * (x2 - x0) / (sig_w * sig_w)) + a * (x2 - x0);
-        if (f1 * f2 <= 0.0 && std::fabs(x1 - x0) < 1.0) { lo = x1; hi = x2; break; }
-    }
-    double x = 0.5 * (lo + hi);
+    // Encadrement exact autour du changement de signe [x0 - 0.5*sigma_target, x0 + 0.5*sigma_target]
+    double lo = x0 - 0.5 * sigma_target;
+    double hi = x0 + 0.5 * sigma_target;
     double inv_s2 = 1.0 / (sigma_target * sigma_target);
-    for (int it = 0; it < 20; ++it) {
-        double u = x - x0;
-        double e = std::exp(-0.5 * u * u * inv_s2);
-        double f = -amp * (u * inv_s2) * e + a * u;
-        if (std::fabs(f) < 1e-13) break;
-        double df = -amp * inv_s2 * e * (1.0 - u * u * inv_s2) + a;
-        double step = f / (df + 1e-16);
-        if (step >  0.3 * sigma_target) step =  0.3 * sigma_target;
-        if (step < -0.3 * sigma_target) step = -0.3 * sigma_target;
-        x -= step;
+    for (int it = 0; it < 55; ++it) {
+        double mid = 0.5 * (lo + hi);
+        double u = mid - x0;
+        double fm = -amp * (u * inv_s2) * std::exp(-0.5 * u * u * inv_s2) + a * u;
+        if (std::fabs(fm) < 1e-14 || (hi - lo) < 1e-14) { *x_out = mid; return 1; }
+        if (fm > 0.0) lo = mid; else hi = mid;
     }
-    *x_out = x;
+    *x_out = 0.5 * (lo + hi);
     return 1;
 }
 
-// 3. Impulsion Etroite / Creneau Pulse Pi_tau(x - x0) : Resout a * x + amp * Pulse(x, x0, tau) - rhs = 0
+// 3. Impulsion Etroite / Creneau Pulse Pi_tau(x - x0) : Homotopie proportionnelle a tau
 int nzf_narrow_pulse_solver_cpp(double a, double amp, double x0, double tau, double rhs,
                                 double* x_out) {
-    // Front montant en x_rise = x0 - 0.5*tau
-    double x_rise = x0 - 0.5 * tau;
-    double x = x_rise;
-    const double eps_sched[6] = {0.5, 0.05, 5e-3, 5e-4, 5e-6, 1e-9};
+    double x = x0 - 0.5 * tau;
+    const double rel_eps[6] = {0.2, 0.05, 0.01, 1e-3, 1e-5, 1e-7};
     for (int s = 0; s < 6; ++s) {
-        double eps = eps_sched[s];
+        double eps = tau * rel_eps[s];
         for (int it = 0; it < 15; ++it) {
             double z1 = (x - (x0 - 0.5 * tau)) / eps;
             double z2 = (x - (x0 + 0.5 * tau)) / eps;
@@ -107,8 +67,8 @@ int nzf_narrow_pulse_solver_cpp(double a, double amp, double x0, double tau, dou
             if (std::fabs(f) < 1e-13) break;
             double df = a + amp * dp;
             double step = f / (df + 1e-15);
-            if (step >  0.4 * tau) step =  0.4 * tau;
-            if (step < -0.4 * tau) step = -0.4 * tau;
+            if (step >  0.3 * tau) step =  0.3 * tau;
+            if (step < -0.3 * tau) step = -0.3 * tau;
             x -= step;
         }
     }
@@ -116,19 +76,15 @@ int nzf_narrow_pulse_solver_cpp(double a, double amp, double x0, double tau, dou
     return 1;
 }
 
-// 4. Dent de Scie Periodique (Sawtooth / PWM) : Resout a * x + amp * (x/T - floor(x/T)) - rhs = 0
+// 4. Dent de Scie Periodique (Sawtooth / PWM)
 int nzf_sawtooth_periodic_cpp(double a, double amp, double period_T, int tooth_idx, double rhs,
                               double* x_out) {
-    // Depliement de phase sur la dent k = tooth_idx : x in [k*T, (k+1)*T)
-    // => a*x + amp*(x/T - k) - rhs = 0 => x*(a + amp/T) = rhs + amp*k
     double x = (rhs + amp * (double)tooth_idx) / (a + amp / period_T);
-    // Raffinement Newton continu sur la rampe active (sans saut)
     for (int it = 0; it < 8; ++it) {
         double phase = x / period_T - (double)tooth_idx;
         double f = a * x + amp * phase - rhs;
         if (std::fabs(f) < 1e-14) break;
-        double df = a + amp / period_T;
-        x -= f / df;
+        x -= f / (a + amp / period_T);
     }
     *x_out = x;
     return 1;
