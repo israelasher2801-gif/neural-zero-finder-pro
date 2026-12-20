@@ -482,3 +482,225 @@ def solve_boresight_so3_cpp(u_imu: np.ndarray, u_cam: np.ndarray, max_iter: int 
         int(u_imu.shape[0]), w_out, int(max_iter)
     )
     return w_out, int(nit)
+
+# Extension v39.0 : Sonar Acoustique Sous-Marin, Radio Tactique SDR DPD & Casque Avionique HMDS (C++ -O3)
+_CPP_ELBIT_V39_SRC = r"""
+#include <cmath>
+#include <cstring>
+
+extern "C" {
+
+// 1. Acoustic Ray-Tracing Sous-Marin (Profil Thermocline de Munk) C++ -O3
+int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double* theta0_out, int max_iter) {
+    // Resolution de l'angle de tir initial theta0 pour atteindre (r_target, z_target)
+    double th = std::atan2(z_target - z_source, r_target);
+    const double eps = 1e-6;
+    const int n_steps = 120;
+    const double dr = r_target / n_steps;
+
+    auto trace_z_err = [&](double ang) {
+        double z = z_source;
+        double dz_dr = std::tan(ang);
+        for (int i = 0; i < n_steps; ++i) {
+            // Gradient de celerite acoustique thermocline (profil de Munk simplifie)
+            double eta = 2.0 * (z - 350.0) / 350.0;
+            double dc_dz = 0.015 * (1.0 - std::exp(-std::fmax(std::fmin(eta, 5.0), -5.0)));
+            double d2z = -dc_dz * (1.0 + dz_dr * dz_dr);
+            dz_dr += d2z * dr;
+            z += dz_dr * dr;
+        }
+        return z - z_target;
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double f = trace_z_err(th);
+        if (std::fabs(f) < 1e-5) {
+            *theta0_out = th;
+            return it;
+        }
+        double fp = trace_z_err(th + eps);
+        double df = (fp - f) / eps;
+        if (std::fabs(df) < 1e-15) break;
+        double dth = -f / df;
+        if (dth > 0.1) dth = 0.1;
+        if (dth < -0.1) dth = -0.1;
+        th += dth;
+    }
+    *theta0_out = th;
+    return max_iter;
+}
+
+// 2. Pre-Distorsion Numerique Non Lineaire Radio Tactique SDR (Modele HPA Saleh Complexe) C++ -O3
+int nzf_sdr_dpd_cpp(double y_re, double y_im, double alpha_a, double beta_a,
+                    double alpha_p, double beta_p, double* x_re_out, double* x_im_out, int max_iter) {
+    // Inverse exactement y = HPA(x) ou A(r) = alpha_a*r/(1 + beta_a*r^2), Phi(r) = alpha_p*r^2/(1 + beta_p*r^2)
+    double xr = y_re, xi = y_im;
+    const double eps = 1e-7;
+
+    auto hpa_fwd = [&](double ur, double ui, double& or_val, double& oi_val) {
+        double r = std::hypot(ur, ui) + 1e-15;
+        double r2 = r * r;
+        double g_amp = (alpha_a * r) / (1.0 + beta_a * r2);
+        double phi = (alpha_p * r2) / (1.0 + beta_p * r2);
+        double cp = std::cos(phi), sp = std::sin(phi);
+        double ux = ur / r, uy = ui / r;
+        or_val = g_amp * (ux * cp - uy * sp);
+        oi_val = g_amp * (ux * sp + uy * cp);
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double fr, fi;
+        hpa_fwd(xr, xi, fr, fi);
+        fr -= y_re; fi -= y_im;
+        if (std::hypot(fr, fi) < 1e-12) {
+            *x_re_out = xr; *x_im_out = xi;
+            return it;
+        }
+        double fr1, fi1, fr2, fi2;
+        hpa_fwd(xr + eps, xi, fr1, fi1);
+        hpa_fwd(xr, xi + eps, fr2, fi2);
+        double J00 = (fr1 - eps * 0.0 - (fr + y_re)) / eps;
+        double J10 = (fi1 - (fi + y_im)) / eps;
+        double J01 = (fr2 - (fr + y_re)) / eps;
+        double J11 = (fi2 - (fi + y_im)) / eps;
+        double det = J00 * J11 - J01 * J10;
+        if (std::fabs(det) < 1e-18) break;
+        xr -= ( J11 * fr - J01 * fi) / det;
+        xi -= (-J10 * fr + J00 * fi) / det;
+    }
+    *x_re_out = xr; *x_im_out = xi;
+    return max_iter;
+}
+
+// 3. Tracking Casque Avionique HMDS 6-DDL sur SE(3) (Capteurs Cockpit) C++ -O3
+int nzf_helmet_se3_cpp(const double* p_helmet, const double* p_cockpit, int n_leds, double* xi_out, int max_iter) {
+    // xi_out[0..2] = rotation so(3), xi_out[3..5] = translation R^3
+    double xi[6] = {0.0, 0.0, 0.0, 0.0, 0.0, 0.0};
+    const double eps = 1e-7;
+
+    auto transform_pt = [](const double x[6], const double pt[3], double out[3]) {
+        double th = std::sqrt(x[0]*x[0] + x[1]*x[1] + x[2]*x[2]);
+        double cx = x[1]*pt[2] - x[2]*pt[1];
+        double cy = x[2]*pt[0] - x[0]*pt[2];
+        double cz = x[0]*pt[1] - x[1]*pt[0];
+        double ccx = x[1]*cz - x[2]*cy;
+        double ccy = x[2]*cx - x[0]*cz;
+        double ccz = x[0]*cy - x[1]*cx;
+        double a = (th < 1e-8) ? (1.0 - th*th/6.0) : (std::sin(th)/th);
+        double b = (th < 1e-8) ? (0.5 - th*th/24.0) : ((1.0 - std::cos(th))/(th*th));
+        out[0] = pt[0] + a * cx + b * ccx + x[3];
+        out[1] = pt[1] + a * cy + b * ccy + x[4];
+        out[2] = pt[2] + a * cz + b * ccz + x[5];
+    };
+
+    for (int it = 0; it < max_iter; ++it) {
+        double H[6][6], g[6];
+        for (int i = 0; i < 6; ++i) {
+            g[i] = 0.0;
+            for (int j = 0; j < 6; ++j) H[i][j] = (i == j ? 1e-10 : 0.0);
+        }
+        double max_r = 0.0;
+        for (int k = 0; k < n_leds; ++k) {
+            const double* ph = p_helmet + 3 * k;
+            const double* pc = p_cockpit + 3 * k;
+            double pr[3];
+            transform_pt(xi, ph, pr);
+            double r[3] = {pr[0] - pc[0], pr[1] - pc[1], pr[2] - pc[2]};
+            for (int a = 0; a < 3; ++a) if (std::fabs(r[a]) > max_r) max_r = std::fabs(r[a]);
+
+            double J[3][6];
+            for (int col = 0; col < 6; ++col) {
+                double xp[6] = {xi[0], xi[1], xi[2], xi[3], xi[4], xi[5]};
+                xp[col] += eps;
+                double pp[3];
+                transform_pt(xp, ph, pp);
+                for (int row = 0; row < 3; ++row) J[row][col] = (pp[row] - pr[row]) / eps;
+            }
+            for (int i = 0; i < 6; ++i) {
+                for (int row = 0; row < 3; ++row) g[i] += J[row][i] * r[row];
+                for (int j = 0; j < 6; ++j)
+                    for (int row = 0; row < 3; ++row) H[i][j] += J[row][i] * J[row][j];
+            }
+        }
+        if (max_r < 1e-11) {
+            for (int i = 0; i < 6; ++i) xi_out[i] = xi[i];
+            return it;
+        }
+        double A[6][7];
+        for (int i = 0; i < 6; ++i) {
+            for (int j = 0; j < 6; ++j) A[i][j] = H[i][j];
+            A[i][6] = -g[i];
+        }
+        for (int p = 0; p < 6; ++p) {
+            int piv = p;
+            for (int row = p + 1; row < 6; ++row) if (std::fabs(A[row][p]) > std::fabs(A[piv][p])) piv = row;
+            for (int col = p; col < 7; ++col) { double t = A[p][col]; A[p][col] = A[piv][col]; A[piv][col] = t; }
+            for (int row = p + 1; row < 6; ++row) {
+                double f = A[row][p] / A[p][p];
+                for (int col = p; col < 7; ++col) A[row][col] -= f * A[p][col];
+            }
+        }
+        double dx[6] = {0};
+        for (int row = 5; row >= 0; --row) {
+            double s = A[row][6];
+            for (int col = row + 1; col < 6; ++col) s -= A[row][col] * dx[col];
+            dx[row] = s / A[row][row];
+        }
+        for (int i = 0; i < 6; ++i) xi[i] += dx[i];
+    }
+    for (int i = 0; i < 6; ++i) xi_out[i] = xi[i];
+    return max_iter;
+}
+
+}
+"""
+
+_LIB_ELBIT_V39 = None
+
+def _get_elbit_v39_lib():
+    global _LIB_ELBIT_V39
+    if _LIB_ELBIT_V39 is None:
+        so_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v39.so")
+        cpp_path = os.path.join(tempfile.gettempdir(), "libnzf_elbit_v39.cpp")
+        if not os.path.exists(so_path):
+            with open(cpp_path, "w", encoding="utf-8") as f:
+                f.write(_CPP_ELBIT_V39_SRC)
+            subprocess.run(["g++", "-O3", "-shared", "-fPIC", cpp_path, "-o", so_path], check=True)
+        lib = ctypes.CDLL(so_path)
+        lib.nzf_sonar_ray_cpp.argtypes = [ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double), ctypes.c_int]
+        lib.nzf_sonar_ray_cpp.restype = ctypes.c_int
+        lib.nzf_sdr_dpd_cpp.argtypes = [
+            ctypes.c_double, ctypes.c_double, ctypes.c_double, ctypes.c_double,
+            ctypes.c_double, ctypes.c_double, ctypes.POINTER(ctypes.c_double), ctypes.POINTER(ctypes.c_double), ctypes.c_int
+        ]
+        lib.nzf_sdr_dpd_cpp.restype = ctypes.c_int
+        lib.nzf_helmet_se3_cpp.argtypes = [
+            np.ctypeslib.ndpointer(dtype=np.float64), np.ctypeslib.ndpointer(dtype=np.float64),
+            ctypes.c_int, np.ctypeslib.ndpointer(dtype=np.float64), ctypes.c_int
+        ]
+        lib.nzf_helmet_se3_cpp.restype = ctypes.c_int
+        _LIB_ELBIT_V39 = lib
+    return _LIB_ELBIT_V39
+
+def solve_sonar_ray_cpp(r_target, z_source, z_target, max_iter=25):
+    lib = _get_elbit_v39_lib()
+    th = ctypes.c_double(0.0)
+    nit = lib.nzf_sonar_ray_cpp(float(r_target), float(z_source), float(z_target), ctypes.byref(th), int(max_iter))
+    return float(th.value), int(nit)
+
+def solve_sdr_dpd_cpp(y_cplx, alpha_a=2.15, beta_a=1.15, alpha_p=1.2, beta_p=0.9, max_iter=25):
+    lib = _get_elbit_v39_lib()
+    xr, xi = ctypes.c_double(0.0), ctypes.c_double(0.0)
+    nit = lib.nzf_sdr_dpd_cpp(float(y_cplx.real), float(y_cplx.imag), float(alpha_a), float(beta_a),
+                              float(alpha_p), float(beta_p), ctypes.byref(xr), ctypes.byref(xi), int(max_iter))
+    return complex(xr.value, xi.value), int(nit)
+
+def solve_helmet_se3_cpp(p_helmet: np.ndarray, p_cockpit: np.ndarray, max_iter: int = 25):
+    lib = _get_elbit_v39_lib()
+    xi = np.zeros(6, dtype=np.float64)
+    nit = lib.nzf_helmet_se3_cpp(
+        np.ascontiguousarray(p_helmet, dtype=np.float64).ravel(),
+        np.ascontiguousarray(p_cockpit, dtype=np.float64).ravel(),
+        int(p_helmet.shape[0]), xi, int(max_iter)
+    )
+    return xi, int(nit)

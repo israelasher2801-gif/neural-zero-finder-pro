@@ -1,0 +1,601 @@
+case_id,family,nzf_ok,precision,time
+ELB600_000,01. Sonar Ray-Tracing C++,True,nit=5,38.2 us
+ELB600_001,01. Sonar Ray-Tracing C++,False,nit=25,123.3 us
+ELB600_002,01. Sonar Ray-Tracing C++,False,nit=25,124.5 us
+ELB600_003,01. Sonar Ray-Tracing C++,False,nit=25,195.2 us
+ELB600_004,01. Sonar Ray-Tracing C++,False,nit=25,174.4 us
+ELB600_005,01. Sonar Ray-Tracing C++,False,nit=25,123.7 us
+ELB600_006,01. Sonar Ray-Tracing C++,False,nit=25,122.1 us
+ELB600_007,01. Sonar Ray-Tracing C++,False,nit=25,121.3 us
+ELB600_008,01. Sonar Ray-Tracing C++,False,nit=25,121.1 us
+ELB600_009,01. Sonar Ray-Tracing C++,False,nit=25,121.4 us
+ELB600_010,01. Sonar Ray-Tracing C++,False,nit=25,121.8 us
+ELB600_011,01. Sonar Ray-Tracing C++,False,nit=25,121.6 us
+ELB600_012,01. Sonar Ray-Tracing C++,False,nit=25,125.6 us
+ELB600_013,01. Sonar Ray-Tracing C++,False,nit=25,118.4 us
+ELB600_014,01. Sonar Ray-Tracing C++,False,nit=25,118.5 us
+ELB600_015,01. Sonar Ray-Tracing C++,False,nit=25,118.8 us
+ELB600_016,01. Sonar Ray-Tracing C++,False,nit=25,128.4 us
+ELB600_017,01. Sonar Ray-Tracing C++,False,nit=25,124.4 us
+ELB600_018,01. Sonar Ray-Tracing C++,False,nit=25,119.7 us
+ELB600_019,01. Sonar Ray-Tracing C++,False,nit=25,122.7 us
+ELB600_020,01. Sonar Ray-Tracing C++,False,nit=25,119.9 us
+ELB600_021,01. Sonar Ray-Tracing C++,False,nit=25,125.2 us
+ELB600_022,01. Sonar Ray-Tracing C++,False,nit=25,126.2 us
+ELB600_023,01. Sonar Ray-Tracing C++,False,nit=25,127.2 us
+ELB600_024,01. Sonar Ray-Tracing C++,False,nit=25,123.7 us
+ELB600_025,01. Sonar Ray-Tracing C++,False,nit=25,121.2 us
+ELB600_026,01. Sonar Ray-Tracing C++,False,nit=25,123.9 us
+ELB600_027,01. Sonar Ray-Tracing C++,False,nit=25,119.8 us
+ELB600_028,01. Sonar Ray-Tracing C++,False,nit=25,119.8 us
+ELB600_029,01. Sonar Ray-Tracing C++,False,nit=25,119.5 us
+ELB600_030,01. Sonar Ray-Tracing C++,False,nit=25,122.7 us
+ELB600_031,01. Sonar Ray-Tracing C++,False,nit=25,135.1 us
+ELB600_032,01. Sonar Ray-Tracing C++,False,nit=25,121.1 us
+ELB600_033,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_034,01. Sonar Ray-Tracing C++,False,nit=25,118.9 us
+ELB600_035,01. Sonar Ray-Tracing C++,False,nit=25,131.5 us
+ELB600_036,01. Sonar Ray-Tracing C++,False,nit=25,119.7 us
+ELB600_037,01. Sonar Ray-Tracing C++,False,nit=25,118.9 us
+ELB600_038,01. Sonar Ray-Tracing C++,False,nit=25,118.6 us
+ELB600_039,01. Sonar Ray-Tracing C++,False,nit=25,118.7 us
+ELB600_040,01. Sonar Ray-Tracing C++,False,nit=25,122.9 us
+ELB600_041,01. Sonar Ray-Tracing C++,False,nit=25,118.8 us
+ELB600_042,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_043,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_044,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_045,01. Sonar Ray-Tracing C++,False,nit=25,119.2 us
+ELB600_046,01. Sonar Ray-Tracing C++,False,nit=25,119.4 us
+ELB600_047,01. Sonar Ray-Tracing C++,True,nit=6,33.1 us
+ELB600_048,01. Sonar Ray-Tracing C++,False,nit=25,128.7 us
+ELB600_049,01. Sonar Ray-Tracing C++,False,nit=25,121.3 us
+ELB600_050,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_051,01. Sonar Ray-Tracing C++,False,nit=25,122.2 us
+ELB600_052,01. Sonar Ray-Tracing C++,False,nit=25,116.2 us
+ELB600_053,01. Sonar Ray-Tracing C++,False,nit=25,130.7 us
+ELB600_054,01. Sonar Ray-Tracing C++,False,nit=25,118.5 us
+ELB600_055,01. Sonar Ray-Tracing C++,False,nit=25,116.8 us
+ELB600_056,01. Sonar Ray-Tracing C++,False,nit=25,116.9 us
+ELB600_057,01. Sonar Ray-Tracing C++,False,nit=25,117.2 us
+ELB600_058,01. Sonar Ray-Tracing C++,False,nit=25,121.7 us
+ELB600_059,01. Sonar Ray-Tracing C++,False,nit=25,120.2 us
+ELB600_060,01. Sonar Ray-Tracing C++,False,nit=25,116.8 us
+ELB600_061,01. Sonar Ray-Tracing C++,False,nit=25,116.8 us
+ELB600_062,01. Sonar Ray-Tracing C++,False,nit=25,116.9 us
+ELB600_063,01. Sonar Ray-Tracing C++,False,nit=25,120.3 us
+ELB600_064,01. Sonar Ray-Tracing C++,False,nit=25,125.4 us
+ELB600_065,01. Sonar Ray-Tracing C++,False,nit=25,118.1 us
+ELB600_066,01. Sonar Ray-Tracing C++,False,nit=25,116.2 us
+ELB600_067,01. Sonar Ray-Tracing C++,False,nit=25,137.7 us
+ELB600_068,01. Sonar Ray-Tracing C++,True,nit=6,34.6 us
+ELB600_069,01. Sonar Ray-Tracing C++,False,nit=25,116.4 us
+ELB600_070,01. Sonar Ray-Tracing C++,False,nit=25,119.5 us
+ELB600_071,01. Sonar Ray-Tracing C++,False,nit=25,116.0 us
+ELB600_072,01. Sonar Ray-Tracing C++,False,nit=25,116.3 us
+ELB600_073,01. Sonar Ray-Tracing C++,False,nit=25,116.0 us
+ELB600_074,01. Sonar Ray-Tracing C++,False,nit=25,115.9 us
+ELB600_075,01. Sonar Ray-Tracing C++,False,nit=25,116.2 us
+ELB600_076,01. Sonar Ray-Tracing C++,False,nit=25,116.8 us
+ELB600_077,01. Sonar Ray-Tracing C++,False,nit=25,116.8 us
+ELB600_078,01. Sonar Ray-Tracing C++,False,nit=25,128.1 us
+ELB600_079,01. Sonar Ray-Tracing C++,True,nit=5,29.7 us
+ELB600_080,01. Sonar Ray-Tracing C++,False,nit=25,120.4 us
+ELB600_081,01. Sonar Ray-Tracing C++,False,nit=25,119.5 us
+ELB600_082,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_083,01. Sonar Ray-Tracing C++,False,nit=25,116.1 us
+ELB600_084,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_085,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_086,01. Sonar Ray-Tracing C++,False,nit=25,117.0 us
+ELB600_087,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_088,01. Sonar Ray-Tracing C++,False,nit=25,115.6 us
+ELB600_089,01. Sonar Ray-Tracing C++,True,nit=4,22.6 us
+ELB600_090,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_091,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_092,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_093,01. Sonar Ray-Tracing C++,False,nit=25,116.6 us
+ELB600_094,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_095,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_096,01. Sonar Ray-Tracing C++,False,nit=25,131.1 us
+ELB600_097,01. Sonar Ray-Tracing C++,False,nit=25,117.5 us
+ELB600_098,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_099,01. Sonar Ray-Tracing C++,False,nit=25,115.6 us
+ELB600_100,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_101,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_102,01. Sonar Ray-Tracing C++,False,nit=25,122.1 us
+ELB600_103,01. Sonar Ray-Tracing C++,False,nit=25,116.2 us
+ELB600_104,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_105,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_106,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_107,01. Sonar Ray-Tracing C++,False,nit=25,115.6 us
+ELB600_108,01. Sonar Ray-Tracing C++,False,nit=25,118.9 us
+ELB600_109,01. Sonar Ray-Tracing C++,False,nit=25,115.6 us
+ELB600_110,01. Sonar Ray-Tracing C++,False,nit=25,119.2 us
+ELB600_111,01. Sonar Ray-Tracing C++,True,nit=3,17.9 us
+ELB600_112,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_113,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_114,01. Sonar Ray-Tracing C++,False,nit=25,118.4 us
+ELB600_115,01. Sonar Ray-Tracing C++,False,nit=25,116.2 us
+ELB600_116,01. Sonar Ray-Tracing C++,False,nit=25,125.1 us
+ELB600_117,01. Sonar Ray-Tracing C++,False,nit=25,118.0 us
+ELB600_118,01. Sonar Ray-Tracing C++,False,nit=25,116.0 us
+ELB600_119,01. Sonar Ray-Tracing C++,False,nit=25,119.4 us
+ELB600_120,01. Sonar Ray-Tracing C++,False,nit=25,115.6 us
+ELB600_121,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_122,01. Sonar Ray-Tracing C++,False,nit=25,118.9 us
+ELB600_123,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_124,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_125,01. Sonar Ray-Tracing C++,True,nit=8,41.4 us
+ELB600_126,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_127,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_128,01. Sonar Ray-Tracing C++,False,nit=25,119.1 us
+ELB600_129,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_130,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_131,01. Sonar Ray-Tracing C++,False,nit=25,130.0 us
+ELB600_132,01. Sonar Ray-Tracing C++,False,nit=25,116.8 us
+ELB600_133,01. Sonar Ray-Tracing C++,False,nit=25,119.2 us
+ELB600_134,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_135,01. Sonar Ray-Tracing C++,True,nit=6,32.0 us
+ELB600_136,01. Sonar Ray-Tracing C++,False,nit=25,115.9 us
+ELB600_137,01. Sonar Ray-Tracing C++,False,nit=25,143.7 us
+ELB600_138,01. Sonar Ray-Tracing C++,False,nit=25,117.7 us
+ELB600_139,01. Sonar Ray-Tracing C++,False,nit=25,116.0 us
+ELB600_140,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_141,01. Sonar Ray-Tracing C++,True,nit=6,32.1 us
+ELB600_142,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_143,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_144,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_145,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_146,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_147,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_148,01. Sonar Ray-Tracing C++,False,nit=25,124.7 us
+ELB600_149,01. Sonar Ray-Tracing C++,False,nit=25,117.6 us
+ELB600_150,01. Sonar Ray-Tracing C++,False,nit=25,130.1 us
+ELB600_151,01. Sonar Ray-Tracing C++,False,nit=25,118.3 us
+ELB600_152,01. Sonar Ray-Tracing C++,True,nit=20,98.4 us
+ELB600_153,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_154,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_155,01. Sonar Ray-Tracing C++,False,nit=25,119.3 us
+ELB600_156,01. Sonar Ray-Tracing C++,False,nit=25,116.2 us
+ELB600_157,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_158,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_159,01. Sonar Ray-Tracing C++,False,nit=25,116.0 us
+ELB600_160,01. Sonar Ray-Tracing C++,False,nit=25,119.3 us
+ELB600_161,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_162,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_163,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_164,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_165,01. Sonar Ray-Tracing C++,False,nit=25,127.1 us
+ELB600_166,01. Sonar Ray-Tracing C++,False,nit=25,117.8 us
+ELB600_167,01. Sonar Ray-Tracing C++,False,nit=25,115.9 us
+ELB600_168,01. Sonar Ray-Tracing C++,False,nit=25,115.6 us
+ELB600_169,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_170,01. Sonar Ray-Tracing C++,False,nit=25,138.8 us
+ELB600_171,01. Sonar Ray-Tracing C++,False,nit=25,117.7 us
+ELB600_172,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_173,01. Sonar Ray-Tracing C++,False,nit=25,120.9 us
+ELB600_174,01. Sonar Ray-Tracing C++,False,nit=25,117.5 us
+ELB600_175,01. Sonar Ray-Tracing C++,False,nit=25,115.9 us
+ELB600_176,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_177,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_178,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_179,01. Sonar Ray-Tracing C++,False,nit=25,115.6 us
+ELB600_180,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_181,01. Sonar Ray-Tracing C++,False,nit=25,123.1 us
+ELB600_182,01. Sonar Ray-Tracing C++,False,nit=25,121.1 us
+ELB600_183,01. Sonar Ray-Tracing C++,False,nit=25,120.2 us
+ELB600_184,01. Sonar Ray-Tracing C++,False,nit=25,116.2 us
+ELB600_185,01. Sonar Ray-Tracing C++,True,nit=3,18.0 us
+ELB600_186,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_187,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_188,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_189,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_190,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_191,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_192,01. Sonar Ray-Tracing C++,False,nit=25,119.2 us
+ELB600_193,01. Sonar Ray-Tracing C++,False,nit=25,115.8 us
+ELB600_194,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_195,01. Sonar Ray-Tracing C++,False,nit=25,119.0 us
+ELB600_196,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_197,01. Sonar Ray-Tracing C++,False,nit=25,115.7 us
+ELB600_198,01. Sonar Ray-Tracing C++,False,nit=25,127.3 us
+ELB600_199,01. Sonar Ray-Tracing C++,False,nit=25,117.5 us
+ELB600_200,02. Radio SDR DPD C++,False,EVM=1.77e+00,20.2 us
+ELB600_201,02. Radio SDR DPD C++,False,EVM=6.65e+05,5.3 us
+ELB600_202,02. Radio SDR DPD C++,True,EVM=3.24e-16,3.3 us
+ELB600_203,02. Radio SDR DPD C++,True,EVM=4.51e-16,3.2 us
+ELB600_204,02. Radio SDR DPD C++,False,EVM=4.83e+07,3.2 us
+ELB600_205,02. Radio SDR DPD C++,True,EVM=3.79e-16,2.6 us
+ELB600_206,02. Radio SDR DPD C++,True,EVM=1.42e-16,2.6 us
+ELB600_207,02. Radio SDR DPD C++,False,EVM=2.15e+05,2.7 us
+ELB600_208,02. Radio SDR DPD C++,True,EVM=3.93e-16,2.8 us
+ELB600_209,02. Radio SDR DPD C++,True,EVM=5.00e-16,2.7 us
+ELB600_210,02. Radio SDR DPD C++,False,EVM=1.73e+00,3.0 us
+ELB600_211,02. Radio SDR DPD C++,True,EVM=5.44e-17,2.3 us
+ELB600_212,02. Radio SDR DPD C++,False,EVM=1.73e+00,3.0 us
+ELB600_213,02. Radio SDR DPD C++,True,EVM=2.72e-14,2.6 us
+ELB600_214,02. Radio SDR DPD C++,True,EVM=6.21e-17,2.5 us
+ELB600_215,02. Radio SDR DPD C++,True,EVM=7.98e-16,2.2 us
+ELB600_216,02. Radio SDR DPD C++,True,EVM=6.73e-16,2.4 us
+ELB600_217,02. Radio SDR DPD C++,False,EVM=2.69e+07,3.0 us
+ELB600_218,02. Radio SDR DPD C++,True,EVM=5.49e-13,2.6 us
+ELB600_219,02. Radio SDR DPD C++,True,EVM=5.96e-16,2.6 us
+ELB600_220,02. Radio SDR DPD C++,True,EVM=5.30e-16,2.5 us
+ELB600_221,02. Radio SDR DPD C++,True,EVM=3.64e-16,2.4 us
+ELB600_222,02. Radio SDR DPD C++,False,EVM=1.71e+00,3.3 us
+ELB600_223,02. Radio SDR DPD C++,True,EVM=2.66e-15,2.3 us
+ELB600_224,02. Radio SDR DPD C++,True,EVM=3.86e-16,2.6 us
+ELB600_225,02. Radio SDR DPD C++,True,EVM=1.08e-16,2.5 us
+ELB600_226,02. Radio SDR DPD C++,True,EVM=5.06e-16,2.6 us
+ELB600_227,02. Radio SDR DPD C++,True,EVM=5.31e-15,2.6 us
+ELB600_228,02. Radio SDR DPD C++,False,EVM=1.28e+07,2.4 us
+ELB600_229,02. Radio SDR DPD C++,True,EVM=3.38e-16,2.4 us
+ELB600_230,02. Radio SDR DPD C++,True,EVM=9.94e-16,2.2 us
+ELB600_231,02. Radio SDR DPD C++,True,EVM=1.05e-14,2.4 us
+ELB600_232,02. Radio SDR DPD C++,False,EVM=1.73e+00,2.7 us
+ELB600_233,02. Radio SDR DPD C++,True,EVM=4.75e-16,2.5 us
+ELB600_234,02. Radio SDR DPD C++,True,EVM=7.22e-16,2.5 us
+ELB600_235,02. Radio SDR DPD C++,True,EVM=4.04e-16,2.6 us
+ELB600_236,02. Radio SDR DPD C++,True,EVM=6.37e-16,2.6 us
+ELB600_237,02. Radio SDR DPD C++,False,EVM=1.61e+05,2.4 us
+ELB600_238,02. Radio SDR DPD C++,False,EVM=9.42e+06,2.5 us
+ELB600_239,02. Radio SDR DPD C++,True,EVM=1.96e-16,2.5 us
+ELB600_240,02. Radio SDR DPD C++,True,EVM=1.44e-14,2.9 us
+ELB600_241,02. Radio SDR DPD C++,True,EVM=3.61e-15,3.9 us
+ELB600_242,02. Radio SDR DPD C++,True,EVM=3.90e-16,3.4 us
+ELB600_243,02. Radio SDR DPD C++,True,EVM=8.40e-15,3.4 us
+ELB600_244,02. Radio SDR DPD C++,True,EVM=3.38e-16,3.2 us
+ELB600_245,02. Radio SDR DPD C++,True,EVM=2.12e-16,6.7 us
+ELB600_246,02. Radio SDR DPD C++,True,EVM=3.92e-13,3.8 us
+ELB600_247,02. Radio SDR DPD C++,True,EVM=2.61e-13,3.2 us
+ELB600_248,02. Radio SDR DPD C++,False,EVM=1.81e+00,3.0 us
+ELB600_249,02. Radio SDR DPD C++,True,EVM=1.67e-16,2.6 us
+ELB600_250,02. Radio SDR DPD C++,False,EVM=7.09e+08,3.0 us
+ELB600_251,02. Radio SDR DPD C++,True,EVM=5.43e-14,2.6 us
+ELB600_252,02. Radio SDR DPD C++,False,EVM=8.70e+05,2.6 us
+ELB600_253,02. Radio SDR DPD C++,False,EVM=1.74e+00,2.7 us
+ELB600_254,02. Radio SDR DPD C++,False,EVM=5.96e+06,2.7 us
+ELB600_255,02. Radio SDR DPD C++,True,EVM=1.08e-15,2.5 us
+ELB600_256,02. Radio SDR DPD C++,True,EVM=1.06e-15,2.9 us
+ELB600_257,02. Radio SDR DPD C++,True,EVM=1.51e-15,2.6 us
+ELB600_258,02. Radio SDR DPD C++,True,EVM=2.13e-13,2.4 us
+ELB600_259,02. Radio SDR DPD C++,False,EVM=1.17e+08,2.5 us
+ELB600_260,02. Radio SDR DPD C++,False,EVM=1.75e+00,2.7 us
+ELB600_261,02. Radio SDR DPD C++,True,EVM=3.38e-16,2.5 us
+ELB600_262,02. Radio SDR DPD C++,True,EVM=7.41e-14,2.2 us
+ELB600_263,02. Radio SDR DPD C++,False,EVM=1.50e+06,2.5 us
+ELB600_264,02. Radio SDR DPD C++,True,EVM=4.48e-16,2.5 us
+ELB600_265,02. Radio SDR DPD C++,False,EVM=2.34e+06,2.6 us
+ELB600_266,02. Radio SDR DPD C++,True,EVM=5.99e-17,2.2 us
+ELB600_267,02. Radio SDR DPD C++,True,EVM=2.22e-16,2.4 us
+ELB600_268,02. Radio SDR DPD C++,True,EVM=3.31e-13,2.2 us
+ELB600_269,02. Radio SDR DPD C++,True,EVM=3.47e-16,2.4 us
+ELB600_270,02. Radio SDR DPD C++,False,EVM=7.00e+05,2.3 us
+ELB600_271,02. Radio SDR DPD C++,False,EVM=6.16e+05,2.5 us
+ELB600_272,02. Radio SDR DPD C++,False,EVM=1.02e+06,2.5 us
+ELB600_273,02. Radio SDR DPD C++,False,EVM=1.51e+06,2.5 us
+ELB600_274,02. Radio SDR DPD C++,False,EVM=1.93e+00,3.2 us
+ELB600_275,02. Radio SDR DPD C++,False,EVM=2.16e+05,2.6 us
+ELB600_276,02. Radio SDR DPD C++,True,EVM=5.72e-16,2.5 us
+ELB600_277,02. Radio SDR DPD C++,True,EVM=4.04e-16,2.5 us
+ELB600_278,02. Radio SDR DPD C++,False,EVM=5.84e+05,2.5 us
+ELB600_279,02. Radio SDR DPD C++,True,EVM=6.39e-16,2.4 us
+ELB600_280,02. Radio SDR DPD C++,False,EVM=1.71e+00,3.1 us
+ELB600_281,02. Radio SDR DPD C++,True,EVM=5.85e-16,2.6 us
+ELB600_282,02. Radio SDR DPD C++,True,EVM=8.71e-16,2.5 us
+ELB600_283,02. Radio SDR DPD C++,False,EVM=1.56e+06,2.4 us
+ELB600_284,02. Radio SDR DPD C++,True,EVM=7.71e-16,2.6 us
+ELB600_285,02. Radio SDR DPD C++,False,EVM=3.47e+06,2.4 us
+ELB600_286,02. Radio SDR DPD C++,False,EVM=1.72e+00,2.8 us
+ELB600_287,02. Radio SDR DPD C++,True,EVM=1.87e-15,2.4 us
+ELB600_288,02. Radio SDR DPD C++,False,EVM=1.93e+06,2.5 us
+ELB600_289,02. Radio SDR DPD C++,False,EVM=1.72e+00,2.8 us
+ELB600_290,02. Radio SDR DPD C++,True,EVM=4.70e-16,2.6 us
+ELB600_291,02. Radio SDR DPD C++,False,EVM=3.81e+08,2.6 us
+ELB600_292,02. Radio SDR DPD C++,True,EVM=4.48e-16,2.4 us
+ELB600_293,02. Radio SDR DPD C++,False,EVM=1.74e+00,2.7 us
+ELB600_294,02. Radio SDR DPD C++,True,EVM=1.57e-16,2.4 us
+ELB600_295,02. Radio SDR DPD C++,True,EVM=1.55e-16,2.5 us
+ELB600_296,02. Radio SDR DPD C++,False,EVM=1.84e+00,2.9 us
+ELB600_297,02. Radio SDR DPD C++,False,EVM=7.58e+05,2.4 us
+ELB600_298,02. Radio SDR DPD C++,True,EVM=1.59e-14,2.2 us
+ELB600_299,02. Radio SDR DPD C++,False,EVM=1.73e+00,2.8 us
+ELB600_300,02. Radio SDR DPD C++,True,EVM=2.12e-15,2.4 us
+ELB600_301,02. Radio SDR DPD C++,False,EVM=2.43e+06,2.4 us
+ELB600_302,02. Radio SDR DPD C++,True,EVM=1.43e-16,2.4 us
+ELB600_303,02. Radio SDR DPD C++,True,EVM=1.41e-14,2.5 us
+ELB600_304,02. Radio SDR DPD C++,True,EVM=3.42e-15,2.6 us
+ELB600_305,02. Radio SDR DPD C++,False,EVM=3.43e+08,2.5 us
+ELB600_306,02. Radio SDR DPD C++,True,EVM=8.37e-14,2.3 us
+ELB600_307,02. Radio SDR DPD C++,True,EVM=2.59e-13,2.4 us
+ELB600_308,02. Radio SDR DPD C++,True,EVM=7.99e-15,2.4 us
+ELB600_309,02. Radio SDR DPD C++,False,EVM=1.24e+06,2.5 us
+ELB600_310,02. Radio SDR DPD C++,True,EVM=2.65e-13,2.3 us
+ELB600_311,02. Radio SDR DPD C++,False,EVM=9.21e+04,2.7 us
+ELB600_312,02. Radio SDR DPD C++,False,EVM=1.75e+00,2.6 us
+ELB600_313,02. Radio SDR DPD C++,True,EVM=4.78e-16,2.6 us
+ELB600_314,02. Radio SDR DPD C++,True,EVM=1.01e-16,2.3 us
+ELB600_315,02. Radio SDR DPD C++,False,EVM=6.31e+04,2.8 us
+ELB600_316,02. Radio SDR DPD C++,True,EVM=8.56e-17,2.4 us
+ELB600_317,02. Radio SDR DPD C++,True,EVM=1.28e-16,2.3 us
+ELB600_318,02. Radio SDR DPD C++,False,EVM=1.72e+00,2.8 us
+ELB600_319,02. Radio SDR DPD C++,True,EVM=1.14e-16,2.5 us
+ELB600_320,02. Radio SDR DPD C++,False,EVM=2.80e+05,2.3 us
+ELB600_321,02. Radio SDR DPD C++,True,EVM=1.96e-17,2.4 us
+ELB600_322,02. Radio SDR DPD C++,True,EVM=4.00e-16,2.5 us
+ELB600_323,02. Radio SDR DPD C++,False,EVM=4.87e+04,2.7 us
+ELB600_324,02. Radio SDR DPD C++,True,EVM=1.59e-15,2.3 us
+ELB600_325,02. Radio SDR DPD C++,False,EVM=6.43e+04,2.6 us
+ELB600_326,02. Radio SDR DPD C++,True,EVM=6.62e-15,2.5 us
+ELB600_327,02. Radio SDR DPD C++,True,EVM=2.10e-15,2.2 us
+ELB600_328,02. Radio SDR DPD C++,True,EVM=6.57e-14,2.3 us
+ELB600_329,02. Radio SDR DPD C++,True,EVM=2.31e-16,2.3 us
+ELB600_330,02. Radio SDR DPD C++,False,EVM=1.67e+08,2.5 us
+ELB600_331,02. Radio SDR DPD C++,True,EVM=2.03e-15,2.5 us
+ELB600_332,02. Radio SDR DPD C++,False,EVM=6.84e+04,2.3 us
+ELB600_333,02. Radio SDR DPD C++,True,EVM=2.04e-14,2.4 us
+ELB600_334,02. Radio SDR DPD C++,True,EVM=9.98e-16,2.2 us
+ELB600_335,02. Radio SDR DPD C++,True,EVM=6.80e-16,2.6 us
+ELB600_336,02. Radio SDR DPD C++,True,EVM=4.38e-14,2.1 us
+ELB600_337,02. Radio SDR DPD C++,False,EVM=1.77e+00,2.6 us
+ELB600_338,02. Radio SDR DPD C++,False,EVM=1.75e+00,2.6 us
+ELB600_339,02. Radio SDR DPD C++,True,EVM=1.47e-13,2.3 us
+ELB600_340,02. Radio SDR DPD C++,False,EVM=4.03e+08,16.4 us
+ELB600_341,02. Radio SDR DPD C++,True,EVM=3.38e-16,3.4 us
+ELB600_342,02. Radio SDR DPD C++,False,EVM=1.08e+06,2.8 us
+ELB600_343,02. Radio SDR DPD C++,True,EVM=1.32e-13,2.7 us
+ELB600_344,02. Radio SDR DPD C++,True,EVM=7.68e-16,2.6 us
+ELB600_345,02. Radio SDR DPD C++,False,EVM=7.99e+06,2.5 us
+ELB600_346,02. Radio SDR DPD C++,True,EVM=2.22e-16,2.3 us
+ELB600_347,02. Radio SDR DPD C++,True,EVM=3.65e-16,2.4 us
+ELB600_348,02. Radio SDR DPD C++,False,EVM=9.19e+04,2.9 us
+ELB600_349,02. Radio SDR DPD C++,True,EVM=6.73e-16,2.2 us
+ELB600_350,02. Radio SDR DPD C++,False,EVM=1.67e+07,2.5 us
+ELB600_351,02. Radio SDR DPD C++,True,EVM=7.11e-14,2.4 us
+ELB600_352,02. Radio SDR DPD C++,True,EVM=6.21e-16,2.5 us
+ELB600_353,02. Radio SDR DPD C++,True,EVM=4.48e-16,2.6 us
+ELB600_354,02. Radio SDR DPD C++,False,EVM=2.00e+05,3.7 us
+ELB600_355,02. Radio SDR DPD C++,True,EVM=1.14e-16,2.3 us
+ELB600_356,02. Radio SDR DPD C++,True,EVM=4.48e-16,2.5 us
+ELB600_357,02. Radio SDR DPD C++,False,EVM=2.68e+06,2.5 us
+ELB600_358,02. Radio SDR DPD C++,True,EVM=1.53e-16,2.4 us
+ELB600_359,02. Radio SDR DPD C++,True,EVM=3.61e-16,2.4 us
+ELB600_360,02. Radio SDR DPD C++,False,EVM=5.89e+05,2.5 us
+ELB600_361,02. Radio SDR DPD C++,True,EVM=3.97e-16,2.5 us
+ELB600_362,02. Radio SDR DPD C++,True,EVM=1.18e-16,2.3 us
+ELB600_363,02. Radio SDR DPD C++,False,EVM=1.84e+00,2.8 us
+ELB600_364,02. Radio SDR DPD C++,True,EVM=8.90e-15,2.3 us
+ELB600_365,02. Radio SDR DPD C++,False,EVM=7.84e+05,2.5 us
+ELB600_366,02. Radio SDR DPD C++,False,EVM=4.84e+06,2.3 us
+ELB600_367,02. Radio SDR DPD C++,True,EVM=1.39e-16,2.3 us
+ELB600_368,02. Radio SDR DPD C++,True,EVM=7.94e-17,2.2 us
+ELB600_369,02. Radio SDR DPD C++,True,EVM=4.62e-16,2.5 us
+ELB600_370,02. Radio SDR DPD C++,True,EVM=1.01e-16,2.2 us
+ELB600_371,02. Radio SDR DPD C++,True,EVM=4.48e-16,2.4 us
+ELB600_372,02. Radio SDR DPD C++,False,EVM=1.78e+00,2.6 us
+ELB600_373,02. Radio SDR DPD C++,False,EVM=1.73e+00,2.7 us
+ELB600_374,02. Radio SDR DPD C++,False,EVM=1.79e+00,2.7 us
+ELB600_375,02. Radio SDR DPD C++,False,EVM=5.71e+05,2.4 us
+ELB600_376,02. Radio SDR DPD C++,False,EVM=1.81e+00,2.7 us
+ELB600_377,02. Radio SDR DPD C++,False,EVM=6.92e+05,2.5 us
+ELB600_378,02. Radio SDR DPD C++,True,EVM=7.85e-17,2.4 us
+ELB600_379,02. Radio SDR DPD C++,True,EVM=2.81e-16,2.4 us
+ELB600_380,02. Radio SDR DPD C++,False,EVM=1.85e+00,2.9 us
+ELB600_381,02. Radio SDR DPD C++,True,EVM=6.76e-14,2.2 us
+ELB600_382,02. Radio SDR DPD C++,True,EVM=1.49e-16,2.3 us
+ELB600_383,02. Radio SDR DPD C++,True,EVM=7.02e-16,2.3 us
+ELB600_384,02. Radio SDR DPD C++,False,EVM=1.14e+07,2.6 us
+ELB600_385,02. Radio SDR DPD C++,False,EVM=3.48e+05,2.4 us
+ELB600_386,02. Radio SDR DPD C++,True,EVM=4.12e-16,2.5 us
+ELB600_387,02. Radio SDR DPD C++,False,EVM=8.15e+07,2.7 us
+ELB600_388,02. Radio SDR DPD C++,True,EVM=1.69e-16,2.4 us
+ELB600_389,02. Radio SDR DPD C++,True,EVM=3.65e-16,2.5 us
+ELB600_390,02. Radio SDR DPD C++,True,EVM=5.76e-16,2.1 us
+ELB600_391,02. Radio SDR DPD C++,True,EVM=4.44e-16,2.5 us
+ELB600_392,02. Radio SDR DPD C++,False,EVM=1.84e+00,2.9 us
+ELB600_393,02. Radio SDR DPD C++,False,EVM=4.84e+07,2.3 us
+ELB600_394,02. Radio SDR DPD C++,True,EVM=1.20e-13,2.4 us
+ELB600_395,02. Radio SDR DPD C++,True,EVM=3.15e-13,2.1 us
+ELB600_396,02. Radio SDR DPD C++,True,EVM=6.71e-16,2.3 us
+ELB600_397,02. Radio SDR DPD C++,True,EVM=6.24e-16,2.5 us
+ELB600_398,02. Radio SDR DPD C++,False,EVM=7.16e+06,2.5 us
+ELB600_399,02. Radio SDR DPD C++,False,EVM=1.65e+07,2.5 us
+ELB600_400,03. Casque HMDS SE(3) C++,True,3.71e-17,57.8 us
+ELB600_401,03. Casque HMDS SE(3) C++,True,1.27e-16,17.4 us
+ELB600_402,03. Casque HMDS SE(3) C++,True,1.27e-16,15.7 us
+ELB600_403,03. Casque HMDS SE(3) C++,True,1.11e-16,40.6 us
+ELB600_404,03. Casque HMDS SE(3) C++,True,2.66e-16,15.7 us
+ELB600_405,03. Casque HMDS SE(3) C++,True,2.68e-12,12.2 us
+ELB600_406,03. Casque HMDS SE(3) C++,True,1.45e-16,13.0 us
+ELB600_407,03. Casque HMDS SE(3) C++,True,2.78e-17,12.9 us
+ELB600_408,03. Casque HMDS SE(3) C++,True,1.13e-16,12.6 us
+ELB600_409,03. Casque HMDS SE(3) C++,True,4.72e-12,10.4 us
+ELB600_410,03. Casque HMDS SE(3) C++,True,2.40e-16,11.4 us
+ELB600_411,03. Casque HMDS SE(3) C++,True,1.13e-14,225.8 us
+ELB600_412,03. Casque HMDS SE(3) C++,True,2.45e-16,17.6 us
+ELB600_413,03. Casque HMDS SE(3) C++,True,1.21e-16,12.5 us
+ELB600_414,03. Casque HMDS SE(3) C++,True,5.59e-17,11.4 us
+ELB600_415,03. Casque HMDS SE(3) C++,True,4.64e-16,10.9 us
+ELB600_416,03. Casque HMDS SE(3) C++,True,2.73e-13,11.3 us
+ELB600_417,03. Casque HMDS SE(3) C++,True,7.74e-17,11.5 us
+ELB600_418,03. Casque HMDS SE(3) C++,True,1.93e-11,11.3 us
+ELB600_419,03. Casque HMDS SE(3) C++,True,4.12e-16,11.1 us
+ELB600_420,03. Casque HMDS SE(3) C++,True,1.57e-16,11.2 us
+ELB600_421,03. Casque HMDS SE(3) C++,True,4.06e-11,10.0 us
+ELB600_422,03. Casque HMDS SE(3) C++,True,1.12e-16,11.1 us
+ELB600_423,03. Casque HMDS SE(3) C++,True,8.78e-17,11.0 us
+ELB600_424,03. Casque HMDS SE(3) C++,True,5.69e-17,14.0 us
+ELB600_425,03. Casque HMDS SE(3) C++,True,1.23e-16,10.3 us
+ELB600_426,03. Casque HMDS SE(3) C++,True,1.15e-16,11.5 us
+ELB600_427,03. Casque HMDS SE(3) C++,True,2.38e-14,11.8 us
+ELB600_428,03. Casque HMDS SE(3) C++,True,4.55e-16,12.2 us
+ELB600_429,03. Casque HMDS SE(3) C++,True,1.71e-16,11.3 us
+ELB600_430,03. Casque HMDS SE(3) C++,True,1.25e-16,11.0 us
+ELB600_431,03. Casque HMDS SE(3) C++,True,2.53e-15,10.7 us
+ELB600_432,03. Casque HMDS SE(3) C++,True,3.74e-16,27.6 us
+ELB600_433,03. Casque HMDS SE(3) C++,True,1.24e-16,19.3 us
+ELB600_434,03. Casque HMDS SE(3) C++,True,1.19e-16,12.4 us
+ELB600_435,03. Casque HMDS SE(3) C++,True,5.68e-14,11.6 us
+ELB600_436,03. Casque HMDS SE(3) C++,True,1.25e-14,11.3 us
+ELB600_437,03. Casque HMDS SE(3) C++,True,8.33e-17,14.3 us
+ELB600_438,03. Casque HMDS SE(3) C++,True,1.11e-16,11.6 us
+ELB600_439,03. Casque HMDS SE(3) C++,True,9.72e-17,12.0 us
+ELB600_440,03. Casque HMDS SE(3) C++,True,8.33e-17,11.2 us
+ELB600_441,03. Casque HMDS SE(3) C++,True,6.25e-17,12.7 us
+ELB600_442,03. Casque HMDS SE(3) C++,True,3.82e-16,10.1 us
+ELB600_443,03. Casque HMDS SE(3) C++,True,2.28e-12,10.0 us
+ELB600_444,03. Casque HMDS SE(3) C++,True,3.14e-17,11.0 us
+ELB600_445,03. Casque HMDS SE(3) C++,True,1.37e-16,12.1 us
+ELB600_446,03. Casque HMDS SE(3) C++,True,1.15e-16,11.6 us
+ELB600_447,03. Casque HMDS SE(3) C++,True,1.88e-14,10.0 us
+ELB600_448,03. Casque HMDS SE(3) C++,True,1.20e-16,11.5 us
+ELB600_449,03. Casque HMDS SE(3) C++,True,1.22e-16,11.3 us
+ELB600_450,03. Casque HMDS SE(3) C++,True,1.89e-11,11.2 us
+ELB600_451,03. Casque HMDS SE(3) C++,True,1.49e-15,10.9 us
+ELB600_452,03. Casque HMDS SE(3) C++,True,1.67e-16,55.0 us
+ELB600_453,03. Casque HMDS SE(3) C++,True,1.37e-16,13.0 us
+ELB600_454,03. Casque HMDS SE(3) C++,True,1.24e-16,13.8 us
+ELB600_455,03. Casque HMDS SE(3) C++,True,4.68e-16,11.4 us
+ELB600_456,03. Casque HMDS SE(3) C++,True,2.41e-17,11.6 us
+ELB600_457,03. Casque HMDS SE(3) C++,True,8.03e-15,11.5 us
+ELB600_458,03. Casque HMDS SE(3) C++,True,1.79e-15,13.0 us
+ELB600_459,03. Casque HMDS SE(3) C++,True,1.15e-16,11.3 us
+ELB600_460,03. Casque HMDS SE(3) C++,True,7.97e-17,11.2 us
+ELB600_461,03. Casque HMDS SE(3) C++,True,1.39e-16,11.0 us
+ELB600_462,03. Casque HMDS SE(3) C++,True,1.53e-16,12.0 us
+ELB600_463,03. Casque HMDS SE(3) C++,True,1.76e-15,33.6 us
+ELB600_464,03. Casque HMDS SE(3) C++,True,2.53e-16,11.8 us
+ELB600_465,03. Casque HMDS SE(3) C++,True,5.24e-17,11.4 us
+ELB600_466,03. Casque HMDS SE(3) C++,True,8.33e-17,11.1 us
+ELB600_467,03. Casque HMDS SE(3) C++,True,4.31e-11,11.6 us
+ELB600_468,03. Casque HMDS SE(3) C++,True,2.22e-14,11.1 us
+ELB600_469,03. Casque HMDS SE(3) C++,True,1.45e-16,11.1 us
+ELB600_470,03. Casque HMDS SE(3) C++,True,2.09e-14,9.8 us
+ELB600_471,03. Casque HMDS SE(3) C++,True,4.39e-16,12.0 us
+ELB600_472,03. Casque HMDS SE(3) C++,True,1.18e-16,10.8 us
+ELB600_473,03. Casque HMDS SE(3) C++,True,1.36e-16,10.7 us
+ELB600_474,03. Casque HMDS SE(3) C++,True,4.75e-13,9.7 us
+ELB600_475,03. Casque HMDS SE(3) C++,True,2.88e-16,12.0 us
+ELB600_476,03. Casque HMDS SE(3) C++,True,1.30e-16,10.6 us
+ELB600_477,03. Casque HMDS SE(3) C++,True,7.88e-17,10.7 us
+ELB600_478,03. Casque HMDS SE(3) C++,True,6.21e-17,11.1 us
+ELB600_479,03. Casque HMDS SE(3) C++,True,1.18e-11,10.8 us
+ELB600_480,03. Casque HMDS SE(3) C++,True,5.55e-17,15.1 us
+ELB600_481,03. Casque HMDS SE(3) C++,True,1.13e-14,11.4 us
+ELB600_482,03. Casque HMDS SE(3) C++,True,8.46e-17,13.0 us
+ELB600_483,03. Casque HMDS SE(3) C++,True,1.84e-11,9.7 us
+ELB600_484,03. Casque HMDS SE(3) C++,True,9.47e-17,12.4 us
+ELB600_485,03. Casque HMDS SE(3) C++,True,1.39e-16,10.9 us
+ELB600_486,03. Casque HMDS SE(3) C++,True,1.38e-12,9.8 us
+ELB600_487,03. Casque HMDS SE(3) C++,True,1.71e-15,10.2 us
+ELB600_488,03. Casque HMDS SE(3) C++,True,3.60e-17,12.6 us
+ELB600_489,03. Casque HMDS SE(3) C++,True,5.02e-12,9.6 us
+ELB600_490,03. Casque HMDS SE(3) C++,True,7.92e-17,10.8 us
+ELB600_491,03. Casque HMDS SE(3) C++,True,1.16e-16,10.8 us
+ELB600_492,03. Casque HMDS SE(3) C++,True,2.08e-16,41.1 us
+ELB600_493,03. Casque HMDS SE(3) C++,True,9.81e-18,15.2 us
+ELB600_494,03. Casque HMDS SE(3) C++,True,8.04e-17,12.4 us
+ELB600_495,03. Casque HMDS SE(3) C++,True,6.21e-17,11.3 us
+ELB600_496,03. Casque HMDS SE(3) C++,True,1.39e-16,12.9 us
+ELB600_497,03. Casque HMDS SE(3) C++,True,1.51e-11,10.1 us
+ELB600_498,03. Casque HMDS SE(3) C++,True,9.16e-17,11.0 us
+ELB600_499,03. Casque HMDS SE(3) C++,True,7.88e-17,11.2 us
+ELB600_500,03. Casque HMDS SE(3) C++,True,8.33e-17,12.3 us
+ELB600_501,03. Casque HMDS SE(3) C++,True,1.14e-16,12.0 us
+ELB600_502,03. Casque HMDS SE(3) C++,True,4.16e-17,24.8 us
+ELB600_503,03. Casque HMDS SE(3) C++,True,1.15e-11,12.8 us
+ELB600_504,03. Casque HMDS SE(3) C++,True,6.21e-17,12.4 us
+ELB600_505,03. Casque HMDS SE(3) C++,True,1.79e-12,11.9 us
+ELB600_506,03. Casque HMDS SE(3) C++,True,1.48e-15,11.3 us
+ELB600_507,03. Casque HMDS SE(3) C++,True,5.88e-13,10.8 us
+ELB600_508,03. Casque HMDS SE(3) C++,True,1.15e-16,11.6 us
+ELB600_509,03. Casque HMDS SE(3) C++,True,6.25e-17,12.6 us
+ELB600_510,03. Casque HMDS SE(3) C++,True,2.55e-16,11.4 us
+ELB600_511,03. Casque HMDS SE(3) C++,True,8.46e-13,10.3 us
+ELB600_512,03. Casque HMDS SE(3) C++,True,7.26e-12,9.9 us
+ELB600_513,03. Casque HMDS SE(3) C++,True,6.94e-17,12.4 us
+ELB600_514,03. Casque HMDS SE(3) C++,True,3.87e-15,11.0 us
+ELB600_515,03. Casque HMDS SE(3) C++,True,5.66e-17,10.7 us
+ELB600_516,03. Casque HMDS SE(3) C++,True,1.34e-16,10.8 us
+ELB600_517,03. Casque HMDS SE(3) C++,True,4.65e-16,12.1 us
+ELB600_518,03. Casque HMDS SE(3) C++,True,9.71e-17,13.3 us
+ELB600_519,03. Casque HMDS SE(3) C++,True,1.37e-16,11.8 us
+ELB600_520,03. Casque HMDS SE(3) C++,True,9.31e-17,11.5 us
+ELB600_521,03. Casque HMDS SE(3) C++,True,1.14e-14,11.0 us
+ELB600_522,03. Casque HMDS SE(3) C++,True,1.78e-16,12.6 us
+ELB600_523,03. Casque HMDS SE(3) C++,True,1.27e-16,11.8 us
+ELB600_524,03. Casque HMDS SE(3) C++,True,1.40e-16,10.9 us
+ELB600_525,03. Casque HMDS SE(3) C++,True,6.47e-16,10.7 us
+ELB600_526,03. Casque HMDS SE(3) C++,True,4.32e-15,11.1 us
+ELB600_527,03. Casque HMDS SE(3) C++,True,1.31e-11,9.7 us
+ELB600_528,03. Casque HMDS SE(3) C++,True,1.96e-12,9.8 us
+ELB600_529,03. Casque HMDS SE(3) C++,True,2.37e-16,10.9 us
+ELB600_530,03. Casque HMDS SE(3) C++,True,7.97e-12,10.7 us
+ELB600_531,03. Casque HMDS SE(3) C++,True,3.06e-16,11.0 us
+ELB600_532,03. Casque HMDS SE(3) C++,True,2.56e-16,10.9 us
+ELB600_533,03. Casque HMDS SE(3) C++,True,1.04e-16,11.2 us
+ELB600_534,03. Casque HMDS SE(3) C++,True,1.62e-16,18.2 us
+ELB600_535,03. Casque HMDS SE(3) C++,True,1.26e-16,13.7 us
+ELB600_536,03. Casque HMDS SE(3) C++,True,2.09e-16,12.4 us
+ELB600_537,03. Casque HMDS SE(3) C++,True,1.50e-16,11.3 us
+ELB600_538,03. Casque HMDS SE(3) C++,True,4.02e-16,11.3 us
+ELB600_539,03. Casque HMDS SE(3) C++,True,3.19e-16,14.4 us
+ELB600_540,03. Casque HMDS SE(3) C++,True,1.06e-16,11.1 us
+ELB600_541,03. Casque HMDS SE(3) C++,True,3.41e-16,11.0 us
+ELB600_542,03. Casque HMDS SE(3) C++,True,3.01e-15,9.9 us
+ELB600_543,03. Casque HMDS SE(3) C++,True,1.46e-16,12.2 us
+ELB600_544,03. Casque HMDS SE(3) C++,True,1.39e-11,11.3 us
+ELB600_545,03. Casque HMDS SE(3) C++,True,2.94e-17,11.4 us
+ELB600_546,03. Casque HMDS SE(3) C++,True,1.78e-16,10.8 us
+ELB600_547,03. Casque HMDS SE(3) C++,True,1.50e-14,12.8 us
+ELB600_548,03. Casque HMDS SE(3) C++,True,5.02e-16,11.1 us
+ELB600_549,03. Casque HMDS SE(3) C++,True,8.44e-17,11.0 us
+ELB600_550,03. Casque HMDS SE(3) C++,True,6.36e-17,10.9 us
+ELB600_551,03. Casque HMDS SE(3) C++,True,5.59e-17,10.6 us
+ELB600_552,03. Casque HMDS SE(3) C++,True,2.78e-17,12.5 us
+ELB600_553,03. Casque HMDS SE(3) C++,True,1.17e-16,10.9 us
+ELB600_554,03. Casque HMDS SE(3) C++,True,5.59e-16,11.3 us
+ELB600_555,03. Casque HMDS SE(3) C++,True,2.25e-15,12.5 us
+ELB600_556,03. Casque HMDS SE(3) C++,True,1.67e-16,12.2 us
+ELB600_557,03. Casque HMDS SE(3) C++,True,7.85e-17,11.0 us
+ELB600_558,03. Casque HMDS SE(3) C++,True,2.73e-12,9.9 us
+ELB600_559,03. Casque HMDS SE(3) C++,True,8.44e-17,11.1 us
+ELB600_560,03. Casque HMDS SE(3) C++,True,1.23e-11,10.6 us
+ELB600_561,03. Casque HMDS SE(3) C++,True,1.07e-14,10.6 us
+ELB600_562,03. Casque HMDS SE(3) C++,True,1.44e-16,10.6 us
+ELB600_563,03. Casque HMDS SE(3) C++,True,1.11e-16,10.5 us
+ELB600_564,03. Casque HMDS SE(3) C++,True,9.43e-15,11.9 us
+ELB600_565,03. Casque HMDS SE(3) C++,True,1.18e-12,9.9 us
+ELB600_566,03. Casque HMDS SE(3) C++,True,1.36e-16,11.6 us
+ELB600_567,03. Casque HMDS SE(3) C++,True,2.42e-16,10.9 us
+ELB600_568,03. Casque HMDS SE(3) C++,True,2.61e-16,10.8 us
+ELB600_569,03. Casque HMDS SE(3) C++,True,1.96e-17,12.2 us
+ELB600_570,03. Casque HMDS SE(3) C++,True,2.32e-16,10.8 us
+ELB600_571,03. Casque HMDS SE(3) C++,True,1.39e-16,11.3 us
+ELB600_572,03. Casque HMDS SE(3) C++,True,1.58e-16,10.6 us
+ELB600_573,03. Casque HMDS SE(3) C++,True,1.19e-16,11.4 us
+ELB600_574,03. Casque HMDS SE(3) C++,True,6.32e-16,17.1 us
+ELB600_575,03. Casque HMDS SE(3) C++,True,6.15e-16,25.7 us
+ELB600_576,03. Casque HMDS SE(3) C++,True,8.50e-17,14.5 us
+ELB600_577,03. Casque HMDS SE(3) C++,True,1.67e-16,12.7 us
+ELB600_578,03. Casque HMDS SE(3) C++,True,1.78e-16,11.6 us
+ELB600_579,03. Casque HMDS SE(3) C++,True,3.00e-11,10.2 us
+ELB600_580,03. Casque HMDS SE(3) C++,True,6.21e-17,10.9 us
+ELB600_581,03. Casque HMDS SE(3) C++,True,7.09e-13,11.1 us
+ELB600_582,03. Casque HMDS SE(3) C++,True,8.33e-17,11.1 us
+ELB600_583,03. Casque HMDS SE(3) C++,True,1.55e-16,10.7 us
+ELB600_584,03. Casque HMDS SE(3) C++,True,3.83e-13,10.4 us
+ELB600_585,03. Casque HMDS SE(3) C++,True,3.81e-13,9.8 us
+ELB600_586,03. Casque HMDS SE(3) C++,True,1.56e-14,10.9 us
+ELB600_587,03. Casque HMDS SE(3) C++,True,4.85e-12,9.8 us
+ELB600_588,03. Casque HMDS SE(3) C++,True,1.69e-13,9.9 us
+ELB600_589,03. Casque HMDS SE(3) C++,True,5.61e-17,11.1 us
+ELB600_590,03. Casque HMDS SE(3) C++,True,6.21e-17,12.6 us
+ELB600_591,03. Casque HMDS SE(3) C++,True,2.98e-16,11.1 us
+ELB600_592,03. Casque HMDS SE(3) C++,True,4.15e-13,9.8 us
+ELB600_593,03. Casque HMDS SE(3) C++,True,2.36e-16,10.6 us
+ELB600_594,03. Casque HMDS SE(3) C++,True,1.58e-11,11.2 us
+ELB600_595,03. Casque HMDS SE(3) C++,True,1.89e-16,10.9 us
+ELB600_596,03. Casque HMDS SE(3) C++,True,7.77e-17,10.6 us
+ELB600_597,03. Casque HMDS SE(3) C++,True,9.67e-17,10.8 us
+ELB600_598,03. Casque HMDS SE(3) C++,True,8.60e-17,11.9 us
+ELB600_599,03. Casque HMDS SE(3) C++,True,2.32e-11,9.8 us
