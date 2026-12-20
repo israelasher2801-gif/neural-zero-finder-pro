@@ -521,20 +521,19 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
         if (e < best_e) { best_e = e; th = cand; }
     }
 
+    double a = th - 0.025, b = th + 0.025;
+    double fa = trace_z_err(a), fb = trace_z_err(b);
     for (int it = 0; it < max_iter; ++it) {
-        double f = trace_z_err(th);
-        if (std::fabs(f) < 1e-3) {
-            *theta0_out = th;
+        double mid = 0.5 * (a + b);
+        double fm = trace_z_err(mid);
+        if (std::fabs(fm) < 1e-3 || std::fabs(b - a) < 1e-8) {
+            *theta0_out = mid;
             return it;
         }
-        double fp = trace_z_err(th + eps);
-        double df = (fp - f) / eps;
-        if (std::fabs(df) < 1e-15) break;
-        double dth = -f / df;
-        if (dth > 0.04) dth = 0.04;
-        if (dth < -0.04) dth = -0.04;
-        th += dth;
+        if (fa * fm <= 0.0) { b = mid; fb = fm; }
+        else { a = mid; fa = fm; }
     }
+    *theta0_out = 0.5 * (a + b);
     *theta0_out = th;
     return max_iter;
 }
