@@ -51,7 +51,7 @@ def run_compressed_sensing_mri_demo():
     psnr_zf = 20.0 * np.log10(np.max(np.abs(img_true)) / max(float(np.sqrt(np.mean(np.abs(img_zf - img_true)**2))), 1e-12))
 
     # 3. Reconstruction Compressed Sensing MRI via nzf.solve_complex (C^256 = 512 variables reelles)
-    lam_tv = 0.018
+    lam_tv = 1.5e-4
     def F_cs_mri(x_flat):
         X_img = x_flat.reshape((nx, ny))
         # Fidelite aux donnees k-space sous-echantillonnees : F^H (M * F(X) - y_kspace)
