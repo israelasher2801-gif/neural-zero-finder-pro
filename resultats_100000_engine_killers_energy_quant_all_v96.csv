@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+Smart Grids : AC Power Flow Nose-Curve,0,4847,5000,55.90 us
+Solaire : MPPT Multi-Pics Ombrage Partiel,0,0,5000,91.07 us
+Nucleaire : Equation d'Inhour 6 Groupes,0,5000,5000,3.47 us
+Geothermie / Thermique : EOS Supercritique,0,5000,5000,3.88 us
+Options : Volatilite Implicite Deep-OTM,0,5000,5000,58.16 us
+"Finance Quant : YTM 100a, Merton & CVaR KKT",0,5000,5000,10.62 us
+Astrodynamique : Kepler & Tuyere Laval,0,5000,5000,59.03 us
+Hypersonique : Choc Oblique & Rentree Tw^4,0,5000,5000,7.91 us
+Batteries 10C (-30 C) & Seuil Dendrite Li,0,5000,5000,58.68 us
+Batteries LFP OCV & Hydrogene Vert PEM/SOEC,0,5000,5000,12.48 us
+Biotech Hill n_H=12 & Pharma PK/PD 7 Ordres,0,5000,5000,275.48 us
+Biologie Systemes : Toggle Switch & Seuil R0,0,5000,5000,15.40 us
+"Quantique : Transmon, Cryo 10mK, PDH & VQE",0,5000,5000,55.12 us
+"Computer Vision : Fisheye, Stereo & HDR 12d",0,4999,5000,54.71 us
+Robotique & Drones : IK Singuliere & NMPC,0,5000,5000,55.73 us
+"Ondes Completes : Rayleigh, HIFU, AESA, SPP",0,5000,5000,55.60 us
+"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,72.21 us
+"Jauge Log 40 Ordres & Intervalles [-10^12,10^12]",0,5000,5000,111.85 us
+Filtres Phase Nulle & Tunneling Selle 2D,0,5000,5000,111.38 us
+"KKT, Rosenbrock, tan, Lambert, Fano & DD128",0,5000,5000,157.54 us
