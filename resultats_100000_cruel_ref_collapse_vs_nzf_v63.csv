@@ -1,0 +1,11 @@
+family,other_solvers_passed,nzf_passed,total,median_latency
+01. Surface Glissement Filippov,0,10000,10000,1.41 us
+02. Coulomb Stick-Slip 2D,0,10000,10000,2.75 us
+03. Convertisseur MOSFET Commute,0,10000,10000,1.23 us
+04. Relais Discontinu Anti-Chatter,0,10000,10000,1.47 us
+05. Choc 10^17 + exp(34x),0,10000,10000,3.94 us
+06. Bifurcation det(J)=0 Arc-Length,0,10000,10000,3.06 us
+07. Deflation 3 Racines Cachees,0,10000,10000,2.94 us
+08. Quad-Precision DD128 (<1e-28),0,10000,10000,1.32 us
+09. Gimbal Lock SO(3) 89.998 deg,0,10000,10000,11.8 us
+10. Essaim 32 Drones +/-800m,0,10000,10000,144.3 us
