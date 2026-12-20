@@ -1,0 +1,21 @@
+sector_family,other_solvers_passed,nzf_passed,total,avg_latency
+Photonique/Radar : Doublet 10^-8 dans 10^8,0,50000,50000,3.65 us
+Aeroelasticite : Doublet Asym. Exp 10^-7,0,50000,50000,19.18 us
+Spectroscopie : Triplet 10^-6 dans 10^6,0,50000,50000,4.73 us
+TCAD & Arrhenius : Jauge Log 34-40 Ordres,0,50000,50000,3.56 us
+Plasmas/Radiatif : Puissance p=15 (80-bit),0,50000,50000,16.19 us
+"Astrophysique : Log [1e-9, 1e12] (21 Ordres)",0,50000,50000,4.89 us
+Navigation Inertielle : Projective +-10^12,0,50000,50000,4.70 us
+"Acoustique/Cavites : Deflation [-10^9, +10^9]",0,50000,50000,4.83 us
+Capteurs/LiDAR : Filtre Median Spikes +-100,0,50000,50000,4.23 us
+Guerre Electronique RF : Homotopie Gauss HF,0,50000,50000,5.32 us
+Robotique/Auto : Wiener & Derivee O(4),0,50000,50000,3.82 us
+Energie/Optimisation : Tunneling Evasion Min,0,50000,50000,6.80 us
+Mecanique/Flambage : Evasion Point Selle 2D,0,50000,50000,5.88 us
+Smart Grids OPF : Continuation KKT Fischer-B.,0,50000,50000,4.02 us
+Genie Chimique : Rosenbrock Raide b=10^5,0,50000,50000,2.64 us
+Fibres Optiques : Peigne tan(x) - c*x = 0,0,50000,50000,6.52 us
+Thermodynamique : Branche Lambert W_{-1}(y),0,50000,50000,1.91 us
+"Geophysique/Fluides : Riemann, Plateaux, Poles",0,50000,50000,8.92 us
+Telecoms & Metamateriaux : DDE & Fano 1e-5,0,50000,50000,9.11 us
+"Finance/Quant/Defense : Levy, Dirac, DD128",0,50000,50000,20.81 us

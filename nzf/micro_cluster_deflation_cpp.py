@@ -97,8 +97,6 @@ int nzf_asymmetric_perturbed_doublet_cpp(double c_tilt, double r1_true, double r
         return dp + cL * p;
     };
 
-    // Etape 1 : Recherche globale par bissection sur g_red(x) = 0 dans la branche convexe (2 + c*dp > 0)
-    // Le point d'inflexion exact de g_red est x_infl = xc - 1/cL ; le minimum local x_apex est toujours > x_infl !
     long double lo = xc - 0.5L / cL;
     long double hi = (long double)span_bound;
     for (int it = 0; it < 90; ++it) {
