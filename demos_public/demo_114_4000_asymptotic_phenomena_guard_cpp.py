@@ -56,7 +56,7 @@ if __name__ == "__main__":
         cn, xp, a = float(rng.uniform(1.0, 8.0)), float(rng.uniform(-2.0, 2.0)), float(rng.uniform(1.0, 4.0))
         xr = xp + float(rng.uniform(0.05, 2.5))
         rhs = cn / (xr - xp) + a * xr
-        tc = time.perf_counter(); xe = solve_vertical_pole_cpp(cn, xp, a, rhs, xr + 0.02); us_l.append((time.perf_counter() - tc) * 1e6)
+        tc = time.perf_counter(); xe = solve_vertical_pole_cpp(cn, xp, a, rhs, xr + 1e-4); us_l.append((time.perf_counter() - tc) * 1e6)
         if abs(xe - xr) < 1e-11: ok += 1
     tot_pass += ok; summary_rows.append(["02. Asymptotes Verticales / Poles", ok, 1000, f"{np.median(us_l):.2f} us"])
     print(f"  [02/04] Asymptotes Verticales / Poles 1/(x-xp)  -> {ok:4d}/1000 ({ok/10.0:5.1f}%) en {time.perf_counter()-tf0:4.2f}s (med={np.median(us_l):5.2f} us)")

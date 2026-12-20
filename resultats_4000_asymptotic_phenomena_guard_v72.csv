@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. Plateaux Horizontaux Asymptotiques,1000,1000,2.61 us
-02. Asymptotes Verticales / Poles,994,1000,1.23 us
-03. Explosion Super-Exponentielle,1000,1000,0.98 us
-04. Racines Lointaines Kelvin (10^8),1000,1000,0.95 us
+01. Plateaux Horizontaux Asymptotiques,1000,1000,2.58 us
+02. Asymptotes Verticales / Poles,1000,1000,1.30 us
+03. Explosion Super-Exponentielle,1000,1000,0.99 us
+04. Racines Lointaines Kelvin (10^8),1000,1000,1.00 us
