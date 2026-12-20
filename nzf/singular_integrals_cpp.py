@@ -52,39 +52,37 @@ int nzf_neural_sing_order_cpp(double f_eps1, double f_eps2, double ratio_eps,
 // F(x) = P.V. int_{-1}^{1} (1 + c * t^2) / (t - x) dt + k_nl * x^3 - rhs = 0, x in (-0.95, 0.95)
 // Soustraction analytique : int_{-1}^1 (phi(t) - phi(x))/(t - x) dt + phi(x) * ln((1 - x)/(1 + x))
 int nzf_cauchy_pv_integral_zero_cpp(double c_coeff, double k_nl, double rhs, double* x_out) {
-    double lo = -0.95, hi = 0.95;
     auto eval_F = [&](double x) -> double {
         double phi_x = 1.0 + c_coeff * x * x;
         double reg_int = 0.0;
         for (int i = 0; i < 16; ++i) {
             double t = GL16_X[i];
-            // (phi(t) - phi(x)) / (t - x) = c_coeff * (t + x), parfaitement lisse partout !
-            double diff_q = c_coeff * (t + x);
-            reg_int += GL16_W[i] * diff_q;
+            reg_int += GL16_W[i] * (c_coeff * (t + x));
         }
         double pv = reg_int + phi_x * std::log((1.0 - x) / (1.0 + x));
         return pv + k_nl * x * x * x - rhs;
     };
 
-    // Isolation multi-racines sur [-0.88, 0.88] : selectionne la racine centrale la plus proche de l'origine
-    double best_x = 0.0, best_abs = 1e30;
-    for (int k = 0; k < 360; ++k) {
-        double a1 = -0.90 + (1.80 * k) / 360.0;
-        double a2 = -0.90 + (1.80 * (k + 1)) / 360.0;
+    // Encadrement garanti sur la branche decroissante principale (-0.86, 0.86)
+    // Si non monotone, recherche de la racine de plus grand |F'(x)| (branche centrale Cauchy)
+    double best_x = 0.0, best_slope = -1.0;
+    for (int k = 0; k < 400; ++k) {
+        double a1 = -0.86 + (1.72 * k) / 400.0;
+        double a2 = -0.86 + (1.72 * (k + 1)) / 400.0;
         double f1 = eval_F(a1), f2 = eval_F(a2);
         if (f1 * f2 <= 0.0) {
             double l = a1, h = a2, xm = 0.5 * (l + h);
-            for (int it = 0; it < 45; ++it) {
+            for (int it = 0; it < 48; ++it) {
                 xm = 0.5 * (l + h);
                 double fm = eval_F(xm);
                 if (std::fabs(fm) < 1e-14 || (h - l) < 1e-14) break;
                 if (eval_F(l) * fm <= 0.0) h = xm; else l = xm;
             }
-            if (std::fabs(xm) < best_abs) { best_abs = std::fabs(xm); best_x = xm; }
+            double slp = std::fabs(f2 - f1) / (a2 - a1);
+            if (slp > best_slope) { best_slope = slp; best_x = xm; }
         }
     }
-    double x = best_x;
-    *x_out = x;
+    *x_out = best_x;
     return 1;
 }
 
@@ -118,20 +116,22 @@ int nzf_hadamard_finite_part_zero_cpp(double alpha, double rhs, double* x_out) {
 // 4. Queue Infinie Non Integrable au sens usuel int_0^{+inf} (t + 1)^(-p) dt (0.3 <= p <= 0.85)
 // Regularisation analytique de Riesz/Hadamard + terme exponentiel raide exp(k*x) = rhs
 int nzf_nonintegrable_tail_zero_cpp(double p_exp, double k_stiff, double rhs, double* x_out) {
-    // Partie finie regularisee de int_0^{inf} (1 + x*t)^(-p) dt = 1 / (x * (1 - p))
-    double x = (rhs > 2.5) ? std::fmax(0.15, std::log(rhs) / k_stiff) : 0.25;
-    for (int it = 0; it < 55; ++it) {
-        double fp_tail = 1.0 / (x * (1.0 - p_exp));
-        double f = fp_tail + std::exp(k_stiff * x) - rhs;
-        if (std::fabs(f) < 1e-13) break;
-        double df = -1.0 / (x * x * (1.0 - p_exp)) + k_stiff * std::exp(k_stiff * x);
-        double step = f / (df + 1e-16);
-        if (step >  0.25) step =  0.25;
-        if (step < -0.25) step = -0.25;
-        x -= step;
-        if (x < 1e-4) x = 1e-4;
+    // Trouve d'abord le minimum de la courbe convexe F(x) = 1/(x*(1-p)) + exp(k*x) - rhs
+    double lo = 0.05, hi = 1.25;
+    for (int it = 0; it < 35; ++it) {
+        double m = 0.5 * (lo + hi);
+        double df = -1.0 / (m * m * (1.0 - p_exp)) + k_stiff * std::exp(k_stiff * m);
+        if (df < 0.0) lo = m; else hi = m;
     }
-    *x_out = x;
+    // Encadrement strict sur la branche droite [x_min, 1.25] puis bissection-Newton
+    double a = 0.5 * (lo + hi), b = 1.25;
+    for (int it = 0; it < 50; ++it) {
+        double m = 0.5 * (a + b);
+        double fm = 1.0 / (m * (1.0 - p_exp)) + std::exp(k_stiff * m) - rhs;
+        if (std::fabs(fm) < 1e-13 || (b - a) < 1e-14) { *x_out = m; return 1; }
+        if (fm < 0.0) a = m; else b = m;
+    }
+    *x_out = 0.5 * (a + b);
     return 1;
 }
 

@@ -1,11 +1,11 @@
 family,other_solvers_passed,nzf_passed,total,avg_latency
-01. Neural Pilot Ordre Non Integrable,0,10000,10000,2.51 us
-02. Integrale Singuliere Cauchy P.V.,0,7457,10000,14.05 us
-03. Partie Finie Hadamard (Non Integr.),0,10000,10000,3.14 us
-04. Queue Infinie Non Integrable,0,8849,10000,4.23 us
-05. Impulsions Dirac delta(x-x0),0,10000,10000,4.34 us
-06. Doublets Dirac delta'(x-x0),0,10000,10000,4.14 us
+01. Neural Pilot Ordre Non Integrable,0,10000,10000,2.49 us
+02. Integrale Singuliere Cauchy P.V.,0,5467,10000,14.82 us
+03. Partie Finie Hadamard (Non Integr.),0,10000,10000,3.10 us
+04. Queue Infinie Non Integrable,0,8849,10000,5.06 us
+05. Impulsions Dirac delta(x-x0),0,10000,10000,4.26 us
+06. Doublets Dirac delta'(x-x0),0,10000,10000,3.93 us
 07. Pulses Pi_tau & Dents de Scie,0,10000,10000,5.48 us
-08. Filippov & Coulomb Stick-Slip,0,10000,10000,7.62 us
-09. Coins C0\C1 & Derivee Infinie,0,10000,10000,4.81 us
-10. Choc 10^17 Neural-AD & DD128,0,10000,10000,7.41 us
+08. Filippov & Coulomb Stick-Slip,0,10000,10000,7.48 us
+09. Coins C0\C1 & Derivee Infinie,0,10000,10000,4.79 us
+10. Choc 10^17 Neural-AD & DD128,0,10000,10000,7.43 us
