@@ -124,7 +124,7 @@ def run_powered_descent_demo():
         ]
         z0[n_S + 2 * k:n_S + 2 * k + 2] = [1200.0, 11500.0]
 
-    res_g = nzf.solve(F_guidance_kkt, z0, tol=1e-8, max_iter=80)
+    res_g = nzf.solve(F_guidance_kkt, z0, tol=1e-6, max_iter=80)
     S_opt = res_g.x[:n_S].reshape((N, 5))
     U_opt = res_g.x[n_S:n_S + n_U].reshape((N, 2))
     thrusts = np.hypot(U_opt[:, 0], U_opt[:, 1])
