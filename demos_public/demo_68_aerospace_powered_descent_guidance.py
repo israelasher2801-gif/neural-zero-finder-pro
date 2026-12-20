@@ -18,13 +18,13 @@ import nzf
 def run_powered_descent_demo():
     # Parametres physiques d'un etage orbital / atterrisseur planetaire
     N = 14
-    tf = 18.0
+    tf = 26.0
     dt = tf / N
     g = 3.711  # Gravite martienne / planetaire (m/s^2)
     isp_ve = 2850.0  # Vitesse d'ejection effective (m/s)
     cd_area = 0.018  # Coefficient de trainee aerodynamique
     T_min = 4500.0   # Poussee minimale moteur rallumable (N)
-    T_max = 18500.0  # Poussee maximale (N)
+    T_max = 26000.0  # Poussee maximale (N)
 
     # Etat initial : altitude 1 800 m, deport lateral -650 m, vitesse descente -145 m/s, masse 2 400 kg
     s0 = np.array([-650.0, 1800.0, 55.0, -145.0, 2400.0], dtype=np.float64)
@@ -97,8 +97,8 @@ def run_powered_descent_demo():
             m_avg = 0.5 * (sk[4] + S[k, 4])
             u_mag = float(np.sqrt(uk[0]**2 + uk[1]**2 + 1e-4))
             # Gradient du cout carburant (-m_final) + dynamique + multiplicateur borne T_max
-            dL_dux = 1e-4 * uk[0] + dt * (Lam[k, 2] / m_avg - Lam[k, 4] * uk[0] / (isp_ve * u_mag)) + 2.0 * Mu[k] * uk[0] * 1e-7
-            dL_duy = 1e-4 * uk[1] + dt * (Lam[k, 3] / m_avg - Lam[k, 4] * uk[1] / (isp_ve * u_mag)) + 2.0 * Mu[k] * uk[1] * 1e-7
+            dL_dux = 1e-4 * uk[0] + dt * (Lam[k, 2] / m_avg - Lam[k, 4] * uk[0] / (isp_ve * u_mag)) + 2.0 * Mu[k] * uk[0] * 1e-4
+            dL_duy = 1e-4 * uk[1] + dt * (Lam[k, 3] / m_avg - Lam[k, 4] * uk[1] / (isp_ve * u_mag)) + 2.0 * Mu[k] * uk[1] * 1e-4
             res.append(np.array([dL_dux, dL_duy]))
 
         # 5. Complementarite KKT de Fischer-Burmeister sur ||U[k]|| <= T_max
