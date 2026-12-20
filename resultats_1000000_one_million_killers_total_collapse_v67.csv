@@ -1,0 +1,11 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+01. Impulsions Dirac delta(x-x0),0,100000,100000,4.31 us
+02. Doublets Dirac delta'(x-x0),0,100000,100000,3.90 us
+03. Creneaux Etroits Pulse Pi_tau,0,100000,100000,4.64 us
+04. Dents de Scie Sawtooth / PWM,0,100000,100000,6.87 us
+05. Surface Glissement Filippov,0,100000,100000,5.18 us
+06. Frottement Sec Coulomb 2D,0,100000,100000,9.11 us
+07. Coins Asymetriques C0\C1 (1:250),0,100000,100000,5.05 us
+08. Derivee Infinie +-inf |x|^alpha,0,100000,100000,4.29 us
+09. Choc 10^17 + exp(34x) Neural-AD,0,100000,100000,10.30 us
+10. Quad-Precision DD128 (<1e-28),0,100000,100000,3.60 us

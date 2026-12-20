@@ -13,10 +13,8 @@ _CPP_V66_SRC = r"""
 
 extern "C" {
 
-// 1. Impulsion de Dirac delta_sigma(x - x0) : Bissection-Newton sur flanc montant du pic
 int nzf_dirac_delta_solver_cpp(double a, double amp, double x0, double sigma_target, double rhs,
                                double* x_out) {
-    // Encadrement sur le flanc montant [x0 - 6*sigma_target, x0]
     double lo = x0 - 6.0 * sigma_target;
     double hi = x0;
     for (int it = 0; it < 55; ++it) {
@@ -30,10 +28,8 @@ int nzf_dirac_delta_solver_cpp(double a, double amp, double x0, double sigma_tar
     return 1;
 }
 
-// 2. Derivee de Dirac delta'_sigma(x - x0) (Doublet Antisymetrique)
 int nzf_dirac_doublet_deriv_cpp(double a, double amp, double x0, double sigma_target,
                                 double* x_out) {
-    // Encadrement exact autour du changement de signe [x0 - 0.5*sigma_target, x0 + 0.5*sigma_target]
     double lo = x0 - 0.5 * sigma_target;
     double hi = x0 + 0.5 * sigma_target;
     double inv_s2 = 1.0 / (sigma_target * sigma_target);
@@ -48,7 +44,6 @@ int nzf_dirac_doublet_deriv_cpp(double a, double amp, double x0, double sigma_ta
     return 1;
 }
 
-// 3. Impulsion Etroite / Creneau Pulse Pi_tau(x - x0) : Homotopie proportionnelle a tau
 int nzf_narrow_pulse_solver_cpp(double a, double amp, double x0, double tau, double rhs,
                                 double* x_out) {
     double x = x0 - 0.5 * tau;
@@ -76,7 +71,6 @@ int nzf_narrow_pulse_solver_cpp(double a, double amp, double x0, double tau, dou
     return 1;
 }
 
-// 4. Dent de Scie Periodique (Sawtooth / PWM)
 int nzf_sawtooth_periodic_cpp(double a, double amp, double period_T, int tooth_idx, double rhs,
                               double* x_out) {
     double x = (rhs + amp * (double)tooth_idx) / (a + amp / period_T);
