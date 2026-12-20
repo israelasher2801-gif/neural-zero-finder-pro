@@ -1,0 +1,1001 @@
+case_id,family,ref_ok,ref_err,nzf_ok,nzf_err,nzf_ms
+V31_0000,01. IEKF Poursuite Radar 9g,False,9.20e+00,True,9.23e-01,3.61
+V31_0001,01. IEKF Poursuite Radar 9g,False,1.38e+01,True,2.03e-01,3.36
+V31_0002,01. IEKF Poursuite Radar 9g,False,2.11e+01,True,2.68e-01,5.98
+V31_0003,01. IEKF Poursuite Radar 9g,False,1.40e+01,True,3.40e-01,3.35
+V31_0004,01. IEKF Poursuite Radar 9g,False,4.93e+01,True,1.00e-01,3.34
+V31_0005,01. IEKF Poursuite Radar 9g,False,1.12e+01,True,1.42e-01,3.35
+V31_0006,01. IEKF Poursuite Radar 9g,False,8.82e+00,True,3.89e-01,3.47
+V31_0007,01. IEKF Poursuite Radar 9g,False,1.18e+01,True,1.33e-01,4.14
+V31_0008,01. IEKF Poursuite Radar 9g,False,1.36e+01,True,1.72e-01,4.39
+V31_0009,01. IEKF Poursuite Radar 9g,False,6.66e+00,True,8.04e-01,2.62
+V31_0010,01. IEKF Poursuite Radar 9g,False,4.46e+01,True,2.15e-01,3.22
+V31_0011,01. IEKF Poursuite Radar 9g,False,3.93e+00,True,4.42e-01,2.54
+V31_0012,01. IEKF Poursuite Radar 9g,False,2.30e+01,True,2.85e-01,3.24
+V31_0013,01. IEKF Poursuite Radar 9g,False,1.15e+01,True,3.29e-01,3.24
+V31_0014,01. IEKF Poursuite Radar 9g,False,4.32e+00,True,7.40e-02,2.44
+V31_0015,01. IEKF Poursuite Radar 9g,False,1.39e+01,True,3.23e-01,3.28
+V31_0016,01. IEKF Poursuite Radar 9g,False,6.67e+00,True,1.96e-01,2.52
+V31_0017,01. IEKF Poursuite Radar 9g,False,1.84e+01,True,1.29e+00,3.29
+V31_0018,01. IEKF Poursuite Radar 9g,False,1.91e+01,True,5.97e-01,2.47
+V31_0019,01. IEKF Poursuite Radar 9g,False,3.43e+01,True,3.13e-01,3.25
+V31_0020,01. IEKF Poursuite Radar 9g,False,2.53e+01,True,3.18e-01,3.28
+V31_0021,01. IEKF Poursuite Radar 9g,False,6.44e+00,True,6.65e-01,3.28
+V31_0022,01. IEKF Poursuite Radar 9g,False,1.28e+01,True,1.04e+00,2.46
+V31_0023,01. IEKF Poursuite Radar 9g,False,5.30e+00,True,4.47e-01,2.54
+V31_0024,01. IEKF Poursuite Radar 9g,False,4.96e+00,True,9.51e-01,3.29
+V31_0025,01. IEKF Poursuite Radar 9g,False,5.64e+00,True,3.52e-01,3.23
+V31_0026,01. IEKF Poursuite Radar 9g,False,4.96e+00,True,1.05e-01,3.37
+V31_0027,01. IEKF Poursuite Radar 9g,False,2.25e+00,True,1.92e-01,3.29
+V31_0028,01. IEKF Poursuite Radar 9g,False,7.71e+00,True,4.03e-01,2.46
+V31_0029,01. IEKF Poursuite Radar 9g,False,6.57e+00,True,5.52e-01,3.30
+V31_0030,01. IEKF Poursuite Radar 9g,False,5.52e+00,True,3.54e-01,2.45
+V31_0031,01. IEKF Poursuite Radar 9g,False,3.43e+01,True,5.51e-01,4.10
+V31_0032,01. IEKF Poursuite Radar 9g,False,5.97e+00,True,3.27e-01,3.25
+V31_0033,01. IEKF Poursuite Radar 9g,False,1.88e+01,True,9.39e-01,3.31
+V31_0034,01. IEKF Poursuite Radar 9g,False,1.04e+01,True,4.84e-01,2.53
+V31_0035,01. IEKF Poursuite Radar 9g,False,4.81e+01,True,8.40e-02,3.29
+V31_0036,01. IEKF Poursuite Radar 9g,False,3.50e+01,True,8.39e-02,3.27
+V31_0037,01. IEKF Poursuite Radar 9g,False,2.33e+01,True,5.21e-01,3.29
+V31_0038,01. IEKF Poursuite Radar 9g,False,4.82e+00,True,1.21e-01,2.47
+V31_0039,01. IEKF Poursuite Radar 9g,False,9.22e+00,True,3.54e-01,3.29
+V31_0040,01. IEKF Poursuite Radar 9g,False,2.20e+00,True,8.59e-01,2.48
+V31_0041,01. IEKF Poursuite Radar 9g,False,1.58e+01,True,5.83e-01,3.29
+V31_0042,01. IEKF Poursuite Radar 9g,False,1.87e+01,True,6.55e-02,3.27
+V31_0043,01. IEKF Poursuite Radar 9g,False,2.90e+01,True,1.47e-01,3.27
+V31_0044,01. IEKF Poursuite Radar 9g,False,1.29e+01,True,4.35e-01,2.47
+V31_0045,01. IEKF Poursuite Radar 9g,False,2.99e+00,True,6.75e-01,2.55
+V31_0046,01. IEKF Poursuite Radar 9g,False,1.74e+00,True,1.94e-02,3.25
+V31_0047,01. IEKF Poursuite Radar 9g,False,2.97e+00,True,2.17e-01,2.48
+V31_0048,01. IEKF Poursuite Radar 9g,False,1.63e+01,True,7.69e-01,3.28
+V31_0049,01. IEKF Poursuite Radar 9g,False,1.58e+01,True,3.81e-01,3.27
+V31_0050,01. IEKF Poursuite Radar 9g,False,3.05e+01,True,5.38e-01,3.26
+V31_0051,01. IEKF Poursuite Radar 9g,False,9.14e+00,True,1.99e-01,3.29
+V31_0052,01. IEKF Poursuite Radar 9g,False,2.60e+00,True,1.59e-01,4.03
+V31_0053,01. IEKF Poursuite Radar 9g,False,4.84e+01,True,1.88e-01,3.26
+V31_0054,01. IEKF Poursuite Radar 9g,False,1.35e+01,True,2.15e-01,3.32
+V31_0055,01. IEKF Poursuite Radar 9g,False,2.52e+00,True,3.26e-01,2.48
+V31_0056,01. IEKF Poursuite Radar 9g,False,5.52e+00,True,1.95e-01,3.54
+V31_0057,01. IEKF Poursuite Radar 9g,False,3.31e+01,True,2.33e-01,3.29
+V31_0058,01. IEKF Poursuite Radar 9g,False,1.06e+01,True,2.83e-01,3.32
+V31_0059,01. IEKF Poursuite Radar 9g,False,1.84e+01,True,2.87e-01,3.29
+V31_0060,01. IEKF Poursuite Radar 9g,True,1.25e+00,True,4.59e-02,3.30
+V31_0061,01. IEKF Poursuite Radar 9g,False,1.44e+01,True,2.74e-01,3.29
+V31_0062,01. IEKF Poursuite Radar 9g,False,1.24e+01,True,1.88e-01,3.32
+V31_0063,01. IEKF Poursuite Radar 9g,False,4.81e+00,True,6.12e-01,2.55
+V31_0064,01. IEKF Poursuite Radar 9g,False,1.15e+01,True,8.55e-01,2.49
+V31_0065,01. IEKF Poursuite Radar 9g,False,2.04e+00,True,1.72e-01,2.67
+V31_0066,01. IEKF Poursuite Radar 9g,False,2.67e+01,True,7.90e-02,3.35
+V31_0067,01. IEKF Poursuite Radar 9g,False,4.88e+00,True,4.74e-01,3.34
+V31_0068,01. IEKF Poursuite Radar 9g,False,2.30e+01,True,8.04e-01,3.32
+V31_0069,01. IEKF Poursuite Radar 9g,False,1.57e+01,True,3.90e-01,5.81
+V31_0070,01. IEKF Poursuite Radar 9g,False,9.98e+00,True,3.80e-01,3.34
+V31_0071,01. IEKF Poursuite Radar 9g,False,6.81e+00,True,1.03e-01,2.53
+V31_0072,01. IEKF Poursuite Radar 9g,False,2.21e+01,True,1.64e-01,3.36
+V31_0073,01. IEKF Poursuite Radar 9g,False,5.79e+00,True,1.27e-01,2.50
+V31_0074,01. IEKF Poursuite Radar 9g,False,9.20e+00,True,2.57e-01,2.63
+V31_0075,01. IEKF Poursuite Radar 9g,False,4.08e+00,True,6.91e-01,2.53
+V31_0076,01. IEKF Poursuite Radar 9g,False,1.33e+01,True,3.70e-01,3.26
+V31_0077,01. IEKF Poursuite Radar 9g,False,5.91e+00,True,4.74e-01,2.56
+V31_0078,01. IEKF Poursuite Radar 9g,False,1.36e+01,True,1.60e-01,3.32
+V31_0079,01. IEKF Poursuite Radar 9g,False,1.52e+01,True,1.17e-01,3.28
+V31_0080,01. IEKF Poursuite Radar 9g,True,1.28e+00,True,1.72e-01,2.58
+V31_0081,01. IEKF Poursuite Radar 9g,False,7.43e+00,True,1.83e-01,2.46
+V31_0082,01. IEKF Poursuite Radar 9g,False,3.00e+01,True,1.18e+00,3.38
+V31_0083,01. IEKF Poursuite Radar 9g,False,8.78e+00,True,2.41e-01,2.49
+V31_0084,01. IEKF Poursuite Radar 9g,False,2.40e+00,True,4.81e-01,2.47
+V31_0085,01. IEKF Poursuite Radar 9g,False,1.02e+01,True,2.01e-01,3.34
+V31_0086,01. IEKF Poursuite Radar 9g,False,1.90e+01,True,3.72e-01,3.62
+V31_0087,01. IEKF Poursuite Radar 9g,False,1.80e+01,True,2.90e-01,3.50
+V31_0088,01. IEKF Poursuite Radar 9g,False,5.63e+00,True,1.80e-01,2.56
+V31_0089,01. IEKF Poursuite Radar 9g,False,9.84e+00,True,5.08e-01,3.30
+V31_0090,01. IEKF Poursuite Radar 9g,False,4.43e+00,True,7.26e-02,2.47
+V31_0091,01. IEKF Poursuite Radar 9g,False,1.62e+01,True,6.60e-01,4.07
+V31_0092,01. IEKF Poursuite Radar 9g,False,6.23e+00,True,2.88e-01,2.57
+V31_0093,01. IEKF Poursuite Radar 9g,False,1.74e+01,True,3.18e-01,3.31
+V31_0094,01. IEKF Poursuite Radar 9g,False,2.05e+01,True,7.30e-01,3.46
+V31_0095,01. IEKF Poursuite Radar 9g,False,3.25e+01,True,1.29e-01,3.29
+V31_0096,01. IEKF Poursuite Radar 9g,False,4.06e+00,True,1.15e-01,2.49
+V31_0097,01. IEKF Poursuite Radar 9g,False,1.92e+01,True,4.74e-01,3.33
+V31_0098,01. IEKF Poursuite Radar 9g,False,2.12e+00,True,1.88e-01,4.06
+V31_0099,01. IEKF Poursuite Radar 9g,False,2.14e+01,True,4.97e-01,3.51
+V31_0100,01. IEKF Poursuite Radar 9g,False,1.35e+01,True,4.16e-01,3.27
+V31_0101,01. IEKF Poursuite Radar 9g,False,4.11e+00,True,3.43e-01,3.30
+V31_0102,01. IEKF Poursuite Radar 9g,False,6.66e+01,True,2.10e-01,3.27
+V31_0103,01. IEKF Poursuite Radar 9g,False,3.02e+01,True,6.41e-01,3.29
+V31_0104,01. IEKF Poursuite Radar 9g,False,4.02e+01,True,1.01e-01,3.26
+V31_0105,01. IEKF Poursuite Radar 9g,False,2.09e+01,True,1.03e-01,3.28
+V31_0106,01. IEKF Poursuite Radar 9g,False,1.42e+01,True,9.03e-01,2.49
+V31_0107,01. IEKF Poursuite Radar 9g,False,9.09e+00,True,5.18e-01,3.23
+V31_0108,01. IEKF Poursuite Radar 9g,False,1.13e+01,True,3.94e-01,3.26
+V31_0109,01. IEKF Poursuite Radar 9g,False,1.89e+01,True,1.70e-01,3.30
+V31_0110,01. IEKF Poursuite Radar 9g,False,2.31e+00,True,7.20e-02,2.53
+V31_0111,01. IEKF Poursuite Radar 9g,False,3.18e+00,True,3.44e-01,3.26
+V31_0112,01. IEKF Poursuite Radar 9g,False,1.14e+01,True,1.88e-01,3.23
+V31_0113,01. IEKF Poursuite Radar 9g,False,1.83e+01,True,1.41e-01,3.25
+V31_0114,01. IEKF Poursuite Radar 9g,False,2.92e+00,True,4.27e-01,2.48
+V31_0115,01. IEKF Poursuite Radar 9g,False,1.52e+01,True,4.50e-01,4.84
+V31_0116,01. IEKF Poursuite Radar 9g,False,4.39e+00,True,8.64e-01,2.48
+V31_0117,01. IEKF Poursuite Radar 9g,True,2.31e-01,True,1.20e-01,2.49
+V31_0118,01. IEKF Poursuite Radar 9g,False,9.73e+00,True,4.97e-01,3.36
+V31_0119,01. IEKF Poursuite Radar 9g,False,1.62e+01,True,2.65e-01,3.32
+V31_0120,01. IEKF Poursuite Radar 9g,False,7.31e+00,True,3.75e-01,3.26
+V31_0121,01. IEKF Poursuite Radar 9g,False,3.63e+01,True,5.21e-01,3.27
+V31_0122,01. IEKF Poursuite Radar 9g,False,2.30e+01,True,2.15e-01,3.27
+V31_0123,01. IEKF Poursuite Radar 9g,False,2.08e+01,True,7.61e-01,3.27
+V31_0124,01. IEKF Poursuite Radar 9g,False,1.79e+01,True,3.39e-02,3.26
+V31_0125,01. IEKF Poursuite Radar 9g,False,2.84e+01,True,1.10e+00,4.05
+V31_0126,01. IEKF Poursuite Radar 9g,False,1.55e+01,True,4.03e-01,3.27
+V31_0127,01. IEKF Poursuite Radar 9g,False,2.61e+01,True,6.67e-02,3.25
+V31_0128,01. IEKF Poursuite Radar 9g,False,1.45e+01,True,1.74e-01,3.36
+V31_0129,01. IEKF Poursuite Radar 9g,False,1.73e+00,True,3.26e-01,3.28
+V31_0130,01. IEKF Poursuite Radar 9g,False,3.77e+00,True,1.89e-01,2.45
+V31_0131,01. IEKF Poursuite Radar 9g,False,2.04e+01,True,6.38e-02,3.28
+V31_0132,01. IEKF Poursuite Radar 9g,False,1.06e+01,True,7.44e-02,3.32
+V31_0133,01. IEKF Poursuite Radar 9g,False,7.65e+00,True,2.38e-01,2.45
+V31_0134,01. IEKF Poursuite Radar 9g,False,1.22e+01,True,6.30e-01,3.27
+V31_0135,01. IEKF Poursuite Radar 9g,False,4.43e+01,True,1.46e-01,3.24
+V31_0136,01. IEKF Poursuite Radar 9g,False,2.84e+01,True,2.78e-01,3.24
+V31_0137,01. IEKF Poursuite Radar 9g,False,2.16e+01,True,4.25e-01,3.32
+V31_0138,01. IEKF Poursuite Radar 9g,False,3.40e+01,True,5.33e-01,3.29
+V31_0139,01. IEKF Poursuite Radar 9g,False,2.64e+01,True,3.74e-01,3.23
+V31_0140,01. IEKF Poursuite Radar 9g,False,3.50e+01,True,1.02e-01,3.27
+V31_0141,01. IEKF Poursuite Radar 9g,False,5.51e+00,True,1.97e-01,2.63
+V31_0142,01. IEKF Poursuite Radar 9g,False,2.54e+01,True,2.38e-01,3.40
+V31_0143,01. IEKF Poursuite Radar 9g,False,1.58e+01,True,4.14e-01,3.32
+V31_0144,01. IEKF Poursuite Radar 9g,False,1.44e+01,True,6.44e-01,3.59
+V31_0145,01. IEKF Poursuite Radar 9g,False,2.77e+01,True,8.38e-01,3.33
+V31_0146,01. IEKF Poursuite Radar 9g,False,7.81e+00,True,7.28e-01,2.46
+V31_0147,01. IEKF Poursuite Radar 9g,False,2.32e+00,True,2.74e-01,2.58
+V31_0148,01. IEKF Poursuite Radar 9g,False,1.53e+00,True,2.53e-01,2.45
+V31_0149,01. IEKF Poursuite Radar 9g,False,1.42e+01,True,2.58e-01,3.27
+V31_0150,01. IEKF Poursuite Radar 9g,False,2.66e+01,True,1.92e-01,3.24
+V31_0151,01. IEKF Poursuite Radar 9g,False,2.74e+00,True,6.90e-01,2.46
+V31_0152,01. IEKF Poursuite Radar 9g,False,3.72e+00,True,5.88e-01,3.28
+V31_0153,01. IEKF Poursuite Radar 9g,False,2.65e+01,True,5.34e-02,3.22
+V31_0154,01. IEKF Poursuite Radar 9g,False,1.51e+01,True,5.56e-01,3.22
+V31_0155,01. IEKF Poursuite Radar 9g,False,8.61e+00,True,5.14e-02,3.27
+V31_0156,01. IEKF Poursuite Radar 9g,False,2.69e+01,True,2.41e-01,3.35
+V31_0157,01. IEKF Poursuite Radar 9g,False,1.37e+01,True,2.14e-01,3.25
+V31_0158,01. IEKF Poursuite Radar 9g,False,1.09e+01,True,5.42e-02,3.24
+V31_0159,01. IEKF Poursuite Radar 9g,False,1.31e+01,True,3.35e-01,3.24
+V31_0160,01. IEKF Poursuite Radar 9g,False,1.37e+01,True,5.65e-01,3.26
+V31_0161,01. IEKF Poursuite Radar 9g,False,3.63e+01,True,9.26e-02,3.71
+V31_0162,01. IEKF Poursuite Radar 9g,False,2.29e+01,True,1.39e-01,3.44
+V31_0163,01. IEKF Poursuite Radar 9g,False,2.17e+01,True,6.14e-01,3.53
+V31_0164,01. IEKF Poursuite Radar 9g,False,1.24e+01,True,3.04e-01,2.50
+V31_0165,01. IEKF Poursuite Radar 9g,False,3.49e+01,True,5.93e-01,3.45
+V31_0166,01. IEKF Poursuite Radar 9g,True,6.94e-01,True,1.55e-02,2.49
+V31_0167,01. IEKF Poursuite Radar 9g,False,2.03e+00,True,7.24e-01,2.51
+V31_0168,01. IEKF Poursuite Radar 9g,False,1.49e+01,True,4.91e-01,3.51
+V31_0169,01. IEKF Poursuite Radar 9g,False,1.55e+01,True,9.34e-01,3.28
+V31_0170,01. IEKF Poursuite Radar 9g,False,1.32e+01,True,6.45e-01,3.30
+V31_0171,01. IEKF Poursuite Radar 9g,False,1.17e+01,True,6.69e-02,3.27
+V31_0172,01. IEKF Poursuite Radar 9g,False,1.82e+01,True,1.87e-01,3.26
+V31_0173,01. IEKF Poursuite Radar 9g,False,9.51e+00,True,2.43e-01,2.51
+V31_0174,01. IEKF Poursuite Radar 9g,False,6.62e+00,True,7.17e-02,3.27
+V31_0175,01. IEKF Poursuite Radar 9g,False,1.31e+01,True,2.63e-01,3.34
+V31_0176,01. IEKF Poursuite Radar 9g,False,2.03e+01,True,5.56e-01,3.27
+V31_0177,01. IEKF Poursuite Radar 9g,False,5.64e+01,True,2.29e-01,3.29
+V31_0178,01. IEKF Poursuite Radar 9g,True,1.84e-01,True,4.43e-02,2.49
+V31_0179,01. IEKF Poursuite Radar 9g,False,1.67e+01,True,8.20e-01,3.30
+V31_0180,01. IEKF Poursuite Radar 9g,False,1.19e+01,True,2.53e-01,3.29
+V31_0181,01. IEKF Poursuite Radar 9g,False,6.14e+00,True,3.55e-01,2.43
+V31_0182,01. IEKF Poursuite Radar 9g,False,1.95e+01,True,3.09e-01,3.27
+V31_0183,01. IEKF Poursuite Radar 9g,False,6.59e+00,True,7.42e-01,2.46
+V31_0184,01. IEKF Poursuite Radar 9g,False,5.60e+00,True,5.95e-01,2.55
+V31_0185,01. IEKF Poursuite Radar 9g,False,2.63e+01,True,5.52e-01,4.18
+V31_0186,01. IEKF Poursuite Radar 9g,False,2.99e+00,True,7.02e-01,2.48
+V31_0187,01. IEKF Poursuite Radar 9g,True,2.08e-01,True,8.11e-02,2.52
+V31_0188,01. IEKF Poursuite Radar 9g,False,5.13e+00,True,2.56e-01,2.54
+V31_0189,01. IEKF Poursuite Radar 9g,False,1.32e+01,True,1.46e-01,3.31
+V31_0190,01. IEKF Poursuite Radar 9g,False,7.67e+00,True,3.47e-01,2.51
+V31_0191,01. IEKF Poursuite Radar 9g,False,1.67e+01,True,5.85e-01,3.32
+V31_0192,01. IEKF Poursuite Radar 9g,False,3.57e+01,True,1.07e-01,3.27
+V31_0193,01. IEKF Poursuite Radar 9g,False,2.07e+01,True,1.73e-01,3.26
+V31_0194,01. IEKF Poursuite Radar 9g,False,1.15e+01,True,6.99e-01,3.35
+V31_0195,01. IEKF Poursuite Radar 9g,False,9.24e+00,True,8.96e-01,2.49
+V31_0196,01. IEKF Poursuite Radar 9g,False,9.52e+00,True,5.27e-01,2.50
+V31_0197,01. IEKF Poursuite Radar 9g,False,2.89e+01,True,5.80e-01,3.25
+V31_0198,01. IEKF Poursuite Radar 9g,False,2.09e+01,True,2.88e-01,3.27
+V31_0199,01. IEKF Poursuite Radar 9g,False,2.09e+01,True,6.30e-01,3.26
+V31_0200,02. SLAM Lie SE(3) 60v,False,2.95e+00,True,4.00e-11,21.46
+V31_0201,02. SLAM Lie SE(3) 60v,False,3.47e+00,True,7.89e-11,21.37
+V31_0202,02. SLAM Lie SE(3) 60v,False,2.69e+00,True,3.48e-11,21.33
+V31_0203,02. SLAM Lie SE(3) 60v,False,3.29e+00,True,1.02e-10,21.40
+V31_0204,02. SLAM Lie SE(3) 60v,False,2.69e+00,True,2.61e-12,21.43
+V31_0205,02. SLAM Lie SE(3) 60v,False,3.11e+00,True,2.39e-12,21.14
+V31_0206,02. SLAM Lie SE(3) 60v,False,2.57e+00,True,3.46e-12,20.99
+V31_0207,02. SLAM Lie SE(3) 60v,False,2.82e+00,True,3.23e-13,21.12
+V31_0208,02. SLAM Lie SE(3) 60v,False,2.90e+00,True,3.94e-09,21.05
+V31_0209,02. SLAM Lie SE(3) 60v,False,2.82e+00,True,3.97e-10,21.12
+V31_0210,02. SLAM Lie SE(3) 60v,False,3.21e+00,True,7.75e-10,21.07
+V31_0211,02. SLAM Lie SE(3) 60v,False,2.44e+00,True,1.35e-13,21.14
+V31_0212,02. SLAM Lie SE(3) 60v,False,2.19e+00,True,1.14e-12,21.27
+V31_0213,02. SLAM Lie SE(3) 60v,False,2.40e+00,True,3.29e-10,21.10
+V31_0214,02. SLAM Lie SE(3) 60v,False,3.82e+00,True,6.05e-10,21.43
+V31_0215,02. SLAM Lie SE(3) 60v,False,2.58e+00,True,4.40e-11,21.14
+V31_0216,02. SLAM Lie SE(3) 60v,False,2.26e+00,True,1.46e-13,21.06
+V31_0217,02. SLAM Lie SE(3) 60v,False,3.12e+00,True,6.87e-12,21.01
+V31_0218,02. SLAM Lie SE(3) 60v,False,3.37e+00,True,2.63e-10,21.02
+V31_0219,02. SLAM Lie SE(3) 60v,False,2.60e+00,True,5.18e-13,21.09
+V31_0220,02. SLAM Lie SE(3) 60v,False,2.82e+00,True,2.04e-11,21.07
+V31_0221,02. SLAM Lie SE(3) 60v,False,3.82e+00,True,1.12e-13,21.00
+V31_0222,02. SLAM Lie SE(3) 60v,False,3.27e+00,True,8.70e-13,21.42
+V31_0223,02. SLAM Lie SE(3) 60v,False,2.26e+00,True,3.78e-11,21.19
+V31_0224,02. SLAM Lie SE(3) 60v,False,3.31e+00,True,1.87e-10,21.24
+V31_0225,02. SLAM Lie SE(3) 60v,False,2.98e+00,True,5.02e-13,21.85
+V31_0226,02. SLAM Lie SE(3) 60v,False,3.59e+00,True,4.36e-12,21.30
+V31_0227,02. SLAM Lie SE(3) 60v,False,2.47e+00,True,3.09e-12,20.98
+V31_0228,02. SLAM Lie SE(3) 60v,False,2.41e+00,True,4.06e-13,21.12
+V31_0229,02. SLAM Lie SE(3) 60v,False,2.84e+00,True,3.46e-13,22.06
+V31_0230,02. SLAM Lie SE(3) 60v,False,2.39e+00,True,9.44e-13,21.23
+V31_0231,02. SLAM Lie SE(3) 60v,False,2.55e+00,True,1.95e-12,21.05
+V31_0232,02. SLAM Lie SE(3) 60v,False,1.90e+00,True,1.51e-12,21.13
+V31_0233,02. SLAM Lie SE(3) 60v,False,3.11e+00,True,8.59e-13,21.08
+V31_0234,02. SLAM Lie SE(3) 60v,False,2.65e+00,True,3.81e-13,21.10
+V31_0235,02. SLAM Lie SE(3) 60v,False,3.01e+00,True,9.45e-12,21.77
+V31_0236,02. SLAM Lie SE(3) 60v,False,2.46e+00,True,6.91e-13,21.15
+V31_0237,02. SLAM Lie SE(3) 60v,False,3.40e+00,True,3.34e-11,21.21
+V31_0238,02. SLAM Lie SE(3) 60v,False,3.46e+00,True,8.31e-13,21.02
+V31_0239,02. SLAM Lie SE(3) 60v,False,2.43e+00,True,4.32e-12,21.11
+V31_0240,02. SLAM Lie SE(3) 60v,False,2.37e+00,True,2.26e-11,21.07
+V31_0241,02. SLAM Lie SE(3) 60v,False,2.83e+00,True,9.64e-10,21.00
+V31_0242,02. SLAM Lie SE(3) 60v,False,2.73e+00,True,6.19e-14,21.04
+V31_0243,02. SLAM Lie SE(3) 60v,False,3.00e+00,True,1.08e-09,21.24
+V31_0244,02. SLAM Lie SE(3) 60v,False,3.66e+00,True,1.00e-14,26.50
+V31_0245,02. SLAM Lie SE(3) 60v,False,2.74e+00,True,5.60e-10,21.77
+V31_0246,02. SLAM Lie SE(3) 60v,False,3.05e+00,True,2.91e-12,20.97
+V31_0247,02. SLAM Lie SE(3) 60v,False,3.67e+00,True,4.13e-09,21.46
+V31_0248,02. SLAM Lie SE(3) 60v,False,2.26e+00,True,1.93e-12,21.01
+V31_0249,02. SLAM Lie SE(3) 60v,False,2.04e+00,True,1.68e-09,21.72
+V31_0250,02. SLAM Lie SE(3) 60v,False,2.52e+00,True,3.04e-11,20.90
+V31_0251,02. SLAM Lie SE(3) 60v,False,4.19e+00,True,1.22e-11,20.78
+V31_0252,02. SLAM Lie SE(3) 60v,False,3.01e+00,True,6.06e-09,21.66
+V31_0253,02. SLAM Lie SE(3) 60v,False,2.19e+00,True,1.69e-13,21.18
+V31_0254,02. SLAM Lie SE(3) 60v,False,2.74e+00,True,2.28e-11,20.86
+V31_0255,02. SLAM Lie SE(3) 60v,False,3.27e+00,True,3.04e-12,20.90
+V31_0256,02. SLAM Lie SE(3) 60v,False,2.10e+00,True,3.71e-13,20.76
+V31_0257,02. SLAM Lie SE(3) 60v,False,2.62e+00,True,8.67e-12,21.01
+V31_0258,02. SLAM Lie SE(3) 60v,False,3.32e+00,True,2.00e-13,21.10
+V31_0259,02. SLAM Lie SE(3) 60v,False,2.99e+00,True,3.32e-15,20.85
+V31_0260,02. SLAM Lie SE(3) 60v,False,3.26e+00,True,2.12e-10,21.74
+V31_0261,02. SLAM Lie SE(3) 60v,False,2.87e+00,True,3.83e-11,21.18
+V31_0262,02. SLAM Lie SE(3) 60v,False,2.79e+00,True,2.40e-12,21.13
+V31_0263,02. SLAM Lie SE(3) 60v,False,2.90e+00,True,2.03e-10,21.50
+V31_0264,02. SLAM Lie SE(3) 60v,False,3.58e+00,True,6.34e-13,21.21
+V31_0265,02. SLAM Lie SE(3) 60v,False,2.81e+00,True,2.43e-11,21.23
+V31_0266,02. SLAM Lie SE(3) 60v,False,3.32e+00,True,2.70e-11,21.13
+V31_0267,02. SLAM Lie SE(3) 60v,False,2.88e+00,True,1.06e-09,21.03
+V31_0268,02. SLAM Lie SE(3) 60v,False,3.27e+00,True,4.23e-12,21.21
+V31_0269,02. SLAM Lie SE(3) 60v,False,3.61e+00,True,5.03e-13,21.14
+V31_0270,02. SLAM Lie SE(3) 60v,False,2.91e+00,True,6.89e-10,21.07
+V31_0271,02. SLAM Lie SE(3) 60v,False,3.88e+00,True,4.45e-12,21.92
+V31_0272,02. SLAM Lie SE(3) 60v,False,2.20e+00,True,1.12e-12,21.22
+V31_0273,02. SLAM Lie SE(3) 60v,False,4.30e+00,True,2.10e-09,21.13
+V31_0274,02. SLAM Lie SE(3) 60v,False,2.90e+00,True,1.16e-10,21.50
+V31_0275,02. SLAM Lie SE(3) 60v,False,3.69e+00,True,1.29e-12,21.38
+V31_0276,02. SLAM Lie SE(3) 60v,False,2.15e+00,True,1.34e-08,21.24
+V31_0277,02. SLAM Lie SE(3) 60v,False,2.60e+00,True,4.63e-13,21.20
+V31_0278,02. SLAM Lie SE(3) 60v,False,1.89e+00,True,1.16e-13,21.26
+V31_0279,02. SLAM Lie SE(3) 60v,False,3.09e+00,True,2.53e-13,21.22
+V31_0280,02. SLAM Lie SE(3) 60v,False,2.34e+00,True,8.63e-12,21.16
+V31_0281,02. SLAM Lie SE(3) 60v,False,3.37e+00,True,1.16e-10,21.14
+V31_0282,02. SLAM Lie SE(3) 60v,False,3.17e+00,True,8.86e-12,21.16
+V31_0283,02. SLAM Lie SE(3) 60v,False,2.45e+00,True,4.67e-10,21.18
+V31_0284,02. SLAM Lie SE(3) 60v,False,3.27e+00,True,2.46e-14,21.08
+V31_0285,02. SLAM Lie SE(3) 60v,False,2.43e+00,True,1.20e-12,21.15
+V31_0286,02. SLAM Lie SE(3) 60v,False,3.21e+00,True,8.57e-12,21.30
+V31_0287,02. SLAM Lie SE(3) 60v,False,3.40e+00,True,1.14e-09,21.16
+V31_0288,02. SLAM Lie SE(3) 60v,False,2.37e+00,True,1.79e-12,21.18
+V31_0289,02. SLAM Lie SE(3) 60v,False,3.70e+00,True,2.43e-12,21.27
+V31_0290,02. SLAM Lie SE(3) 60v,False,2.94e+00,True,1.02e-11,21.62
+V31_0291,02. SLAM Lie SE(3) 60v,False,2.78e+00,True,2.23e-12,21.44
+V31_0292,02. SLAM Lie SE(3) 60v,False,2.41e+00,True,2.45e-11,21.06
+V31_0293,02. SLAM Lie SE(3) 60v,False,2.34e+00,True,3.06e-13,21.20
+V31_0294,02. SLAM Lie SE(3) 60v,False,3.37e+00,True,9.37e-14,21.40
+V31_0295,02. SLAM Lie SE(3) 60v,False,3.16e+00,True,4.07e-11,21.07
+V31_0296,02. SLAM Lie SE(3) 60v,False,3.43e+00,True,1.15e-11,21.08
+V31_0297,02. SLAM Lie SE(3) 60v,False,2.68e+00,True,2.15e-12,21.11
+V31_0298,02. SLAM Lie SE(3) 60v,False,3.25e+00,True,1.80e-12,21.85
+V31_0299,02. SLAM Lie SE(3) 60v,False,2.68e+00,True,8.77e-09,21.81
+V31_0300,02. SLAM Lie SE(3) 60v,False,2.39e+00,True,1.94e-08,21.15
+V31_0301,02. SLAM Lie SE(3) 60v,False,2.77e+00,True,1.09e-13,21.01
+V31_0302,02. SLAM Lie SE(3) 60v,False,3.18e+00,True,1.28e-10,20.98
+V31_0303,02. SLAM Lie SE(3) 60v,False,3.12e+00,True,1.78e-13,21.14
+V31_0304,02. SLAM Lie SE(3) 60v,False,2.99e+00,True,8.70e-12,21.08
+V31_0305,02. SLAM Lie SE(3) 60v,False,2.59e+00,True,9.69e-14,21.19
+V31_0306,02. SLAM Lie SE(3) 60v,False,3.15e+00,True,2.13e-11,21.28
+V31_0307,02. SLAM Lie SE(3) 60v,False,3.23e+00,True,1.97e-11,21.20
+V31_0308,02. SLAM Lie SE(3) 60v,False,3.08e+00,True,1.36e-11,21.43
+V31_0309,02. SLAM Lie SE(3) 60v,False,2.87e+00,True,5.79e-13,21.22
+V31_0310,02. SLAM Lie SE(3) 60v,False,2.64e+00,True,3.35e-13,21.14
+V31_0311,02. SLAM Lie SE(3) 60v,False,3.17e+00,True,8.65e-12,21.13
+V31_0312,02. SLAM Lie SE(3) 60v,False,2.48e+00,True,7.62e-13,21.07
+V31_0313,02. SLAM Lie SE(3) 60v,False,2.38e+00,True,2.16e-12,21.08
+V31_0314,02. SLAM Lie SE(3) 60v,False,3.19e+00,True,4.64e-12,21.08
+V31_0315,02. SLAM Lie SE(3) 60v,False,3.23e+00,True,1.64e-12,21.10
+V31_0316,02. SLAM Lie SE(3) 60v,False,3.09e+00,True,1.08e-12,21.07
+V31_0317,02. SLAM Lie SE(3) 60v,False,3.25e+00,True,2.61e-10,21.07
+V31_0318,02. SLAM Lie SE(3) 60v,False,3.01e+00,True,6.06e-11,21.04
+V31_0319,02. SLAM Lie SE(3) 60v,False,2.69e+00,True,1.83e-12,21.04
+V31_0320,02. SLAM Lie SE(3) 60v,False,2.58e+00,True,2.49e-12,21.19
+V31_0321,02. SLAM Lie SE(3) 60v,False,2.39e+00,True,3.07e-13,21.15
+V31_0322,02. SLAM Lie SE(3) 60v,False,3.31e+00,True,1.89e-11,21.12
+V31_0323,02. SLAM Lie SE(3) 60v,False,2.40e+00,True,4.42e-13,21.70
+V31_0324,02. SLAM Lie SE(3) 60v,False,2.49e+00,True,7.17e-11,20.98
+V31_0325,02. SLAM Lie SE(3) 60v,False,2.99e+00,True,3.15e-10,21.27
+V31_0326,02. SLAM Lie SE(3) 60v,False,2.69e+00,True,9.96e-14,21.12
+V31_0327,02. SLAM Lie SE(3) 60v,False,3.61e+00,True,6.18e-13,20.95
+V31_0328,02. SLAM Lie SE(3) 60v,False,2.45e+00,True,1.29e-12,21.27
+V31_0329,02. SLAM Lie SE(3) 60v,False,3.74e+00,True,4.46e-11,21.11
+V31_0330,02. SLAM Lie SE(3) 60v,False,2.92e+00,True,3.32e-10,21.29
+V31_0331,02. SLAM Lie SE(3) 60v,False,3.25e+00,True,3.84e-13,21.46
+V31_0332,02. SLAM Lie SE(3) 60v,False,2.94e+00,True,2.55e-12,21.06
+V31_0333,02. SLAM Lie SE(3) 60v,False,2.20e+00,True,2.75e-13,21.13
+V31_0334,02. SLAM Lie SE(3) 60v,False,3.25e+00,True,1.83e-10,21.03
+V31_0335,02. SLAM Lie SE(3) 60v,False,3.35e+00,True,9.76e-13,21.18
+V31_0336,02. SLAM Lie SE(3) 60v,False,3.12e+00,True,7.87e-15,26.21
+V31_0337,02. SLAM Lie SE(3) 60v,False,3.41e+00,True,6.05e-13,21.17
+V31_0338,02. SLAM Lie SE(3) 60v,False,2.90e+00,True,5.74e-10,21.09
+V31_0339,02. SLAM Lie SE(3) 60v,False,2.81e+00,True,3.67e-14,21.09
+V31_0340,02. SLAM Lie SE(3) 60v,False,3.68e+00,True,4.44e-10,21.20
+V31_0341,02. SLAM Lie SE(3) 60v,False,2.25e+00,True,6.61e-13,21.29
+V31_0342,02. SLAM Lie SE(3) 60v,False,3.56e+00,True,2.52e-13,21.02
+V31_0343,02. SLAM Lie SE(3) 60v,False,3.81e+00,True,9.52e-12,22.80
+V31_0344,02. SLAM Lie SE(3) 60v,False,3.42e+00,True,6.92e-13,20.80
+V31_0345,02. SLAM Lie SE(3) 60v,False,2.58e+00,True,1.59e-10,21.10
+V31_0346,02. SLAM Lie SE(3) 60v,False,2.38e+00,True,6.68e-14,21.04
+V31_0347,02. SLAM Lie SE(3) 60v,False,2.93e+00,True,1.56e-13,21.26
+V31_0348,02. SLAM Lie SE(3) 60v,False,3.23e+00,True,1.84e-11,20.98
+V31_0349,02. SLAM Lie SE(3) 60v,False,3.02e+00,True,2.42e-13,21.90
+V31_0350,02. SLAM Lie SE(3) 60v,False,2.75e+00,True,1.28e-12,21.18
+V31_0351,02. SLAM Lie SE(3) 60v,False,2.97e+00,True,2.29e-12,21.14
+V31_0352,02. SLAM Lie SE(3) 60v,False,2.28e+00,True,2.77e-13,20.98
+V31_0353,02. SLAM Lie SE(3) 60v,False,2.71e+00,True,1.63e-10,21.13
+V31_0354,02. SLAM Lie SE(3) 60v,False,2.64e+00,True,2.76e-12,21.18
+V31_0355,02. SLAM Lie SE(3) 60v,False,2.07e+00,True,9.98e-14,21.16
+V31_0356,02. SLAM Lie SE(3) 60v,False,1.77e+00,True,7.92e-11,21.02
+V31_0357,02. SLAM Lie SE(3) 60v,False,2.96e+00,True,5.92e-13,21.13
+V31_0358,02. SLAM Lie SE(3) 60v,False,3.08e+00,True,1.80e-12,21.09
+V31_0359,02. SLAM Lie SE(3) 60v,False,2.09e+00,True,1.03e-11,21.32
+V31_0360,02. SLAM Lie SE(3) 60v,False,2.47e+00,True,1.82e-12,21.19
+V31_0361,02. SLAM Lie SE(3) 60v,False,2.53e+00,True,1.18e-11,21.16
+V31_0362,02. SLAM Lie SE(3) 60v,False,3.00e+00,True,4.89e-12,21.11
+V31_0363,02. SLAM Lie SE(3) 60v,False,2.38e+00,True,1.54e-12,20.99
+V31_0364,02. SLAM Lie SE(3) 60v,False,3.29e+00,True,7.21e-12,21.13
+V31_0365,02. SLAM Lie SE(3) 60v,False,3.13e+00,True,4.75e-11,21.08
+V31_0366,02. SLAM Lie SE(3) 60v,False,1.91e+00,True,2.98e-12,21.10
+V31_0367,02. SLAM Lie SE(3) 60v,False,2.56e+00,True,5.27e-11,21.46
+V31_0368,02. SLAM Lie SE(3) 60v,False,2.96e+00,True,6.25e-12,21.08
+V31_0369,02. SLAM Lie SE(3) 60v,False,2.95e+00,True,2.68e-13,20.74
+V31_0370,02. SLAM Lie SE(3) 60v,False,2.34e+00,True,1.22e-11,21.46
+V31_0371,02. SLAM Lie SE(3) 60v,False,3.92e+00,True,1.49e-12,21.22
+V31_0372,02. SLAM Lie SE(3) 60v,False,3.16e+00,True,3.21e-12,21.49
+V31_0373,02. SLAM Lie SE(3) 60v,False,2.61e+00,True,2.23e-12,21.16
+V31_0374,02. SLAM Lie SE(3) 60v,False,1.88e+00,True,1.40e-10,21.16
+V31_0375,02. SLAM Lie SE(3) 60v,False,2.59e+00,True,4.28e-11,21.14
+V31_0376,02. SLAM Lie SE(3) 60v,False,2.33e+00,True,1.02e-11,21.32
+V31_0377,02. SLAM Lie SE(3) 60v,False,3.07e+00,True,1.41e-12,21.16
+V31_0378,02. SLAM Lie SE(3) 60v,False,2.86e+00,True,4.16e-11,21.06
+V31_0379,02. SLAM Lie SE(3) 60v,False,1.94e+00,True,6.80e-11,21.11
+V31_0380,02. SLAM Lie SE(3) 60v,False,2.38e+00,True,4.46e-14,21.17
+V31_0381,02. SLAM Lie SE(3) 60v,False,2.80e+00,True,2.43e-13,20.97
+V31_0382,02. SLAM Lie SE(3) 60v,False,2.65e+00,True,4.44e-11,21.10
+V31_0383,02. SLAM Lie SE(3) 60v,False,3.05e+00,True,3.82e-10,21.09
+V31_0384,02. SLAM Lie SE(3) 60v,False,3.07e+00,True,1.14e-11,21.11
+V31_0385,02. SLAM Lie SE(3) 60v,False,3.82e+00,True,1.25e-12,22.29
+V31_0386,02. SLAM Lie SE(3) 60v,False,2.40e+00,True,6.52e-12,20.97
+V31_0387,02. SLAM Lie SE(3) 60v,False,3.70e+00,True,5.43e-13,21.09
+V31_0388,02. SLAM Lie SE(3) 60v,False,2.46e+00,True,5.74e-14,21.07
+V31_0389,02. SLAM Lie SE(3) 60v,False,3.28e+00,True,1.17e-10,21.22
+V31_0390,02. SLAM Lie SE(3) 60v,False,3.10e+00,True,4.77e-11,21.11
+V31_0391,02. SLAM Lie SE(3) 60v,False,3.38e+00,True,3.54e-09,21.13
+V31_0392,02. SLAM Lie SE(3) 60v,False,3.07e+00,True,8.41e-11,21.14
+V31_0393,02. SLAM Lie SE(3) 60v,False,2.97e+00,True,2.46e-10,21.06
+V31_0394,02. SLAM Lie SE(3) 60v,False,3.18e+00,True,1.33e-11,21.04
+V31_0395,02. SLAM Lie SE(3) 60v,False,2.22e+00,True,3.85e-12,21.12
+V31_0396,02. SLAM Lie SE(3) 60v,False,3.53e+00,True,1.45e-12,21.06
+V31_0397,02. SLAM Lie SE(3) 60v,False,3.32e+00,True,8.94e-13,21.35
+V31_0398,02. SLAM Lie SE(3) 60v,False,2.69e+00,True,1.69e-11,21.04
+V31_0399,02. SLAM Lie SE(3) 60v,False,3.16e+00,True,2.19e-12,21.36
+V31_0400,03. Anti-Leurres 33% Spoof,False,4.54e+02,True,5.10e-02,724.67
+V31_0401,03. Anti-Leurres 33% Spoof,False,6.78e+02,True,2.14e-01,1330.54
+V31_0402,03. Anti-Leurres 33% Spoof,False,3.36e+02,True,9.54e-02,502.00
+V31_0403,03. Anti-Leurres 33% Spoof,False,1.24e+03,True,2.07e-02,954.39
+V31_0404,03. Anti-Leurres 33% Spoof,False,3.51e+02,True,1.32e-01,428.15
+V31_0405,03. Anti-Leurres 33% Spoof,False,6.63e+02,True,1.19e-01,257.65
+V31_0406,03. Anti-Leurres 33% Spoof,False,9.39e+02,True,4.56e-02,225.52
+V31_0407,03. Anti-Leurres 33% Spoof,False,1.04e+03,True,2.65e-01,405.36
+V31_0408,03. Anti-Leurres 33% Spoof,False,1.05e+03,True,1.98e-01,1231.79
+V31_0409,03. Anti-Leurres 33% Spoof,False,1.34e+03,True,1.09e-01,930.20
+V31_0410,03. Anti-Leurres 33% Spoof,False,1.00e+03,True,2.95e-01,603.28
+V31_0411,03. Anti-Leurres 33% Spoof,False,9.81e+02,True,2.47e-01,341.34
+V31_0412,03. Anti-Leurres 33% Spoof,False,8.28e+02,True,1.14e-01,1063.20
+V31_0413,03. Anti-Leurres 33% Spoof,False,6.49e+02,True,2.76e-01,1408.02
+V31_0414,03. Anti-Leurres 33% Spoof,False,5.51e+02,True,2.03e-01,184.41
+V31_0415,03. Anti-Leurres 33% Spoof,False,7.75e+02,True,2.65e-01,450.54
+V31_0416,03. Anti-Leurres 33% Spoof,False,5.65e+02,True,1.19e-01,1582.14
+V31_0417,03. Anti-Leurres 33% Spoof,False,7.47e+02,True,2.08e-01,403.37
+V31_0418,03. Anti-Leurres 33% Spoof,False,7.31e+02,True,1.44e-01,678.65
+V31_0419,03. Anti-Leurres 33% Spoof,False,9.71e+02,True,1.02e-01,568.46
+V31_0420,03. Anti-Leurres 33% Spoof,False,1.00e+03,True,9.22e-02,424.25
+V31_0421,03. Anti-Leurres 33% Spoof,False,7.64e+02,True,1.72e-01,668.96
+V31_0422,03. Anti-Leurres 33% Spoof,False,7.54e+02,True,2.31e-01,710.49
+V31_0423,03. Anti-Leurres 33% Spoof,False,1.15e+03,True,8.83e-02,590.06
+V31_0424,03. Anti-Leurres 33% Spoof,False,1.16e+03,True,2.38e-01,457.51
+V31_0425,03. Anti-Leurres 33% Spoof,False,1.05e+03,True,1.33e-01,603.98
+V31_0426,03. Anti-Leurres 33% Spoof,False,2.53e+02,True,1.39e-01,664.74
+V31_0427,03. Anti-Leurres 33% Spoof,False,3.20e+02,True,8.29e-02,682.07
+V31_0428,03. Anti-Leurres 33% Spoof,False,4.88e+02,True,3.03e-01,994.51
+V31_0429,03. Anti-Leurres 33% Spoof,False,1.06e+03,True,1.97e-01,739.87
+V31_0430,03. Anti-Leurres 33% Spoof,False,1.69e+03,True,3.64e-01,1421.05
+V31_0431,03. Anti-Leurres 33% Spoof,False,3.48e+02,True,1.53e-01,504.09
+V31_0432,03. Anti-Leurres 33% Spoof,False,1.13e+03,True,2.46e-01,2199.19
+V31_0433,03. Anti-Leurres 33% Spoof,False,1.19e+03,True,6.82e-02,1248.68
+V31_0434,03. Anti-Leurres 33% Spoof,False,7.83e+02,True,5.18e-02,428.14
+V31_0435,03. Anti-Leurres 33% Spoof,False,5.07e+02,True,1.44e-01,977.94
+V31_0436,03. Anti-Leurres 33% Spoof,False,1.36e+03,True,1.06e-01,981.43
+V31_0437,03. Anti-Leurres 33% Spoof,False,1.06e+03,True,9.22e-02,1263.66
+V31_0438,03. Anti-Leurres 33% Spoof,False,7.96e+02,True,8.61e-02,1199.01
+V31_0439,03. Anti-Leurres 33% Spoof,False,9.73e+02,True,9.82e-02,346.69
+V31_0440,03. Anti-Leurres 33% Spoof,False,6.86e+02,True,1.86e-01,1675.50
+V31_0441,03. Anti-Leurres 33% Spoof,False,1.21e+03,True,1.09e-01,681.48
+V31_0442,03. Anti-Leurres 33% Spoof,False,1.17e+03,True,2.62e-01,525.07
+V31_0443,03. Anti-Leurres 33% Spoof,False,6.29e+02,True,1.35e-01,17.44
+V31_0444,03. Anti-Leurres 33% Spoof,False,5.08e+02,True,2.66e-01,442.28
+V31_0445,03. Anti-Leurres 33% Spoof,False,1.09e+03,True,1.18e-01,537.01
+V31_0446,03. Anti-Leurres 33% Spoof,False,6.00e+02,True,1.95e-01,1434.96
+V31_0447,03. Anti-Leurres 33% Spoof,False,6.94e+02,True,3.33e-02,1747.39
+V31_0448,03. Anti-Leurres 33% Spoof,False,3.29e+02,True,1.26e-01,642.90
+V31_0449,03. Anti-Leurres 33% Spoof,False,1.08e+03,True,7.25e-02,992.59
+V31_0450,03. Anti-Leurres 33% Spoof,False,7.52e+02,True,2.06e-01,638.43
+V31_0451,03. Anti-Leurres 33% Spoof,False,1.10e+03,True,2.21e-01,907.42
+V31_0452,03. Anti-Leurres 33% Spoof,False,1.16e+03,True,2.94e-01,942.48
+V31_0453,03. Anti-Leurres 33% Spoof,False,1.04e+03,True,2.53e-01,1312.44
+V31_0454,03. Anti-Leurres 33% Spoof,False,7.56e+02,True,8.97e-02,1429.18
+V31_0455,03. Anti-Leurres 33% Spoof,False,9.85e+02,True,2.55e-01,1075.29
+V31_0456,03. Anti-Leurres 33% Spoof,False,8.54e+02,True,7.92e-02,402.90
+V31_0457,03. Anti-Leurres 33% Spoof,False,1.71e+03,True,5.21e-02,925.46
+V31_0458,03. Anti-Leurres 33% Spoof,False,5.81e+02,True,1.13e-01,1357.15
+V31_0459,03. Anti-Leurres 33% Spoof,False,3.79e+02,True,1.13e-01,788.34
+V31_0460,03. Anti-Leurres 33% Spoof,False,5.91e+02,True,7.92e-02,1203.43
+V31_0461,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,1.97e-01,1314.26
+V31_0462,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,4.64e-02,606.61
+V31_0463,03. Anti-Leurres 33% Spoof,False,8.80e+02,True,1.36e-01,452.81
+V31_0464,03. Anti-Leurres 33% Spoof,False,6.49e+02,True,1.51e-01,415.41
+V31_0465,03. Anti-Leurres 33% Spoof,False,1.27e+03,True,1.25e-01,197.24
+V31_0466,03. Anti-Leurres 33% Spoof,False,5.19e+02,True,2.06e-01,562.13
+V31_0467,03. Anti-Leurres 33% Spoof,False,7.98e+02,True,1.05e-01,1606.79
+V31_0468,03. Anti-Leurres 33% Spoof,False,5.97e+02,True,3.35e-01,1419.77
+V31_0469,03. Anti-Leurres 33% Spoof,False,1.00e+03,True,1.03e-01,406.70
+V31_0470,03. Anti-Leurres 33% Spoof,False,5.27e+02,True,8.18e-02,595.59
+V31_0471,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,5.58e-02,2081.69
+V31_0472,03. Anti-Leurres 33% Spoof,False,9.54e+02,True,1.59e-02,466.96
+V31_0473,03. Anti-Leurres 33% Spoof,False,7.90e+02,True,7.77e-02,200.35
+V31_0474,03. Anti-Leurres 33% Spoof,False,6.17e+02,True,1.56e-01,498.08
+V31_0475,03. Anti-Leurres 33% Spoof,False,1.27e+03,True,1.44e-01,920.16
+V31_0476,03. Anti-Leurres 33% Spoof,False,1.08e+03,True,4.09e-01,909.54
+V31_0477,03. Anti-Leurres 33% Spoof,False,8.45e+02,True,2.70e-01,467.48
+V31_0478,03. Anti-Leurres 33% Spoof,False,6.45e+02,True,2.46e-01,1248.46
+V31_0479,03. Anti-Leurres 33% Spoof,False,1.16e+03,True,6.36e-02,1265.04
+V31_0480,03. Anti-Leurres 33% Spoof,False,6.64e+02,True,7.03e-02,1401.98
+V31_0481,03. Anti-Leurres 33% Spoof,False,1.24e+03,True,3.05e-01,1545.47
+V31_0482,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,7.08e-02,1284.00
+V31_0483,03. Anti-Leurres 33% Spoof,False,8.32e+02,True,1.69e-01,462.84
+V31_0484,03. Anti-Leurres 33% Spoof,False,1.24e+03,True,1.34e-01,2029.28
+V31_0485,03. Anti-Leurres 33% Spoof,False,8.14e+02,True,1.38e-01,1301.39
+V31_0486,03. Anti-Leurres 33% Spoof,False,1.24e+03,True,2.63e-01,1279.34
+V31_0487,03. Anti-Leurres 33% Spoof,False,1.37e+03,True,1.74e-02,435.49
+V31_0488,03. Anti-Leurres 33% Spoof,False,1.05e+03,True,2.80e-01,1337.84
+V31_0489,03. Anti-Leurres 33% Spoof,False,9.63e+02,True,1.52e-01,1335.14
+V31_0490,03. Anti-Leurres 33% Spoof,False,1.02e+03,True,1.62e-01,470.37
+V31_0491,03. Anti-Leurres 33% Spoof,False,5.87e+02,True,1.62e-01,311.61
+V31_0492,03. Anti-Leurres 33% Spoof,False,1.35e+02,True,1.94e-01,305.03
+V31_0493,03. Anti-Leurres 33% Spoof,False,1.15e+03,True,2.45e-01,524.81
+V31_0494,03. Anti-Leurres 33% Spoof,False,6.20e+02,True,7.85e-02,518.80
+V31_0495,03. Anti-Leurres 33% Spoof,False,6.34e+02,True,3.06e-01,264.66
+V31_0496,03. Anti-Leurres 33% Spoof,False,8.84e+02,True,5.45e-02,573.94
+V31_0497,03. Anti-Leurres 33% Spoof,False,9.90e+02,True,9.64e-02,490.74
+V31_0498,03. Anti-Leurres 33% Spoof,False,1.02e+03,True,5.61e-02,758.95
+V31_0499,03. Anti-Leurres 33% Spoof,False,7.38e+02,True,1.68e-01,595.49
+V31_0500,03. Anti-Leurres 33% Spoof,False,6.84e+02,True,9.44e-02,536.64
+V31_0501,03. Anti-Leurres 33% Spoof,False,9.16e+02,True,1.80e-01,1564.59
+V31_0502,03. Anti-Leurres 33% Spoof,False,6.27e+02,True,1.24e-01,1170.30
+V31_0503,03. Anti-Leurres 33% Spoof,False,8.16e+02,True,2.31e-01,580.97
+V31_0504,03. Anti-Leurres 33% Spoof,False,1.02e+03,True,4.03e-02,883.69
+V31_0505,03. Anti-Leurres 33% Spoof,False,8.71e+02,True,1.41e-01,595.59
+V31_0506,03. Anti-Leurres 33% Spoof,False,8.15e+02,True,2.83e-01,912.18
+V31_0507,03. Anti-Leurres 33% Spoof,False,8.13e+02,True,2.78e-01,1193.35
+V31_0508,03. Anti-Leurres 33% Spoof,False,8.70e+02,True,6.91e-02,304.67
+V31_0509,03. Anti-Leurres 33% Spoof,False,1.06e+03,True,8.14e-02,1148.50
+V31_0510,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,2.94e-01,1550.83
+V31_0511,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,1.54e-01,2005.85
+V31_0512,03. Anti-Leurres 33% Spoof,False,9.61e+02,True,1.99e-01,1263.01
+V31_0513,03. Anti-Leurres 33% Spoof,False,5.14e+02,True,1.98e-01,168.28
+V31_0514,03. Anti-Leurres 33% Spoof,False,9.13e+02,True,4.28e-02,2100.06
+V31_0515,03. Anti-Leurres 33% Spoof,False,1.08e+03,True,1.67e-01,813.10
+V31_0516,03. Anti-Leurres 33% Spoof,False,1.54e+03,True,2.12e-01,2184.96
+V31_0517,03. Anti-Leurres 33% Spoof,False,6.13e+02,True,2.28e-01,1252.45
+V31_0518,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,1.68e-01,1652.66
+V31_0519,03. Anti-Leurres 33% Spoof,False,5.83e+02,True,3.75e-01,870.75
+V31_0520,03. Anti-Leurres 33% Spoof,False,9.41e+02,True,2.34e-01,967.68
+V31_0521,03. Anti-Leurres 33% Spoof,False,8.37e+02,True,6.13e-02,1078.05
+V31_0522,03. Anti-Leurres 33% Spoof,False,1.17e+03,True,1.71e-01,872.60
+V31_0523,03. Anti-Leurres 33% Spoof,False,1.35e+03,True,1.88e-01,1378.71
+V31_0524,03. Anti-Leurres 33% Spoof,False,6.81e+02,True,2.34e-01,1837.53
+V31_0525,03. Anti-Leurres 33% Spoof,False,4.02e+02,True,2.82e-01,1100.38
+V31_0526,03. Anti-Leurres 33% Spoof,False,1.19e+03,True,8.71e-02,647.99
+V31_0527,03. Anti-Leurres 33% Spoof,False,1.14e+03,True,2.55e-01,446.12
+V31_0528,03. Anti-Leurres 33% Spoof,False,8.95e+02,True,3.03e-01,1816.53
+V31_0529,03. Anti-Leurres 33% Spoof,False,1.29e+03,True,2.68e-02,1886.03
+V31_0530,03. Anti-Leurres 33% Spoof,False,1.07e+03,True,6.18e-02,1494.35
+V31_0531,03. Anti-Leurres 33% Spoof,False,1.35e+03,True,2.29e-01,854.83
+V31_0532,03. Anti-Leurres 33% Spoof,False,1.04e+03,True,1.98e-01,1692.02
+V31_0533,03. Anti-Leurres 33% Spoof,False,1.13e+03,True,1.04e-01,1035.47
+V31_0534,03. Anti-Leurres 33% Spoof,False,5.21e+02,True,1.25e-01,1237.13
+V31_0535,03. Anti-Leurres 33% Spoof,False,9.14e+02,True,1.45e-01,1589.80
+V31_0536,03. Anti-Leurres 33% Spoof,False,6.81e+02,True,2.20e-01,733.60
+V31_0537,03. Anti-Leurres 33% Spoof,False,1.91e+03,True,4.31e-01,878.22
+V31_0538,03. Anti-Leurres 33% Spoof,False,8.06e+02,True,6.98e-02,3083.37
+V31_0539,03. Anti-Leurres 33% Spoof,False,1.05e+03,True,1.06e-01,496.22
+V31_0540,03. Anti-Leurres 33% Spoof,False,7.72e+02,True,1.57e-01,1122.40
+V31_0541,03. Anti-Leurres 33% Spoof,False,1.10e+03,True,1.03e-01,1770.61
+V31_0542,03. Anti-Leurres 33% Spoof,False,1.04e+02,True,3.17e-01,1054.78
+V31_0543,03. Anti-Leurres 33% Spoof,False,9.10e+02,True,9.80e-02,404.06
+V31_0544,03. Anti-Leurres 33% Spoof,False,1.06e+03,True,2.64e-01,825.53
+V31_0545,03. Anti-Leurres 33% Spoof,False,3.27e+02,True,4.12e-02,1278.90
+V31_0546,03. Anti-Leurres 33% Spoof,False,9.58e+02,True,1.61e-01,1178.43
+V31_0547,03. Anti-Leurres 33% Spoof,False,1.14e+03,True,3.18e-01,585.88
+V31_0548,03. Anti-Leurres 33% Spoof,False,1.20e+03,True,1.80e-01,1385.26
+V31_0549,03. Anti-Leurres 33% Spoof,False,8.39e+02,True,2.44e-01,827.75
+V31_0550,03. Anti-Leurres 33% Spoof,False,8.57e+02,True,1.51e-01,475.82
+V31_0551,03. Anti-Leurres 33% Spoof,False,9.55e+02,True,1.03e-01,955.84
+V31_0552,03. Anti-Leurres 33% Spoof,False,8.92e+02,True,2.83e-01,721.28
+V31_0553,03. Anti-Leurres 33% Spoof,False,1.15e+03,True,1.21e-01,1450.57
+V31_0554,03. Anti-Leurres 33% Spoof,False,7.55e+02,True,1.61e-01,1011.22
+V31_0555,03. Anti-Leurres 33% Spoof,False,1.02e+03,True,1.95e-01,1809.97
+V31_0556,03. Anti-Leurres 33% Spoof,False,4.60e+02,True,1.75e-01,1524.59
+V31_0557,03. Anti-Leurres 33% Spoof,False,1.59e+03,True,3.29e-01,1297.94
+V31_0558,03. Anti-Leurres 33% Spoof,False,9.91e+02,True,2.30e-01,1392.93
+V31_0559,03. Anti-Leurres 33% Spoof,False,1.19e+03,True,2.00e-01,759.42
+V31_0560,03. Anti-Leurres 33% Spoof,False,7.22e+02,True,2.83e-01,544.08
+V31_0561,03. Anti-Leurres 33% Spoof,False,9.44e+02,True,4.54e-01,810.30
+V31_0562,03. Anti-Leurres 33% Spoof,False,5.05e+02,True,7.33e-02,853.11
+V31_0563,03. Anti-Leurres 33% Spoof,False,8.61e+02,True,1.02e-01,419.31
+V31_0564,03. Anti-Leurres 33% Spoof,False,1.15e+03,True,1.51e-01,1064.24
+V31_0565,03. Anti-Leurres 33% Spoof,False,9.07e+02,True,8.91e-02,1010.07
+V31_0566,03. Anti-Leurres 33% Spoof,False,7.98e+02,True,1.03e-01,621.63
+V31_0567,03. Anti-Leurres 33% Spoof,False,4.72e+02,True,9.74e-02,776.96
+V31_0568,03. Anti-Leurres 33% Spoof,False,1.33e+03,True,1.12e-01,701.05
+V31_0569,03. Anti-Leurres 33% Spoof,False,1.39e+03,True,7.86e-02,789.21
+V31_0570,03. Anti-Leurres 33% Spoof,False,1.27e+03,True,5.22e-02,1128.76
+V31_0571,03. Anti-Leurres 33% Spoof,False,5.99e+02,True,1.80e-01,19.79
+V31_0572,03. Anti-Leurres 33% Spoof,False,1.31e+03,True,1.55e-01,2606.72
+V31_0573,03. Anti-Leurres 33% Spoof,False,3.23e+02,True,1.35e-01,750.11
+V31_0574,03. Anti-Leurres 33% Spoof,False,1.61e+03,True,1.13e-01,660.72
+V31_0575,03. Anti-Leurres 33% Spoof,False,7.23e+02,True,1.12e-01,891.00
+V31_0576,03. Anti-Leurres 33% Spoof,False,7.13e+02,True,2.57e-01,218.66
+V31_0577,03. Anti-Leurres 33% Spoof,False,1.43e+03,True,9.93e-02,541.09
+V31_0578,03. Anti-Leurres 33% Spoof,False,6.78e+02,True,8.45e-02,375.65
+V31_0579,03. Anti-Leurres 33% Spoof,False,1.11e+03,True,1.77e-01,933.35
+V31_0580,03. Anti-Leurres 33% Spoof,False,1.80e+03,True,1.43e-01,451.96
+V31_0581,03. Anti-Leurres 33% Spoof,False,2.87e+02,True,1.01e-01,212.13
+V31_0582,03. Anti-Leurres 33% Spoof,False,7.44e+02,True,2.10e-01,809.46
+V31_0583,03. Anti-Leurres 33% Spoof,False,9.53e+02,True,2.11e-01,1079.18
+V31_0584,03. Anti-Leurres 33% Spoof,False,1.61e+02,True,8.27e-02,770.71
+V31_0585,03. Anti-Leurres 33% Spoof,False,7.52e+02,True,1.70e-01,1061.06
+V31_0586,03. Anti-Leurres 33% Spoof,False,8.27e+02,True,2.77e-01,1367.11
+V31_0587,03. Anti-Leurres 33% Spoof,False,1.03e+03,True,6.79e-02,656.73
+V31_0588,03. Anti-Leurres 33% Spoof,False,9.28e+02,True,1.18e-01,21.38
+V31_0589,03. Anti-Leurres 33% Spoof,False,7.61e+02,True,6.48e-02,928.19
+V31_0590,03. Anti-Leurres 33% Spoof,False,9.28e+02,True,1.31e-01,550.49
+V31_0591,03. Anti-Leurres 33% Spoof,False,6.82e+02,True,9.29e-02,1292.25
+V31_0592,03. Anti-Leurres 33% Spoof,False,8.04e+02,True,1.07e-01,672.00
+V31_0593,03. Anti-Leurres 33% Spoof,False,7.29e+02,True,1.55e-01,761.33
+V31_0594,03. Anti-Leurres 33% Spoof,False,8.39e+02,True,3.19e-01,2392.88
+V31_0595,03. Anti-Leurres 33% Spoof,False,7.65e+02,True,1.23e-01,1029.43
+V31_0596,03. Anti-Leurres 33% Spoof,False,1.03e+03,True,8.94e-02,1649.55
+V31_0597,03. Anti-Leurres 33% Spoof,False,6.46e+02,True,7.43e-02,625.83
+V31_0598,03. Anti-Leurres 33% Spoof,False,8.75e+02,True,1.25e-01,793.99
+V31_0599,03. Anti-Leurres 33% Spoof,False,4.15e+02,True,2.09e-01,417.82
+V31_0600,04. Radar Complexe C^20,True,2.29e-11,True,1.77e-14,4.62
+V31_0601,04. Radar Complexe C^20,True,3.33e-16,True,4.65e-13,4.28
+V31_0602,04. Radar Complexe C^20,True,2.55e-15,True,2.66e-10,4.59
+V31_0603,04. Radar Complexe C^20,True,2.22e-16,True,2.48e-16,4.50
+V31_0604,04. Radar Complexe C^20,True,2.73e-13,True,1.68e-13,4.28
+V31_0605,04. Radar Complexe C^20,True,1.72e-10,True,9.52e-15,4.23
+V31_0606,04. Radar Complexe C^20,True,2.22e-16,True,1.02e-15,4.25
+V31_0607,04. Radar Complexe C^20,True,1.05e-14,True,2.48e-16,4.46
+V31_0608,04. Radar Complexe C^20,True,6.01e-11,True,3.14e-16,4.76
+V31_0609,04. Radar Complexe C^20,True,2.69e-15,True,9.55e-14,4.27
+V31_0610,04. Radar Complexe C^20,True,1.06e-13,True,1.20e-15,4.17
+V31_0611,04. Radar Complexe C^20,True,2.21e-10,True,1.89e-14,4.18
+V31_0612,04. Radar Complexe C^20,True,2.22e-16,True,2.48e-16,4.17
+V31_0613,04. Radar Complexe C^20,True,3.33e-15,True,3.34e-15,4.17
+V31_0614,04. Radar Complexe C^20,True,1.31e-13,True,3.43e-15,4.17
+V31_0615,04. Radar Complexe C^20,True,4.20e-11,True,3.42e-13,4.20
+V31_0616,04. Radar Complexe C^20,True,3.75e-16,True,1.44e-14,4.25
+V31_0617,04. Radar Complexe C^20,True,2.29e-13,True,2.87e-14,4.15
+V31_0618,04. Radar Complexe C^20,True,4.44e-16,True,3.14e-16,4.72
+V31_0619,04. Radar Complexe C^20,True,1.32e-12,True,6.19e-13,4.18
+V31_0620,04. Radar Complexe C^20,True,1.42e-11,True,3.14e-16,4.77
+V31_0621,04. Radar Complexe C^20,True,4.44e-16,True,2.30e-14,4.22
+V31_0622,04. Radar Complexe C^20,True,1.66e-12,True,2.22e-16,4.72
+V31_0623,04. Radar Complexe C^20,True,2.22e-16,True,8.11e-14,4.26
+V31_0624,04. Radar Complexe C^20,True,2.22e-16,True,4.44e-16,4.21
+V31_0625,04. Radar Complexe C^20,True,4.58e-12,True,1.05e-15,4.18
+V31_0626,04. Radar Complexe C^20,True,2.44e-15,True,4.44e-13,4.18
+V31_0627,04. Radar Complexe C^20,True,8.34e-14,True,3.77e-12,4.18
+V31_0628,04. Radar Complexe C^20,True,5.00e-15,True,2.55e-13,4.17
+V31_0629,04. Radar Complexe C^20,True,2.19e-14,True,4.70e-16,4.17
+V31_0630,04. Radar Complexe C^20,True,4.44e-16,True,5.23e-14,4.31
+V31_0631,04. Radar Complexe C^20,True,8.15e-14,True,3.14e-16,4.17
+V31_0632,04. Radar Complexe C^20,True,4.41e-13,True,1.71e-13,4.19
+V31_0633,04. Radar Complexe C^20,True,6.44e-15,True,1.63e-13,4.15
+V31_0634,04. Radar Complexe C^20,True,5.71e-11,True,3.05e-14,4.21
+V31_0635,04. Radar Complexe C^20,True,3.51e-11,True,4.94e-13,4.20
+V31_0636,04. Radar Complexe C^20,True,2.89e-15,True,1.22e-15,4.18
+V31_0637,04. Radar Complexe C^20,True,1.90e-10,True,3.73e-14,4.44
+V31_0638,04. Radar Complexe C^20,True,1.88e-11,True,1.50e-13,4.23
+V31_0639,04. Radar Complexe C^20,True,3.24e-12,True,8.82e-12,4.26
+V31_0640,04. Radar Complexe C^20,True,9.04e-12,True,2.48e-16,4.22
+V31_0641,04. Radar Complexe C^20,True,6.67e-11,True,3.33e-14,4.24
+V31_0642,04. Radar Complexe C^20,True,1.33e-12,True,9.18e-15,4.26
+V31_0643,04. Radar Complexe C^20,True,1.81e-14,True,6.18e-13,4.53
+V31_0644,04. Radar Complexe C^20,True,3.33e-16,True,1.00e-15,4.56
+V31_0645,04. Radar Complexe C^20,True,1.05e-14,True,9.24e-16,4.23
+V31_0646,04. Radar Complexe C^20,True,8.25e-12,True,4.44e-16,4.20
+V31_0647,04. Radar Complexe C^20,True,2.37e-12,True,2.39e-14,4.22
+V31_0648,04. Radar Complexe C^20,True,4.44e-16,True,2.18e-13,4.26
+V31_0649,04. Radar Complexe C^20,True,1.06e-10,True,2.57e-15,4.17
+V31_0650,04. Radar Complexe C^20,True,4.44e-16,True,1.23e-13,4.27
+V31_0651,04. Radar Complexe C^20,True,2.38e-11,True,4.48e-16,4.20
+V31_0652,04. Radar Complexe C^20,True,9.58e-13,True,4.29e-15,4.48
+V31_0653,04. Radar Complexe C^20,True,3.86e-13,True,1.65e-13,4.16
+V31_0654,04. Radar Complexe C^20,True,2.13e-12,True,1.70e-14,4.13
+V31_0655,04. Radar Complexe C^20,True,2.36e-11,True,7.50e-14,4.23
+V31_0656,04. Radar Complexe C^20,True,6.88e-15,True,2.78e-16,4.17
+V31_0657,04. Radar Complexe C^20,True,6.33e-16,True,4.21e-14,4.31
+V31_0658,04. Radar Complexe C^20,True,1.37e-13,True,4.58e-16,4.18
+V31_0659,04. Radar Complexe C^20,True,2.22e-16,True,1.85e-11,4.18
+V31_0660,04. Radar Complexe C^20,True,1.15e-12,True,4.70e-16,4.19
+V31_0661,04. Radar Complexe C^20,True,5.61e-13,True,2.55e-15,4.17
+V31_0662,04. Radar Complexe C^20,True,3.33e-16,True,1.52e-14,4.18
+V31_0663,04. Radar Complexe C^20,True,1.53e-11,True,4.16e-16,4.15
+V31_0664,04. Radar Complexe C^20,True,1.29e-11,True,1.04e-15,4.15
+V31_0665,04. Radar Complexe C^20,True,4.44e-16,True,8.52e-14,4.21
+V31_0666,04. Radar Complexe C^20,True,9.74e-12,True,4.40e-15,4.15
+V31_0667,04. Radar Complexe C^20,True,2.99e-11,True,8.44e-15,4.19
+V31_0668,04. Radar Complexe C^20,True,2.79e-12,True,1.01e-14,4.16
+V31_0669,04. Radar Complexe C^20,True,3.62e-12,True,2.63e-14,4.15
+V31_0670,04. Radar Complexe C^20,True,1.60e-10,True,6.06e-14,4.14
+V31_0671,04. Radar Complexe C^20,True,6.24e-12,True,6.41e-14,4.19
+V31_0672,04. Radar Complexe C^20,True,9.67e-12,True,1.18e-14,4.15
+V31_0673,04. Radar Complexe C^20,True,2.22e-16,True,1.21e-12,4.14
+V31_0674,04. Radar Complexe C^20,True,4.44e-16,True,3.73e-12,4.25
+V31_0675,04. Radar Complexe C^20,True,1.31e-11,True,3.05e-15,4.17
+V31_0676,04. Radar Complexe C^20,True,6.34e-12,True,5.05e-15,4.17
+V31_0677,04. Radar Complexe C^20,True,1.67e-11,True,4.97e-16,4.67
+V31_0678,04. Radar Complexe C^20,True,2.22e-16,True,2.48e-16,4.23
+V31_0679,04. Radar Complexe C^20,True,5.97e-10,True,2.48e-16,4.18
+V31_0680,04. Radar Complexe C^20,True,9.76e-12,True,3.33e-16,4.16
+V31_0681,04. Radar Complexe C^20,True,1.44e-11,True,1.90e-13,4.15
+V31_0682,04. Radar Complexe C^20,True,1.24e-12,True,9.93e-16,4.13
+V31_0683,04. Radar Complexe C^20,True,1.30e-10,True,1.16e-15,4.11
+V31_0684,04. Radar Complexe C^20,True,8.60e-13,True,3.04e-16,4.13
+V31_0685,04. Radar Complexe C^20,True,3.98e-12,True,3.24e-13,4.22
+V31_0686,04. Radar Complexe C^20,True,2.23e-12,True,2.48e-16,4.20
+V31_0687,04. Radar Complexe C^20,True,4.72e-15,True,2.48e-16,4.18
+V31_0688,04. Radar Complexe C^20,True,4.86e-13,True,1.24e-15,4.17
+V31_0689,04. Radar Complexe C^20,True,2.62e-11,True,1.05e-14,4.14
+V31_0690,04. Radar Complexe C^20,True,4.18e-13,True,8.46e-16,4.18
+V31_0691,04. Radar Complexe C^20,True,2.33e-15,True,1.07e-14,4.19
+V31_0692,04. Radar Complexe C^20,True,1.19e-11,True,5.05e-15,4.29
+V31_0693,04. Radar Complexe C^20,True,1.21e-11,True,5.55e-16,4.25
+V31_0694,04. Radar Complexe C^20,True,1.70e-11,True,3.33e-13,4.20
+V31_0695,04. Radar Complexe C^20,True,5.35e-12,True,1.57e-14,4.19
+V31_0696,04. Radar Complexe C^20,True,2.22e-16,True,2.78e-16,4.30
+V31_0697,04. Radar Complexe C^20,True,4.98e-11,True,8.94e-15,4.18
+V31_0698,04. Radar Complexe C^20,True,7.65e-12,True,2.64e-12,4.15
+V31_0699,04. Radar Complexe C^20,True,5.81e-12,True,9.70e-15,4.73
+V31_0700,04. Radar Complexe C^20,True,5.05e-12,True,4.11e-15,4.62
+V31_0701,04. Radar Complexe C^20,True,2.44e-11,True,3.93e-11,4.24
+V31_0702,04. Radar Complexe C^20,True,2.17e-12,True,1.63e-14,4.90
+V31_0703,04. Radar Complexe C^20,True,6.64e-12,True,6.98e-13,4.30
+V31_0704,04. Radar Complexe C^20,True,7.31e-13,True,3.51e-16,4.20
+V31_0705,04. Radar Complexe C^20,True,1.17e-11,True,7.22e-16,4.32
+V31_0706,04. Radar Complexe C^20,True,9.19e-12,True,4.43e-15,4.34
+V31_0707,04. Radar Complexe C^20,True,4.44e-16,True,8.01e-16,4.20
+V31_0708,04. Radar Complexe C^20,True,2.68e-11,True,1.65e-12,4.23
+V31_0709,04. Radar Complexe C^20,True,4.44e-16,True,6.36e-11,4.22
+V31_0710,04. Radar Complexe C^20,True,8.35e-13,True,2.37e-16,4.83
+V31_0711,04. Radar Complexe C^20,True,1.09e-12,True,1.72e-14,4.97
+V31_0712,04. Radar Complexe C^20,True,2.78e-16,True,5.76e-15,4.68
+V31_0713,04. Radar Complexe C^20,True,2.22e-16,True,1.97e-13,4.42
+V31_0714,04. Radar Complexe C^20,True,1.62e-10,True,2.88e-11,4.29
+V31_0715,04. Radar Complexe C^20,True,1.84e-11,True,1.73e-14,4.86
+V31_0716,04. Radar Complexe C^20,True,3.20e-14,True,4.48e-16,4.29
+V31_0717,04. Radar Complexe C^20,True,2.22e-16,True,4.31e-13,4.78
+V31_0718,04. Radar Complexe C^20,True,8.85e-12,True,2.16e-14,5.22
+V31_0719,04. Radar Complexe C^20,True,6.44e-14,True,2.14e-15,4.64
+V31_0720,04. Radar Complexe C^20,True,8.74e-13,True,2.58e-13,4.38
+V31_0721,04. Radar Complexe C^20,True,2.22e-16,True,2.48e-16,4.28
+V31_0722,04. Radar Complexe C^20,True,2.23e-11,True,5.41e-14,4.59
+V31_0723,04. Radar Complexe C^20,True,8.74e-12,True,8.83e-14,4.25
+V31_0724,04. Radar Complexe C^20,True,2.31e-14,True,1.40e-12,4.25
+V31_0725,04. Radar Complexe C^20,True,8.98e-12,True,1.45e-12,4.26
+V31_0726,04. Radar Complexe C^20,True,8.79e-12,True,1.50e-11,4.31
+V31_0727,04. Radar Complexe C^20,True,4.44e-16,True,1.13e-15,4.25
+V31_0728,04. Radar Complexe C^20,True,2.22e-16,True,1.35e-15,4.22
+V31_0729,04. Radar Complexe C^20,True,5.79e-11,True,4.00e-16,4.18
+V31_0730,04. Radar Complexe C^20,True,4.75e-11,True,5.75e-14,4.27
+V31_0731,04. Radar Complexe C^20,True,4.55e-12,True,8.45e-11,4.18
+V31_0732,04. Radar Complexe C^20,True,3.02e-12,True,1.80e-13,4.24
+V31_0733,04. Radar Complexe C^20,True,8.09e-12,True,4.97e-16,4.32
+V31_0734,04. Radar Complexe C^20,True,1.11e-15,True,5.29e-14,4.24
+V31_0735,04. Radar Complexe C^20,True,2.16e-12,True,2.02e-13,4.19
+V31_0736,04. Radar Complexe C^20,True,1.93e-14,True,4.04e-16,4.20
+V31_0737,04. Radar Complexe C^20,True,3.23e-11,True,4.01e-16,4.22
+V31_0738,04. Radar Complexe C^20,True,1.15e-15,True,8.33e-16,4.23
+V31_0739,04. Radar Complexe C^20,True,7.17e-12,True,7.40e-11,4.20
+V31_0740,04. Radar Complexe C^20,True,1.23e-12,True,1.32e-13,4.24
+V31_0741,04. Radar Complexe C^20,True,2.22e-16,True,1.64e-12,4.26
+V31_0742,04. Radar Complexe C^20,True,2.55e-15,True,4.44e-16,4.72
+V31_0743,04. Radar Complexe C^20,True,4.23e-11,True,6.53e-15,4.21
+V31_0744,04. Radar Complexe C^20,True,5.08e-14,True,7.84e-13,4.22
+V31_0745,04. Radar Complexe C^20,True,2.22e-16,True,1.80e-14,4.51
+V31_0746,04. Radar Complexe C^20,True,8.45e-12,True,8.13e-11,4.23
+V31_0747,04. Radar Complexe C^20,True,7.77e-16,True,4.48e-16,4.16
+V31_0748,04. Radar Complexe C^20,True,1.11e-11,True,1.41e-12,4.88
+V31_0749,04. Radar Complexe C^20,True,2.22e-16,True,3.14e-16,4.89
+V31_0750,04. Radar Complexe C^20,True,9.59e-13,True,6.61e-14,4.17
+V31_0751,04. Radar Complexe C^20,True,9.96e-12,True,3.51e-16,4.76
+V31_0752,04. Radar Complexe C^20,True,1.05e-12,True,1.84e-12,4.23
+V31_0753,04. Radar Complexe C^20,True,8.98e-12,True,5.34e-15,4.27
+V31_0754,04. Radar Complexe C^20,True,5.62e-12,True,2.33e-15,4.27
+V31_0755,04. Radar Complexe C^20,True,1.77e-11,True,6.38e-12,4.23
+V31_0756,04. Radar Complexe C^20,True,1.27e-13,True,2.44e-11,4.24
+V31_0757,04. Radar Complexe C^20,True,4.68e-12,True,2.44e-14,4.23
+V31_0758,04. Radar Complexe C^20,True,4.56e-12,True,4.97e-14,4.22
+V31_0759,04. Radar Complexe C^20,True,2.35e-14,True,3.37e-14,4.74
+V31_0760,04. Radar Complexe C^20,True,2.45e-14,True,4.48e-15,4.30
+V31_0761,04. Radar Complexe C^20,True,2.22e-16,True,2.78e-16,4.27
+V31_0762,04. Radar Complexe C^20,True,3.33e-16,True,2.22e-16,4.53
+V31_0763,04. Radar Complexe C^20,True,6.66e-16,True,1.70e-11,4.26
+V31_0764,04. Radar Complexe C^20,True,9.42e-12,True,1.34e-13,4.16
+V31_0765,04. Radar Complexe C^20,True,1.33e-15,True,1.55e-12,4.39
+V31_0766,04. Radar Complexe C^20,True,5.35e-12,True,2.05e-13,4.22
+V31_0767,04. Radar Complexe C^20,True,9.13e-11,True,3.85e-14,4.29
+V31_0768,04. Radar Complexe C^20,True,2.34e-11,True,4.00e-16,4.18
+V31_0769,04. Radar Complexe C^20,True,8.55e-13,True,2.49e-14,4.54
+V31_0770,04. Radar Complexe C^20,True,4.65e-13,True,6.28e-13,4.21
+V31_0771,04. Radar Complexe C^20,True,2.70e-12,True,3.14e-16,4.24
+V31_0772,04. Radar Complexe C^20,True,1.68e-11,True,8.56e-14,4.22
+V31_0773,04. Radar Complexe C^20,True,2.00e-14,True,3.14e-16,4.26
+V31_0774,04. Radar Complexe C^20,True,1.22e-15,True,3.41e-15,4.27
+V31_0775,04. Radar Complexe C^20,True,2.62e-11,True,4.90e-15,4.25
+V31_0776,04. Radar Complexe C^20,True,4.44e-16,True,3.14e-16,4.19
+V31_0777,04. Radar Complexe C^20,True,1.98e-14,True,2.01e-13,4.71
+V31_0778,04. Radar Complexe C^20,True,6.56e-14,True,2.83e-15,4.23
+V31_0779,04. Radar Complexe C^20,True,2.22e-16,True,2.48e-16,4.24
+V31_0780,04. Radar Complexe C^20,True,4.44e-16,True,1.02e-13,4.27
+V31_0781,04. Radar Complexe C^20,True,1.15e-11,True,2.95e-16,4.21
+V31_0782,04. Radar Complexe C^20,True,7.39e-12,True,1.91e-14,4.22
+V31_0783,04. Radar Complexe C^20,True,2.22e-16,True,1.15e-13,4.21
+V31_0784,04. Radar Complexe C^20,True,2.22e-16,True,4.58e-16,4.20
+V31_0785,04. Radar Complexe C^20,True,1.21e-12,True,2.07e-13,4.19
+V31_0786,04. Radar Complexe C^20,True,2.22e-16,True,1.57e-14,4.23
+V31_0787,04. Radar Complexe C^20,True,9.37e-13,True,1.90e-14,4.25
+V31_0788,04. Radar Complexe C^20,True,7.53e-12,True,1.28e-12,4.19
+V31_0789,04. Radar Complexe C^20,True,6.05e-11,True,3.87e-11,4.23
+V31_0790,04. Radar Complexe C^20,True,6.73e-12,True,2.83e-15,4.23
+V31_0791,04. Radar Complexe C^20,True,9.52e-13,True,5.12e-11,4.25
+V31_0792,04. Radar Complexe C^20,True,3.33e-16,True,2.41e-13,4.18
+V31_0793,04. Radar Complexe C^20,True,2.75e-11,True,3.14e-16,4.23
+V31_0794,04. Radar Complexe C^20,True,6.14e-11,True,2.64e-13,4.30
+V31_0795,04. Radar Complexe C^20,True,2.22e-16,True,5.01e-15,4.22
+V31_0796,04. Radar Complexe C^20,True,6.03e-13,True,8.14e-13,4.23
+V31_0797,04. Radar Complexe C^20,True,4.44e-15,True,2.22e-15,4.22
+V31_0798,04. Radar Complexe C^20,True,4.44e-16,True,4.44e-16,4.76
+V31_0799,04. Radar Complexe C^20,True,1.40e-12,True,1.30e-15,4.18
+V31_0800,05. Robotique 7-DDL SO(3),True,1.88e-10,True,4.18e-16,490.98
+V31_0801,05. Robotique 7-DDL SO(3),True,2.21e-09,True,5.72e-16,16643.81
+V31_0802,05. Robotique 7-DDL SO(3),True,7.34e-10,True,3.58e-10,289.64
+V31_0803,05. Robotique 7-DDL SO(3),False,1.79e-03,True,1.23e-06,41736.89
+V31_0804,05. Robotique 7-DDL SO(3),False,5.98e-03,True,4.03e-16,3528.01
+V31_0805,05. Robotique 7-DDL SO(3),True,1.33e-08,True,9.38e-15,757.09
+V31_0806,05. Robotique 7-DDL SO(3),True,5.47e-07,True,8.17e-16,8303.57
+V31_0807,05. Robotique 7-DDL SO(3),True,6.07e-07,True,1.81e-12,498.46
+V31_0808,05. Robotique 7-DDL SO(3),True,8.91e-09,True,8.08e-13,666.11
+V31_0809,05. Robotique 7-DDL SO(3),True,6.37e-07,True,2.49e-14,496.48
+V31_0810,05. Robotique 7-DDL SO(3),True,5.07e-10,True,4.24e-15,723.73
+V31_0811,05. Robotique 7-DDL SO(3),True,4.05e-05,True,1.20e-10,809.58
+V31_0812,05. Robotique 7-DDL SO(3),True,2.98e-06,True,2.76e-16,494.87
+V31_0813,05. Robotique 7-DDL SO(3),True,1.46e-08,True,9.44e-14,6603.40
+V31_0814,05. Robotique 7-DDL SO(3),True,3.52e-06,True,2.29e-13,584.61
+V31_0815,05. Robotique 7-DDL SO(3),True,2.57e-05,True,2.27e-14,6774.02
+V31_0816,05. Robotique 7-DDL SO(3),False,3.92e-03,True,7.07e-11,3896.75
+V31_0817,05. Robotique 7-DDL SO(3),True,1.12e-08,True,9.66e-15,255.48
+V31_0818,05. Robotique 7-DDL SO(3),False,7.41e-04,True,1.70e-10,831.29
+V31_0819,05. Robotique 7-DDL SO(3),True,1.72e-07,True,5.03e-16,582.47
+V31_0820,05. Robotique 7-DDL SO(3),False,1.83e-02,True,3.76e-12,465.66
+V31_0821,05. Robotique 7-DDL SO(3),True,4.50e-06,True,3.86e-12,886.17
+V31_0822,05. Robotique 7-DDL SO(3),True,1.44e-09,True,2.50e-13,9906.55
+V31_0823,05. Robotique 7-DDL SO(3),False,2.98e-02,True,5.64e-14,611.45
+V31_0824,05. Robotique 7-DDL SO(3),True,1.28e-09,True,4.00e-14,505.15
+V31_0825,05. Robotique 7-DDL SO(3),True,4.74e-09,True,5.96e-10,478.29
+V31_0826,05. Robotique 7-DDL SO(3),True,6.52e-09,True,3.09e-16,1838.09
+V31_0827,05. Robotique 7-DDL SO(3),True,4.59e-09,True,3.95e-16,772.68
+V31_0828,05. Robotique 7-DDL SO(3),True,3.13e-10,True,3.19e-16,227.83
+V31_0829,05. Robotique 7-DDL SO(3),True,6.84e-10,True,5.42e-11,311.45
+V31_0830,05. Robotique 7-DDL SO(3),True,4.30e-09,True,8.55e-16,793.73
+V31_0831,05. Robotique 7-DDL SO(3),True,4.03e-10,True,1.64e-16,527.91
+V31_0832,05. Robotique 7-DDL SO(3),True,4.40e-06,True,6.16e-15,3709.03
+V31_0833,05. Robotique 7-DDL SO(3),True,6.19e-09,True,4.87e-15,664.88
+V31_0834,05. Robotique 7-DDL SO(3),True,5.07e-06,True,5.77e-14,555.19
+V31_0835,05. Robotique 7-DDL SO(3),False,1.49e-03,True,1.57e-15,7003.26
+V31_0836,05. Robotique 7-DDL SO(3),True,1.67e-08,True,1.53e-16,4038.26
+V31_0837,05. Robotique 7-DDL SO(3),True,6.46e-08,True,7.66e-16,2563.84
+V31_0838,05. Robotique 7-DDL SO(3),True,7.19e-09,True,2.79e-14,2105.60
+V31_0839,05. Robotique 7-DDL SO(3),True,1.93e-09,True,1.31e-10,2173.61
+V31_0840,05. Robotique 7-DDL SO(3),True,7.58e-11,True,4.48e-16,779.32
+V31_0841,05. Robotique 7-DDL SO(3),True,1.95e-08,True,1.71e-12,714.56
+V31_0842,05. Robotique 7-DDL SO(3),True,7.04e-09,True,9.29e-12,365.29
+V31_0843,05. Robotique 7-DDL SO(3),True,6.04e-10,True,2.68e-14,2373.13
+V31_0844,05. Robotique 7-DDL SO(3),True,3.26e-10,True,9.54e-17,492.34
+V31_0845,05. Robotique 7-DDL SO(3),True,1.07e-10,True,6.48e-15,2087.26
+V31_0846,05. Robotique 7-DDL SO(3),True,6.69e-05,True,8.88e-16,3590.32
+V31_0847,05. Robotique 7-DDL SO(3),True,2.96e-08,True,5.48e-14,531.33
+V31_0848,05. Robotique 7-DDL SO(3),True,7.36e-10,True,6.54e-13,552.88
+V31_0849,05. Robotique 7-DDL SO(3),True,5.11e-05,True,1.98e-11,720.07
+V31_0850,05. Robotique 7-DDL SO(3),True,9.27e-11,True,1.32e-11,329.49
+V31_0851,05. Robotique 7-DDL SO(3),False,3.27e-03,True,6.03e-14,3444.57
+V31_0852,05. Robotique 7-DDL SO(3),True,8.61e-10,True,1.21e-13,200.27
+V31_0853,05. Robotique 7-DDL SO(3),False,4.48e-04,True,3.42e-16,1482.74
+V31_0854,05. Robotique 7-DDL SO(3),True,1.84e-16,True,4.14e-16,7345.78
+V31_0855,05. Robotique 7-DDL SO(3),True,2.47e-09,True,8.66e-16,563.75
+V31_0856,05. Robotique 7-DDL SO(3),True,1.74e-06,True,9.08e-13,375.32
+V31_0857,05. Robotique 7-DDL SO(3),False,7.03e-02,True,6.78e-13,702.28
+V31_0858,05. Robotique 7-DDL SO(3),True,1.30e-08,True,2.68e-13,704.82
+V31_0859,05. Robotique 7-DDL SO(3),True,8.09e-10,True,5.57e-12,447.41
+V31_0860,05. Robotique 7-DDL SO(3),True,3.23e-09,True,3.35e-16,4546.67
+V31_0861,05. Robotique 7-DDL SO(3),True,3.86e-05,True,1.55e-12,2214.19
+V31_0862,05. Robotique 7-DDL SO(3),True,2.38e-09,True,3.30e-11,6427.01
+V31_0863,05. Robotique 7-DDL SO(3),False,3.06e-03,True,1.11e-09,542.89
+V31_0864,05. Robotique 7-DDL SO(3),True,3.35e-10,True,2.24e-16,387.30
+V31_0865,05. Robotique 7-DDL SO(3),True,3.47e-09,True,1.35e-11,9637.38
+V31_0866,05. Robotique 7-DDL SO(3),False,1.50e-01,True,4.54e-16,4932.52
+V31_0867,05. Robotique 7-DDL SO(3),True,8.48e-08,True,1.17e-14,500.98
+V31_0868,05. Robotique 7-DDL SO(3),True,2.63e-11,True,1.97e-13,338.72
+V31_0869,05. Robotique 7-DDL SO(3),False,1.23e-04,True,1.12e-15,1172.49
+V31_0870,05. Robotique 7-DDL SO(3),True,1.22e-05,True,3.44e-16,664.62
+V31_0871,05. Robotique 7-DDL SO(3),True,2.64e-09,True,5.00e-13,908.07
+V31_0872,05. Robotique 7-DDL SO(3),True,2.97e-09,True,5.77e-16,575.78
+V31_0873,05. Robotique 7-DDL SO(3),False,7.22e-04,True,2.53e-16,15892.97
+V31_0874,05. Robotique 7-DDL SO(3),True,1.41e-05,True,5.40e-14,530.40
+V31_0875,05. Robotique 7-DDL SO(3),False,1.04e-01,True,8.45e-16,2440.80
+V31_0876,05. Robotique 7-DDL SO(3),True,5.40e-06,True,1.44e-13,625.64
+V31_0877,05. Robotique 7-DDL SO(3),True,1.31e-08,True,6.63e-11,239.02
+V31_0878,05. Robotique 7-DDL SO(3),True,5.46e-05,True,4.08e-10,619.94
+V31_0879,05. Robotique 7-DDL SO(3),False,6.36e-04,True,1.90e-14,1041.83
+V31_0880,05. Robotique 7-DDL SO(3),True,9.40e-09,True,5.32e-11,1953.02
+V31_0881,05. Robotique 7-DDL SO(3),True,4.15e-10,True,3.34e-16,841.46
+V31_0882,05. Robotique 7-DDL SO(3),False,8.70e-03,True,1.04e-13,558.69
+V31_0883,05. Robotique 7-DDL SO(3),True,5.21e-09,True,2.67e-13,764.16
+V31_0884,05. Robotique 7-DDL SO(3),True,4.86e-08,True,6.60e-13,11055.54
+V31_0885,05. Robotique 7-DDL SO(3),True,3.43e-05,True,1.88e-16,3873.66
+V31_0886,05. Robotique 7-DDL SO(3),True,4.18e-08,True,4.26e-16,5255.33
+V31_0887,05. Robotique 7-DDL SO(3),False,6.54e-02,True,2.29e-16,733.80
+V31_0888,05. Robotique 7-DDL SO(3),True,2.75e-10,True,3.80e-11,503.14
+V31_0889,05. Robotique 7-DDL SO(3),True,3.90e-10,True,1.22e-13,623.52
+V31_0890,05. Robotique 7-DDL SO(3),True,3.25e-11,True,1.01e-09,998.60
+V31_0891,05. Robotique 7-DDL SO(3),True,1.26e-09,True,3.77e-15,759.06
+V31_0892,05. Robotique 7-DDL SO(3),True,2.56e-11,True,9.28e-10,10323.40
+V31_0893,05. Robotique 7-DDL SO(3),False,2.84e-04,True,2.27e-16,1337.31
+V31_0894,05. Robotique 7-DDL SO(3),True,9.53e-09,True,2.01e-16,1803.70
+V31_0895,05. Robotique 7-DDL SO(3),True,2.74e-09,True,2.71e-12,920.16
+V31_0896,05. Robotique 7-DDL SO(3),True,7.98e-09,True,3.80e-16,2161.30
+V31_0897,05. Robotique 7-DDL SO(3),True,3.82e-10,True,5.58e-13,688.59
+V31_0898,05. Robotique 7-DDL SO(3),True,6.96e-09,True,1.24e-10,528.35
+V31_0899,05. Robotique 7-DDL SO(3),True,3.67e-11,True,5.43e-16,2612.67
+V31_0900,05. Robotique 7-DDL SO(3),True,5.33e-08,True,5.02e-15,690.96
+V31_0901,05. Robotique 7-DDL SO(3),True,1.07e-09,True,2.05e-14,609.00
+V31_0902,05. Robotique 7-DDL SO(3),True,3.25e-10,True,2.42e-15,893.59
+V31_0903,05. Robotique 7-DDL SO(3),False,6.76e-04,True,6.40e-12,463.94
+V31_0904,05. Robotique 7-DDL SO(3),False,1.76e-04,True,2.26e-16,310.01
+V31_0905,05. Robotique 7-DDL SO(3),False,6.34e-03,True,1.47e-11,953.88
+V31_0906,05. Robotique 7-DDL SO(3),True,3.09e-10,True,2.90e-16,517.16
+V31_0907,05. Robotique 7-DDL SO(3),False,2.92e-02,True,3.89e-14,507.57
+V31_0908,05. Robotique 7-DDL SO(3),True,3.60e-05,True,6.04e-15,822.30
+V31_0909,05. Robotique 7-DDL SO(3),True,7.37e-10,True,2.13e-10,378.64
+V31_0910,05. Robotique 7-DDL SO(3),True,2.43e-08,True,6.37e-16,688.27
+V31_0911,05. Robotique 7-DDL SO(3),True,6.24e-09,True,4.96e-10,547.64
+V31_0912,05. Robotique 7-DDL SO(3),True,7.30e-09,True,4.07e-15,229.97
+V31_0913,05. Robotique 7-DDL SO(3),True,1.20e-09,True,2.62e-14,710.94
+V31_0914,05. Robotique 7-DDL SO(3),True,4.18e-11,True,3.20e-15,6518.53
+V31_0915,05. Robotique 7-DDL SO(3),False,8.71e-03,True,2.97e-10,679.85
+V31_0916,05. Robotique 7-DDL SO(3),True,7.21e-09,True,2.51e-16,3654.14
+V31_0917,05. Robotique 7-DDL SO(3),True,2.37e-09,True,4.18e-16,755.74
+V31_0918,05. Robotique 7-DDL SO(3),True,6.40e-13,True,6.79e-12,618.01
+V31_0919,05. Robotique 7-DDL SO(3),False,8.86e-03,True,3.06e-14,717.76
+V31_0920,05. Robotique 7-DDL SO(3),True,2.81e-09,True,4.45e-16,846.49
+V31_0921,05. Robotique 7-DDL SO(3),True,1.61e-09,True,3.54e-15,587.95
+V31_0922,05. Robotique 7-DDL SO(3),True,1.06e-10,True,2.16e-14,587.75
+V31_0923,05. Robotique 7-DDL SO(3),True,2.74e-05,True,1.20e-14,2204.04
+V31_0924,05. Robotique 7-DDL SO(3),True,2.87e-11,True,3.15e-14,884.71
+V31_0925,05. Robotique 7-DDL SO(3),True,1.35e-09,True,5.22e-11,3660.88
+V31_0926,05. Robotique 7-DDL SO(3),False,1.16e-03,True,3.40e-12,445.32
+V31_0927,05. Robotique 7-DDL SO(3),False,7.13e-02,True,4.40e-16,537.31
+V31_0928,05. Robotique 7-DDL SO(3),True,3.60e-08,True,5.70e-13,2138.04
+V31_0929,05. Robotique 7-DDL SO(3),True,3.44e-07,True,3.84e-15,746.86
+V31_0930,05. Robotique 7-DDL SO(3),True,1.03e-07,True,1.70e-16,381.43
+V31_0931,05. Robotique 7-DDL SO(3),True,3.66e-10,True,6.28e-12,45823.39
+V31_0932,05. Robotique 7-DDL SO(3),False,2.58e-02,True,2.36e-13,3890.59
+V31_0933,05. Robotique 7-DDL SO(3),False,7.25e-04,True,2.65e-10,592.67
+V31_0934,05. Robotique 7-DDL SO(3),True,2.07e-10,True,1.52e-15,384.04
+V31_0935,05. Robotique 7-DDL SO(3),True,3.38e-10,True,1.28e-13,397.85
+V31_0936,05. Robotique 7-DDL SO(3),True,1.38e-05,True,1.94e-12,717.04
+V31_0937,05. Robotique 7-DDL SO(3),True,1.22e-07,True,3.46e-16,502.48
+V31_0938,05. Robotique 7-DDL SO(3),True,4.69e-09,True,1.35e-14,693.17
+V31_0939,05. Robotique 7-DDL SO(3),False,2.17e-01,True,1.32e-14,9810.37
+V31_0940,05. Robotique 7-DDL SO(3),True,3.10e-05,True,7.98e-12,10173.23
+V31_0941,05. Robotique 7-DDL SO(3),True,6.41e-05,True,3.73e-12,4271.51
+V31_0942,05. Robotique 7-DDL SO(3),True,3.10e-10,True,1.64e-14,4883.05
+V31_0943,05. Robotique 7-DDL SO(3),True,3.64e-06,True,1.79e-15,7522.21
+V31_0944,05. Robotique 7-DDL SO(3),True,5.79e-06,True,5.49e-16,477.66
+V31_0945,05. Robotique 7-DDL SO(3),True,4.20e-09,True,8.94e-15,744.98
+V31_0946,05. Robotique 7-DDL SO(3),True,4.48e-09,True,3.53e-15,2158.16
+V31_0947,05. Robotique 7-DDL SO(3),True,1.31e-08,True,4.74e-14,497.80
+V31_0948,05. Robotique 7-DDL SO(3),False,1.01e-02,True,3.05e-16,676.76
+V31_0949,05. Robotique 7-DDL SO(3),True,2.04e-11,True,7.44e-11,230.00
+V31_0950,05. Robotique 7-DDL SO(3),True,1.04e-08,True,1.18e-11,1992.22
+V31_0951,05. Robotique 7-DDL SO(3),True,6.74e-11,True,1.13e-14,643.44
+V31_0952,05. Robotique 7-DDL SO(3),True,1.83e-08,True,4.65e-12,632.65
+V31_0953,05. Robotique 7-DDL SO(3),True,1.40e-09,True,3.20e-11,2544.68
+V31_0954,05. Robotique 7-DDL SO(3),True,2.77e-10,True,2.16e-14,472.00
+V31_0955,05. Robotique 7-DDL SO(3),True,3.17e-09,True,2.78e-14,9559.03
+V31_0956,05. Robotique 7-DDL SO(3),True,5.82e-10,True,2.20e-11,281.33
+V31_0957,05. Robotique 7-DDL SO(3),True,1.07e-07,True,2.23e-13,5111.05
+V31_0958,05. Robotique 7-DDL SO(3),True,8.47e-08,True,3.17e-11,550.25
+V31_0959,05. Robotique 7-DDL SO(3),True,2.87e-09,True,4.13e-13,521.11
+V31_0960,05. Robotique 7-DDL SO(3),True,1.36e-09,True,5.00e-16,9362.71
+V31_0961,05. Robotique 7-DDL SO(3),True,1.69e-10,True,2.05e-13,417.36
+V31_0962,05. Robotique 7-DDL SO(3),True,2.54e-09,True,1.07e-09,5076.58
+V31_0963,05. Robotique 7-DDL SO(3),True,1.46e-08,True,2.64e-16,390.21
+V31_0964,05. Robotique 7-DDL SO(3),True,3.07e-05,True,2.13e-15,559.44
+V31_0965,05. Robotique 7-DDL SO(3),True,2.61e-08,True,1.94e-14,10357.87
+V31_0966,05. Robotique 7-DDL SO(3),False,3.18e-01,True,1.77e-14,470.84
+V31_0967,05. Robotique 7-DDL SO(3),False,2.81e-04,True,9.96e-11,537.37
+V31_0968,05. Robotique 7-DDL SO(3),True,2.16e-08,True,3.50e-12,506.84
+V31_0969,05. Robotique 7-DDL SO(3),True,1.39e-09,True,6.05e-13,3552.05
+V31_0970,05. Robotique 7-DDL SO(3),True,4.25e-06,True,1.01e-16,451.79
+V31_0971,05. Robotique 7-DDL SO(3),True,3.71e-05,True,5.59e-16,991.73
+V31_0972,05. Robotique 7-DDL SO(3),True,9.75e-06,True,8.10e-11,840.30
+V31_0973,05. Robotique 7-DDL SO(3),True,3.32e-12,True,3.67e-11,388.27
+V31_0974,05. Robotique 7-DDL SO(3),False,1.65e-02,True,1.02e-11,821.08
+V31_0975,05. Robotique 7-DDL SO(3),True,9.50e-09,True,3.26e-11,662.56
+V31_0976,05. Robotique 7-DDL SO(3),True,1.62e-08,True,9.80e-14,399.41
+V31_0977,05. Robotique 7-DDL SO(3),True,2.62e-09,True,1.10e-10,542.07
+V31_0978,05. Robotique 7-DDL SO(3),True,2.58e-09,True,4.92e-16,10057.59
+V31_0979,05. Robotique 7-DDL SO(3),False,5.05e-04,True,3.44e-16,252.05
+V31_0980,05. Robotique 7-DDL SO(3),False,1.16e-04,True,5.61e-16,554.72
+V31_0981,05. Robotique 7-DDL SO(3),False,9.60e-04,True,1.85e-12,3822.14
+V31_0982,05. Robotique 7-DDL SO(3),True,1.62e-09,True,5.49e-14,227.13
+V31_0983,05. Robotique 7-DDL SO(3),True,2.27e-10,True,2.77e-14,4717.70
+V31_0984,05. Robotique 7-DDL SO(3),True,2.09e-09,True,1.69e-14,2101.62
+V31_0985,05. Robotique 7-DDL SO(3),True,1.38e-09,True,1.53e-14,589.90
+V31_0986,05. Robotique 7-DDL SO(3),True,1.67e-06,True,1.44e-13,542.77
+V31_0987,05. Robotique 7-DDL SO(3),False,7.19e-04,True,1.67e-16,6808.32
+V31_0988,05. Robotique 7-DDL SO(3),True,5.58e-05,True,6.24e-12,8223.26
+V31_0989,05. Robotique 7-DDL SO(3),True,4.56e-09,True,3.29e-16,400.05
+V31_0990,05. Robotique 7-DDL SO(3),True,1.47e-09,True,5.13e-15,667.71
+V31_0991,05. Robotique 7-DDL SO(3),True,5.79e-09,True,2.79e-15,3796.64
+V31_0992,05. Robotique 7-DDL SO(3),True,3.59e-10,True,4.08e-11,438.99
+V31_0993,05. Robotique 7-DDL SO(3),True,3.95e-06,True,3.03e-11,791.92
+V31_0994,05. Robotique 7-DDL SO(3),True,1.34e-08,True,4.70e-16,9613.32
+V31_0995,05. Robotique 7-DDL SO(3),True,9.52e-10,True,1.38e-16,269.97
+V31_0996,05. Robotique 7-DDL SO(3),True,9.77e-08,True,9.48e-16,1062.10
+V31_0997,05. Robotique 7-DDL SO(3),True,2.83e-10,True,3.74e-16,5079.24
+V31_0998,05. Robotique 7-DDL SO(3),False,1.38e-01,True,6.34e-11,681.46
+V31_0999,05. Robotique 7-DDL SO(3),True,5.35e-09,True,4.77e-12,834.60
