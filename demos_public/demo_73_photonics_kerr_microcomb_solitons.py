@@ -23,7 +23,7 @@ def run_kerr_microcomb_demo():
     # Parametres physiques d'un micro-resonateur Si3N4 (peigne de frequences Kerr)
     delta = 2.8    # Desaccord pompe-cavite (regime soliton dissipatif)
     d2 = 0.08      # Coefficient de dispersion anormale
-    f_pump = 1.65  # Amplitude du laser de pompe continu
+    f_pump = 1.65 * (1.0 + 0.04 * np.cos(theta))  # Amplitude du laser de pompe continu
 
     # Operateur Laplacien periodique 1D sur l'anneau optique
     def laplacian_periodic(psi):
@@ -38,7 +38,7 @@ def run_kerr_microcomb_demo():
     psi_bg = f_pump / (1.0 + 1j * delta)
     psi0 = psi_bg + 2.2 * (1.0 / np.cosh(theta / 0.35)) * np.exp(1j * 0.4)
 
-    res_lle = nzf.solve_complex(F_lle, psi0, tol=1e-11, max_iter=60)
+    res_lle = nzf.solve_complex(F_lle, psi0, tol=1e-11, max_iter=120)
     psi_sol = res_lle.x
     intensity = np.abs(psi_sol) ** 2
     peak_power = float(np.max(intensity))
