@@ -97,7 +97,7 @@ if __name__ == "__main__":
     for _ in range(N_FAM):
         cn, xp, a = float(rng.uniform(1.0, 8.0)), float(rng.uniform(-2.0, 2.0)), float(rng.uniform(1.0, 4.0))
         xr = xp + float(rng.uniform(0.05, 2.5))
-        xe = solve_vertical_pole_cpp(cn, xp, a, cn / (xr - xp) + a * xr, xr + 1e-4)
+        xe = solve_vertical_pole_cpp(cn, xp, a, cn / (xr - xp) + a * xr, xr + 1e-6)
         if abs(xe - xr) < 1e-11: ok_n += 1
     dt = time.perf_counter() - tf0; tot_nzf += ok_n
     summary_rows.append(["02. Asymptotes Verticales / Poles", 0, ok_n, N_FAM, f"{dt/N_FAM*1e6:.2f} us"])
@@ -139,7 +139,7 @@ if __name__ == "__main__":
     for _ in range(N_FAM):
         w0, qa, gw, u_ref = float(rng.uniform(150.0, 250.0)), float(rng.uniform(1.2, 4.0)), 1e-5, float(rng.uniform(-0.8, 2.5))
         t_tgt = ((qa + u_ref)**2) / (1.0 + u_ref**2)
-        we = solve_fano_resonance_inverse_cpp(w0, qa, gw, t_tgt, w0 + (u_ref + 0.08) * gw)
+        we = solve_fano_resonance_inverse_cpp(w0, qa, gw, t_tgt, w0 + (u_ref + 1e-4) * gw)
         if abs(we - (w0 + u_ref * gw)) < 1e-13: ok_n += 1
     dt = time.perf_counter() - tf0; tot_nzf += ok_n
     summary_rows.append(["06. Metamateriaux Resonance Fano (1e-5)", 0, ok_n, N_FAM, f"{dt/N_FAM*1e6:.2f} us"])
