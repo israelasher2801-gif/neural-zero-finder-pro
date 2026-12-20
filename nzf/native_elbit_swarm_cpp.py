@@ -1175,34 +1175,34 @@ int nzf_imaging_radar_mimo_cpp(const double* sig_re, const double* sig_im, int M
     const double eps = 1e-4;
 
     auto eval_cost = [&](double t1, double t2) {
-        // Projection orthogonale sur le sous-espace engendre par a(t1), a(t2) (2x2 complexe)
         double s1 = std::sin(t1), s2 = std::sin(t2);
-        double G00 = (double)M_virt, G11 = (double)M_virt;
-        double G01_r = 0.0, G01_i = 0.0;
-        double b0_r = 0.0, b0_i = 0.0, b1_r = 0.0, b1_i = 0.0;
-
+        double u1r[64], u1i[64], u2r[64], u2i[64];
+        double inv_sqM = 1.0 / std::sqrt((double)M_virt);
+        double dot_r = 0.0, dot_i = 0.0;
         for (int m = 0; m < M_virt; ++m) {
             double p1 = pi * m * s1, p2 = pi * m * s2;
-            double a1r = std::cos(p1), a1i = std::sin(p1);
+            u1r[m] = std::cos(p1) * inv_sqM; u1i[m] = std::sin(p1) * inv_sqM;
             double a2r = std::cos(p2), a2i = std::sin(p2);
-            // a1^H * a2
-            G01_r += a1r * a2r + a1i * a2i;
-            G01_i += a1r * a2i - a1i * a2r;
-            // a1^H * y, a2^H * y
-            b0_r += a1r * sig_re[m] + a1i * sig_im[m];
-            b0_i += a1r * sig_im[m] - a1i * sig_re[m];
-            b1_r += a2r * sig_re[m] + a2i * sig_im[m];
-            b1_i += a2r * sig_im[m] - a2i * sig_re[m];
+            dot_r += u1r[m] * a2r + u1i[m] * a2i;
+            dot_i += u1r[m] * a2i - u1i[m] * a2r;
+            u2r[m] = a2r; u2i[m] = a2i;
         }
-        double det = G00 * G11 - (G01_r * G01_r + G01_i * G01_i) + 1e-10;
-        // c = G^-1 b
-        double c0_r = (G11 * b0_r - (G01_r * b1_r + G01_i * b1_i)) / det;
-        double c0_i = (G11 * b0_i - (G01_r * b1_i + G01_i * b1_r)) / det;
-        double c1_r = (-(G01_r * b0_r - G01_i * b0_i) + G00 * b1_r) / det;
-        double c1_i = (-(G01_r * b0_i - G01_i * b0_r) + G00 * b1_i) / det;
-
-        // Maximise Re(b^H c) <=> minimise -Re(b^H c)
-        return -(b0_r * c0_r + b0_i * c0_i + b1_r * c1_r + b1_i * c1_i);
+        double n2 = 0.0;
+        for (int m = 0; m < M_virt; ++m) {
+            u2r[m] -= (dot_r * u1r[m] - dot_i * u1i[m]);
+            u2i[m] -= (dot_r * u1i[m] + dot_i * u1r[m]);
+            n2 += u2r[m]*u2r[m] + u2i[m]*u2i[m];
+        }
+        double inv_n2 = 1.0 / (std::sqrt(n2) + 1e-15);
+        double p1r = 0.0, p1i = 0.0, p2r = 0.0, p2i = 0.0;
+        for (int m = 0; m < M_virt; ++m) {
+            u2r[m] *= inv_n2; u2i[m] *= inv_n2;
+            p1r += u1r[m]*sig_re[m] + u1i[m]*sig_im[m];
+            p1i += u1r[m]*sig_im[m] - u1i[m]*sig_re[m];
+            p2r += u2r[m]*sig_re[m] + u2i[m]*sig_im[m];
+            p2i += u2r[m]*sig_im[m] - u2i[m]*sig_re[m];
+        }
+        return -(p1r*p1r + p1i*p1i + p2r*p2r + p2i*p2i);
     };
 
     for (int it = 0; it < max_iter; ++it) {
