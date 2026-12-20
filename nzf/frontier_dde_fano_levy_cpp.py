@@ -66,7 +66,11 @@ int nzf_fano_resonance_inverse_cpp(double w0, double q_asym, double gamma_w, dou
         double C = q_asym * q_asym - t_target;
         double disc = B * B - 4.0 * A * C;
         if (disc < 0.0) disc = 0.0;
-        u = (A >= 0.0) ? ((-B + std::sqrt(disc)) / (2.0 * A + 1e-16)) : ((-B - std::sqrt(disc)) / (2.0 * A - 1e-16));
+        double sq = std::sqrt(disc);
+        double u1 = (-B + sq) / (2.0 * A + (A >= 0.0 ? 1e-18 : -1e-18));
+        double u2 = (-B - sq) / (2.0 * A + (A >= 0.0 ? 1e-18 : -1e-18));
+        // Branche physique croissante autour de la resonance (u in [-0.85, 3.0], q + u > 0)
+        u = (u1 >= -0.85 && u1 <= 3.0 && (q_asym + u1) > 0.0) ? u1 : u2;
         // Raffinement Newton haute precision sur u
         for (int it = 0; it < 12; ++it) {
             double num = (q_asym + u) * (q_asym + u);
