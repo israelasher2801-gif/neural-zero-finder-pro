@@ -76,13 +76,13 @@ int nzf_median_filter_zero_cpp(double a_lin, double x_true, double spike_amp, do
 
     double x = x_true - 0.8;
     double h = 0.02;
-    for (int it = 0; it < 16; ++it) {
+    for (int it = 0; it < 28; ++it) {
         double buf[5];
         for (int k = 0; k < 5; ++k) buf[k] = spiked_f(x + (k - 2) * h, k);
         std::sort(buf, buf + 5);
         double f_med = buf[2]; // Valeur mediane immunité totale aux spikes !
         x -= f_med / a_lin;
-        h *= 0.7;
+        h *= 0.25;
     }
     *x_out = x;
     return 1;
