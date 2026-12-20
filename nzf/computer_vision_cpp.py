@@ -75,30 +75,22 @@ int nzf_cv_hdr_photometric_calibration_cpp(double i_obs, double i_max, double al
     long double im = (long double)i_max;
     long double al = (long double)alpha_sens;
     long double ds = (long double)dark_slope;
-    auto fL = [&](long double E) -> long double {
+    if (io <= 0.0L) { *e_lux_out = 0.0; return 1; }
+    auto fLog = [&](long double logE) -> long double {
+        long double E = std::expl(logE);
         long double arg = al * E;
-        long double sat = (arg > 60.0L) ? im : (-im * std::expm1l(-arg));
+        long double sat = (arg > 65.0L) ? im : (-im * std::expm1l(-arg));
         return sat + ds * E - io;
     };
-    long double lo = 0.0L, hi = 1e8L;
-    for (int it = 0; it < 110; ++it) {
+    long double lo = -25.0L, hi = 25.0L;
+    for (int it = 0; it < 90; ++it) {
         long double mid = 0.5L * (lo + hi);
-        if (fL(mid) < 0.0L) lo = mid; else hi = mid;
-        if ((hi - lo) <= 1e-18L * (mid + 1e-15L)) break;
+        if (fLog(mid) < 0.0L) lo = mid; else hi = mid;
+        if ((hi - lo) <= 1e-17L) break;
     }
-    long double E = 0.5L * (lo + hi);
-    for (int it = 0; it < 12; ++it) {
-        long double f = fL(E);
-        if (std::fabsl(f) <= 1e-19L * (io + 1e-19L)) break;
-        long double arg = al * E;
-        long double df = (arg > 60.0L) ? ds : (im * al * std::expl(-arg) + ds);
-        long double step = f / df;
-        if (E - step > 0.0L) E -= step;
-    }
-    *e_lux_out = (double)E;
+    *e_lux_out = (double)std::expl(0.5L * (lo + hi));
     return 1;
 }
-
 }
 """
 

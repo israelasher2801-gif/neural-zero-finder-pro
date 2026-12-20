@@ -1,21 +1,21 @@
 family,other_solvers_passed,nzf_passed,total,avg_latency
-Astrodynamique : Kepler Hyperbolique,0,5000,5000,37.54 us
-Propulsion : Tuyere de Laval Supersonique,0,5000,5000,15.34 us
-Hypersonique : Choc Oblique & Rentree Tw^4,0,5000,5000,7.95 us
-Batteries 10C (-30 C) : Butler-Volmer,0,5000,5000,39.90 us
-Batteries LFP OCV & Hydrogene Vert PEM/SOEC,0,5000,5000,12.69 us
-Solid-State Batteries : Seuil Dendrite Li,0,5000,5000,5.35 us
-Biotech Hill n_H=12 & Pharma PK/PD 7 Ordres,0,4997,5000,148.15 us
-Biologie Systemes : Toggle Switch & Seuil R0,0,5000,5000,15.49 us
-Quantique Transmon & Cryogenie 10 mK Mott VRH,0,5000,5000,33.95 us
-Pieges a Ions PDH & VQE Barren Plateau 10^-14,0,5000,5000,11.87 us
-"Computer Vision : Fisheye, Stereo & HDR 12d",0,4959,5000,36.86 us
-Robotique & Drones : IK Singuliere & NMPC,0,5000,5000,38.28 us
-"Ondes Completes : Rayleigh, HIFU, AESA, SPP",0,5000,5000,38.35 us
-"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,52.29 us
-Jauge Log Bi-Signe : Contraste 34-40 Ordres,0,5000,5000,41.87 us
-"Grands Intervalles [-10^12, +10^12] & Log 21d",0,5000,5000,39.96 us
-Filtres Phase Nulle : Median +-100 & Gauss HF,0,5000,5000,44.87 us
-Tunneling : Evasion Min Local & Point Selle 2D,0,5000,5000,38.39 us
-"KKT, Rosenbrock 10^5, tan(x) & Lambert W_-1",0,5000,5000,31.74 us
-"DDE, Fano 10^-5, Choc 10^17 & Quad-128 DD128",0,5000,5000,80.12 us
+Astrodynamique : Kepler Hyperbolique,0,5000,5000,38.07 us
+Propulsion : Tuyere de Laval Supersonique,0,5000,5000,15.38 us
+Hypersonique : Choc Oblique & Rentree Tw^4,0,5000,5000,7.90 us
+Batteries 10C (-30 C) : Butler-Volmer,0,5000,5000,40.59 us
+Batteries LFP OCV & Hydrogene Vert PEM/SOEC,0,5000,5000,12.81 us
+Solid-State Batteries : Seuil Dendrite Li,0,5000,5000,5.41 us
+Biotech Hill n_H=12 & Pharma PK/PD 7 Ordres,0,4997,5000,259.64 us
+Biologie Systemes : Toggle Switch & Seuil R0,0,5000,5000,15.50 us
+Quantique Transmon & Cryogenie 10 mK Mott VRH,0,5000,5000,34.10 us
+Pieges a Ions PDH & VQE Barren Plateau 10^-14,0,5000,5000,11.61 us
+"Computer Vision : Fisheye, Stereo & HDR 12d",0,4959,5000,36.59 us
+Robotique & Drones : IK Singuliere & NMPC,0,5000,5000,37.99 us
+"Ondes Completes : Rayleigh, HIFU, AESA, SPP",0,5000,5000,37.26 us
+"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,52.61 us
+Jauge Log Bi-Signe : Contraste 34-40 Ordres,0,5000,5000,41.61 us
+"Grands Intervalles [-10^12, +10^12] & Log 21d",0,5000,5000,42.84 us
+Filtres Phase Nulle : Median +-100 & Gauss HF,0,5000,5000,45.72 us
+Tunneling : Evasion Min Local & Point Selle 2D,0,5000,5000,38.09 us
+"KKT, Rosenbrock 10^5, tan(x) & Lambert W_-1",0,5000,5000,34.53 us
+"DDE, Fano 10^-5, Choc 10^17 & Quad-128 DD128",0,5000,5000,79.59 us

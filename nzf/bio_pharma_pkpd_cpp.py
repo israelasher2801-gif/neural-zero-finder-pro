@@ -23,21 +23,19 @@ int nzf_bio_hill_cooperativity_cpp(double Vmax, double K50, double n_hill, doubl
         long double r = std::pow(S / K, n);
         return Vm * (r / (1.0L + r)) - kc * S;
     };
-    // Le maximum de Vmax*r/(1+r) - kc*S est proche de S_peak ~ K * ((n-1)*Vm/(kc*K))^(1/n)
-    long double lo = K * 0.8L;
-    long double hi = std::max(2.0L * K, Vm / kc + K);
-    // Ajustement de lo sur le sommet positif si necessaire
-    long double best_s = lo, best_f = fL(lo);
-    for (int i = 0; i <= 1000; ++i) {
-        long double s = 0.1L * K + 2.5L * K * (long double)i / 1000.0L;
+    // Localisation exacte du sommet positif via balayage logarithmique resserre autour de K
+    long double best_s = K, best_f = fL(K);
+    for (int i = 0; i <= 2000; ++i) {
+        long double s = K * (0.85L + 0.65L * (long double)i / 2000.0L);
         long double fv = fL(s);
         if (fv > best_f) { best_f = fv; best_s = s; }
     }
-    lo = best_s;
-    for (int it = 0; it < 85; ++it) {
+    long double lo = best_s;
+    long double hi = std::max(2.0L * K, Vm / kc + K);
+    for (int it = 0; it < 90; ++it) {
         long double mid = 0.5L * (lo + hi);
         if (fL(mid) > 0.0L) lo = mid; else hi = mid;
-        if ((hi - lo) <= 1e-16L * (mid + 1.0L)) break;
+        if ((hi - lo) <= 1e-17L * (mid + 1.0L)) break;
     }
     *S_out = (double)(0.5L * (lo + hi));
     return 1;
