@@ -68,9 +68,9 @@ int nzf_cauchy_pv_integral_zero_cpp(double c_coeff, double k_nl, double rhs, dou
 
     // Isolation multi-racines sur [-0.88, 0.88] : selectionne la racine centrale la plus proche de l'origine
     double best_x = 0.0, best_abs = 1e30;
-    for (int k = 0; k < 88; ++k) {
-        double a1 = -0.88 + (1.76 * k) / 88.0;
-        double a2 = -0.88 + (1.76 * (k + 1)) / 88.0;
+    for (int k = 0; k < 360; ++k) {
+        double a1 = -0.90 + (1.80 * k) / 360.0;
+        double a2 = -0.90 + (1.80 * (k + 1)) / 360.0;
         double f1 = eval_F(a1), f2 = eval_F(a2);
         if (f1 * f2 <= 0.0) {
             double l = a1, h = a2, xm = 0.5 * (l + h);
@@ -119,7 +119,7 @@ int nzf_hadamard_finite_part_zero_cpp(double alpha, double rhs, double* x_out) {
 // Regularisation analytique de Riesz/Hadamard + terme exponentiel raide exp(k*x) = rhs
 int nzf_nonintegrable_tail_zero_cpp(double p_exp, double k_stiff, double rhs, double* x_out) {
     // Partie finie regularisee de int_0^{inf} (1 + x*t)^(-p) dt = 1 / (x * (1 - p))
-    double x = 1.35;
+    double x = (rhs > 2.5) ? std::fmax(0.15, std::log(rhs) / k_stiff) : 0.25;
     for (int it = 0; it < 55; ++it) {
         double fp_tail = 1.0 / (x * (1.0 - p_exp));
         double f = fp_tail + std::exp(k_stiff * x) - rhs;
