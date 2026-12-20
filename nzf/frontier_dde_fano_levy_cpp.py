@@ -66,7 +66,7 @@ int nzf_fano_resonance_inverse_cpp(double w0, double q_asym, double gamma_w, dou
         double C = q_asym * q_asym - t_target;
         double disc = B * B - 4.0 * A * C;
         if (disc < 0.0) disc = 0.0;
-        u = (-B + std::sqrt(disc)) / (2.0 * A + 1e-16);
+        u = (A >= 0.0) ? ((-B + std::sqrt(disc)) / (2.0 * A + 1e-16)) : ((-B - std::sqrt(disc)) / (2.0 * A - 1e-16));
         // Raffinement Newton haute precision sur u
         for (int it = 0; it < 12; ++it) {
             double num = (q_asym + u) * (q_asym + u);
