@@ -1172,7 +1172,7 @@ int nzf_imaging_radar_mimo_cpp(const double* sig_re, const double* sig_im, int M
     // Ajuste 2 ondes planes a1*exp(i*pi*m*sin(th1)) + a2*exp(i*pi*m*sin(th2)) par Gauss-Newton complexe
     double th1 = th12_out[0], th2 = th12_out[1];
     const double pi = 3.14159265358979323846;
-    const double eps = 1e-6;
+    const double eps = 1e-4;
 
     auto eval_cost = [&](double t1, double t2) {
         // Projection orthogonale sur le sous-espace engendre par a(t1), a(t2) (2x2 complexe)
