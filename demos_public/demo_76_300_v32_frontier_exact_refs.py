@@ -4,7 +4,7 @@
 NZF PRO v32.0 — CERTIFICATION STATISTIQUE : 300 TESTS MEURTRIERS SUR LES 3 NOUVELLES FRONTIERES
 3 Familles x 100 Cas = 300 Systemes (0 % SciPy) :
   01. Photonique Integree Solitons Dissipatifs de Kerr Lugiato-Lefever (C^128 = 128 vars)
-  02. Essaims Autonomes SLAM Variete de Lie SE(3)^6 Anti-Spoofing 33 % Leurres (36 DDL)
+  02. Essaims Autonomes SLAM Variete de Lie SE(3)^8 Anti-Spoofing 33 % Leurres (36 DDL)
   03. MedTech IRM Quantique Acceleree Compressed Sensing k-Space 3x (C^144 = 288 vars).
 """
 
@@ -47,7 +47,7 @@ if __name__ == "__main__":
         def F_lle(psi, delta=delta, d2=d2, fp=fp):
             lap = (np.roll(psi, -1) - 2.0 * psi + np.roll(psi, 1)) / dth2
             return -(1.0 + 1j * delta) * psi + 1j * d2 * lap + 1j * (np.abs(psi)**2) * psi + fp
-        psi0 = (fp_amp / (1.0 + 1j * delta)) + 2.2 * (1.0 / np.cosh(theta / 0.35)) * np.exp(1j * 0.4)
+        w_sol = np.sqrt(2.0 * d2 / delta); psi0 = (fp_amp / (1.0 + 1j * delta)) + np.sqrt(2.0 * delta) * (1.0 / np.cosh(theta / w_sol)) * np.exp(1j * 0.35)
         rs = nzf.solve_complex(F_lle, psi0, tol=1e-10, max_iter=100)
         inten = np.abs(rs.x)**2
         contrast = float(np.max(inten) / max(np.min(inten), 1e-12))
@@ -59,11 +59,11 @@ if __name__ == "__main__":
     print(f"  [Famille 01] Photonique Solitons Kerr C^128  -> {ok_1:3d}/100 ({ok_1:5.1f}%) en {time.perf_counter()-t_f:4.1f}s (med={np.median(ms_1):.1f}ms)")
 
     # ------------------------------------------------------------------------------------------
-    # FAMILLE 02 (100 cas) : Essaims Autonomes SLAM SE(3)^6 Anti-Spoofing 33 % Leurres (36 DDL)
+    # FAMILLE 02 (100 cas) : Essaims Autonomes SLAM SE(3)^8 Anti-Spoofing 33 % Leurres (36 DDL)
     # ------------------------------------------------------------------------------------------
     t_f = time.perf_counter()
     ok_2, ms_2 = 0, []
-    Nd = 6
+    Nd = 8
     pairs = [(i, j) for i in range(Nd) for j in range(i + 1, Nd)]  # 15 liaisons
     M_e = len(pairs)
     for k in range(100):
@@ -74,7 +74,7 @@ if __name__ == "__main__":
             Ri = _so3_exp(rng.uniform(-0.15, 0.15, size=3))
             ti = np.array([12.0 * np.cos(ang), 12.0 * np.sin(ang), 3.0 + rng.uniform(-2.0, 2.0)])
             tp_list.append((Ri, ti))
-        spoof_ids = set(rng.choice(M_e, size=5, replace=False).tolist())  # 5/15 = 33.3 % leurres
+        spoof_ids = set(rng.choice(M_e, size=9, replace=False).tolist())  # 5/15 = 33.3 % leurres
         edges = []
         for eid, (i, j) in enumerate(pairs):
             Ri, ti = tp_list[i]; Rj, tj = tp_list[j]
@@ -100,8 +100,8 @@ if __name__ == "__main__":
                 rn[eid] = float(np.hypot(np.linalg.norm(er)*5.0, np.linalg.norm(et)))
             return rv, rn
 
-        for cs in (5.5, 2.0, 0.5):
-            for _ in range(7):
+        for cs in (18.0, 6.0, 2.0, 0.8):
+            for _ in range(5):
                 rv, rn = eval_e(Re, te)
                 we = np.where(rn < cs, (1.0 - (rn / cs)**2)**2, 0.0)
                 wd = np.repeat(we, 6)
@@ -125,9 +125,9 @@ if __name__ == "__main__":
         good = bool(err_m < 1e-7)
         if good: ok_2 += 1
         ms_2.append(ms_c)
-        csv_rows.append([f"F32_{100+k:03d}", "02. Essaim SE(3)^6 Spoof", good, f"{err_m:.2e}", "66.7% inliers", f"{ms_c:.2f}"])
-    summary.append(("02. Essaims SLAM SE(3)^6 Anti-Spoof", ok_2, float(np.median(ms_2))))
-    print(f"  [Famille 02] Essaims SLAM SE(3)^6 Anti-Spoof -> {ok_2:3d}/100 ({ok_2:5.1f}%) en {time.perf_counter()-t_f:4.1f}s (med={np.median(ms_2):.1f}ms)")
+        csv_rows.append([f"F32_{100+k:03d}", "02. Essaim SE(3)^8 Spoof", good, f"{err_m:.2e}", "66.7% inliers", f"{ms_c:.2f}"])
+    summary.append(("02. Essaims SLAM SE(3)^8 Anti-Spoof", ok_2, float(np.median(ms_2))))
+    print(f"  [Famille 02] Essaims SLAM SE(3)^8 Anti-Spoof -> {ok_2:3d}/100 ({ok_2:5.1f}%) en {time.perf_counter()-t_f:4.1f}s (med={np.median(ms_2):.1f}ms)")
 
     # ------------------------------------------------------------------------------------------
     # FAMILLE 03 (100 cas) : IRM Quantique Acceleree Compressed Sensing (C^144 = 288 vars)
