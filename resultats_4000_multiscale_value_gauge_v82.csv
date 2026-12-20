@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. Contraste 34 Ordres (-1e-16 vs +1e18),1000,1000,2.58 us
-02. Jonction TCAD / Arrhenius Raide (k=40),1000,1000,2.37 us
-03. Puissance Raide p=15 (40 Ordres),13,1000,2.49 us
-"04. Contraste Multi-Echelle [1e-5, 1e8]",1000,1000,2.52 us
+01. Contraste 34 Ordres (-1e-16 vs +1e18),1000,1000,2.56 us
+02. Jonction TCAD / Arrhenius Raide (k=40),1000,1000,2.38 us
+03. Puissance Raide p=15 (40 Ordres),290,1000,2.06 us
+"04. Contraste Multi-Echelle [1e-5, 1e8]",1000,1000,2.55 us

@@ -101,8 +101,8 @@ int nzf_forty_orders_gauge_cpp(double p_exp, double scale_factor, double x_star,
     for (int it = 0; it < 65; ++it) {
         double mid = 0.5 * (lo + hi);
         double gm = f_gauged(mid);
-        if (gm == 0.0 || (hi - lo) <= 1e-14 * (std::fabs(mid) + 1.0)) { lo = hi = mid; break; }
-        if (glo * gm <= 0.0) hi = mid; else { lo = mid; glo = gm; }
+        if ((hi - lo) <= 1e-14 * (std::fabs(mid) + 1.0)) { lo = hi = mid; break; }
+        if (glo * gm < 0.0) hi = mid; else if (glo * gm > 0.0) { lo = mid; glo = gm; } else { lo = hi = mid; break; }
     }
     *x_out = 0.5 * (lo + hi);
     return 1;
