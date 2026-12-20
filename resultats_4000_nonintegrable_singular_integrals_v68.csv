@@ -1,5 +1,5 @@
 family,passed,total,median_latency
-01. Neural Singularity Order Pilot,1000,1000,1.36 us
-02. Cauchy Principal Value Integral,534,1000,2.29 us
-03. Hadamard Finite-Part Non-Integrable,1000,1000,0.97 us
-04. Non-Integrable Infinite Tail,887,1000,1.12 us
+01. Neural Singularity Order Pilot,1000,1000,1.37 us
+02. Cauchy Principal Value Integral,603,1000,2.44 us
+03. Hadamard Finite-Part Non-Integrable,1000,1000,0.96 us
+04. Non-Integrable Infinite Tail,887,1000,1.11 us

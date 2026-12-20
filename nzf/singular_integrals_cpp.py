@@ -66,8 +66,13 @@ int nzf_cauchy_pv_integral_zero_cpp(double c_coeff, double k_nl, double rhs, dou
         return pv + k_nl * x * x * x - rhs;
     };
 
-    // Note : ln((1-x)/(1+x)) est decroissant ; on encadre puis raffine par secante-bissection
-    double x = 0.0;
+    // Balayage adaptatif sur 60 sous-intervalles de [-0.95, 0.95] pour isoler le changement de signe
+    for (int k = 0; k < 60; ++k) {
+        double a1 = -0.95 + (1.90 * k) / 60.0;
+        double a2 = -0.95 + (1.90 * (k + 1)) / 60.0;
+        if (eval_F(a1) * eval_F(a2) <= 0.0) { lo = a1; hi = a2; break; }
+    }
+    double x = 0.5 * (lo + hi);
     for (int it = 0; it < 55; ++it) {
         double mid = 0.5 * (lo + hi);
         double fm = eval_F(mid);
@@ -112,7 +117,7 @@ int nzf_hadamard_finite_part_zero_cpp(double alpha, double rhs, double* x_out) {
 int nzf_nonintegrable_tail_zero_cpp(double p_exp, double k_stiff, double rhs, double* x_out) {
     // Partie finie regularisee de int_0^{inf} (1 + x*t)^(-p) dt = 1 / (x * (1 - p))
     double x = 0.5;
-    for (int it = 0; it < 30; ++it) {
+    for (int it = 0; it < 55; ++it) {
         double fp_tail = 1.0 / (x * (1.0 - p_exp));
         double f = fp_tail + std::exp(k_stiff * x) - rhs;
         if (std::fabs(f) < 1e-13) break;
