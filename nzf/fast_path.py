@@ -35,7 +35,7 @@ def try_fast_newton_broyden(F, x0, tol=1e-10, max_iter=18):
     def fd_jac_forward(xc, fxc):
         J = np.empty((n, n), dtype=np.float64)
         for j in range(n):
-            h = eps_base * max(abs(xc[j]), 1.0)
+            h = eps_base * max(abs(xc[j]), 1e-12)
             xh = xc.copy()
             xh[j] += h
             fh = np.asarray(F(xh), dtype=np.float64)
