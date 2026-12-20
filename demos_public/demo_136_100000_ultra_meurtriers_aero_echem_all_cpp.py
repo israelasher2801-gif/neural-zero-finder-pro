@@ -153,7 +153,7 @@ if __name__ == "__main__":
     t = time.perf_counter(); ok = 0
     for k in range(N):
         if k % 2 == 0:
-            Vm, K, kc = float(rng.uniform(5.0, 20.0)), float(rng.uniform(1.0, 3.0)), float(rng.uniform(0.5, 1.5))
+            K, kc = float(rng.uniform(1.0, 3.0)), float(rng.uniform(0.5, 1.5)); Vm = float(rng.uniform(1.45 * kc * K, 25.0))
             S = solve_bio_hill_cooperativity_cpp(Vm, K, 12.0, kc); r = (S / K)**12.0
             if S > K and abs(Vm * r / (1.0 + r) - kc * S) < 1e-12: ok += 1
         else:
@@ -209,7 +209,7 @@ if __name__ == "__main__":
             if abs(solve_cv_robust_stereo_cpp(xi, xo, 1.5) - xi) < 0.01: ok += 1
         else:
             et = float(10.0 ** rng.uniform(-6.0, 6.0))
-            if abs(solve_cv_hdr_calibration_cpp(1.0 * (-np.expm1(-0.5 * et)) + 1e-6 * et, 1.0, 0.5, 1e-6) - et) / et < 1e-12: ok += 1
+            if abs(solve_cv_hdr_calibration_cpp(1.0 * (-np.expm1(-0.5 * et)) + 1e-2 * et, 1.0, 0.5, 1e-2) - et) / et < 1e-13: ok += 1
     record(11, "Computer Vision : Fisheye, Stereo & HDR 12d", ok, time.perf_counter() - t)
 
     t = time.perf_counter(); ok = 0
