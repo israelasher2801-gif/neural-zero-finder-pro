@@ -515,15 +515,15 @@ int nzf_sonar_ray_cpp(double r_target, double z_source, double z_target, double*
     double th_base = std::atan2(z_target - z_source, r_target);
     double th = th_base;
     double best_e = 1e18;
-    for (int b = -8; b <= 8; ++b) {
-        double cand = th_base + 0.015 * b;
+    for (int b = -25; b <= 25; ++b) {
+        double cand = th_base + 0.02 * b;
         double e = std::fabs(trace_z_err(cand));
         if (e < best_e) { best_e = e; th = cand; }
     }
 
     for (int it = 0; it < max_iter; ++it) {
         double f = trace_z_err(th);
-        if (std::fabs(f) < 1e-5) {
+        if (std::fabs(f) < 1e-3) {
             *theta0_out = th;
             return it;
         }
