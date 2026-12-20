@@ -1,3 +1,4 @@
+from .fast_path import try_fast_newton_broyden
 import sys, time, numpy as np
 from dataclasses import dataclass
 
@@ -254,6 +255,14 @@ def _solve_dense_v24(F, x0, jac=None, tol=1e-9, max_iter=350):
     best_x, best_fx, best_nr, tot_nit = x, fx, nr if np.isfinite(nr) else float("inf"), nit
     x0_arr = np.asarray(x0, dtype=float)
     n = len(x0_arr)
+    if method == "auto" and jac is None and precond is None and 0 < n <= 80:
+        fp = try_fast_newton_broyden(F, x0_arr, tol=tol)
+        if fp is not None and fp[2]:
+            return NZFResult(
+                x=fp[0], fun=fp[1], success=True, norm=fp[3], nit=fp[4],
+                time_ms=(time.perf_counter() - t0) * 1000.0,
+                backend="nzf-v29.1-fast-broyden",
+            )
     if n > 60:
         return best_x, best_fx, False, best_nr, tot_nit
     alt = np.where(np.arange(n) % 2 == 0, 1.0, -1.0)
