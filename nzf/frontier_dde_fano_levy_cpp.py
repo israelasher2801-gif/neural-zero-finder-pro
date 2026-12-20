@@ -55,33 +55,21 @@ int nzf_state_dependent_dde_cpp(double a, double k_delay, double tau0, double be
 // Zero exact de transmission T(w) = 0 en w_zero = w0 - q * gamma
 int nzf_fano_resonance_inverse_cpp(double w0, double q_asym, double gamma_w, double t_target,
                                    double w_init, double* w_out) {
-    // Branche gauche du dip de Fano : w in [w0 - (|q| + 5)*gamma, w0 - q*gamma]
-    // Continuation d'echelle sur gamma : 1e-1 -> gamma_w pour ne jamais rater la resonance etroite
-    double u = -q_asym; // variable normalisee u = (w - w0) / gamma
-    if (t_target > 1e-12) {
-        // Resolution exacte sur u : (q + u)^2 = t_target * (1 + u^2)
-        // => (1 - t_target)*u^2 + 2*q*u + (q^2 - t_target) = 0
-        double A = 1.0 - t_target;
-        double B = 2.0 * q_asym;
-        double C = q_asym * q_asym - t_target;
-        double disc = B * B - 4.0 * A * C;
-        if (disc < 0.0) disc = 0.0;
-        double sq = std::sqrt(disc);
-        double u1 = (-B + sq) / (2.0 * A + (A >= 0.0 ? 1e-18 : -1e-18));
-        double u2 = (-B - sq) / (2.0 * A + (A >= 0.0 ? 1e-18 : -1e-18));
-        // Branche physique croissante autour de la resonance (u in [-0.85, 3.0], q + u > 0)
-        u = (u1 >= -0.85 && u1 <= 3.0 && (q_asym + u1) > 0.0) ? u1 : u2;
-        // Raffinement Newton haute precision sur u
-        for (int it = 0; it < 12; ++it) {
-            double num = (q_asym + u) * (q_asym + u);
-            double den = 1.0 + u * u;
-            double f = num / den - t_target;
-            if (std::fabs(f) < 1e-14) break;
-            double df = (2.0 * (q_asym + u) * den - num * 2.0 * u) / (den * den);
-            u -= f / (df + 1e-16);
-        }
+    long double u = ((long double)w_init - (long double)w0) / (long double)gamma_w;
+    long double q = (long double)q_asym;
+    long double tt = (long double)t_target;
+    for (int it = 0; it < 35; ++it) {
+        long double qu = q + u;
+        long double den = 1.0L + u * u;
+        long double f = (qu * qu) / den - tt;
+        if (fabsl(f) < 1e-18L) break;
+        long double df = (2.0L * qu * den - 2.0L * u * qu * qu) / (den * den);
+        long double step = f / (df + (df >= 0.0L ? 1e-24L : -1e-24L));
+        if (step >  0.25L) step =  0.25L;
+        if (step < -0.25L) step = -0.25L;
+        u -= step;
     }
-    *w_out = w0 + u * gamma_w;
+    *w_out = (double)((long double)w0 + u * (long double)gamma_w);
     return 1;
 }
 

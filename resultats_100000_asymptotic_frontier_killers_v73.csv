@@ -1,11 +1,11 @@
 family,other_solvers_passed,nzf_passed,total,avg_latency
 01. Plateaux Horizontaux Asymptotiques,0,10000,10000,5.85 us
 02. Asymptotes Verticales / Poles,0,9999,10000,5.06 us
-03. Explosion Super-Exponentielle exp(exp),0,10000,10000,3.13 us
-04. Racines Lointaines Kelvin (10^8),0,10000,10000,3.98 us
-05. Telecoms/Radar DDE Retard d'Etat,0,10000,10000,7.04 us
-06. Metamateriaux Resonance Fano (1e-5),0,3774,10000,4.38 us
-07. Finance Quant Sauts de Levy,0,10000,10000,6.99 us
-08. Partie Finie Hadamard Non Integr.,0,10000,10000,3.13 us
-"09. Dirac, Doublets, Pulses & Sawtooth",0,10000,10000,4.93 us
-"10. Filippov, C0\C1, Choc 10^17 & DD128",0,10000,10000,6.81 us
+03. Explosion Super-Exponentielle exp(exp),0,10000,10000,3.05 us
+04. Racines Lointaines Kelvin (10^8),0,10000,10000,3.97 us
+05. Telecoms/Radar DDE Retard d'Etat,0,10000,10000,6.97 us
+06. Metamateriaux Resonance Fano (1e-5),0,9999,10000,4.35 us
+07. Finance Quant Sauts de Levy,0,10000,10000,7.16 us
+08. Partie Finie Hadamard Non Integr.,0,10000,10000,3.10 us
+"09. Dirac, Doublets, Pulses & Sawtooth",0,10000,10000,4.92 us
+"10. Filippov, C0\C1, Choc 10^17 & DD128",0,10000,10000,7.22 us
