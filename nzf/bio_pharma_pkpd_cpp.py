@@ -28,8 +28,8 @@ int nzf_bio_hill_cooperativity_cpp(double Vmax, double K50, double n_hill, doubl
     long double hi = std::max(2.0L * K, Vm / kc + K);
     // Ajustement de lo sur le sommet positif si necessaire
     long double best_s = lo, best_f = fL(lo);
-    for (int i = 0; i <= 200; ++i) {
-        long double s = 0.1L * K + 2.5L * K * (long double)i / 200.0L;
+    for (int i = 0; i <= 1000; ++i) {
+        long double s = 0.1L * K + 2.5L * K * (long double)i / 1000.0L;
         long double fv = fL(s);
         if (fv > best_f) { best_f = fv; best_s = s; }
     }
