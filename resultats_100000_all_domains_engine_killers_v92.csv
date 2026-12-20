@@ -1,0 +1,21 @@
+family,other_solvers_passed,nzf_passed,total,avg_latency
+Biotech : Cinetique Hill Extreme n_H=12,0,4995,5000,90.78 us
+Pharma PK/PD : Michaelis-Menten 7 Ordres,0,5000,5000,5.68 us
+Biologie Systemes : Toggle Switch Bistable,0,5000,5000,26.14 us
+Immunologie : Equilibre Viral Seuil R0~1,0,5000,5000,4.59 us
+Quantique : Impulsion Transmon Rabi+Kerr,0,5000,5000,34.85 us
+Cryogenie 10 mK : Thermometrie Mott VRH,0,5000,5000,3.07 us
+Pieges a Ions PDH & VQE Barren Plateau 10^-14,0,5000,5000,11.60 us
+CV : De-distorsion Fisheye Kannala 110 deg,0,4999,5000,36.49 us
+CV : Triangulation Cauchy & SDF 3D Arete C0,0,5000,5000,3.58 us
+CV : Calibration Photometrique HDR 12 Ordres,0,4878,5000,5.93 us
+Robotique & Drones : IK Singuliere & NMPC,0,5000,5000,38.43 us
+"Ondes Completes : Rayleigh, HIFU, AESA, SPP",0,5000,5000,43.65 us
+"Micro-Clusters 10^-8 dans Plage [-10^8, +10^8]",0,5000,5000,55.18 us
+Jauge Log Bi-Signe : Contraste 34-40 Ordres,0,5000,5000,41.91 us
+"Grands Intervalles [-10^12, +10^12] & Log 21d",0,5000,5000,40.47 us
+Filtres Phase Nulle : Median +-100 & Gauss HF,0,5000,5000,47.77 us
+Tunneling : Evasion Min Local & Point Selle 2D,0,5000,5000,36.96 us
+KKT Fischer-Burmeister & Rosenbrock b=10^5,0,5000,5000,3.58 us
+Branches Infinies tan(x)-cx=0 & Lambert W_-1,0,5000,5000,31.89 us
+"DDE, Fano 10^-5, Choc 10^17 & Quad-128 DD128",0,5000,5000,81.13 us
