@@ -40,3 +40,5 @@
    - `PROSPECTION_AEROSPATIAL_PHOTONIQUE_ISRAEL.md` (Rafael, IAI, Nova Ltd. + Notes LinkedIn < 300 car. + DOI Zenodo `10.5281/zenodo.25136440`)
    - `PROSPECTION_INNOVATION_AUTHORITY_QUANT_ISRAEL.md` (Israel Innovation Authority Tnufa + Final Quant/HPC)
    - `PROSPECTION_BIOTECH_MEDTECH_NUCLEAIRE_ISRAEL.md` (Insightec, Compugen, Soreq NRC + Notes LinkedIn)
+   - `PROSPECTION_AUTONOME_DEEPTECH_VC_ISRAEL.md` (Cognata, Innoviz Technologies, Grove Ventures)
+   - `INDEX_PROSPECTION_17_CIBLES_ISRAEL.md` (Tableau de bord récapitulatif complet des 17 cibles)
