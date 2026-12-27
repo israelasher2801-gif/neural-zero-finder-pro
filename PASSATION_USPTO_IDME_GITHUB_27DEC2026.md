@@ -42,3 +42,4 @@
    - `PROSPECTION_BIOTECH_MEDTECH_NUCLEAIRE_ISRAEL.md` (Insightec, Compugen, Soreq NRC + Notes LinkedIn)
    - `PROSPECTION_AUTONOME_DEEPTECH_VC_ISRAEL.md` (Cognata, Innoviz Technologies, Grove Ventures)
    - `INDEX_PROSPECTION_17_CIBLES_ISRAEL.md` (Tableau de bord récapitulatif complet des 17 cibles)
+   - `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` (ICL Group, Haifa Group, Enlight Renewable Energy — total porté à 20 cibles)

@@ -20,3 +20,6 @@
 | `PROSPECTION_AUTONOME_DEEPTECH_VC_ISRAEL.md` | **15. Cognata** | Rehovot | Simulation autonome & Digital Twin |
 | `PROSPECTION_AUTONOME_DEEPTECH_VC_ISRAEL.md` | **16. Innoviz Technologies** | Rosh HaAyin | LiDAR & Calibration optique |
 | `PROSPECTION_AUTONOME_DEEPTECH_VC_ISRAEL.md` | **17. Grove Ventures** | Tel Aviv | Fonds DeepTech Seed |
+| `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` | **18. ICL Group** | Tel Aviv / Beer-Sheva | Chimie industrielle & Réacteurs raides |
+| `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` | **19. Haifa Group** | Haïfa | Synthèse chimique & Bifurcations |
+| `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` | **20. Enlight Renewable Energy** | Rosh HaAyin | Parcs hybrides Solaire + Stockage |
