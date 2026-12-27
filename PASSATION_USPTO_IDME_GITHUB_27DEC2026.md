@@ -43,3 +43,10 @@
    - `PROSPECTION_AUTONOME_DEEPTECH_VC_ISRAEL.md` (Cognata, Innoviz Technologies, Grove Ventures)
    - `INDEX_PROSPECTION_17_CIBLES_ISRAEL.md` (Tableau de bord récapitulatif complet des 17 cibles)
    - `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` (ICL Group, Haifa Group, Enlight Renewable Energy — total porté à 20 cibles)
+
+---
+
+## 4. Règle Méthodologique Obligatoire pour Tous les Nouveaux Benchmarks
+- **Protocole Binaire & 0 Biais :** Chaque test est évalué de manière strictement binaire (`CONVERGED` vs `FAIL`, démarrage à froid depuis $x_0$ sans continuation ni préconditionnement manuel, `0% SciPy`).
+- **Références Publiées Uniquement :** Chaque benchmark doit citer explicitement une publication scientifique ou industrielle reconnue (auteurs, revue, année) avec ses paramètres physiques réels.
+- **API Standard Unifiée :** Utiliser `res = nzf.solve(F, x0)` en priorité (le routeur interne choisit automatiquement le solveur dense ou creux ; `nzf.solve_sparse(F, x0, sparsity)` exige explicitement le graphe de parcimonie).
