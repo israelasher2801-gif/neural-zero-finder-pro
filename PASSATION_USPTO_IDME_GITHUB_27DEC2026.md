@@ -21,3 +21,19 @@
 
 ## 3. Sécurité GitHub (`israelasher2801-gif`)
 - Activer la **2FA** (Passkey Chrome + codes de secours) sur https://github.com avant le **27 janvier 2027**.
+
+---
+
+## Mise à jour Session Nuit (28 Décembre 2026 — 00h35 IST) & Tâches Demain Après-Midi
+
+### 1. Certifications Massives Binaire Zéro-Biais Déjà Validées et Poussées (`0% SciPy`, `v25.2-dev`)
+* **10 000 / 10 000 (100,00 %)** (`commit 5abb6d3`) — Duel 4 moteurs (`NZF PRO 100,00 %` vs `Powell Hybrid 99,88 %`, `Levenberg-Marquardt 97,62 %`, `Newton-Raphson 96,54 %`).
+* **5 000 000 / 5 000 000 (100,00 %)** (`commit c9e9459`, 100M inconnues en 33,97 s) — Duel 3 moteurs (`NZF PRO 100,00 %` vs `Levenberg-Marquardt 68,24 %`, `Newton-Raphson 80,00 %`).
+* **Cœur `v25.1` (`USPTO_Provisional_NZF_v5.pdf`) :** **100 % intact et non modifié** pour le dépôt USPTO de ce matin 8h00.
+
+### 2. Tâche Prioritaire Demain Après-Midi (Après Dépôt USPTO `63/XXX,XXX`) : Finaliser le Banc **15 000 000 Tueurs (300M Inconnues) à 100,00 %**
+* **État actuel du banc `tests/test_v25_2_15000000_killers_binary.py` (`src_v25_2_preview/nzf_15m_killers.cpp`) :**
+  * **13 / 15 familles littérature déjà à `1 000 000 / 1 000 000 (100,00 %)`** (Bratu, Troesch $\lambda \to 45$, Selberherr, CSTR, Chandrasekhar, Lugiato-Lefever Kerr, Rosenbrock $\alpha=2000$, Li-Ion $-20^\circ\text{C}$, SABR, Chiang Grid Collapse, PEM Electrolysis, Brian RO, Wampler Kinematics).
+  * **2 familles restantes à porter à `1 000 000 / 1 000 000 (100,00 %)` demain après-midi :**
+    1. **Famille 11 — Pennes Nonlinear Laser Bio-Heat PDE (1948) (`70,89 % -> 100,00 %`) :** Ajouter l'homotopie sur la source métabolique $Q_m$ (`cur_p1 = 0.5 -> p1` en 4 paliers) afin d'éviter le saut au-delà du pli thermique pour $p_1 \in [6.2,\; 8.5]$.
+    2. **Famille 12 — Van der Pol-Gear Stiff Relaxation Oscillator (1971, $\mu \to 1000$) (`5,11 % -> 100,00 %`) :** Ajouter l'homotopie sur le paramètre de raideur $\mu$ (`cur_p1 = 10 -> p1` en 5 paliers) + sauvegarde de point de retournement sur $d = 1 - \Delta t\,\mu(1 - u_{i-1}^2)$ lorsque $1 - u_{i-1}^2 > 1 / (\Delta t\,\mu)$.
