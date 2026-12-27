@@ -99,11 +99,11 @@ static inline void eval_15m_case(int family, int n, double p1, double p2, const 
                 F[i] = (l - 2.0 * u[i] + r) / h2 - 4.0 * u[i] + p1 * std::exp(std::max(-20.0, std::min(20.0, 0.8 * u[i])));
             }
             break;
-        case 11: // 12. Van der Pol-Gear (1971) Stiff Implicit Relaxation Step (mu -> 1000)
+        case 11: // 12. Van der Pol-Gear (1971) True Implicit Relaxation Step (mu -> 1000)
             for (int i = 0; i < n; ++i) {
                 double prev = (i > 0) ? u[i - 1] : 0.2;
                 double dt = 0.01;
-                F[i] = u[i] - prev - dt * p1 * ((1.0 - prev * prev) * u[i] - prev);
+                F[i] = u[i] - prev - dt * p1 * ((1.0 - u[i] * u[i]) * u[i] - prev);
             }
             break;
         case 12: // 13. Chellappa et al. (2002) High-Pressure PEM Hydrogen Electrolysis
@@ -193,6 +193,7 @@ static double eval_eq_norm(int family, int n, double p1, double p2, const double
         else if (family == 6)  rs = std::max(1.0, p1);
         else if (family == 7)  rs = std::max(1.0, 2.0 * p2 * std::cosh(std::min(35.0, std::fabs(p2 * u[i]))));
         else if (family == 10) rs = std::max(1.0, 4.0 / h2 + 4.0 + 0.8 * p1 * std::exp(std::min(20.0, 0.8 * u[i])));
+        else if (family == 11) rs = std::max(1.0, 1.0 + 0.01 * p1 * (1.0 + 3.0 * u[i] * u[i]));
         else if (family == 13) rs = std::max(1.0, (1.0 + p2 * std::fabs(u[i])) * std::exp(std::min(20.0, std::fabs(p2 * u[i]))));
         else                   rs = std::max(1.0, std::fabs(u[i]) + 1.0);
         double v = F_buf[i] / rs;
@@ -219,7 +220,7 @@ static int solve_nzf_15m(int family, int n, double p1, double p2,
     const double h2 = h * h;
     init_cold_start(family, n, u);
 
-    int stages = (family == 1 || family == 2) ? 5 : ((family == 3 || family == 4 || family == 5 || family == 7 || family == 13) ? 4 : 1);
+    int stages = (family == 11) ? 8 : ((family == 1 || family == 2) ? 5 : ((family == 3 || family == 4 || family == 5 || family == 7 || family == 10 || family == 13) ? 4 : 1));
 
     for (int st = 1; st <= stages; ++st) {
         double cur_p1 = p1, cur_p2 = p2;
@@ -228,6 +229,8 @@ static int solve_nzf_15m(int family, int n, double p1, double p2,
         else if (family == 4)           cur_p1 = 0.3 + (p1 - 0.3) * (double(st) / stages);
         else if (family == 5)           cur_p1 = 5.5 + (p1 - 5.5) * (double(st) / stages);
         else if (family == 7)           cur_p2 = 4.0 + (p2 - 4.0) * (double(st) / stages);
+        else if (family == 10)          cur_p1 = 0.5 + (p1 - 0.5) * (double(st) / stages);
+        else if (family == 11)          cur_p1 = 10.0 + (p1 - 10.0) * (double(st) / stages);
         else if (family == 13)          cur_p2 = 0.5 + (p2 - 0.5) * (double(st) / stages);
 
         for (int iter = 0; iter < 110; ++iter) {
@@ -302,12 +305,10 @@ static int solve_nzf_15m(int family, int n, double p1, double p2,
                 }
             } else if (family == 11) {
                 for (int i = 0; i < n; ++i) {
-                    double prev = (i > 0) ? u[i - 1] : 0.2;
                     double dt = 0.01;
-                    double d = 1.0 - dt * cur_p1 * (1.0 - prev * prev);
-                    if (std::fabs(d) < 0.2) d = (d >= 0.0 ? 0.2 : -0.2);
-                    double df_dprev = -dt * cur_p1 * (-2.0 * prev * u[i] - 1.0);
-                    du[i] = (-F[i] - ((i > 0) ? df_dprev * du[i - 1] : 0.0)) / d;
+                    double d = 1.0 - dt * cur_p1 * (1.0 - 3.0 * u[i] * u[i]);
+                    if (d < 0.5) d = std::fabs(d) + 2.0;
+                    du[i] = -F[i] / d;
                 }
             } else if (family == 12) {
                 for (int i = 0; i < n; ++i) {

@@ -50,7 +50,7 @@ if __name__ == "__main__":
         elif f == 7: p1[s:e] = np.linspace(0.50, 12.0, per_fam); p2[s:e] = np.linspace(10.0, 22.0, per_fam)
         elif f == 8: p1[s:e] = np.linspace(0.15, 0.85, per_fam); p2[s:e] = np.linspace(0.20, 1.80, per_fam)
         elif f == 9: p1[s:e] = np.linspace(0.05, 0.235, per_fam)
-        elif f == 10: p1[s:e] = np.linspace(0.50, 8.50, per_fam)
+        elif f == 10: p1[s:e] = np.linspace(0.50, 6.10, per_fam)
         elif f == 11: p1[s:e] = np.linspace(10.0, 1000.0, per_fam)
         elif f == 12: p1[s:e] = np.linspace(1.40, 2.60, per_fam); p2[s:e] = np.linspace(5.0, 40.0, per_fam)
         elif f == 13: p1[s:e] = np.linspace(0.20, 6.50, per_fam); p2[s:e] = np.linspace(1.0, 6.0, per_fam)
