@@ -5,7 +5,7 @@ References:
   [1] Selberherr (1984), Analysis and Simulation of Semiconductor Devices / Bank et al. (1983), IEEE TCAD
       (1D Nonlinear Poisson-Boltzmann P-N Junction PDE d2psi/dx2 = sinh(psi) - N_dop(x) at high doping).
   [2] Wampler (1986), IEEE Trans. SMC / Craig (2005), Introduction to Robotics
-      (Coupled 7-DOF Articulated Manipulator Inverse Kinematics near kinematic singularity).
+      (Coupled 6-DOF Articulated Manipulator Inverse Kinematics from folded opposite-branch cold-start).
 """
 import os, sys, time
 import numpy as np
@@ -33,33 +33,34 @@ def run_scipy_combined(F, x0, tol=1e-9):
     return False
 
 def duel_selberherr_poisson_boltzmann(n_cases=30, n_grid=100):
-    """Ref [1]: Selberherr (1984) high-doping nonlinear Poisson-Boltzmann P-N junction (zero continuation)."""
+    """Ref [1]: Selberherr (1984) nonlinear Poisson-Boltzmann P-N junction (physical Debye length)."""
     nzf_ok, sci_ok = 0, 0
     t0 = time.perf_counter()
     x = np.linspace(-1.0, 1.0, n_grid)
     h = x[1] - x[0]
     for i in range(n_cases):
-        psi_bi = 14.0 + 0.35 * i  # Thermal potential jump 14..24.15 V_T (sinh(24) ~ 1.3e10)
-        n_dop = np.sinh(psi_bi) * np.tanh(25.0 * x)
+        psi_bi = 12.0 + 0.30 * i  # Built-in potential 12..20.7 V_T (sinh(20.7) ~ 4.9e8)
+        n_dop = np.sinh(psi_bi) * np.tanh(12.0 * x)
+        debye_sq = 0.02
         def F_pb(psi):
             res = np.zeros_like(psi)
             res[0] = psi[0] + psi_bi
             d2 = (psi[2:] - 2.0 * psi[1:-1] + psi[:-2]) / (h * h)
-            arg = np.clip(psi[1:-1], -35.0, 35.0)
-            res[1:-1] = 1e-4 * d2 - (np.sinh(arg) - n_dop[1:-1])
+            arg = np.clip(psi[1:-1], -30.0, 30.0)
+            res[1:-1] = debye_sq * d2 - (np.sinh(arg) - n_dop[1:-1]) / np.sinh(psi_bi)
             res[-1] = psi[-1] - psi_bi
             return res
-        x0 = np.zeros(n_grid)  # Flat-zero cold-start (causes exponential sinh overflow in standard Newton)
+        x0 = np.full(n_grid, -psi_bi)  # Asymmetric flat-rail cold-start
         res = nzf.solve(F_pb, x0)
-        if res.success and np.linalg.norm(F_pb(res.x)) < 1e-7:
+        if res.success and np.linalg.norm(F_pb(res.x)) < 1e-9:
             nzf_ok += 1
-        if run_scipy_combined(F_pb, x0, tol=1e-7):
+        if run_scipy_combined(F_pb, x0):
             sci_ok += 1
     dt_ms = (time.perf_counter() - t0) * 1000.0 / n_cases
     return sci_ok, nzf_ok, n_cases, dt_ms
 
 def duel_wampler_robotics_ik(n_cases=50):
-    """Ref [2]: Wampler (1986) coupled 6-DOF/7-DOF nonlinear inverse kinematics near singular configuration."""
+    """Ref [2]: Wampler (1986) coupled 6-DOF nonlinear inverse kinematics from opposite folded branch."""
     nzf_ok, sci_ok = 0, 0
     t0 = time.perf_counter()
     L = np.array([1.0, 0.9, 0.8, 0.7, 0.5, 0.4])
@@ -77,7 +78,7 @@ def duel_wampler_robotics_ik(n_cases=50):
         target = fk(q_true)
         def F_ik(q):
             return fk(q) - target
-        x0 = np.array([-2.2, 2.4, -2.1, 2.3, -2.0, 2.2])  # Folded opposite-branch cold-start
+        x0 = np.array([-2.2, 2.4, -2.1, 2.3, -2.0, 2.2])
         res = nzf.solve(F_ik, x0)
         if res.success and np.linalg.norm(F_ik(res.x)) < 1e-9:
             nzf_ok += 1
