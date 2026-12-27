@@ -20,10 +20,10 @@ Suite logicielle C/C++ haute performance pour la résolution de systèmes non-li
 
 ---
 
-## Head-to-Head Peer-Reviewed
+## Head-to-Head Peer-Reviewed "Killer" Benchmarks
 
 ![NZF PRO vs SciPy Literature Benchmarks](demos_public/benchmark_duel_535_chart.png)
- "Killer" Benchmarks (`demos_public/RUN_ALL_KILLER_DEMOS.py`)
+ (`demos_public/RUN_ALL_KILLER_DEMOS.py`)
 *Protocol: Strict Binary (`CONVERGED` / `FAIL`), Identical Cold-Start $x_0$, Zero Continuation, 0% SciPy Dependency in NZF Core.*
 
 | Demo Script | Domain & Published Reference | SciPy (`hybr`+`lm`+`trf`) | **NZF PRO v25.1** | Mean Runtime |
