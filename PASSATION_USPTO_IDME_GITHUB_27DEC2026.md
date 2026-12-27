@@ -39,3 +39,4 @@
   3. Télécharger et sauvegarder le fichier **`github-recovery-codes.txt`** (codes de secours).
    - `PROSPECTION_AEROSPATIAL_PHOTONIQUE_ISRAEL.md` (Rafael, IAI, Nova Ltd. + Notes LinkedIn < 300 car. + DOI Zenodo `10.5281/zenodo.25136440`)
    - `PROSPECTION_INNOVATION_AUTHORITY_QUANT_ISRAEL.md` (Israel Innovation Authority Tnufa + Final Quant/HPC)
+   - `PROSPECTION_BIOTECH_MEDTECH_NUCLEAIRE_ISRAEL.md` (Insightec, Compugen, Soreq NRC + Notes LinkedIn)
