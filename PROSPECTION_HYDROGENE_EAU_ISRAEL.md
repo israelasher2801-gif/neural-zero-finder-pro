@@ -80,3 +80,9 @@ Best regards,
 Asher Israel
 Creator & Principal Architect, Neural Zero Finder PRO (NZF PRO)
 Bnei Brak, Israel | Email: nzfpro@proton.me
+
+---
+
+## Preuve de Benchmark Directe Ajoutée (`demos_public/demo_30_israel_hydrogen_desalination_roi.py`)
+- **Craquage d'ammoniac Chellappa et al. (2002) :** SciPy `0/50 (0.0%)` vs **NZF PRO `50/50 (100.0%)` en `0.43 ms/cas`**.
+- **Dessalement Osmose Inverse Brian (1965 — 240 variables couplées) :** SciPy `0/20 (0.0%)` vs **NZF PRO `20/20 (100.0%)` en `23.85 ms/cas`**.
