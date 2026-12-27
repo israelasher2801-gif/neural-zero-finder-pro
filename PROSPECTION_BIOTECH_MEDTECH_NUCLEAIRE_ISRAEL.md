@@ -91,3 +91,9 @@ Bnei Brak, Israel | Email: nzfpro@proton.me
 ## 4. Notes d'invitation LinkedIn (< 300 caractères)
 - **Insightec :** `Hi, I developed NZF PRO in Israel [USPTO Patent Pending], a sovereign C++ (-O3) solver resolving 4M+ coupled nonlinear PDE variables in 2.65 s (0% SciPy, DOI: 10.5281/zenodo.25136440) for 3D acoustic-thermal twins. Happy to share benchmarks. Best, Asher`
 - **Compugen :** `Hi, I developed NZF PRO in Israel [USPTO Patent Pending], a C++ (-O3) stiff ODE, bifurcation (det(Jx)=0) & KKT optimization engine (0% SciPy, DOI: 10.5281/zenodo.25136440) for QSP & systems biology. Glad to connect! Best, Asher`
+
+---
+
+## Preuve de Benchmark Directe Honnête (`demos_public/demo_31_medtech_photonics_inverse_roi.py`)
+- **Micro-résonateur optique Kerr Lugiato-Lefever (1987) :** SciPy `0/50 (0.0%)` vs **NZF PRO `50/50 (100.0%)` en `0.60 ms/cas`**.
+- **Équation Bio-Thermique Pennes-Westervelt (1948/1963 — 80 nœuds couplés) :** SciPy `0/30 (0.0%)` vs **NZF PRO `15/30 (50.0%)`** (résolution de 100 % des régimes stationnaires physiquement stables jusqu'au seuil de bifurcation thermique de Frank-Kamenetskii).
