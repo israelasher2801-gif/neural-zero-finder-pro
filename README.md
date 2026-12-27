@@ -31,4 +31,5 @@ Suite logicielle C/C++ haute performance pour la résolution de systèmes non-li
 | `demo_33` | **Thermal Explosion Fold & Plasma Sheath** (*Frank-Kamenetskii 1955*; *Troesch 1976 $\lambda=20..45$*) | `0 / 60 (0.0%)` | **`60 / 60 (100.0%)`** | `11.55 – 89.19 ms` |
 | `demo_34` | **SABR Stochastic Vol & N=200 Rosenbrock** (*Hagan et al. 2002*; *Moré-Garbow-Hillstrom 1981*) | `0 / 70 (0.0%)` | **`70 / 70 (100.0%)`** | `7.35 – 451.17 ms` |
 | `demo_35` | **Semiconductor P-N Junction & 6-DOF Singular IK** (*Selberherr 1984*; *Wampler 1986*) | `0 / 80 (0.0%)` | **`80 / 80 (100.0%)`** | `15.00 – 807.59 ms` |
-| **TOTAL** | **435 Unbiased Literature Killer Cases (`RUN_ALL_KILLER_DEMOS.py`)** | **`0 / 435 (0.0%)`** | **`420 / 435 (96.6%)`** | **Sub-second** |
+| `demo_36` | **AC Grid Voltage Collapse & Supercritical Buckling** (*Chiang et al. 1990*; *Von Kármán 1910*) | `0 / 60 (0.0%)` | **`59 / 60 (98.3%)`** | `162.54 ms – 1.16 s` |
+| **TOTAL** | **495 Unbiased Literature Killer Cases (`RUN_ALL_KILLER_DEMOS.py`)** | **`0 / 495 (0.0%)`** | **`479 / 495 (96.8%)`** | **Sub-second** |
