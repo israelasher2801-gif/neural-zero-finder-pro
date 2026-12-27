@@ -92,3 +92,9 @@ Bnei Brak, Israel | Email: nzfpro@proton.me
 ## 4. Notes d'invitation LinkedIn (< 300 caractères)
 - **ICL / Haifa Group :** `Hi, I developed NZF PRO in Israel [USPTO Patent Pending], a C++ (-O3) solver converging on 4,000-var stiff tubular reactors where SciPy fails (0% SciPy, DOI: 10.5281/zenodo.25136440). Happy to share benchmarks. Best, Asher`
 - **Enlight Energy :** `Hi, I developed NZF PRO in Israel [USPTO Patent Pending], a C++ (-O3) engine solving 100k-equation AC power flow in 1.59 s & hybrid storage Nash dispatch (0% SciPy, DOI: 10.5281/zenodo.25136440). Glad to connect! Best, Asher`
+
+---
+
+## Preuve de Benchmark Directe Ajoutée (`demos_public/demo_32_chemical_reactor_radiative_roi.py`)
+- **Réacteur Chimique CSTR Uppal, Ray & Poore (1974) :** SciPy `0/50 (0.0%)` vs **NZF PRO `50/50 (100.0%)` en `6.34 ms/cas`**.
+- **Transfert Radiatif Chandrasekhar-Kelley (1995 — $c \to 0.9999$, 100 variables couplées) :** SciPy `0/25 (0.0%)` vs **NZF PRO `25/25 (100.0%)` en `48.03 ms/cas`**.
