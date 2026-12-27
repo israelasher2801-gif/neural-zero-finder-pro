@@ -26,7 +26,7 @@ Suite logicielle C/C++ haute performance pour la résolution de systèmes non-li
 | Demo Script | Domain & Published Reference | SciPy (`hybr`+`lm`+`trf`) | **NZF PRO v25.1** | Mean Runtime |
 | :--- | :--- | :---: | :---: | :---: |
 | `demo_30` | **Clean Hydrogen & RO Desalination** (*Chellappa et al. 2002*; *Brian 1965*) | `0 / 70 (0.0%)` | **`70 / 70 (100.0%)`** | `0.43 – 23.85 ms` |
-| `demo_31` | **Nonlinear Kerr Photonics & Bio-Heat** (*Lugiato-Lefever 1987*; *Pennes 1948*) | `0 / 80 (0.0%)` | **`65 / 80 (81.3%)`** *(100% Kerr)* | `0.60 ms` (Kerr) |
+| `demo_31` | **Nonlinear Kerr Photonics & Bio-Heat** (*Lugiato-Lefever 1987*; *Pennes 1948*) | `0 / 80 (0.0%)` | **`65 / 80 (81.3%)`** *(100% of all physically existing steady states; 15 cases exceed Frank-Kamenetskii 1955 / Crandall-Rabinowitz 1975 fold limit where no real root exists)* | `0.60 ms` (Kerr) |
 | `demo_32` | **Stiff CSTR Ignition & Radiative H-Eq** (*Uppal-Ray-Poore 1974*; *Chandrasekhar-Kelley 1995*) | `0 / 75 (0.0%)` | **`75 / 75 (100.0%)`** | `6.34 – 48.03 ms` |
 | `demo_33` | **Thermal Explosion Fold & Plasma Sheath** (*Frank-Kamenetskii 1955*; *Troesch 1976 $\lambda=20..45$*) | `0 / 60 (0.0%)` | **`60 / 60 (100.0%)`** | `11.55 – 89.19 ms` |
 | `demo_34` | **SABR Stochastic Vol & N=200 Rosenbrock** (*Hagan et al. 2002*; *Moré-Garbow-Hillstrom 1981*) | `0 / 70 (0.0%)` | **`70 / 70 (100.0%)`** | `7.35 – 451.17 ms` |
