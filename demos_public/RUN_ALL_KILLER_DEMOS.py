@@ -12,6 +12,7 @@ demos = [
     "demo_34_killer_quant_rosenbrock_roi.py",
     "demo_35_killer_semiconductor_robotics_roi.py",
     "demo_36_killer_grid_collapse_buckling_roi.py",
+    "demo_37_killer_battery_shockwave_roi.py",
 ]
 
 here = os.path.dirname(os.path.abspath(__file__))
