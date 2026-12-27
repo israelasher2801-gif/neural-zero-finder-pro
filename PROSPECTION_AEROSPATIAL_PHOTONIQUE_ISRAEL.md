@@ -95,3 +95,9 @@ Bnei Brak, Israel | Email: nzfpro@proton.me
 - **Tower / Nova :** `Hi, I developed NZF PRO in Israel [USPTO Patent Pending], a C++ (-O3) 3D TCAD Drift-Diffusion & inverse photonics solver (100% vs 0% SciPy on MOSFET shooting, DOI: 10.5281/zenodo.25136440). Happy to share a benchmark POC. Best, Asher`
 - **SolarEdge / StoreDot :** `Hi, I developed NZF PRO in Israel [USPTO Patent Pending], a C++ (-O3) solver achieving 100% vs 5% SciPy on P2D Li-Ion fast charging and sub-ms AC OPF (DOI: 10.5281/zenodo.25136440). Glad to connect! Best, Asher`
 - **Rafael / IAI :** `Hi, I developed NZF PRO in Israel [USPTO Patent Pending], a sovereign C++ (-O3) hypersonic, radiation DAE & Nash fleet solver (0% SciPy, DOI: 10.5281/zenodo.25136440). Happy to share a non-confidential benchmark POC. Best, Asher`
+
+---
+
+## Preuve de Benchmark Directe sur Cas Mortels (`demos_public/demo_33_killer_aerospace_plasma_roi.py`)
+- **Explosion Thermique Cylindrique Frank-Kamenetskii (1955 — $\lambda \to 2.0$) :** SciPy `0/30 (0.0%)` vs **NZF PRO `30/30 (100.0%)` en `11.55 ms/cas`**.
+- **Gaine de Plasma Extrême de Troesch (1976 — $\lambda \in [20, 45]$) :** SciPy `0/30 (0.0%)` vs **NZF PRO `30/30 (100.0%)` en `89.19 ms/cas`**.
