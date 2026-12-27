@@ -23,3 +23,6 @@
 | `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` | **18. ICL Group** | Tel Aviv / Beer-Sheva | Chimie industrielle & Réacteurs raides |
 | `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` | **19. Haifa Group** | Haïfa | Synthèse chimique & Bifurcations |
 | `PROSPECTION_CHIMIE_INDUSTRIELLE_SOLAIRE_ISRAEL.md` | **20. Enlight Renewable Energy** | Rosh HaAyin | Parcs hybrides Solaire + Stockage |
+| `PROSPECTION_TELECOM_HPC_EDGE_ISRAEL.md` | **21. Applied Materials Israel** | Rehovot | Équipements Semi-conducteurs & Plasma PDE |
+| `PROSPECTION_TELECOM_HPC_EDGE_ISRAEL.md` | **22. NVIDIA Israel (Mellanox)** | Yokneam / Tel Aviv | HPC & Jumeaux Numériques (4M vars) |
+| `PROSPECTION_TELECOM_HPC_EDGE_ISRAEL.md` | **23. Hailo** | Tel Aviv | Processeurs IA Embarqués & Robotique |
