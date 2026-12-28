@@ -1,0 +1,10 @@
+{
+  "nzf_pro_cli": "v133.0",
+  "domain": "quant",
+  "input_file": "examples/production_batch_250.csv",
+  "scenarios_count": 250,
+  "converged": 250,
+  "kernel_total_ms": 3.2828,
+  "median_ms": 0.00306,
+  "scipy_loaded": false
+}

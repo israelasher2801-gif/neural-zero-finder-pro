@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Ogive + Leurre Separes 1.10 px (Clutter Solaire 40x),6,1/80,500000,100.00,0.01238,x55
+02. Essaim 2 Micro-Drones 0.95 px (Clutter Nuages 75x),6,0/80,499922,99.98,0.01197,x33
+03. Separation Sub-Rayleigh 0.85 px (Clutter Mer 100x),6,0/80,499287,99.86,0.01269,x15
+04. Cible Furtive + Decoy 0.78 px (Clutter Extreme 150x),6,0/80,498346,99.67,0.01232,x12

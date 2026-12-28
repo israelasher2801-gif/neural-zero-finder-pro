@@ -1,0 +1,7 @@
+rang_commercial,filiere_inedite,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+1,"Detection Anomalies Magnetiques MAD Navale [alea]",10000000,0,10000000,100.0000,0.294149,0.439862,11.312272,4.999e-12
+2,"Guerre Electronique Cognitive Radars LPI (m=14)",10000000,0,10000000,100.0000,0.000777,0.001289,0.016296,1.000e-16
+3,"Torpilles Supercavitation & Chocs Diphasiques [alea]",10000000,0,10000000,100.0000,0.038158,0.058708,1.679248,4.472e-12
+4,"Propulsion Hybride Drones Tactiques HALE [alea]",10000000,0,10000000,100.0000,0.303209,0.524416,9.723813,9.104e-15
+5,"Tomographie Sismique Tunnels Profonds [alea]",10000000,0,10000000,100.0000,0.228170,0.364539,10.691116,5.452e-11
+6,"Synthese Carburants e-SAF Plasma-Catalyse [alea]",10000000,0,10000000,100.0000,0.057081,0.087179,8.824207,2.132e-12

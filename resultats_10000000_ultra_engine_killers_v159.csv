@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Keller Point Retournement det(J)=0 (65 vars),65,0/100,1000000,100.00,0.00573,x5596
+02. Keller Franchissement Pli Instable (97 vars),97,0/100,1000000,100.00,0.00372,x129
+03. Keller Explosion Haute Branche (129 vars),129,0/100,1000000,100.00,0.01146,x6049
+04. Complexe C (z-z*)^7*(z-z_sat) [m inconnu],2,0/100,1000000,100.00,0.00737,x10
+05. Complexe C (z-z*)^9*(z-z_sat) [m inconnu],2,0/100,1000000,100.00,0.00415,x16
+06. Singularite Reelle Ordre m=13 (32-Decimales),1,0/100,1000000,100.00,0.00024,x879
+"07. DAE Indice 3 Pendule det(M)=0 (dt=0.75s, 5v.)",5,0/100,1000000,100.00,0.00030,x1455
+08. DAE Indice 2 Chaine L-Diodes 1.5K (129 vars),129,0/100,1000000,100.00,0.00515,x9
+09. SPICE Cryo Helium 4.2K Choc e^828 (128 n.),128,0/100,1000000,100.00,0.00428,x25
+10. Plasma MHD Relativiste sinh(12u) u0=9 (128 n.),128,0/100,1000000,100.00,0.06375,x6796

@@ -1,0 +1,101 @@
+case_id,family,n_vars,scipy_ok,scipy_rel_err,scipy_ms,nzf_ok,nzf_rel_err,nzf_ms
+A_000_ScaleExp_13v,Choc Echelle & Barriere Exp,13,False,4.75e-02,16.86,True,0.00e+00,422.30
+A_001_ScaleExp_8v,Choc Echelle & Barriere Exp,8,False,1.34e+00,2.54,True,0.00e+00,4.33
+A_002_ScaleExp_7v,Choc Echelle & Barriere Exp,7,False,1.30e+00,8.00,True,1.19e-16,23.60
+A_003_ScaleExp_14v,Choc Echelle & Barriere Exp,14,False,3.64e+05,16.00,True,0.00e+00,8.10
+A_004_ScaleExp_11v,Choc Echelle & Barriere Exp,11,True,0.00e+00,2.57,True,0.00e+00,5.38
+A_005_ScaleExp_6v,Choc Echelle & Barriere Exp,6,False,1.36e+00,0.52,True,0.00e+00,2.58
+A_006_ScaleExp_9v,Choc Echelle & Barriere Exp,9,False,3.00e-01,11.26,True,9.21e-15,4.78
+A_007_ScaleExp_7v,Choc Echelle & Barriere Exp,7,True,2.83e-10,1.09,True,6.71e-10,3.61
+A_008_ScaleExp_6v,Choc Echelle & Barriere Exp,6,True,0.00e+00,1.28,True,0.00e+00,3.46
+A_009_ScaleExp_9v,Choc Echelle & Barriere Exp,9,False,9.66e+04,1.02,True,0.00e+00,2.55
+A_010_ScaleExp_14v,Choc Echelle & Barriere Exp,14,False,1.39e+00,1.42,True,0.00e+00,476.20
+A_011_ScaleExp_11v,Choc Echelle & Barriere Exp,11,True,2.34e-16,2.41,True,0.00e+00,5.50
+A_012_ScaleExp_7v,Choc Echelle & Barriere Exp,7,True,2.27e-09,1.53,True,1.31e-12,4.08
+A_013_ScaleExp_8v,Choc Echelle & Barriere Exp,8,True,0.00e+00,1.56,True,8.81e-15,3.94
+A_014_ScaleExp_14v,Choc Echelle & Barriere Exp,14,True,1.45e-14,3.09,True,8.87e-15,7.11
+A_015_ScaleExp_10v,Choc Echelle & Barriere Exp,10,True,1.13e-09,2.99,True,0.00e+00,4.93
+A_016_ScaleExp_12v,Choc Echelle & Barriere Exp,12,False,8.38e-02,13.72,True,0.00e+00,6.20
+A_017_ScaleExp_8v,Choc Echelle & Barriere Exp,8,True,1.73e-10,0.52,True,0.00e+00,2.23
+A_018_ScaleExp_12v,Choc Echelle & Barriere Exp,12,False,2.60e+05,1.77,True,0.00e+00,9.03
+A_019_ScaleExp_12v,Choc Echelle & Barriere Exp,12,True,0.00e+00,1.83,True,0.00e+00,4.21
+A_020_ScaleExp_8v,Choc Echelle & Barriere Exp,8,True,0.00e+00,1.61,True,1.56e-15,10.36
+A_021_ScaleExp_9v,Choc Echelle & Barriere Exp,9,True,1.95e-16,2.07,True,0.00e+00,5.04
+A_022_ScaleExp_8v,Choc Echelle & Barriere Exp,8,True,0.00e+00,1.54,True,4.25e-15,4.11
+A_023_ScaleExp_6v,Choc Echelle & Barriere Exp,6,True,1.22e-15,0.99,True,3.48e-16,2.24
+A_024_ScaleExp_8v,Choc Echelle & Barriere Exp,8,False,1.36e+00,0.31,True,0.00e+00,10.34
+B_025_RosenSinh_8v,Vallee Courbe & Sinh Raide,8,True,2.13e-12,1.60,True,3.43e-11,3.91
+B_026_RosenSinh_14v,Vallee Courbe & Sinh Raide,14,True,2.89e-15,2.22,True,4.35e-14,6.06
+B_027_RosenSinh_10v,Vallee Courbe & Sinh Raide,10,True,3.54e-12,1.35,True,4.33e-15,4.71
+B_028_RosenSinh_9v,Vallee Courbe & Sinh Raide,9,True,0.00e+00,2.79,True,1.25e-14,3.09
+B_029_RosenSinh_8v,Vallee Courbe & Sinh Raide,8,True,1.10e-12,2.17,True,4.49e-13,3.68
+B_030_RosenSinh_11v,Vallee Courbe & Sinh Raide,11,True,1.80e-11,0.90,True,2.96e-13,4.50
+B_031_RosenSinh_12v,Vallee Courbe & Sinh Raide,12,True,0.00e+00,4.00,True,1.69e-10,4.86
+B_032_RosenSinh_9v,Vallee Courbe & Sinh Raide,9,True,1.80e-12,0.85,True,2.02e-13,3.54
+B_033_RosenSinh_8v,Vallee Courbe & Sinh Raide,8,True,0.00e+00,2.45,True,2.97e-14,3.13
+B_034_RosenSinh_15v,Vallee Courbe & Sinh Raide,15,True,0.00e+00,2.97,True,1.50e-14,5.55
+B_035_RosenSinh_7v,Vallee Courbe & Sinh Raide,7,True,6.08e-10,1.28,True,1.55e-15,4.10
+B_036_RosenSinh_8v,Vallee Courbe & Sinh Raide,8,True,3.24e-11,0.54,True,0.00e+00,3.00
+B_037_RosenSinh_8v,Vallee Courbe & Sinh Raide,8,True,1.23e-08,1.73,True,8.60e-15,2.43
+B_038_RosenSinh_11v,Vallee Courbe & Sinh Raide,11,True,2.87e-11,1.19,True,7.77e-15,4.77
+B_039_RosenSinh_12v,Vallee Courbe & Sinh Raide,12,True,2.12e-11,1.28,True,5.55e-16,3.38
+B_040_RosenSinh_6v,Vallee Courbe & Sinh Raide,6,True,8.41e-10,0.94,True,1.32e-12,2.61
+B_041_RosenSinh_6v,Vallee Courbe & Sinh Raide,6,True,5.97e-09,0.54,True,0.00e+00,2.14
+B_042_RosenSinh_12v,Vallee Courbe & Sinh Raide,12,True,1.59e-10,1.30,True,1.82e-14,5.34
+B_043_RosenSinh_15v,Vallee Courbe & Sinh Raide,15,True,1.83e-10,0.80,True,9.99e-16,6.25
+B_044_RosenSinh_11v,Vallee Courbe & Sinh Raide,11,True,9.52e-08,3.22,True,0.00e+00,3.68
+B_045_RosenSinh_11v,Vallee Courbe & Sinh Raide,11,True,9.00e-13,1.13,True,0.00e+00,3.90
+B_046_RosenSinh_14v,Vallee Courbe & Sinh Raide,14,True,0.00e+00,4.44,True,2.78e-17,5.43
+B_047_RosenSinh_15v,Vallee Courbe & Sinh Raide,15,True,4.43e-14,2.25,True,1.10e-12,6.93
+B_048_RosenSinh_12v,Vallee Courbe & Sinh Raide,12,True,1.11e-16,2.52,True,1.11e-16,5.06
+B_049_RosenSinh_6v,Vallee Courbe & Sinh Raide,6,True,1.09e-10,1.65,True,4.38e-10,3.43
+C_050_SingRank_8v,Singularite Rang Deficient,8,True,6.41e-14,1.22,True,3.98e-10,1.36
+C_051_SingRank_9v,Singularite Rang Deficient,9,True,0.00e+00,1.19,True,3.37e-12,1.46
+C_052_SingRank_13v,Singularite Rang Deficient,13,True,0.00e+00,1.95,True,5.52e-10,2.37
+C_053_SingRank_9v,Singularite Rang Deficient,9,True,2.22e-16,0.93,True,1.85e-13,1.29
+C_054_SingRank_8v,Singularite Rang Deficient,8,True,0.00e+00,0.89,True,2.08e-11,1.27
+C_055_SingRank_7v,Singularite Rang Deficient,7,True,0.00e+00,0.79,True,3.58e-11,1.03
+C_056_SingRank_14v,Singularite Rang Deficient,14,True,0.00e+00,1.59,True,1.92e-10,2.59
+C_057_SingRank_13v,Singularite Rang Deficient,13,True,4.35e-09,0.87,True,2.86e-09,1.96
+C_058_SingRank_9v,Singularite Rang Deficient,9,True,0.00e+00,1.07,True,1.63e-10,1.26
+C_059_SingRank_13v,Singularite Rang Deficient,13,True,0.00e+00,1.56,True,1.03e-09,1.91
+C_060_SingRank_9v,Singularite Rang Deficient,9,True,0.00e+00,1.24,True,3.82e-14,1.65
+C_061_SingRank_6v,Singularite Rang Deficient,6,True,0.00e+00,0.68,True,8.22e-15,0.91
+C_062_SingRank_7v,Singularite Rang Deficient,7,True,0.00e+00,0.96,True,1.11e-16,1.17
+C_063_SingRank_10v,Singularite Rang Deficient,10,True,2.33e-15,1.03,True,3.33e-16,1.94
+C_064_SingRank_14v,Singularite Rang Deficient,14,True,5.66e-15,1.88,True,2.52e-09,2.01
+C_065_SingRank_13v,Singularite Rang Deficient,13,True,0.00e+00,2.20,True,2.19e-11,2.17
+C_066_SingRank_11v,Singularite Rang Deficient,11,True,1.85e-14,1.18,True,1.19e-10,1.88
+C_067_SingRank_13v,Singularite Rang Deficient,13,True,4.77e-15,1.47,True,1.57e-09,2.49
+C_068_SingRank_14v,Singularite Rang Deficient,14,True,0.00e+00,1.78,True,2.19e-10,2.32
+C_069_SingRank_6v,Singularite Rang Deficient,6,True,0.00e+00,0.64,True,2.46e-13,0.98
+C_070_SingRank_14v,Singularite Rang Deficient,14,True,2.72e-15,1.75,True,3.66e-09,2.36
+C_071_SingRank_12v,Singularite Rang Deficient,12,True,0.00e+00,1.55,True,1.27e-12,1.79
+C_072_SingRank_7v,Singularite Rang Deficient,7,True,0.00e+00,0.77,True,2.22e-09,1.04
+C_073_SingRank_7v,Singularite Rang Deficient,7,True,2.11e-15,0.73,True,6.84e-14,1.04
+C_074_SingRank_12v,Singularite Rang Deficient,12,True,1.11e-16,1.21,True,8.58e-12,2.05
+D_075_KKTExact_10v,Optimisation KKT Exacte,10,True,1.06e-10,0.44,True,3.17e-11,1.18
+D_076_KKTExact_8v,Optimisation KKT Exacte,8,True,2.05e-11,0.24,True,7.94e-09,0.83
+D_077_KKTExact_12v,Optimisation KKT Exacte,12,True,1.43e-10,0.24,True,3.39e-11,1.37
+D_078_KKTExact_8v,Optimisation KKT Exacte,8,True,1.37e-11,0.19,True,7.49e-09,0.81
+D_079_KKTExact_8v,Optimisation KKT Exacte,8,True,1.95e-10,0.19,True,8.21e-12,0.97
+D_080_KKTExact_8v,Optimisation KKT Exacte,8,True,3.14e-11,0.20,True,3.31e-11,1.02
+D_081_KKTExact_12v,Optimisation KKT Exacte,12,True,7.93e-10,0.23,True,1.73e-11,1.35
+D_082_KKTExact_14v,Optimisation KKT Exacte,14,True,2.52e-09,0.24,True,2.26e-11,1.53
+D_083_KKTExact_8v,Optimisation KKT Exacte,8,True,1.40e-10,0.20,True,1.20e-08,0.84
+D_084_KKTExact_8v,Optimisation KKT Exacte,8,True,6.30e-11,0.18,True,1.10e-11,1.05
+D_085_KKTExact_12v,Optimisation KKT Exacte,12,True,2.17e-09,0.22,True,3.95e-11,1.34
+D_086_KKTExact_14v,Optimisation KKT Exacte,14,True,2.46e-09,0.25,True,1.96e-11,1.58
+D_087_KKTExact_12v,Optimisation KKT Exacte,12,True,1.20e-09,0.22,True,3.83e-11,1.38
+D_088_KKTExact_14v,Optimisation KKT Exacte,14,True,1.30e-09,0.26,True,2.50e-11,1.52
+D_089_KKTExact_12v,Optimisation KKT Exacte,12,True,2.08e-09,0.22,True,9.92e-09,1.12
+D_090_KKTExact_12v,Optimisation KKT Exacte,12,True,3.16e-10,0.22,True,1.53e-11,1.37
+D_091_KKTExact_8v,Optimisation KKT Exacte,8,True,3.01e-10,0.18,True,2.03e-11,1.01
+D_092_KKTExact_8v,Optimisation KKT Exacte,8,True,4.65e-10,0.20,True,1.34e-11,0.99
+D_093_KKTExact_8v,Optimisation KKT Exacte,8,True,9.41e-11,0.18,True,1.16e-08,0.81
+D_094_KKTExact_12v,Optimisation KKT Exacte,12,True,6.06e-09,0.22,True,1.02e-08,1.15
+D_095_KKTExact_14v,Optimisation KKT Exacte,14,True,4.26e-10,0.25,True,1.58e-11,1.51
+D_096_KKTExact_12v,Optimisation KKT Exacte,12,True,2.79e-10,0.22,True,1.40e-11,1.35
+D_097_KKTExact_10v,Optimisation KKT Exacte,10,True,1.39e-11,0.20,True,3.43e-11,1.17
+D_098_KKTExact_8v,Optimisation KKT Exacte,8,True,5.95e-15,0.21,True,5.57e-12,1.00
+D_099_KKTExact_14v,Optimisation KKT Exacte,14,True,3.88e-09,0.25,True,1.15e-11,1.53

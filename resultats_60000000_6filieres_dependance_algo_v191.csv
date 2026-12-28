@@ -1,0 +1,7 @@
+rang_priorite,filiere_inedite,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+1,"Optiques Metasurfaces Sub-Longueur Onde [alea]",10000000,0,10000000,100.0000,0.296354,0.426434,11.527244,5.248e-12
+2,"Scatterometrie Inverse 3D Wafers 2nm (m=14)",10000000,0,10000000,100.0000,0.000786,0.001288,0.026080,1.000e-16
+3,"Puces IA Analogiques In-Memory ReRAM [alea]",10000000,0,10000000,100.0000,0.314170,0.566806,11.328154,8.771e-15
+4,"Detection Fuites Smart Water Pression [alea]",10000000,0,10000000,100.0000,0.038985,0.064041,10.493754,4.760e-12
+5,"Cryptanalyse Canaux Auxiliaires DPA Puces [alea]",10000000,0,10000000,100.0000,0.032561,0.053135,9.803814,1.502e-10
+6,"Spatial Audio Ray-Tracing Non-Lineaire (m=12)",10000000,0,10000000,100.0000,0.000798,0.001406,0.021834,1.000e-16

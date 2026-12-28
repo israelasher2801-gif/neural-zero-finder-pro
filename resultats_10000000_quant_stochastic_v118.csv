@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Black-Scholes Leland Couts Transac (64 n.),64,0,1000000,100.00,0.0203
+02. Option Barriere Gamma Extreme (96 noeuds),96,0,1000000,100.00,0.0678
+03. Volatilite Locale Dupire Implicite (128 n.),128,0,999861,99.99,0.1416
+04. Ajustement CVA Bilateral Bancaire (64 n.),64,0,1000000,100.00,0.0062
+05. XVA / FVA Collatéral Non-Lineaire (96 n.),96,0,1000000,100.00,0.0100
+06. Risque Contrepartie Extreme (128 noeuds),128,0,1000000,100.00,0.0131
+07. Controle Optimal Portefeuille HJB (64 n.),64,0,1000000,100.00,0.0774
+08. Aversion Risque CRRA Merton HJB (96 n.),96,0,1000000,100.00,0.1241
+09. Allocation Dynamique Haute Freq. (128 n.),128,0,1000000,100.00,0.1735
+10. Option Exotique Multi-Actifs (128 noeuds),128,0,999250,99.92,0.1527

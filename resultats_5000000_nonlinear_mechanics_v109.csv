@@ -1,0 +1,11 @@
+filiere,n_dof,std_ok,nzf_ok,pct_ok,median_ms
+01. Hyperelasticite Mooney-Rivlin (64 DDL),64,0,500000,100.00,0.0266
+02. Hyperelasticite Ogden Elastomere (96),96,0,500000,100.00,0.0451
+03. Plasticite Von Mises Ecrouissage (64),64,0,500000,100.00,0.0441
+04. Plasticite Quasi-Parfaite Seuil (96),96,0,499852,99.97,0.0965
+05. Flambage Post-Critique Euler (64 DDL),64,0,500000,100.00,0.0061
+06. Flambage Haute Compression (96 DDL),96,0,500000,100.00,0.0096
+07. Contact Signorini + Coulomb (64 DDL),64,0,500000,100.00,0.0386
+08. Contact Multi-Corps Haute Raideur (96),96,0,500000,100.00,0.0633
+09. Biomecanique Arterielle Fung (64 DDL),64,0,500000,100.00,0.0347
+10. Cables & Membranes Critiques (96 DDL),96,0,500000,100.00,0.0474

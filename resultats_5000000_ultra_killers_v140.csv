@@ -1,0 +1,11 @@
+filiere,n_vars,ref_globalise,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. SPICE Cryo 77K Ultra-Raide (96 n.),96,100/100,500000,100.00,0.00542,x403
+02. Tokamak MHD Grad-Shafranov (128 n.),128,100/100,500000,100.00,0.01020,x347
+03. Thermomecanique Radiative T^4 (128 v.),128,100/100,500000,100.00,0.01556,x3559
+"04. Reservoir Geothermique CO2 (M=30, 128 n.)",128,100/100,500000,100.00,0.01384,x3065
+05. Sismique Liquefaction Hardin-Drnevich(128),128,100/100,500000,100.00,0.02585,x1526
+06. Acoustique Focalisee HIFU Westervelt (128),128,100/100,500000,100.00,0.00475,x440
+07. Contact Signorini & Hyperelasticite (128),128,100/100,500000,100.00,0.03499,x3352
+08. Reacteur Nucleaire Effet Doppler (128 n.),128,100/100,500000,100.00,0.00696,x2156
+09. Finance Quant Controle Optimal HJB (128),128,100/100,500000,100.00,0.06053,x3507
+10. Transistor FinFET 3D Boltzmann (8x8x8=512),512,25/25,500000,100.00,0.04456,x774

@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Reservoir Geothermique M=30 (128 noeuds),128,0,3000000,100.00,0.0137
+02. Onde Sismique Liquefaction M9.0 (128 n.),128,0,3000000,100.00,0.1946
+03. Convection Magmatique Arrhenius T^4 (128),128,0,3000000,100.00,0.0365
+04. Detonation Chimique Stiff k2=1e11 (3 esp.),3,0,3000000,100.00,0.0002
+05. Reseau Metabolique Hill n=12 (160 especes),160,0,3000000,100.00,0.1128
+06. Reacteur Nucleaire Doppler a=8.0 (160 n.),160,0,3000000,100.00,0.0186
+07. Finance Quant Controle Optimal HJB (128 n.),128,0,3000000,100.00,0.1809
+08. Acoustique Westervelt HIFU Extreme (128 n.),128,0,3000000,100.00,0.0202
+09. Tokamak MHD Haute Pression Beta (128 n.),128,0,3000000,100.00,0.1117
+10. Contact Signorini + Biomeca Fung (128 DDL),128,0,3000000,100.00,0.0841

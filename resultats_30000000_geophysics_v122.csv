@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Reservoir Petrolier Buckley-Leverett (64 n),64,0,3000000,100.00,0.0065
+02. Stockage Geologique CO2 Supercritique (96),96,0,3000000,100.00,0.0104
+03. Geothermie Fracturee Haute Mobilite (128),128,0,3000000,100.00,0.0139
+04. Onde Sismique Hardin-Drnevich (64 noeuds),64,0,3000000,100.00,0.0576
+05. Liquefaction Sols Sismiques M8.5 (96 n.),96,0,3000000,100.00,0.1152
+06. Faille Tectonique & Cisaillement (128 n.),128,0,3000000,100.00,0.1880
+07. Convection Hydrothermale Arrhenius (64 n.),64,0,3000000,100.00,0.0138
+08. Chambre Magmatique Viscosite Exp (96 n.),96,0,3000000,100.00,0.0244
+09. Manteau Terrestre Radiatif T^4 (128 n.),128,0,3000000,100.00,0.0364
+10. Aquiferes Profonds Couplage Extreme (128),128,0,3000000,100.00,0.0146

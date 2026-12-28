@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: nzf-pro
+Version: 127.0.0
+Summary: Neural Zero Finder Pro — Sovereign High-Performance Nonlinear, CFD, 3D Sparse & Stiff DAE C++ Engine (0% SciPy)
+Requires-Python: >=3.9
+License-File: LICENSE
+Requires-Dist: numpy>=1.24.0
+Dynamic: license-file
+Dynamic: requires-python

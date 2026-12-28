@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. IIR Seeker vs Flares Pyrotechniques 1.05 px (150x),6,0/80,5000000,100.00,0.01211,x26
+02. Sonar ASW Littoral Multi-Statique 1.05 px (150x),6,0/80,5000000,100.00,0.01324,x20
+03. Radar Passif Bistatique Cible Stealth -40dBsm (150x),3,0/100,5000000,100.00,0.00248,x50
+04. Planeur Hypersonique HGV Rebond Skip-Glide det(J)=0,129,0/60,5000000,100.00,0.00572,x19055
+05. Navigation GPS-Denied MAGNAV/TERCOM Pli det(J)=0,97,0/60,5000000,100.00,0.00345,x128
+06. Essaim 128 Drones Saturation C^128 Allocation (1e65),256,0/40,4999999,100.00,0.01421,x16
+07. Laser HEL Iron Beam Thermal Blooming sinh(12u) u0=9,128,0/100,5000000,100.00,0.02235,x4586
+08. Brouilleur DRFM Coherent Faux Echos C (m=10 inconnu),2,0/100,5000000,100.00,0.00485,x16
+09. Interception Anti-HGV 60g DAE Indice 3 (det(M)=0),5,0/100,5000000,100.00,0.00027,x1281
+10. Magnetometre Quantique NV-Diamant 1.5K (Choc e^1547),129,0/80,5000000,100.00,0.00494,x10

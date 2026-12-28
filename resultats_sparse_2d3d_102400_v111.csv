@@ -1,0 +1,5 @@
+filiere,n_nodes,n_cases,std_ok,nzf_ok,median_ms
+01. Bratu Combustion 2D (64x64 = 4 096 n.),4096,200,0,200,3.022
+02. Poisson-Boltzmann TCAD 2D (100x100=10k n.),10000,100,0,100,8.572
+03. Ginzburg-Landau 2D (200x200 = 40 000 n.),40000,40,0,40,185.183
+04. Grille Geante 2D/3D (320x320 = 102 400 n.),102400,20,0,20,299.146

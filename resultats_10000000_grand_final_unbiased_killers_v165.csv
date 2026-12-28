@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+"01. EDS Milstein Heston Extreme (sigma=18, Meme X0=1e-10)",1,100/100,1000000,100.00,0.00015,x192
+"02. EDS Platen Cubique Crise (lam3=950, Meme X0=1e-10)",1,100/100,1000000,100.00,0.00009,x494
+03. Gross-Pitaevskii Cubique-Quintique C^64 (|z0|=1e65),128,0/40,1000000,100.00,0.00676,x18
+04. Gross-Pitaevskii Soliton BEC C^128 (|z0|=1e65),256,0/40,1000000,100.00,0.01367,x17
+"05. Complexe C (z-z*)^8*(z-z_sat) [m inconnu, meme z0]",2,0/100,1000000,100.00,0.00621,x12
+"06. Complexe C (z-z*)^10*(z-z_sat)[m inconnu, meme z0]",2,0/100,1000000,100.00,0.00408,x16
+07. Keller Point Retournement det(J)=0 (129 vars),129,0/60,1000000,100.00,0.02335,x13150
+"08. DAE Indice 3 Pendule det(M)=0 (dt=0.80s, 5v.)",5,0/100,1000000,100.00,0.00034,x1181
+09. DAE Indice 2 Chaine L-Diodes 1.5K (129 vars),129,0/80,1000000,100.00,0.00487,x10
+10. Plasma MHD Relativiste sinh(12u) Meme u0=9 (128n),128,0/100,1000000,100.00,0.02748,x3229

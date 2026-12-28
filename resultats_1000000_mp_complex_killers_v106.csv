@@ -1,0 +1,11 @@
+filiere,std_ok,nzf_ok,pct_ok,median_ms
+01. Double-Double 106-bit Ordre 8 (<1e-26),0,100000,100.00,0.0004
+02. Double-Double 106-bit Perturbe (<1e-25),0,100000,100.00,0.0004
+03. Gross-Pitaevskii BEC C^64 (128 vars),0,100000,100.00,0.1239
+04. Gross-Pitaevskii Fort C^128 (256 vars),0,100000,100.00,0.3019
+05. Cavite Optique Kerr C^64 (128 vars),0,100000,100.00,0.1358
+06. Guide Photonique Kerr C^128 (256 vars),0,100000,100.00,0.3138
+07. Amplificateur RF/5G C^64 (128 vars),0,100000,100.00,0.1405
+08. Metamateriaux 6G Couplés C^128 (256v),0,100000,100.00,0.3088
+09. Oscillateur Parametrique OPO C^80,0,100000,100.00,0.1837
+10. Ligne Supraconductrice C^100 (200v),0,100000,100.00,0.2357

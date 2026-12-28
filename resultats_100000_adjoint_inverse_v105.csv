@@ -1,0 +1,11 @@
+filiere,n_params,std_ok,nzf_ok,pct_ok,median_ms
+01. Tomographie Radiative T^4 (200 p.),200,0,10000,100.00,0.0987
+02. Tomographie Haute Densite (500 p.),500,0,10000,100.00,0.2701
+03. Dopage TCAD Inverse (200 params),200,0,10000,100.00,1.8848
+04. Dopage TCAD Profond (400 params),400,0,9970,99.70,4.2456
+05. Controle Optimal Burgers (250 params),250,0,9976,99.76,0.3075
+06. Controle Optimal Turbulent (400 params),400,0,9301,93.01,0.6420
+07. Calibrage Courbe Arbitrage-Free (100m),100,0,10000,100.00,0.4431
+08. Calibrage Surface Volatilite (300 m.),300,0,10000,100.00,1.4441
+09. Design Inverse Photonique Kerr (250 p.),250,0,10000,100.00,0.1300
+10. Identification Catalyse Chimique (300p),300,0,10000,100.00,1.3776

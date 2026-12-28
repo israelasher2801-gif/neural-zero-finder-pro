@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Explosion Thermique Bratu 2D (24x24 = 576 n.),576,0,1000000,100.00,0.7064
+02. Transistor FinFET 3D Boltzmann (8x8x8 = 512),512,0,1000000,100.00,0.3841
+03. Condensat Bose-Einstein 3D Sinh (8x8x8 = 512),512,0,1000000,100.00,0.4049
+04. Dynamique Moleculaire IRK-4 FPUT (32 DDL),32,0,1000000,100.00,1.0107
+05. Astrodynamique 3-Corps Terre-Lune CR3BP,2,0,1000000,100.00,0.2118
+06. Equilibre Economique Nash-Cournot MCP (32),32,0,999997,100.00,0.0083
+07. Fluide Non-Newtonien Ostwald-de Waele (128 n.),128,0,999992,100.00,0.4391
+08. Materiau Granulaire 3D Contact Hertz (128 n.),128,0,1000000,100.00,0.2031
+09. Finance Option Leland Transaction (128 n.),128,0,999999,100.00,0.1754
+10. Stockage Geologique CO2 Buckley-Leverett (128),128,0,1000000,100.00,0.0152

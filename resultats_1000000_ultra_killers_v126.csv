@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Detonation Chimique Stiff k2=1e11 (3 esp.),3,0,100000,100.00,0.0003
+02. Reseau Metabolique Hill n=12 (128 especes),128,0,100000,100.00,0.0786
+03. Reacteur Nucleaire Doppler a=8.0 (128 n.),128,0,100000,100.00,0.0126
+04. Onde Sismique Liquefaction M9.0 (128 n.),128,0,100000,100.00,0.1734
+05. Reservoir Geothermique M=30 (128 noeuds),128,0,100000,100.00,0.0127
+06. SPICE Cryogenique 77K 1/Vt=150.7 (96 n.),96,0,100000,100.00,0.0316
+07. Tokamak MHD Haute Pression Beta (128 n.),128,0,100000,100.00,0.0970
+08. Contact Signorini + Biomeca Fung (128 DDL),128,0,100000,100.00,0.0733
+09. Thermomecanique Radiative T^4 (128 vars),128,0,100000,100.00,0.0143
+10. Finance Quant Controle Optimal HJB (128 n.),128,0,100000,100.00,0.1599

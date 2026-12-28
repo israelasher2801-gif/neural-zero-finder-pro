@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Guide Optique Cubique-Quintique C^64 (128 eq.),128,50/50,250000,100.00,0.01641,x2810
+02. Condensat BEC Focalisant Fort C^64 (128 eq.),128,50/50,250000,100.00,0.00723,x1160
+03. Soliton Optique Haute Puissance C^96 (192 eq.),192,50/50,250000,100.00,0.01120,x1023
+04. Reseau Quantique Couplé C^128 (256 eq.),256,50/50,250000,100.00,0.06304,x4012

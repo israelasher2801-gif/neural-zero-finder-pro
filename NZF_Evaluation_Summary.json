@@ -1,0 +1,32 @@
+{
+  "engine": "NZF PRO v201.0 (C++ -O3 | 0% SciPy | <250 MB RAM)",
+  "total_workloads": 3,
+  "nzf_pro_success_rate_pct": 100.0,
+  "standard_solver_success_rate_pct": 66.67,
+  "details": [
+    {
+      "workload": "Kinematic Singularity det(J)=0",
+      "nzf_pro_pass": true,
+      "nzf_pro_residual": 4.702901424400027e-11,
+      "nzf_pro_ms": 1.5256,
+      "standard_newton_pass": true,
+      "standard_newton_ms": 1.1584
+    },
+    {
+      "workload": "Cryo-CMOS Stiff Junction [-50,+50]",
+      "nzf_pro_pass": true,
+      "nzf_pro_residual": 8.416202771591857e-11,
+      "nzf_pro_ms": 8.5841,
+      "standard_newton_pass": false,
+      "standard_newton_ms": 0.0452
+    },
+    {
+      "workload": "High-Multiplicity Root (m=10)",
+      "nzf_pro_pass": true,
+      "nzf_pro_residual": 2.988629139899429e-82,
+      "nzf_pro_ms": 0.1237,
+      "standard_newton_pass": true,
+      "standard_newton_ms": 0.3566
+    }
+  ]
+}

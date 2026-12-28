@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+"01. Tuyere Laval Compressible (128 n, Re=1e4)",128,0,199911,99.96,0.0500
+02. Convection-Diffusion Pe=500 (160 noeuds),160,0,194701,97.35,0.0702
+03. Fluide Non-Newtonien Ostwald n=0.35 (128),128,0,199714,99.86,0.0856
+04. Fluide Dilatant Rheoepaississant n=2.4,160,0,199975,99.99,0.5708
+05. Aube Turbine Thermomecanique (128 vars),128,0,200000,100.00,0.0132
+06. Bouclier Spatial Radiatif T^4 (160 vars),160,0,200000,100.00,0.0207
+07. Couche Limite Falkner-Skan (128 noeuds),128,0,197661,98.83,0.0555
+08. Ecoulement Magneto-Fluide Hartmann (160),160,0,199990,100.00,0.0647
+09. Navier-Stokes 2D Vorticite (16x16 = 256n),256,0,200000,100.00,0.2778
+10. Thermomecanique 2D Reacteur (16x16=256n),256,0,200000,100.00,0.2719

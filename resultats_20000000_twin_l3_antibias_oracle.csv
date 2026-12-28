@@ -1,0 +1,11 @@
+Regime,Cycles_Total,Std_Newton_Pct,NZF_Twin_Pass,NZF_Twin_Pct,Max_Oracle_Err,Debit_Cycles_par_s
+"01. Jumeau Interception Hit-to-Kill 60g DACS",2000000,0.00,2000000,100.0000,1.055e-15,104016.9
+"02. Autonomie Drone Swarm GPS-Denied sinh(45x)",2000000,0.00,2000000,100.0000,9.375e-10,102650.0
+"03. Controle Tokamak ITER Temps Reel ELM",2000000,0.00,2000000,100.0000,1.055e-15,96770.0
+"04. Jumeau Thermique Batterie <5min exp(40x)",2000000,0.00,2000000,100.0000,3.091e-10,86235.8
+"05. Stabilisation Planeur Hypersonique Mach 18",2000000,0.00,2000000,100.0000,1.055e-15,76123.3
+"06. Controle Cryo-CMOS 4.2K Qubits exp(45x)",2000000,0.00,2000000,100.0000,4.379e-10,73388.9
+"07. Jumeau Reseau Smart-Grid Anti-Blackout",2000000,0.00,2000000,100.0000,1.055e-15,71887.4
+"08. Robotique Chirurgicale 1000Hz Singularite",2000000,0.00,2000000,100.0000,2.291e-10,81821.2
+"09. Pilotage Laser Tactique Thermal Blooming",2000000,0.00,2000000,100.0000,1.055e-15,82439.8
+"10. Jumeau Reacteur Nucleaire Doppler sinh(35x)",2000000,0.00,2000000,100.0000,1.493e-10,86625.8

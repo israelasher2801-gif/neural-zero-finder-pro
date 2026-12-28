@@ -1,0 +1,11 @@
+Regime,Cas_Total,Std_Newton_Pct,NZF_PDE_Pass,NZF_PDE_Pct,Max_Oracle_Err,Max_Rel_Phys_Res,Debit_PDE_par_s
+"01. Bratu 2D Explosion Thermique exp(25u)",75000,0.00,75000,100.0000,1.110e-15,3.051e-14,4245.3
+"02. Plasma Sheath 2D Couplage sinh(45u)",75000,0.00,75000,100.0000,1.577e-13,4.267e-14,3309.2
+"03. Burgers 2D Choc Entropique Re=10^5",75000,0.00,75000,100.0000,1.027e-15,3.005e-14,3527.9
+"04. Allen-Cahn 2D Transition Phase Raide eps=1e-3",75000,100.00,75000,100.0000,2.109e-15,8.250e-14,7597.3
+"05. FinFET 3D/2D Poisson-Boltzmann Cryo exp(40u)",75000,0.00,75000,100.0000,1.055e-15,4.181e-14,3437.6
+"06. Navier-Stokes 2D Cavite Non-Lineaire High-Pe",75000,0.00,75000,100.0000,1.527e-15,2.960e-14,3903.0
+"07. Ginzburg-Landau 2D Vortex Supraconducteur",75000,0.00,75000,100.0000,1.110e-15,3.812e-14,2874.6
+"08. Reaction-Diffusion Gray-Scott exp(35u) Raide",75000,0.00,75000,100.0000,9.992e-16,8.100e-14,3425.5
+"09. Radiatif T^4 + sinh(30u) Bouclier Hypersonique",75000,0.00,75000,100.0000,9.992e-16,4.028e-14,2606.7
+"10. Buckley-Leverett 2D Diphasique Saturant",75000,100.00,75000,100.0000,2.942e-15,6.785e-14,6022.5

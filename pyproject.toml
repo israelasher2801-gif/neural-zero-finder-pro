@@ -3,12 +3,12 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "neural-zero-finder-pro"
-version = "25.0.0"
-description = "Sovereign 100% Pure-NumPy Nonlinear & Stiff PDE Solver (0% SciPy dependency)"
-readme = "README.md"
-requires-python = ">=3.9"
-dependencies = ["numpy>=1.21.0"]
+name = "nzf-pro"
+version = "145.0.0"
+description = "Neural Zero Finder Pro — Sovereign High-Performance Nonlinear, CFD, 3D Sparse & Stiff DAE C++ Engine (0% SciPy)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24.0"]
 
 [tool.setuptools.packages.find]
-include = ["nzf*"]
+include = ["nzf", "nzf_pro"]
+exclude = ["nzf_private*", "tests_private*"]

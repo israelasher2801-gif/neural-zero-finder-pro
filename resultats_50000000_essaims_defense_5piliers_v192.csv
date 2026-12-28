@@ -1,0 +1,6 @@
+pilier_tactique,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+"Allocation Feu & Equilibre Nash MCP RF-Denied",10000000,0,10000000,100.0000,0.013615,0.024169,1.034599,2.123e-13
+"Evitement Cooperatif & Croisement det(J)=0 [alea]",10000000,0,10000000,100.0000,0.037605,0.057586,10.397580,1.730e-10
+"Salvo Impact Simultane 50g DAE-3 [alea]",10000000,0,10000000,100.0000,0.318983,0.568032,11.564791,8.771e-15
+"Navigation Inertielle Sans GPS Stochastique [alea]",10000000,0,10000000,100.0000,0.032932,0.048570,0.857130,9.721e-12
+"Rejet Leurres & Faux Echos DRFM Essaims (m=14)",10000000,0,10000000,100.0000,0.000730,0.001290,0.020186,1.000e-16

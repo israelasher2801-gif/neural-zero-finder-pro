@@ -1,0 +1,57 @@
+=== MESSAGE DE RELANCE APRES ACCEPTATION (TCAD / SIMULATION) ===
+Hi [First Name],
+
+Thanks for connecting!
+
+I noticed your work on TCAD device simulation and wanted to share a quick benchmark we just published for semiconductor drift-diffusion solvers.
+
+With our sovereign NumPy engine (NZF PRO v24.8, 0% SciPy dependency), we solved a 2D MOSFET N+/P/N+ Scharfetter-Gummel sweep (V_DS = 0.5V to 3.0V, including weak inversion at 0.5V down to 1.5e-14 residual) with 6/6 pure cold-start direct shooting (0 continuation) — alongside a cryptographically audited 4,000-system nonlinear benchmark suite (94.15% vs 83.85% for SciPy).
+
+You can inspect the reproducible benchmark scripts directly on our GitHub repository:
+https://github.com
+
+I've also attached our technical brief. Would you be open to testing NZF PRO on one of your stiffest internal TCAD convergence cases?
+
+Best regards,
+Israel Asher
+
+=== POST LINKEDIN v24.8 (A PROGRAMMER POUR DEMAIN MATIN) ===
+Can a sovereign, 100% pure-NumPy solver outperform standard scientific stacks on stiff TCAD and non-convex PDEs — with zero continuation?
+
+We just released NZF PRO v24.8 alongside a 4,000-system anti-bias benchmark audit (SHA-256 verified, identical cold-start x0 against scipy.optimize.root combining hybr + lm + trf):
+
+4,000 Reference Systems (MINPACK, NIST, HOMPACK, IEEE TCAD, MATPOWER, SPICE2, CHEMKIN, FEniCS, MCPLIB):
+• SciPy (3 solvers combined): 3,354 / 4,000 (83.85%)
+• NZF PRO v24.8 (Sovereign Core): 3,766 / 4,000 (94.15%) (+412 additional solved systems, median runtime 0.5–3.4 ms)
+• Multi-seed stability: sigma = 0.00% standard deviation
+
+Two Industrial Highlights (demos_public/):
+1. Semiconductors TCAD (demo_14_tcad_mosfet_2d_roi.py): 6/6 pure direct shooting convergence across V_DS = 0.5V to 3.0V (including subthreshold weak inversion at 0.5V with 1.5e-14 residual, zero bias stepping).
+2. Smart Grids AC OPF (demo_smartgrids_ac_opf_v24_fast.py): 6/6 direct convergence up to 570% load factor in 1.21–2.30 ms via vectorized block-analytic Jacobian (10x faster than v23.0).
+
+All benchmark scripts and public demos are open for reproduction on GitHub:
+https://github.com
+
+#Semiconductors #TCAD #ScientificComputing #NumericalMethods #Optimization #SmartGrids #DeepTech #Python
+
+=== POST LINKEDIN LUNDI 21 DECEMBRE 2026 (SCALABILITE 234 -> 598 VARIABLES) ===
+Scaling a sovereign, 100% pure-NumPy nonlinear solver from 234 to 598 coupled equations — zero SciPy dependency, zero continuation.
+
+Following our 4,000-system benchmark audit (94.15% vs 83.85% for SciPy), we stress-tested NZF PRO v24.8 on large-scale coupled industrial grids under identical cold-start conditions (same F(x)=0, same x0) against scipy.optimize.root:
+
+1. TSO Transmission Grid IEEE 300-Bus (598 coupled nonlinear equations):
+• SciPy (hybr): 178.0–214.5 ms
+• NZF PRO v24.8: 52.4–57.8 ms up to 165% load factor (3.7x faster, residual down to 3.1e-13)
+
+2. Distribution Grid IEEE 118-Bus (234 coupled equations):
+• SciPy (hybr): 17.2–22.7 ms
+• NZF PRO v24.8: 7.57–12.79 ms up to 320% load factor (up to 2.7x faster)
+
+3. 2D MOSFET TCAD Grid (28x5 = 280 coupled Poisson + Scharfetter-Gummel variables):
+• SciPy (hybr): 0 / 3 converged (stalls across V_DS = 0.5V to 2.5V)
+• NZF PRO v24.8: Pure direct shooting convergence at V_DS = 1.5V (4.2e-10) and 2.5V (1.1e-06) with zero bias stepping
+
+Reproducible code is available in demos_public/demo_15_industrial_scale_200plus_v24.py on GitHub:
+https://github.com
+
+#TCAD #Semiconductors #SmartGrids #PowerSystems #ScientificComputing #NumericalMethods #Optimization #Python

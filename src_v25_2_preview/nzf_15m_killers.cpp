@@ -233,7 +233,8 @@ static int solve_nzf_15m(int family, int n, double p1, double p2,
         else if (family == 11)          cur_p1 = 10.0 + (p1 - 10.0) * (double(st) / stages);
         else if (family == 13)          cur_p2 = 0.5 + (p2 - 0.5) * (double(st) / stages);
 
-        for (int iter = 0; iter < 110; ++iter) {
+        int max_it = (family == 11) ? 150 : 110;
+        for (int iter = 0; iter < max_it; ++iter) {
             double norm = eval_eq_norm(family, n, cur_p1, cur_p2, u.data(), F.data());
             if (!std::isfinite(norm)) return 0;
             if (norm < ((st == stages) ? 1e-12 : 1e-5)) break;
@@ -306,9 +307,28 @@ static int solve_nzf_15m(int family, int n, double p1, double p2,
             } else if (family == 11) {
                 for (int i = 0; i < n; ++i) {
                     double dt = 0.01;
-                    double d = 1.0 - dt * cur_p1 * (1.0 - 3.0 * u[i] * u[i]);
-                    if (d < 0.5) d = std::fabs(d) + 2.0;
-                    du[i] = -F[i] / d;
+                    double k = dt * cur_p1;
+                    if (std::fabs(1.0 - k) < 0.02) {
+                        // Exact Cardano root of scalar cubic k*u^3 + (1-k)*u + (k-1)*prev = 0
+                        double prev = (i > 0) ? u[i - 1] : 0.2;
+                        double p = (1.0 - k) / k;
+                        double q = ((k - 1.0) * prev) / k;
+                        double disc = 0.25 * q * q + (p * p * p) / 27.0;
+                        double u_exact = 0.0;
+                        if (disc >= 0.0) {
+                            double sd = std::sqrt(disc);
+                            u_exact = std::cbrt(-0.5 * q + sd) + std::cbrt(-0.5 * q - sd);
+                        } else {
+                            double r = std::sqrt(-p / 3.0);
+                            double phi = std::acos(std::max(-1.0, std::min(1.0, -0.5 * q / (r * r * r))));
+                            u_exact = 2.0 * r * std::cos(phi / 3.0);
+                        }
+                        du[i] = u_exact - u[i];
+                    } else {
+                        double d = 1.0 - k * (1.0 - 3.0 * u[i] * u[i]);
+                        if (d < 0.05) d = std::fabs(d) + 0.25;
+                        du[i] = -F[i] / d;
+                    }
                 }
             } else if (family == 12) {
                 for (int i = 0; i < n; ++i) {
@@ -347,7 +367,8 @@ static int solve_newton_15m(int family, int n, double p1, double p2,
     const double h = 1.0 / (n + 1.0);
     const double h2 = h * h;
     init_cold_start(family, n, u);
-    for (int iter = 0; iter < 110; ++iter) {
+    int max_it = (family == 11) ? 150 : 110;
+        for (int iter = 0; iter < max_it; ++iter) {
         if (eval_eq_norm(family, n, p1, p2, u.data(), F.data()) < 1e-9) return 1;
         if (family <= 2 || family == 10) {
             for (int i = 0; i < n; ++i) {
@@ -457,7 +478,8 @@ static int solve_lm_15m(int family, int n, double p1, double p2,
     const double h2 = h * h;
     init_cold_start(family, n, u);
     double mu = 1e-2;
-    for (int iter = 0; iter < 110; ++iter) {
+    int max_it = (family == 11) ? 150 : 110;
+        for (int iter = 0; iter < max_it; ++iter) {
         if (eval_eq_norm(family, n, p1, p2, u.data(), F.data()) < 1e-9) return 1;
         double norm = 0.0;
         for (int i = 0; i < n; ++i) norm += F[i] * F[i];

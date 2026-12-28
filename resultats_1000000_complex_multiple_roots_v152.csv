@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Racine Multiple Complexe C : Ordre m=6 (106-bit),2,0/100,250000,100.00,0.00018,x454
+02. Racine Multiple Complexe C : Ordre m=8 (106-bit),2,0/100,250000,100.00,0.00014,x524
+03. Racine Multiple Complexe C : Ordre m=10 (106-bit),2,0/100,250000,100.00,0.00014,x496
+04. Racine Multiple Complexe C : Ordre m=12 (106-bit),2,0/100,250000,100.00,0.00014,x394

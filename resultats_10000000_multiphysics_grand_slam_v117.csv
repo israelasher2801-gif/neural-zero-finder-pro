@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. SPICE Circuits Diodes 300K (64 noeuds),64,0,1000000,100.00,0.0465
+02. SPICE Cryogenique 77K (64 noeuds),64,0,1000000,100.00,0.1513
+03. Multi-Precision 32-Decimales DD-106 (m=6),1,0,999996,100.00,0.0008
+04. Surfaces Implicites 3D CAD (Tore x Ellips),3,0,999907,99.99,0.0007
+05. Hyperelasticite Mooney-Rivlin (64 DDL),64,0,1000000,100.00,0.0266
+06. Contact Signorini + Fung Biomeca (64 DDL),64,0,1000000,100.00,0.0377
+07. Ferromagnetisme Sature B-H (64 noeuds),64,0,1000000,100.00,0.0252
+08. Tokamak MHD Grad-Shafranov (64 noeuds),64,0,1000000,100.00,0.0389
+09. Thermomecanique Radiative T^4 (128 vars),128,0,1000000,100.00,0.0134
+10. Acoustique Westervelt & Chocs (96 noeuds),96,0,1000000,100.00,0.0127

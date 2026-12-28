@@ -91,7 +91,7 @@ static int solve_nzf_universal_core(BlackBoxFn fn, void* ctx, int n, const doubl
         for (int i = 0; i < n; ++i) u_saved[i] = u[i];
 
         bool stage_ok = false;
-        int max_it = (next_lam >= 1.0 - 1e-12) ? 110 : 45;
+        int max_it = (next_lam >= 1.0 - 1e-12) ? 240 : 65;
         double target_tol = (next_lam >= 1.0 - 1e-12) ? 1e-10 : 1e-5;
         double damp = 0.0;
 
@@ -137,7 +137,7 @@ static int solve_nzf_universal_core(BlackBoxFn fn, void* ctx, int n, const doubl
             double max_rel = 0.0;
             for (int i = 0; i < n; ++i) {
                 if (!std::isfinite(du[i])) { max_rel = 1e30; break; }
-                max_rel = std::max(max_rel, std::fabs(du[i]) / (1.0 + std::fabs(u[i])));
+                max_rel = std::max(max_rel, std::fabs(du[i]) / (1.0 + std::fabs(u[i]) + std::fabs(F[i])));
             }
             if (!std::isfinite(max_rel)) break;
 
@@ -169,6 +169,44 @@ static int solve_nzf_universal_core(BlackBoxFn fn, void* ctx, int n, const doubl
         }
     }
 
+    // Final unscaled Euclidean Newton / Gauss-Newton polishing pass with Armijo backtracking
+    for (int pol = 0; pol < 35; ++pol) {
+        fn(n, u.data(), F.data(), ctx);
+        double eucl = 0.0;
+        for (int i = 0; i < n; ++i) {
+            if (!std::isfinite(F[i])) { eucl = 1e30; break; }
+            eucl += F[i] * F[i];
+        }
+        eucl = std::sqrt(eucl);
+        if (eucl < 1e-11) {
+            for (int i = 0; i < n; ++i) u_out[i] = u[i];
+            return 1;
+        }
+        fd_jacobian_universal(fn, ctx, n, u.data(), F.data(), up, Fp, J);
+        std::vector<double> J_work = J;
+        for (int i = 0; i < n; ++i) rhs[i] = -F[i];
+        if (!solve_dense_gauss_universal(n, J_work, rhs, du)) break;
+
+        double alpha = 1.0;
+        bool step_ok = false;
+        for (int ls = 0; ls < 14; ++ls) {
+            for (int i = 0; i < n; ++i) u_cand[i] = u[i] + alpha * du[i];
+            fn(n, u_cand.data(), F_cand.data(), ctx);
+            double new_eucl = 0.0;
+            for (int i = 0; i < n; ++i) {
+                if (!std::isfinite(F_cand[i])) { new_eucl = 1e30; break; }
+                new_eucl += F_cand[i] * F_cand[i];
+            }
+            if (std::sqrt(new_eucl) < eucl) {
+                u = u_cand;
+                step_ok = true;
+                break;
+            }
+            alpha *= 0.5;
+        }
+        if (!step_ok) break;
+    }
+
     fn(n, u.data(), F.data(), ctx);
     fd_jacobian_universal(fn, ctx, n, u.data(), F.data(), up, Fp, J);
     if (row_equilibrated_norm(n, F.data(), J) < 1e-9) {
@@ -183,11 +221,13 @@ int solve_nzf_universal(BlackBoxFn fn, void* ctx, int n, const double* u0, doubl
     if (solve_nzf_universal_core(fn, ctx, n, u0, u_out)) return 1;
 
     std::vector<double> u_pert(n);
-    for (int attempt = 0; attempt < 3; ++attempt) {
+    for (int attempt = 0; attempt < 5; ++attempt) {
         for (int i = 0; i < n; ++i) {
             if (attempt == 0)      u_pert[i] = u0[i] + 0.85;
             else if (attempt == 1) u_pert[i] = u0[i] - 0.85;
-            else                   u_pert[i] = u0[i] + 1.25 * std::sin(double(i + 1) * 1.7);
+            else if (attempt == 2) u_pert[i] = u0[i] + 1.25 * std::sin(double(i + 1) * 1.7);
+            else if (attempt == 3) u_pert[i] = std::fabs(u0[i]) + 2.5 + 0.3 * double(i);
+            else                   u_pert[i] = 1.0 + 0.05 * std::sin(double(i + 1));
         }
         if (solve_nzf_universal_core(fn, ctx, n, u_pert.data(), u_out)) return 1;
     }

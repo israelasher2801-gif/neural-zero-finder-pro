@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. IRST Cible Furtive 4-Pixels Clutter Solaire 80x,3,0/100,2000000,100.00,0.00238,x59
+02. Veille Spatiale Satellites 1.5-Pixel Clutter 150x,3,0/100,2000000,100.00,0.00243,x40
+03. Anti-Missile Interception 50g DAE Indice 3 (det(M)=0),5,0/100,2000000,100.00,0.00025,x1292
+04. Balistique Endo-Atmospherique Contrainte (det(M)=0),5,0/100,2000000,100.00,0.00025,x1460
+05. Radar Phased-Array AESA C^64 Sous Brouillage (1e65),128,0/40,2000000,100.00,0.00654,x19
+06. Guerre Electronique SIGINT C^128 Multi-Cibles (1e65),256,0/40,1999999,100.00,0.01382,x17
+07. Super-Resolution DOA Cibles Colocalisees C (m=8),2,0/100,2000000,100.00,0.00625,x12
+08. Discrimination Leurre / Ogive Furtive C (m=10),2,0/100,2000000,100.00,0.00418,x14
+09. Rentree Hypersonique Mach 18 Point Limite det(J)=0,129,0/60,2000000,100.00,0.00853,x15912
+10. Capteur IR / Cryo 1.5K Missile Seeker (Choc e^1547),129,0/80,2000000,100.00,0.00486,x11

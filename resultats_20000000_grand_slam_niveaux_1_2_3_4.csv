@@ -1,0 +1,5 @@
+Niveau,Tests_Total,Pass,Pct,Pire_Erreur_Oracle,Debit_par_s
+"Niveau 1 — Noyau Racine Zero-Heap (5M)",5000000,5000000,100.0000,9.9920e-16,683211.2394
+"Niveau 2 — EDP 2D & UQ Pire-Cas (5M)",5000000,5000000,100.0000,1.3096e-11,3816.0863
+"Niveau 3 — NZF-TWIN Temps Reel (5M)",5000000,5000000,100.0000,6.7523e-11,82364.9925
+"Niveau 4 — NZF-FORGE Inverse (5M)",5000000,5000000,100.0000,7.7383e-14,60129.0074

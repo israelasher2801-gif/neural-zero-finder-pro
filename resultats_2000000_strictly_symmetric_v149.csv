@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+"01. Singularite Ordre m=7 (Meme x0, 32-Decimales)",1,0/100,200000,100.00,0.00043,x758
+"02. Singularite Ordre m=9 (Meme x0, 32-Decimales)",1,0/100,200000,100.00,0.00035,x865
+"03. Singularite Ordre m=11 (Meme x0, 32-Decimales)",1,0/100,200000,100.00,0.00032,x754
+"04. Singularite Ordre m=13 (Meme x0, 32-Decimales)",1,0/100,200000,100.00,0.00031,x671
+"05. Singularite Extreme m=15 (Meme x0, 32-Decimales)",1,0/100,200000,100.00,0.00028,x525
+"06. Tokamak MHD sinh(10u) Meme u0=8.0 (sinh(80), 128n)",128,0/100,200000,100.00,0.02433,x833
+07. Plasma Relativiste sinh(12u) Meme u0=9.0 (128 n.),128,0/100,200000,100.00,0.08956,x1613
+"08. SPICE Cryo 77K Raide (Meme V0=0.32V, 128 n.)",128,95/100,200000,100.00,0.01162,x740
+"09. Bratu 2D 32x32=1024n (Meme u0=0.0, lambda=6.5)",1024,20/20,200000,100.00,0.12002,x1317
+10. Condensat BEC 3D 10x10x10=1000n (Meme u0=0.0),1000,20/20,200000,100.00,0.14427,x3079

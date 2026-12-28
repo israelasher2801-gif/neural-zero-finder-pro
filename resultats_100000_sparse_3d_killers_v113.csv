@@ -1,0 +1,11 @@
+filiere,n_nodes_3d,std_ok,nzf_ok,pct_ok,median_ms
+01. Combustion 3D Bratu (8x8x8 = 512 n.),512,0,10000,100.00,0.3026
+02. Reacteur Exothermique 3D (10x10x10 = 1k),1000,0,10000,100.00,0.8862
+03. Semiconducteur 3D TCAD (8x8x8 = 512 n.),512,0,10000,100.00,0.3828
+04. FinFET 3D Dopage Extreme (10x10x10 = 1k),1000,0,10000,100.00,0.8897
+05. Supraconducteur 3D GL (8x8x8 = 512 n.),512,0,10000,100.00,0.2211
+06. Vortex Quantique 3D (10x10x10 = 1 000 n.),1000,0,10000,100.00,0.4813
+07. Catalyse Chimique 3D (12x12x12 = 1 728 n.),1728,0,10000,100.00,0.9483
+08. Chambre Combustion 3D (12x12x12 = 1 728 n),1728,0,10000,100.00,1.6790
+09. Jonction PN 3D Cryo (12x12x12 = 1 728 n.),1728,0,10000,100.00,1.7895
+10. Condensat 3D BEC Statique (14x14x14=2744),2744,0,10000,100.00,1.6649

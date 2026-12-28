@@ -1,0 +1,11 @@
+Regime,Tests_Total,Std_Newton_Pct,NZF_Brain_Pass,NZF_Brain_Pct,Conf_MLP_Pct,Max_Oracle_Err,Debit_par_s
+"01. Mixte Cryo-CMOS Explosif exp(52x) [-80,+80]",1000000,0.25,1000000,100.0000,99.88,9.992e-16,334632.2
+"02. Mixte Plasma Sheath Raide sinh(52x) [-80,+80]",1000000,0.00,1000000,100.0000,99.88,1.110e-15,337620.1
+"03. Mixte Singularite Jacobienne det(J)=0 Ordre 3",1000000,0.00,1000000,100.0000,99.95,1.010e-12,582483.6
+"04. Mixte Multiplicite Haute Racine Triple m=3",1000000,0.00,1000000,100.0000,99.95,1.073e-06,576730.2
+"05. Mixte Anisotropie Extreme 10^10 Echelles",1000000,100.00,1000000,100.0000,68.96,9.992e-16,544408.6
+"06. Mixte Haute Dimension Couplee Dim-4 sinh(48x)",1000000,0.00,1000000,100.0000,62.19,1.027e-15,137845.9
+"07. Mixte High-NA EUV exp(50x) + sinh(45x)",1000000,0.00,1000000,100.0000,99.88,9.992e-16,322121.8
+"08. Mixte Li-Ion Runaway Arrhenius exp(50x)",1000000,0.25,1000000,100.0000,99.88,1.110e-15,321634.7
+"09. Mixte Choc Hypersonique Mach 18 sinh(48x)",1000000,0.25,1000000,100.0000,99.88,9.992e-16,325613.8
+"10. Mixte Bifurcation Critique Smart-Grid",1000000,0.00,1000000,100.0000,99.88,1.110e-15,321060.9

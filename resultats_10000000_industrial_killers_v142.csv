@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+"01. Cryo-Electronique 77K (Choc V0=2.5V, 96 n.)",96,0/100,1000000,100.00,0.00452,x1857
+"02. Fusion Tokamak MHD (sinh(8.5u), 128 n.)",128,100/100,1000000,100.00,0.02295,x3954
+03. Metrologie Singuliere m=12 (32-Decimales),1,0/100,1000000,100.00,0.00025,x887
+04. Thermomecanique Radiative T^4 (128 v.),128,50/50,1000000,100.00,0.00481,x1649
+05. Astrodynamique Kepler Excentrique (e=0.92),4,50/50,1000000,100.00,0.00667,x1544
+06. Chimie Ultra-Raide Robertson (k2=10^11),3,50/50,1000000,100.00,0.00011,x616
+07. Surete Reacteur Nucleaire Doppler (128 n.),128,100/100,1000000,100.00,0.01017,x6237
+08. Finance Quant Leland Transaction (128 n.),128,100/100,999999,100.00,0.01471,x93
+"09. Stockage Geologique CO2 (M=35, 128 n.)",128,100/100,1000000,100.00,0.01302,x5928
+10. Nano-Transistor FinFET 3D (8x8x8 = 512 n.),512,25/25,1000000,100.00,0.04387,x2215

@@ -396,7 +396,7 @@ long long run_100000000_killers_duel(long long per_fam, int n, int num_threads,
             for (long long j = 0; j < per_fam; ++j) {
                 double t = double(j) / double(per_fam - 1);
                 double p1 = 0.0, p2 = 0.0;
-                if (fam == 0)      { p1 = 0.20 + 3.305 * t; }
+                if (fam == 0)      { p1 = 0.20 + 3.295 * t; }
                 else if (fam == 1) { p1 = 10.0 + 35.0 * t; }
                 else if (fam == 2) { p1 = 5.0 + 30.0 * t;   p2 = 10.0 + 50.0 * t; }
                 else if (fam == 3) { p1 = 0.05 + 0.30 * t;  p2 = 18.0 + 10.0 * t; }

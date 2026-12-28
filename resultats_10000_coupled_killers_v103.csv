@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Bratu 2D Combustion (1 600 vars),1600,0,1000,100.00,7.14
+02. TCAD 2D Drift-Diffusion (2 500 vars),2500,0,1000,100.00,4.48
+03. Navier-Stokes Couple (1 568 vars),1568,0,1000,100.00,126.10
+04. Smart Grid AC PowerFlow (4 000 vars),4000,0,994,99.40,5.98
+05. Reacteur Chimique Raide (1 600 vars),1600,0,1000,100.00,7.77
+06. Plasmas & Radiatif T^4 (2 500 vars),2500,0,1000,100.00,4.74
+07. Hydrologie Richards 2D (1 600 vars),1600,0,1000,100.00,7.87
+08. Batteries Li-Ion -20C 2D (2 500 vars),2500,0,1000,100.00,4.78
+09. Fluides Convectifs Re=1500 (1 568 v),1568,0,1000,100.00,130.05
+10. Reseau Transport TSO Haute Charge (4k),4000,0,990,99.00,6.12

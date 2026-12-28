@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Cinetique Chimique Extreme k2=1e10 (3 esp.),3,0,2000000,100.00,0.0002
+02. Detonation Thermonucleaire k2=1e11 (3 esp),3,0,2000000,100.00,0.0002
+03. Reseau Allosterique Hill n=10 (128 esp.),128,0,2000000,100.00,0.0880
+04. Voie Hyper-Cooperative Hill n=12 (160 esp),160,0,2000000,100.00,0.1124
+05. Reacteur Supercritique Doppler a=6 (128 n),128,0,2000000,100.00,0.0147
+06. Coeur Fusion/Fission Haute Densite (160 n),160,0,2000000,100.00,0.0185
+07. SPICE Cryo 77K Sub-Kelvin 1/Vt=150.7 (96n),96,0,2000000,100.00,0.0362
+08. Tokamak MHD Haute Pression Beta (128 n.),128,0,2000000,100.00,0.1114
+09. Onde de Choc Hypersonique Mach 15 (160 n.),160,0,2000000,100.00,0.0584
+10. Controle Optimal HJB Haute Aversion (128n),128,0,2000000,100.00,0.1822

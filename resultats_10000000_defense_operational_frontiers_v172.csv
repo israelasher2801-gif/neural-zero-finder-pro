@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Sea-Skimming Missile 1.05 px Reflets Mer 150x (IRST),6,0/80,1000000,100.00,0.01217,x27
+02. Contre-Drone Swarm 1.5 px Clutter Urbain 150x (EO),3,0/100,1000000,100.00,0.00250,x42
+03. Interception Exo-Atmospherique Hit-to-Kill (det(M)=0),5,0/100,1000000,100.00,0.00029,x1165
+04. Torpille Supercavitante & Guidage Sous-Marin DAE-3,5,0/100,1000000,100.00,0.00028,x1268
+05. Vrille Plate & Decrochage Post-Stall UCAV det(J)=0,129,0/60,1000000,100.00,0.01073,x9275
+06. Bouclier Ablatif Planeur Hypersonique det(J)=0,97,0/60,1000000,100.00,0.00356,x136
+07. Antibrouillage Adaptatif STAP/AESA C^128 (|z0|=1e65),256,0/40,1000000,100.00,0.01439,x16
+08. Guerre Electronique Railgun / Plasma MHD sinh(12u),128,0/100,1000000,100.00,0.02688,x3301
+09. Bearing-Only TMA Triangulation Silencieuse C (m=10),2,0/100,1000000,100.00,0.00438,x15
+10. Matrice Focal Plane Array Cryo 1.5K (Choc e^1547),129,0/80,1000000,100.00,0.00518,x10

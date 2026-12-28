@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. EDS CIR Feller Viole + Choc Negatif (kappa*dt=25),1,100/100,250000,100.00,0.00019,x116
+02. Volatilite Stochastique Heston Extreme (kappa*dt=60),1,100/100,250000,100.00,0.00008,x315
+"03. EDS Cubique Ultra-Raide Milstein (lam3=500, choc)",1,100/100,250000,100.00,0.00008,x484
+04. Regime Crise Liquidite Taux Negatifs (kappa*dt=100),1,100/100,250000,100.00,0.00008,x474

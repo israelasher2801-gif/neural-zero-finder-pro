@@ -1,0 +1,7 @@
+filiere,tests_exact,std_ok,nzf_ok,taux_nzf_pct,mediane_ms
+"[1/6] Chimie en Flux & Microfluidique Supercritique (128n)",5000000,0,5000000,100.0000,0.055484
+"[2/6] Bathymetrie Abyssale Multi-Faisceaux (128n)",5000000,0,5000000,100.0000,0.045835
+"[3/6] Arcs Electriques THT & Disjoncteurs 100kA (96n)",5000000,0,5000000,100.0000,0.266609
+"[4/6] Impression 3D Metallique Laser LPBF / SLM (96 DDL)",5000000,0,5000000,100.0000,0.036074
+"[5/6] Electrolyseurs Hydrogene Vert PEM / SOEC (96n)",5000000,0,5000000,100.0000,0.095199
+"[6/6] Rentree Capsules Spatiales & Bouclier Ablatif (128)",5000000,0,5000000,100.0000,0.032610

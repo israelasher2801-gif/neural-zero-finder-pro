@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Missile Hit-to-Kill Tuyeres DACS DAE-3 (det(M)=0),5,0/100,1000000,100.00,0.00029,x1150
+02. Intercepteur Hypersonique Rebond HGV det(J)=0,129,0/60,1000000,100.00,0.01060,x9175
+03. Detection Furtive Stealth -40dBsm 1.5px Clutter 150x,3,0/100,1000000,100.00,0.00254,x46
+04. Magnetometre Quantique Tunnels/Sous-Marins 1.5K,129,0/80,1000000,100.00,0.00508,x10
+05. Laser Tactique Iron Beam Thermal Blooming sinh(12u),128,0/100,1000000,100.00,0.03144,x4228
+06. Guerre Electronique Anti-DRFM 10 Faux Echos C (m=10),2,0/100,1000000,100.00,0.00430,x15
+07. Autodirecteur IIR vs Flares 1.05 px Clutter 150x,6,0/80,1000000,100.00,0.01347,x20
+08. Navigation GPS-Denied MAGNAV/TERCOM Pli det(J)=0,97,0/60,1000000,100.00,0.00359,x130
+09. Essaim 128 Munitions Rodeuses Sans Radio C^128 (1e65),256,0/40,1000000,100.00,0.01536,x15
+10. Sonar Littoral ASW Multi-Statique 1.05 px (150x),6,0/80,1000000,100.00,0.01398,x24

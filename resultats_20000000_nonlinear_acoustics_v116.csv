@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Westervelt HIFU Ultrasonore (96 noeuds),96,0,2000000,100.00,0.0124
+02. Sonar Sous-Marin Haute Puissance (128 n.),128,0,2000000,100.00,0.0185
+03. Cavite Acoustique Saturee (160 noeuds),160,0,2000000,100.00,0.0237
+04. Onde de Choc Supersonique (96 noeuds),96,0,2000000,100.00,0.0275
+05. Equation de Kuznetsov Visqueuse (128 n.),128,0,2000000,100.00,0.0390
+06. Detonation / Front Raide Burgers (160 n.),160,0,2000000,100.00,0.0544
+07. Metamateriau Granulaire Hertz 3D (96 n.),96,0,2000000,100.00,0.1109
+08. Cristal Phononique Non-Lineaire (128 n.),128,0,2000000,100.00,0.1643
+09. Absorbeur Acoustique Choc (160 noeuds),160,0,2000000,100.00,0.2133
+10. Bang Supersonique & Propagation (160 n.),160,0,2000000,100.00,0.0259

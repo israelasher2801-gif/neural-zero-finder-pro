@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Multi-Cibles Sub-Rayleigh 1.05 px Clutter 100x (IRST),6,0/80,1000000,100.00,0.01176,x34
+02. Veille Spatiale Dim-Target 1.5 px Clutter 150x (IRST),3,0/100,1000000,100.00,0.00244,x43
+03. Anti-Missile Interception 50g DAE Indice 3 (det(M)=0),5,0/100,1000000,100.00,0.00028,x1214
+04. Rentree Hypersonique Mach 18 Point Limite det(J)=0,129,0/60,1000000,100.00,0.01070,x9096
+05. Guerre Electronique SIGINT C^128 Brouillage (|z0|=1e65),256,0/40,1000000,100.00,0.01377,x16
+06. Super-Resolution DOA Cibles Colocalisees C (m=8),2,0/100,1000000,100.00,0.00627,x12
+07. Discrimination Leurre / Ogive Furtive C (m=10),2,0/100,1000000,100.00,0.00417,x15
+"08. Singularite Reelle Ordre m=14 [m inconnu, meme x0]",1,0/100,1000000,100.00,0.00025,x770
+09. Capteur IR Cryo 1.5K Missile Seeker (Choc e^1547),129,0/80,1000000,100.00,0.00533,x11
+10. Plasma MHD Relativiste sinh(12u) Meme u0=9 (128n),128,0/100,1000000,100.00,0.02454,x2577

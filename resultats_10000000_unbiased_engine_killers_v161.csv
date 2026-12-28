@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Gross-Pitaevskii Cubique-Quintique C^64 (|z0|=35),128,40/40,100000,100.00,0.01389,x1038
+02. Gross-Pitaevskii Cubique-Quintique C^96 (|z0|=45),192,40/40,100000,100.00,0.01896,x1124
+03. Gross-Pitaevskii Soliton BEC C^128 (Meme |z0|=55),256,40/40,100000,100.00,0.02682,x1194
+"04. Complexe C (z-z*)^8*(z-z_sat) [m inconnu, meme z0]",2,0/100,100000,100.00,0.00635,x12
+"05. Complexe C (z-z*)^10*(z-z_sat)[m inconnu, meme z0]",2,0/100,100000,100.00,0.00419,x21
+"06. Singularite Reelle Ordre m=14 [m inconnu, meme x0]",1,0/100,100000,100.00,0.00042,x466
+07. Keller Point Retournement det(J)=0 (129 vars),129,0/80,100000,100.00,0.07793,x1149
+"08. DAE Indice 3 Pendule det(M)=0 (dt=0.80s, 5v.)",5,0/100,100000,100.00,0.00071,x551
+09. DAE Indice 2 Chaine L-Diodes 1.5K (129 vars),129,0/80,100000,100.00,0.00474,x11
+10. Plasma MHD Relativiste sinh(12u) Meme u0=9 (128n),128,0/100,100000,100.00,0.04355,x598

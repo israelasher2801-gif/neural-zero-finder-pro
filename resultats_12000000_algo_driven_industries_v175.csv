@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Lithographie EUV 2nm Inversion Masque 1.05 px (150x),6,0/80,1200000,100.00,0.01263,x22
+02. Metrologie Wafer 3D Singularite Optique C (m=10),2,0/100,1200000,100.00,0.00414,x15
+03. Contrôle Quantique 128 Qubits Kerr C^128 (|z0|=1e65),256,0/40,1199999,100.00,0.01455,x15
+04. Readout Cryogenique Qubits 1.5K (Choc e^1547),129,0/80,1200000,100.00,0.00532,x28
+05. Robotique Humanoide Sans Capteur Force DAE-3 (detM=0),5,0/100,1200000,100.00,0.00029,x1277
+06. Chirurgie Robotique Micro-Contact 1000 Hz DAE-3,5,0/100,1200000,100.00,0.00031,x1149
+07. Batterie Charge <5min Point Emballement Keller detJ=0,129,0/60,1200000,100.00,0.17169,x19396
+08. BMS Embarque Lithiation Non-Lineaire Pli det(J)=0,97,0/60,1200000,100.00,0.00359,x142
+09. Scalpel HIFU Transcranien Focalisation 1.5 px (150x),3,0/100,1200000,100.00,0.00264,x37
+10. Photonique Silicium 1.6T Bistabilite sinh(12u) u0=9,128,0/100,1200000,100.00,0.07633,x8815

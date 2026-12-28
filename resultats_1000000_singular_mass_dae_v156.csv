@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. DAE Indice 3 : Pendule Contraint Grand Pas (dt=0.45s),5,0/100,250000,100.00,0.00044,x661
+02. DAE Indice 3 : Pendule Choc Angulaire (dt=0.60s),5,0/100,250000,100.00,0.00040,x865
+03. DAE Indice 2 : Chaine L-Diodes Cryo 77K (65 vars),65,100/100,250000,100.00,0.00386,x412
+04. DAE Indice 2 : Chaine L-Diodes Helium 4.2K (65 vars),65,0/100,250000,100.00,0.00316,x9

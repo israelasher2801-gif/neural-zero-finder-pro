@@ -7,3 +7,25 @@ tmp_*.png
 .venv/
 venv/
 private_release/
+
+# --- PROTECTION STRICTE PROPRIETE INTELLECTUELLE NZF PRO ---
+*shield*
+*license*
+*secret*
+sdk_evaluation/
+private/
+*.zip
+*.key
+Fiche_Passation_NZF_PRO.docx
+KIT_CONVICTION_INGENIEURS_RND.md
+PROMPT_PASSATION_SESSION_SUIVANTE.txt
+# --- VERROUILLAGE FINAL DOSSIERS PRIVES & MEMOS STRATEGIQUES ---
+private_release/
+nzf_private/
+tests_private/
+MEMO_*.md
+PLAN_*.md
+SUIVI_*.md
+*.so
+*.a
+*.fmu

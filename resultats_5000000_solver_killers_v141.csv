@@ -1,0 +1,6 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case
+01. Multiplicite Singuliere m=6 (32-Decimales),1,0/100,1000000,100.00,0.00027
+02. Multiplicite Singuliere m=8 (32-Decimales),1,0/100,1000000,100.00,0.00023
+03. Multiplicite Singuliere m=10 (32-Decimales),1,0/100,1000000,100.00,0.00023
+04. Tokamak MHD Extreme sinh(8.5u) Depart u0=8.0,64,100/100,1000000,100.00,0.00707
+05. SPICE Cryo 77K Choc e^376 (Depart V0=2.5 V),64,0/100,1000000,100.00,0.00300

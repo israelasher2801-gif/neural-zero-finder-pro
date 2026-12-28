@@ -1,0 +1,7 @@
+rang_rentabilite,filiere_inedite,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+1,"Cristallisation Continue Pharma 4.0 [alea]",10000000,0,10000000,100.0000,0.053648,0.084628,1.788019,2.054e-12
+2,"Micro-Reseaux Data Centers IA 100MW+ [alea]",10000000,0,10000000,100.0000,0.309940,0.555774,11.700046,8.771e-15
+3,"Imagerie Ultrasonore 3D Catheters ICE [alea]",10000000,0,10000000,100.0000,0.038316,0.061523,9.651990,4.554e-12
+4,"Gravure Plasma DRIE Puces 3D GAA 2nm [alea]",10000000,0,10000000,100.0000,0.300362,0.448565,12.208852,5.473e-12
+5,"Propulsion Spatiale Electrique Iode (m=14)",10000000,0,10000000,100.0000,0.000798,0.001288,0.012879,1.000e-16
+6,"Teledetection Hyperspectrale Methane T^4 [alea]",10000000,0,10000000,100.0000,0.032169,0.047324,1.874430,1.523e-10

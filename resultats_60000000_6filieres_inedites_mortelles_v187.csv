@@ -1,0 +1,7 @@
+rang_commercial,filiere_inedite,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+1,"Controle Actif Acoustique & Furtivite (m=12)",10000000,0,10000000,100.0000,0.000777,0.001451,0.009576,1.000e-16
+2,"Cables Sous-Marins HVDC Defense/Infra [alea]",10000000,0,10000000,100.0000,0.296020,0.429463,6.035203,6.123e-12
+3,"Photovoltaique Concentre CPV & Drones [alea]",10000000,0,10000000,100.0000,0.278728,1.019885,11.961642,1.060e-14
+4,"Lithotritie Ondes de Choc ESWL MedTech [alea]",10000000,0,10000000,100.0000,0.038808,0.116585,7.784298,5.148e-12
+5,"Turbines CO2 Supercritique Brayton (m=14)",10000000,0,10000000,100.0000,0.000735,0.001284,0.037636,1.000e-16
+6,"Fibres Photoniques & Lasers HEL 2000C [alea]",10000000,0,10000000,100.0000,0.032614,0.081704,6.572602,1.513e-10

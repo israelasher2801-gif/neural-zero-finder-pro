@@ -1,0 +1,11 @@
+Niveau_Regime,Cas_Total,Std_Newton_Pct,SDK_Pass,SDK_Pct,Max_Oracle_Err,Debit_par_s
+"[Niv 1] 01. Cryo-CMOS 4.2K exp(45x) [-50V,+50V]",200000,0.25,200000,100.0000,2.498e-16,49116.7
+"[Niv 1] 02. Plasma Sheath Coupled sinh(45x)",200000,0.00,200000,100.0000,5.551e-16,82052.7
+"[Niv 1] 03. High-NA EUV 0.55 exp(60x)+sinh(35y)",200000,0.00,200000,100.0000,2.887e-15,38506.1
+"[Niv 1] 04. Li-Ion 21700 Runaway exp(42x) [-40,+40]",200000,0.50,200000,100.0000,4.163e-16,51716.4
+"[Niv 1] 05. Hypersonic Mach 6 + MEMS sinh(40x)",200000,0.25,200000,100.0000,1.110e-15,70295.0
+"[Niv 2D] 06. Plasma Sheath 2D Couplage sinh(45u)",200000,0.00,200000,100.0000,2.035e-12,2557.9
+"[Niv 2D] 07. FinFET Cryo 2D Poisson exp(40u)",200000,0.00,200000,100.0000,3.164e-15,3267.1
+"[Niv 2D] 08. Bratu 2D Explosion Thermique exp(25u)",200000,0.00,200000,100.0000,1.110e-15,4277.4
+"[Niv 2D] 09. Gray-Scott 2D Reaction exp(35u) Raide",200000,0.00,200000,100.0000,8.088e-14,3780.7
+"[Niv 2D] 10. Bouclier Hypersonique T^4+sinh(30u)",200000,0.00,200000,100.0000,1.055e-15,2163.8

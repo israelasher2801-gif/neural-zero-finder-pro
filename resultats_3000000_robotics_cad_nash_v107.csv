@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Robotique 7-DDL Espace Travail (x0=0),7,0,300000,100.00,0.0086
+02. Robotique 7-DDL Pres Singularites,7,0,299850,99.95,0.0091
+03. Projection Gyroid TPMS CAD (k=1.8),3,0,299798,99.93,0.0013
+04. Projection Gyroid Haute Freq. (k=2.5),3,0,291346,97.12,0.0016
+05. Intersection Tore-Ellipsoide-Quartique,3,0,298688,99.56,0.0010
+06. Intersection CAD Haute Courbure 3D,3,0,298226,99.41,0.0010
+07. Nash-Cournot MCP 100 Agents Oligopole,100,0,300000,100.00,0.0234
+08. Nash-Cournot MCP 200 Agents Energie,200,0,299968,99.99,0.0524
+09. Marche Electrique Nodal 250 Agents,250,0,296915,98.97,0.0674
+10. Equilibre KKT Multi-Produit 300 Agents,300,0,300000,100.00,0.0729

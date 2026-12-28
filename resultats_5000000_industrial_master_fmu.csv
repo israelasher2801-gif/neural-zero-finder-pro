@@ -1,0 +1,11 @@
+Module_Regime,Cas_Total,Pass,Pct,Max_Oracle_Err,Debit_par_s
+"[Master Zero-Heap] 01. Dim-8 Coupled sinh(50x) [-60,+60]",500000,500000,100.0000,4.385e-10,59095.5
+"[Master Zero-Heap] 02. Dim-8 Coupled exp(50x)  [-60,+60]",500000,500000,100.0000,2.303e-11,105561.3
+"[Master Zero-Heap] 03. Dim-8 Cryo-CMOS 4.2K sinh(48x)",500000,500000,100.0000,1.446e-10,55737.5
+"[Master Zero-Heap] 04. Dim-8 Li-Ion Runaway exp(48x)",500000,500000,100.0000,2.118e-11,100748.6
+"[Master Zero-Heap] 05. Dim-8 Hit-to-Kill 60g sinh(45x)",500000,500000,100.0000,3.355e-12,52267.3
+"[FMI 2.0 FMU]      06. Co-Sim Stiff sinh(48x) [-60,+60]",500000,500000,100.0000,1.027e-15,1936756.4
+"[FMI 2.0 FMU]      07. Co-Sim Ultra-Stiff sinh(50x)",500000,500000,100.0000,1.110e-15,1978838.4
+"[FMI 2.0 FMU]      08. Co-Sim Plasma Sheath sinh(46x)",500000,500000,100.0000,9.992e-16,1869272.2
+"[FMI 2.0 FMU]      09. Co-Sim Hypersonic Mach 18 sinh(44x)",500000,500000,100.0000,9.992e-16,1863825.5
+"[FMI 2.0 FMU]      10. Co-Sim Smart-Grid Bifurcation sinh(42x)",500000,500000,100.0000,1.055e-15,1891994.8

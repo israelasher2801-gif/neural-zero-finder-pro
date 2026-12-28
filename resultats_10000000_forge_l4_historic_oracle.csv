@@ -1,0 +1,11 @@
+Regime,Syntheses_Total,Std_Newton_Pct,NZF_Forge_Pass,NZF_Forge_Pct,Max_Design_Err,Max_Target_Err,Debit_par_s
+"01. Tuyere Scramjet Mach 18 sinh(45x)+exp(40x)",1000000,2.00,1000000,100.0000,7.561e-14,9.992e-14,87359.8
+"02. Cellule Li-Ion <5min Zero-Runaway exp(45x)",1000000,0.50,1000000,100.0000,7.294e-14,9.992e-14,89691.9
+"03. Guide Photonique 1.6T Kerr Q-Factor Couplé",1000000,2.00,1000000,100.0000,7.661e-14,9.992e-14,80579.2
+"04. Jonction Cryo-CMOS 4.2K Sub-mK exp(45x)",1000000,1.50,1000000,100.0000,7.361e-14,9.992e-14,84995.9
+"05. Bobines Tokamak ITER Equilibre Plasma ELM",1000000,1.75,1000000,100.0000,7.538e-14,9.992e-14,79522.7
+"06. Profil Furtif Radar -40dBsm sinh(40x)",1000000,1.50,1000000,100.0000,7.405e-14,9.992e-14,81965.4
+"07. Resonateur MEMS Inertiel 1000g Haute-G",1000000,1.25,1000000,100.0000,7.305e-14,9.992e-14,78117.4
+"08. Membrane Osmose Inverse Haute-Pression",1000000,1.25,1000000,100.0000,7.816e-14,9.992e-14,78822.1
+"09. Actionneur Chirurgical Sans Singularite",1000000,2.25,1000000,100.0000,7.538e-14,9.992e-14,69419.8
+"10. Coeur Reacteur Doppler sinh(45x) Multi-Mode",1000000,0.75,1000000,100.0000,7.783e-14,9.992e-14,68662.6

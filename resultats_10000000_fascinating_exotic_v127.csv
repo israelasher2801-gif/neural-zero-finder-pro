@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Astrophysique Etoile a Neutrons TOV (128 n.),128,0,1000000,100.00,0.0128
+02. Fusion Inertielle Laser & Rayonnement T^4,160,0,1000000,100.00,0.0196
+03. Supraconductivite Quantique Josephson (96),96,0,1000000,100.00,0.0330
+04. Propulsion Magnetique & Tokamak ITER (128),128,0,1000000,100.00,0.1140
+05. Optique Quantique Solitons Kerr (128 n.),128,0,1000000,100.00,0.0682
+06. Rentree Hypersonique Mach 20 Choc (160 n.),160,0,1000000,100.00,0.0559
+07. Chirurgie Ultrasonore HIFU Cavitation (128),128,0,1000000,100.00,0.0189
+08. Horloge Circadienne & Cascade Hill n=12,160,0,1000000,100.00,0.1089
+09. Volcanisme & Dynamo Magmatique T^4 (128 n.),128,0,1000000,100.00,0.0359
+10. Finance Quantique Haute Frequence HJB (128),128,0,1000000,100.00,0.1740

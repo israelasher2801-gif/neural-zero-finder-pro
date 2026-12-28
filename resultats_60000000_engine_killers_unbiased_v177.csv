@@ -1,0 +1,7 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. IRST Sub-Rayleigh Multi-Cibles 1.05 px Clutter 150x,6,0/80,10000000,100.00,0.01315,x27
+"02. Interception Hit-to-Kill DAE-3 (det(M)=0, dt=0.75s)",5,0/100,10000000,100.00,0.00027,x1500
+03. Bifurcation Hypersonique HGV Keller det(J)=0 (129v),129,0/60,10000000,100.00,0.00518,x25339
+04. Quantique 128 Qubits / AESA C^128 Choc |z0|=1e65,256,0/40,9999998,100.00,0.01391,x15
+05. Choc Thermique / Plasma MHD sinh(12u) u0=9.0 (128v),128,0/100,10000000,100.00,0.02160,x5102
+"06. Deflation Double-Double 106-bit C (m=10, tol 1e-18)",2,0/100,10000000,100.00,0.00472,x17

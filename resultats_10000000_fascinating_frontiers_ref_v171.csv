@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Exoplanetes Sub-Rayleigh 1.05 px Eblouissement 150x,6,0/80,1000000,100.00,0.01175,x32
+02. Microscopie Super-Resolution Cellulaire 1.5 px Bruit,3,0/100,1000000,100.00,0.00244,x44
+03. Robotique Humanoide Contact Multi-Points (det(M)=0),5,0/100,1000000,100.00,0.00028,x1204
+04. Chirurgie Robotique Micro-Sutures Contraintes DAE-3,5,0/100,1000000,100.00,0.00028,x1297
+05. Neuro-Ingenierie Bascule Epileptique Keller det(J)=0,129,0/60,1000000,100.00,0.01814,x12165
+06. Bouclier Thermique Rentrée Planétaire Point Limite,97,0/60,1000000,100.00,0.00355,x171
+07. Processeur Quantique 128 Qubits Kerr C^128 (|z0|=1e65),256,0/40,1000000,100.00,0.01460,x15
+08. Fusion Tokamak ITER Equilibre MHD sinh(12u) Meme u0=9,128,0/100,1000000,100.00,0.04029,x5363
+09. Singularite Topologique Trous Noirs C (m=10 inconnu),2,0/100,1000000,100.00,0.00478,x16
+10. Calculateur Cryogenique Quantique 1.5K (Choc e^1547),129,0/80,1000000,100.00,0.00514,x11

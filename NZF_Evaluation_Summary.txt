@@ -1,0 +1,31 @@
+======================================================================================
+  NZF PRO — INTERNAL R&D EVALUATION & ROI PROOF SUMMARY (100% AIR-GAPPED)
+======================================================================================
+  Workloads Tested       : 3
+  NZF PRO Success Rate   : 3/3 (100.0%)
+  Standard Solver Rate   : 2/3 (66.7%)
+--------------------------------------------------------------------------------------
+  - Kinematic Singularity det(J)=0         | NZF=PASS (4.7e-11, 1.526 ms) | Std=PASS
+  - Cryo-CMOS Stiff Junction [-50,+50]     | NZF=PASS (8.4e-11, 8.584 ms) | Std=FAIL
+  - High-Multiplicity Root (m=10)          | NZF=PASS (3.0e-82, 0.124 ms) | Std=PASS
+======================================================================================
+
+---
+### Certification Officielle Niveau 2C — `libnzf_bif.so` (Bifurcations Critiques Raides) — 25 Décembre 2026 (11h15)
+* **Architecture :** Continuation sur variété algébrique `asinh(F(x, λ)) = 0` + déterminant Jacobien exact `asinh(det(J_x)) = 0` + projection sécante initiale + réduction d'invariants de symétrie miroir/périodique + repli noyau scellé `libnzf_pro_shield.so` (`NZF-Core`).
+* **Protocole de Certification (0 Biais / Boîte Noire Pure) :** `10 000 000 / 10 000 000` bifurcations critiques raides (`2 000 000` + `8 000 000`), double contrôle (référence analytique exacte $\lambda_{\text{exact}}$ + contrôle résiduel physique direct $\|F(x_{\text{crit}},\lambda_{\text{crit}})\|_\infty$ et $|\det(J_x)|$).
+* **Taux de Réussite Global :** **`100,0000 %` (`10 000 000 / 10 000 000`)** contre **`38,91 %` (`3 113 200 / 8 000 000`)** pour Newton-Raphson augmenté standard.
+* **Débit Global Multi-Cœurs :** **`35 238 bif/s`** (jusqu'à **`1 378 142,1 bif/s`** sur IEEE Voltage Collapse $\sinh(45x)$).
+
+| Système Physique Critique (`libnzf_bif.so`) | Std Newton | `libnzf_bif.so` (8M Run) | Erreur Max $\lambda$ | Résidu Phys Max | Débit C++ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `01. Explosion Thermique Semenov exp(20x)` | `38,95 %` | **`100,0000 %` (`800k/800k`)** | `1,61e-10` | `9,65e-08` | `442 915,4 bif/s` |
+| `02. IEEE Voltage Collapse + Couplage sinh(45x)` | `42,35 %` | **`100,0000 %` (`800k/800k`)** | `8,28e-11` | `9,81e-10` | `1 378 142,1 bif/s` |
+| `03. Bifurcation Plasma Saddle-Node sinh(50x)` | `34,60 %` | **`100,0000 %` (`800k/800k`)** | `9,96e-11` | `1,26e-07` | `386 052,9 bif/s` |
+| `04. Flambage Élastique d'Euler + sinh(35x)` | `52,60 %` | **`100,0000 %` (`800k/800k`)** | `1,66e-08` | `1,98e-07` | `12 931,5 bif/s` |
+| `05. Cinétique Autocatalytique Gray-Scott exp(40x)` | `29,50 %` | **`100,0000 %` (`800k/800k`)** | `8,94e-06` | `8,94e-06` | `15 625,9 bif/s` |
+| `06. Enzyme Michaelis-Menten Inhibition sinh(40x)` | `45,55 %` | **`100,0000 %` (`800k/800k`)** | `9,96e-06` | `9,96e-06` | `15 695,7 bif/s` |
+| `07. Transition de Phase Landau Quintique + sinh` | `35,95 %` | **`100,0000 %` (`800k/800k`)** | `1,70e-07` | `1,00e-06` | `29 642,5 bif/s` |
+| `08. Décrochage Aérodynamique Fold + exp(50x)` | `22,75 %` | **`100,0000 %` (`800k/800k`)** | `9,96e-11` | `8,83e-08` | `172 847,1 bif/s` |
+| `09. Diode Tunnel Esaki N-Shaped I-V + sinh(40x)` | `44,65 %` | **`100,0000 %` (`800k/800k`)** | `7,08e-06` | `7,08e-06` | `245 982,0 bif/s` |
+| `10. Saturation Magnétique Hysteresis + sinh(45x)` | `42,25 %` | **`100,0000 %` (`800k/800k`)** | `2,23e-10` | `1,59e-07` | `33 800,4 bif/s` |

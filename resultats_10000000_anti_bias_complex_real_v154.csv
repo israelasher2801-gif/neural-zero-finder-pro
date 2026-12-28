@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+"01. Complexe C : (z-z*)^5*(z-z_sat) [m inconnu, meme z0]",2,0/100,1000000,100.00,0.00030,x300
+"02. Complexe C : (z-z*)^6*(z-z_sat) [m inconnu, meme z0]",2,0/100,1000000,100.00,0.00430,x19
+"03. Complexe C : (z-z*)^7*(z-z_sat) [m inconnu, meme z0]",2,0/100,1000000,100.00,0.00728,x11
+"04. Complexe C : (z-z*)^8*(z-z_sat) [m inconnu, meme z0]",2,0/100,1000000,100.00,0.00636,x12
+"05. Complexe C : (z-z*)^9*(z-z_sat) [m inconnu, meme z0]",2,0/100,1000000,100.00,0.00408,x16
+"06. Reel R     : (x-x*)^6 = 0       [m inconnu, meme x0]",1,0/100,1000000,100.00,0.00021,x273
+"07. Reel R     : (x-x*)^8 = 0       [m inconnu, meme x0]",1,0/100,1000000,100.00,0.00020,x316
+"08. Reel R     : (x-x*)^10 = 0      [m inconnu, meme x0]",1,0/100,1000000,100.00,0.00020,x297
+"09. Reel R     : (x-x*)^12 = 0      [m inconnu, meme x0]",1,0/100,1000000,100.00,0.00020,x222
+"10. Reel R     : (x-x*)^14 = 0      [m inconnu, meme x0]",1,0/100,1000000,100.00,0.00020,x124

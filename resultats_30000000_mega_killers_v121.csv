@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Chimie Ultra-Raide Robertson k2=1e10 (3 esp),3,0,3000000,100.00,0.0002
+02. Reseau Metabolique Hill n=10 (128 especes),128,0,3000000,100.00,0.0863
+03. Reacteur Nucleaire Doppler a=6.0 (128 n.),128,0,3000000,100.00,0.0142
+04. SPICE Cryogenique 77K 1/Vt=150.7 (96 n.),96,0,3000000,100.00,0.0358
+05. Hyperelasticite Mooney-Rivlin (96 DDL),96,0,3000000,100.00,0.0473
+06. Ferromagnetisme Sature B-H THT (96 noeuds),96,0,3000000,100.00,0.0485
+07. Thermomecanique Radiative T^4 (160 vars),160,0,3000000,100.00,0.0218
+08. Acoustique Non-Lineaire Westervelt (128 n.),128,0,3000000,100.00,0.0198
+09. Onde de Choc Hypersonique Entropique (128),128,0,3000000,100.00,0.0426
+10. Finance Quant XVA/CVA Bilateral (128 noeuds),128,0,3000000,100.00,0.0134

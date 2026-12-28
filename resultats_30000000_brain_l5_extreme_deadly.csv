@@ -1,0 +1,11 @@
+Regime,Tests_Total,Std_Newton_Pct,NZF_Brain_Pass,NZF_Brain_Pct,Max_Oracle_Err,Debit_par_s
+"01. Ultra Cryo-CMOS Explosif exp(55x) [-100,+100]",3000000,0.00,3000000,100.0000,1.027e-15,352234.1
+"02. Ultra Plasma Sheath Raide sinh(55x) [-100,+100]",3000000,0.00,3000000,100.0000,9.992e-16,340823.3
+"03. Ultra Singularite Jacobienne det(J)=0 Ordre 3",3000000,0.00,3000000,100.0000,1.027e-12,576681.1
+"04. Ultra Multiplicite Haute Racine Triple m=3",3000000,0.00,3000000,100.0000,1.100e-06,568818.6
+"05. Ultra Anisotropie Extreme 10^12 Echelles",3000000,100.00,3000000,100.0000,9.992e-16,520704.2
+"06. Ultra Haute Dimension Couplee Dim-6 sinh(52x)",3000000,0.00,3000000,100.0000,9.992e-16,73660.7
+"07. Ultra High-NA EUV exp(54x) + sinh(50x)",3000000,0.00,3000000,100.0000,1.027e-15,304152.2
+"08. Ultra Li-Ion Runaway Arrhenius exp(54x)",3000000,0.00,3000000,100.0000,9.992e-16,284983.9
+"09. Ultra Choc Hypersonique Mach 20 sinh(52x)",3000000,0.00,3000000,100.0000,1.027e-15,267860.6
+"10. Ultra Bifurcation Critique Smart-Grid",3000000,0.00,3000000,100.0000,9.992e-16,262481.9

@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+01. Cinetique Chimique Robertson k=1e7 (3 esp.),3,0,2000000,100.00,0.0002
+02. Combustion Ultra-Raide k=1e8 (3 especes),3,0,2000000,100.00,0.0002
+03. Pyrolyse & Plasma Chimique k=1e9 (3 esp.),3,0,2000000,100.00,0.0002
+04. Reseau Metabolique Hill n=4 (64 especes),64,0,2000000,100.00,0.0188
+05. Cascade Enzymatique Cooperative n=6 (96),96,0,2000000,100.00,0.0313
+06. Voie Metabolique Ultra-Raide n=8 (128),128,0,2000000,100.00,0.0471
+07. Reacteur Nucleaire REP Doppler (64 n.),64,0,2000000,100.00,0.0067
+08. Coeur Rapide RNR Contre-Reaction (96 n.),96,0,2000000,100.00,0.0105
+09. Empoisonnement Xenon-135 & Doppler (128),128,0,2000000,100.00,0.0137
+10. Transitoire Puissance Reacteur (128 n.),128,0,2000000,100.00,0.0138

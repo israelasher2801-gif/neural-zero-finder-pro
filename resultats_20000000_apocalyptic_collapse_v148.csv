@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case
+01. Singularite Ordre m=9 (32-Decimales 106-bit),1,0/100,2000000,100.00,0.00023
+02. Singularite Ordre m=12 (32-Decimales 106-bit),1,0/100,2000000,100.00,0.00021
+03. Singularite Ordre m=14 (32-Decimales 106-bit),1,0/100,2000000,100.00,0.00021
+04. Singularite Extreme m=16 (32-Decimales 106-bit),1,0/100,2000000,100.00,0.00023
+"05. SPICE Cryo 77K Choc e^602 (V0=4.0V, 160 n.)",160,0/100,2000000,100.00,0.00865
+"06. SPICE Sub-Kelvin 1.5K Choc e^1933 (V0=0.25V,128)",128,0/100,2000000,100.00,0.00395
+"07. SPICE Dilution 300mK Choc e^5802 (V0=0.15V, 160)",160,0/100,2000000,100.00,0.00488
+08. Plasma MHD Relativiste sinh(14u) u0=12 (sinh(168)),160,0/100,2000000,100.00,0.03581
+09. Explosion Bratu 2D 32x32=1024n (u0=50 -> e^250),1024,0/20,2000000,100.00,0.13385
+10. Condensat BEC 3D 10x10x10=1000n (u0=15 -> sinh135),1000,0/20,2000000,100.00,0.16357

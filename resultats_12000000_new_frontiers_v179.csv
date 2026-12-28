@@ -1,0 +1,7 @@
+filiere,tests_exact,std_ok,nzf_ok,taux_nzf_pct,mediane_ms
+"[1/6] Optique Adaptative Extreme ELT (2000 Hz, m=10)",2000000,0,2000000,100.0000,0.000761
+"[2/6] Dynamique Faisceau Synchrotron / CERN (IRK-4)",2000000,0,2000000,100.0000,0.210922
+"[3/6] Gravimetrie Quantique Atomes Froids (m=12)",2000000,0,2000000,100.0000,0.000810
+"[4/6] Metamateriaux & Capes Acoustiques (Westervelt 96n)",2000000,0,2000000,100.0000,0.030685
+"[5/6] Moteur-Fusee Detonation Rotative RDE (96n)",2000000,0,2000000,100.0000,0.038094
+"[6/6] Imagerie Terahertz THz Multicouche (sinh 10u)",2000000,0,2000000,100.0000,0.128223

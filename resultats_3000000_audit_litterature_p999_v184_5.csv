@@ -1,0 +1,13 @@
+benchmark_classique,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+"Troesch Boundary Layer (lambda=12)",250000,0,250000,100.0000,0.240877,0.371352,2.640899,3.165e-12
+"Shockley Cryo-Diode 77K (exp 150*V)",250000,0,0,0.0000,0.254526,0.434037,3.677310,3.394e+00
+"Robertson Stiff Combustion Kinetics",250000,0,250000,100.0000,0.043370,0.069314,0.193651,2.190e-12
+"Bratu Radiative Thermal Explosion (T^4)",250000,0,250000,100.0000,0.023436,0.036427,0.063515,5.796e-11
+"Duffing Cubic Hysteresis Oscillator",250000,0,250000,100.0000,0.034795,0.049674,0.077902,1.440e-10
+"Westervelt Entropic Acoustic Shock",250000,0,250000,100.0000,0.035364,0.055599,0.112265,4.642e-12
+"Black-Scholes Leland Nonlinear PDE",250000,0,250000,100.0000,0.029634,0.046887,0.512916,8.062e-12
+"Hardin-Drnevich Nonlinear Seismic Soil",250000,0,250000,100.0000,0.185419,0.537046,4.282792,4.393e-12
+"Lane-Emden Singular Multiplicity (m=10)",250000,0,250000,100.0000,0.000829,0.001405,0.009133,9.990e-17
+"Carrier Singular Perturbation (m=12)",250000,0,250000,100.0000,0.000826,0.001415,0.006811,1.000e-16
+"Chandrasekhar Radiative Critical (m=14)",250000,0,250000,100.0000,0.000761,0.001248,0.008191,8.598e-17
+"Korteweg-de Vries (KdV) Extreme Soliton",250000,0,0,0.0000,0.256785,0.834665,4.111348,1.039e+00

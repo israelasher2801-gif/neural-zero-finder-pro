@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Polynome Complexe (z-z*)^5*(z-z_sat) [m inconnu],2,0/100,250000,100.00,0.00039,x244
+02. Polynome Complexe (z-z*)^7*(z-z_sat) [m inconnu],2,0/100,250000,100.00,0.00722,x12
+03. Polynome Complexe (z-z*)^9*(z-z_sat) [m inconnu],2,0/100,250000,100.00,0.00405,x19
+04. Polynome Complexe (z-z*)^11*(z-z_sat)[m inconnu],2,0/100,250000,100.00,0.00952,x6

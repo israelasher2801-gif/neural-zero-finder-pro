@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Micro-Drone 1-Pixel PSF (sigma=0.65) Clutter 25x,3,12/100,500000,100.00,0.00259,x103
+02. Missile Croisiere Frontal 2-Pixels Clutter Nuages,3,0/100,500000,100.00,0.00228,x114
+03. Cible Furtive Sub-Pixel 4-Pixels Clutter Solaire,3,0/100,500000,100.00,0.00237,x55
+04. Veille Spatiale / Satellites 1.5-Pixel Clutter 150x,3,0/100,500000,100.00,0.00246,x40

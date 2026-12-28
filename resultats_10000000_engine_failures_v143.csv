@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Multiplicite Singuliere m=7 (32-Decimales),1,0/100,1000000,100.00,0.00024,x1375
+02. Multiplicite Singuliere m=9 (32-Decimales),1,0/100,1000000,100.00,0.00023,x1299
+03. Multiplicite Singuliere m=11 (32-Decimales),1,0/100,1000000,100.00,0.00023,x1186
+"04. SPICE Cryo 77K Choc e^482 (V0=3.2V, 128 n.)",128,0/100,1000000,100.00,0.00722,x2941
+"05. SPICE Helium 4.2K Choc e^690 (V0=0.25V, 96n)",96,0/100,1000000,100.00,0.00367,x2242
+"06. Tokamak MHD sinh(9.0u) u0=9.0 (sinh(81),128)",128,0/100,1000000,100.00,0.02268,x3791
+07. Explosion Bratu 2D 24x24=576n (u0=4.0),576,25/25,1000000,100.00,0.06878,x5471
+08. Condensat Bose-Einstein 3D 8x8x8=512n (Sinh),512,25/25,1000000,100.00,0.05014,x2191
+09. Finance Quant Controle Optimal HJB (128 n.),128,100/100,1000000,100.00,0.02753,x3512
+10. Reservoir CO2 Supercritique M=40 (128 n.),128,100/100,1000000,100.00,0.01210,x5706

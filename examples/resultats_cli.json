@@ -1,0 +1,10 @@
+{
+  "nzf_pro_cli": "v133.0",
+  "domain": "quant",
+  "input_file": "examples/donnees_marche_reelles.csv",
+  "scenarios_count": 50,
+  "converged": 50,
+  "kernel_total_ms": 0.3608,
+  "median_ms": 0.00736,
+  "scipy_loaded": false
+}

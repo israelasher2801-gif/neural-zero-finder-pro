@@ -1,0 +1,39 @@
+{
+  "product": "NZF PRO",
+  "version": "127.0.0-sovereign-0scipy",
+  "date": "2026-12-21 01:19:56",
+  "scipy_dependency": "0% (strictly excluded)",
+  "certified_benchmarks_total": 233907167,
+  "certified_domains_total": 415,
+  "latest_campaigns": {
+    "demo_166_showcase_14kernels": {
+      "score": "12400/12400 (100.00%)",
+      "sha256": "d9a07c8e882fee4b",
+      "duration_s": 0.22
+    },
+    "demo_167_1m_blitz": {
+      "score": "1000000/1000000 (100.00%)",
+      "sha256": "84229fca3d6aed80",
+      "duration_s": 8.27
+    },
+    "demo_168_10m_exotic_physics": {
+      "score": "10000000/10000000 (100.00%)",
+      "sha256": "e37a70da0eb83ae3",
+      "duration_s": 81.23
+    }
+  },
+  "artifacts": {
+    "c_abi_library": {
+      "path": "build/libnzfpro.so",
+      "bytes": 223728,
+      "sha256": "e769e911cdfbe8ea",
+      "kernels": 14
+    },
+    "c_header": "include/nzfpro.h",
+    "python_wheel": {
+      "path": "dist/nzf_pro-127.0.0-py3-none-any.whl",
+      "bytes": 224061,
+      "sha256": "93ae3b6d9fad5840"
+    }
+  }
+}

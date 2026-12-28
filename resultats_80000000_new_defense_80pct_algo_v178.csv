@@ -1,0 +1,9 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Spectrometrie NRBC / Explosifs Raman 1.05px (150x),6,0/80,10000000,100.00,0.01305,x24
+02. Guerre Spatiale RPO Inspection Non-Coop DAE-3 detM=0,5,0/100,10000000,100.00,0.00026,x1463
+03. Contre-Artillerie & Sniper Urbain C-RAM 1.5px (150x),3,0/100,10000000,100.00,0.00248,x43
+"04. Guerre des Mines Marines UUV / MAD C (m=10, 1e-18)",2,0/100,10000000,100.00,0.00459,x15
+05. Radar Trans-Horizon OTH 3000km Caustiques det(J)=0,129,0/60,10000000,100.00,0.00490,x22096
+06. Protection Active Blindes Trophy APS 1.05px (150x),6,0/80,10000000,100.00,0.01335,x18
+07. Comms Sous-Marines & Enterrees ELF/VLF sinh(12u) u0=9,128,0/100,10000000,100.00,0.02201,x8530
+08. Ejection Tubulaire Micro-Drones Hero Bifurc. detJ=0,97,0/60,10000000,100.00,0.00356,x133

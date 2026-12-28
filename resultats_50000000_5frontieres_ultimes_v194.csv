@@ -1,0 +1,6 @@
+frontiere_ultime,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+"Lithographie High-NA EUV 0.55 Masques 3D [alea]",10000000,0,10000000,100.0000,0.298632,0.463413,12.309274,4.761e-12
+"Turbines Detonation Rotative RDE / Scramjet [alea]",10000000,0,10000000,100.0000,0.118673,0.164812,2.938183,2.013e-12
+"Cryo-Electronique CMOS & Qubits 4.2K [-50,+50]",10000000,0,10000000,100.0000,0.213972,0.352932,11.902218,2.220e-15
+"Controle Temps Reel Instabilites ELM Fusion [alea]",10000000,0,10000000,100.0000,0.079468,0.108070,2.333504,1.549e-10
+"Supraconducteurs & Cristaux Photoniques (m=14)",10000000,0,10000000,100.0000,0.000811,0.001518,0.021280,1.000e-16

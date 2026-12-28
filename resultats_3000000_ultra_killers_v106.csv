@@ -1,0 +1,11 @@
+filiere,std_ok,nzf_ok,pct_ok,median_ms
+01. Double-Double 106-bit m=5..12 (<1e-27),0,299813,99.94,0.0006
+02. Double-Double 106-bit Perturbe (<1e-26),0,300000,100.00,0.0006
+03. BEC Quantique Resonant C^100 (200 vars),0,300000,100.00,0.2387
+04. BEC Haute Non-Linearite C^128 (256 v),0,300000,100.00,0.3452
+05. Soliton Optique Kerr C^100 (200 vars),0,300000,100.00,0.2573
+06. Guide Photonique Kerr C^150 (300 vars),0,300000,100.00,0.4000
+07. Amplificateur RF/6G C^100 (200 vars),0,300000,100.00,0.2573
+08. Metamateriaux 6G Dissipation C^128,0,300000,100.00,0.3434
+09. Oscillateur Parametrique OPO C^120,0,300000,100.00,0.3084
+10. Reseau Supraconducteur C^150 (300 v),0,300000,100.00,0.4155

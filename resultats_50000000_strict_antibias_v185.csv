@@ -1,0 +1,11 @@
+regime_mortel,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+"01. MHD & Couche Limite sinh(12u) [x0 alea]",5000000,0,5000000,100.0000,0.291275,0.419031,4.844182,5.563e-12
+"02. Cinetique Chimique & Nucleaire Raide [x0 alea]",5000000,0,5000000,100.0000,0.058560,0.090398,1.714771,2.055e-12
+"03. Thermomecanique Radiative T^4 [x0 alea]",5000000,0,5000000,100.0000,0.031885,0.047717,1.191064,1.455e-10
+"04. Mecanique Post-Flambage Cubique [x0 alea]",5000000,0,5000000,100.0000,0.038419,0.091666,6.719798,1.453e-10
+"05. Acoustique Westervelt Choc Entropique [x0 alea]",5000000,0,5000000,100.0000,0.037906,0.071897,2.109600,6.152e-12
+"06. Finance Quant & HJB Non-Lineaire [x0 alea]",5000000,0,5000000,100.0000,0.033315,0.078163,2.193638,9.313e-12
+"07. Geophysique Sismique Hardin-Drnevich [x0 alea]",5000000,0,5000000,100.0000,0.229307,0.401898,9.976455,4.733e-11
+"08. Singularite Double-Double 106-bit (m=10)",5000000,0,5000000,100.0000,0.000918,0.001457,0.013380,1.000e-16
+"09. Singularite Double-Double 106-bit (m=12)",5000000,0,5000000,100.0000,0.000921,0.001501,0.042587,1.000e-16
+"10. Singularite Double-Double 106-bit (m=14)",5000000,0,5000000,100.0000,0.000840,0.001335,0.024026,1.000e-16

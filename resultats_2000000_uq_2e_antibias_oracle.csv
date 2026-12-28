@@ -1,0 +1,11 @@
+Regime,Cas_Total,Std_MC_Newton_Pct,NZF_UQ_Pass,NZF_UQ_Pct,Max_Psi_Err,Max_Theta_Err,Debit_UQ_par_s
+"01. Marge Emballement Thermique Li-Ion exp(40x)",200000,0.25,200000,100.0000,1.776e-15,1.564e-07,1960.3
+"02. Pire-Cas Courant Fuite Cryo-CMOS 4.2K exp(45x)",200000,0.00,200000,100.0000,1.776e-15,1.561e-07,1451.1
+"03. Marge Decrochage Voltage Reseau IEEE sinh(40x)",200000,0.00,200000,100.0000,1.776e-15,1.504e-07,1631.7
+"04. Flux Thermique Max Rentree Mach 18 sinh(35x)",200000,0.00,200000,100.0000,1.776e-15,1.505e-07,1603.8
+"05. Point Chaud Plasma Tokamak ITER sinh(45x)",200000,0.00,200000,100.0000,1.776e-15,1.562e-07,1432.6
+"06. Pic Contrainte Flambage Euler Non-Lineaire",200000,0.00,200000,100.0000,1.776e-15,1.501e-07,1569.6
+"07. Resonance Kerr Photonique Silicium Q-Factor",200000,0.00,200000,100.0000,1.776e-15,1.503e-07,1567.4
+"08. Derive Max Capteur Inertiel MEMS sinh(35x)",200000,0.00,200000,100.0000,1.776e-15,1.502e-07,1778.1
+"09. Pire-Cas Pression Osmose Inverse sinh(30x)",200000,0.00,200000,100.0000,1.776e-15,1.502e-07,1446.4
+"10. Seuil Critique Reacteur Nucleaire Doppler",200000,0.00,200000,100.0000,1.776e-15,1.502e-07,1379.1

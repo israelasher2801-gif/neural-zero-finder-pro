@@ -1,0 +1,7 @@
+filiere,tests_exact,std_ok,nzf_ok,taux_nzf_pct,mediane_ms
+"[1/6] Propulsion Ionique & Effet Hall (sinh 12u, 96n)",10000000,0,10000000,100.0000,0.274737
+"[2/6] Capture Carbone DAC & Catalyse Supercritique (128n)",10000000,0,10000000,100.0000,0.060551
+"[3/6] Sismologie Active & Geothermie Profonde (128n)",10000000,0,10000000,100.0000,0.279613
+"[4/6] Structures Morphing & Flambage Composite (96 DDL)",10000000,0,10000000,100.0000,0.034242
+"[5/6] Optique Femtoseconde & Solitons Kerr 3.2T (128n)",10000000,0,10000000,100.0000,0.047355
+"[6/6] Refroidissement Puces IA 3D-IC (Sparse 2D 1024n)",2000000,0,2000000,100.0000,1.439017

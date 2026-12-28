@@ -1,0 +1,11 @@
+filiere,n_vars,std_ok,nzf_ok,pct_ok,median_ms
+"01. SPICE 1 000 Diodes (300K, 1 000 v)",1000,0,10000,100.00,1.632
+"02. SPICE 2 500 Diodes (300K, 2 500 v)",2500,0,10000,100.00,4.272
+"03. SPICE Cryo 77K (1/Vt=150.7, 1 000 v)",1000,0,10000,100.00,6.033
+04. Josephson Array 32x32 (1 024 phases),1024,0,9996,99.96,3.174
+05. Josephson Array 50x50 (2 500 phases),2500,0,9999,99.99,8.321
+06. DAE Index-1 Stiff k=1e6 (1 000 vars),1000,0,10000,100.00,0.092
+07. DAE Index-1 Stiff k=1e7 (2 000 vars),2000,0,9997,99.97,0.193
+08. Microgrid Non-Lineaire (2 500 noeuds),2500,0,10000,100.00,0.190
+09. Reseau HT Non-Lineaire (5 000 noeuds),5000,0,10000,100.00,0.402
+10. Reseau Geant Non-Lin. (10 000 noeuds),10000,0,10000,100.00,0.882

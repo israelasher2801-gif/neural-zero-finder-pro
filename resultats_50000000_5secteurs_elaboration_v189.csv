@@ -1,0 +1,6 @@
+rang_commercial,secteur_elaboration,cas,std_ok,nzf_ok,taux_nzf_pct,p50_ms,p99_ms,p999_ms,err_max
+1,"Calculateurs Quantiques Photoniques (m=14)",10000000,0,10000000,100.0000,0.000727,0.001270,0.025396,1.000e-16
+2,"Chirurgie Ophtalmique Robotisee 1kHz [alea]",10000000,0,10000000,100.0000,0.036301,0.052731,1.957665,1.902e-10
+3,"Batteries Solides Charge 5 Min P2D [alea]",10000000,0,10000000,100.0000,0.308991,0.545963,11.257014,8.771e-15
+4,"Tomographie Portable AVC Ambulance [alea]",10000000,0,10000000,100.0000,0.298911,0.440463,8.977963,5.217e-12
+5,"Interfaces Cerveau-Machine BCI OPM-MEG [alea]",10000000,0,10000000,100.0000,0.228108,0.347751,9.257105,5.874e-11

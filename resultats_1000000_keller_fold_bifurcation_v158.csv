@@ -1,0 +1,5 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+01. Point de Retournement Exact det(J)=0 (65 vars),65,0/100,250000,100.00,0.01634,x1985
+02. Franchissement de Pli Branche Instable (65 vars),65,0/100,250000,100.00,0.00252,x154
+03. Branche Superieure Post-Bifurcation (97 vars),97,0/100,250000,100.00,0.00412,x112
+04. Explosion Thermique Haute Branche (129 vars),129,0/100,250000,100.00,0.01950,x1798

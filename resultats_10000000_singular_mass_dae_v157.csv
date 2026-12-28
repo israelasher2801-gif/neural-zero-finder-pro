@@ -1,0 +1,11 @@
+filiere,n_vars,moteur_standard,nzf_ok,pct_ok,nzf_ms_per_case,speedup
+"01. DAE Indice 3 : Pendule Contraint (dt=0.45s, 5v.)",5,0/100,1000000,100.00,0.00030,x957
+"02. DAE Indice 3 : Pendule Grand Pas (dt=0.60s, 5v.)",5,0/100,1000000,100.00,0.00028,x1350
+"03. DAE Indice 3 : Pendule Choc Angulaire (dt=0.70s, 5v.)",5,0/100,1000000,100.00,0.00027,x1343
+"04. DAE Indice 3 : Pendule Centrifuge (omega=12, dt=0.50)",5,0/100,1000000,100.00,0.00029,x725
+"05. DAE Indice 3 : Pendule Ultra-Raide (dt=0.85s, 5v.)",5,0/100,1000000,100.00,0.00028,x1466
+06. DAE Indice 2 : Chaine L-Diodes Cryo 77K (65 vars),65,100/100,1000000,100.00,0.00290,x566
+07. DAE Indice 2 : Chaine L-Diodes Cryo 20K (65 vars),65,100/100,1000000,100.00,0.00278,x620
+08. DAE Indice 2 : Chaine L-Diodes Cryo 10K (97 vars),97,0/100,1000000,100.00,0.00403,x9
+09. DAE Indice 2 : Chaine L-Diodes Helium 4.2K (65 vars),65,0/100,1000000,100.00,0.00266,x11
+10. DAE Indice 2 : Chaine L-Diodes Sub-Kelvin 1.5K (129v),129,0/100,1000000,100.00,0.00544,x9
