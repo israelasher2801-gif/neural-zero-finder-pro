@@ -12,12 +12,14 @@ Suite logicielle C/C++ haute performance pour la résolution de systèmes non-li
 | **Niveau 2C** | `libnzf_bif.so` | Bifurcations critiques & points limites (`Fold`/`Saddle-Node`) | **100,0000 %** (`10 000 000 / 10M`) | Newton augmenté (`38,91 %`) |
 | **Niveau 2D** | `libnzf_pde.so` | Équations aux Dérivées Partielles raides 2D (256M inconnues) | **100,0000 %** ( 1 000 000 / 1M ) | LM 2D ( 15,61 % ) / NR 2D ( 15,61 % ) |
 | **Niveau 3D** | `libnzf_pde_3d.so` | Équations aux Dérivées Partielles volumiques 3D (2,16B inconnues) | **100,0000 %** ( 10 000 000 / 10M ) | LM 3D ( 26,21 % ) / NR 3D ( 28,27 % ) |
+| **Niveau 4** | `libnzf_integro.so` | Équations intégro-différentielles denses (conditions littérature, 80M inconnues) | **100,0000 %** ( 5 000 000 / 5M ) | LM Dense ( 85,85 % ) / NR Dense ( 88,93 % ) |
+| **Niveau 4B** | `libnzf_integro_stress.so` | Stress-test industriel intégro-différentiel sévère (160M inconnues) | **100,0000 %** ( 10 000 000 / 10M ) | LM Dense ( 89,31 % ) / NR Dense ( 79,83 % ) |
 
 ## Arborescence des Livrables (`private_release/PACK_EVALUATION_CLIENT/`)
 * `nzf_pro.h` : Interface C du noyau racine `libnzf_pro_shield.so`.
 * `nzf_suite.h` : Interfaces C des modules hiérarchiques (`libnzf_ode.so`, `libnzf_opt.so`, `libnzf_bif.so`).
 * `README_CLIENT.md` : Guide d'intégration, de compilation et de vérification.
-* `SHA256SUMS_NIVEAUX_1_A_2C.txt` : Empreintes cryptographiques SHA-256 des binaires scellés.
+* `SHA256SUMS_NIVEAUX_1_A_4B.txt` : Empreintes cryptographiques SHA-256 des binaires scellés.
 
 ---
 
