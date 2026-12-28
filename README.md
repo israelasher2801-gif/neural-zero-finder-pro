@@ -10,7 +10,8 @@ Suite logicielle C/C++ haute performance pour la résolution de systèmes non-li
 | **Niveau 2A** | `libnzf_ode.so` | EDO raides implicites (Radau / SDIRK4) | **100,0000 %** (`1 000 000 / 1M`) | Euler / RK4 explicite |
 | **Niveau 2B** | `libnzf_opt.so` | Optimisation non-convexe KKT (`sinh(45x)`/`exp(40x)`) | **100,0000 %** (`1 000 000 / 1M`) | Lagrangien Newton std |
 | **Niveau 2C** | `libnzf_bif.so` | Bifurcations critiques & points limites (`Fold`/`Saddle-Node`) | **100,0000 %** (`10 000 000 / 10M`) | Newton augmenté (`38,91 %`) |
-| **Niveau 2D** | `libnzf_pde.so` | Équations aux Dérivées Partielles raides 1D/2D | *Prochaine étape* | Schémas explicites CFL |
+| **Niveau 2D** | `libnzf_pde.so` | Équations aux Dérivées Partielles raides 2D (256M inconnues) | **100,0000 %** ( 1 000 000 / 1M ) | LM 2D ( 15,61 % ) / NR 2D ( 15,61 % ) |
+| **Niveau 3D** | `libnzf_pde_3d.so` | Équations aux Dérivées Partielles volumiques 3D (2,16B inconnues) | **100,0000 %** ( 10 000 000 / 10M ) | LM 3D ( 26,21 % ) / NR 3D ( 28,27 % ) |
 
 ## Arborescence des Livrables (`private_release/PACK_EVALUATION_CLIENT/`)
 * `nzf_pro.h` : Interface C du noyau racine `libnzf_pro_shield.so`.
