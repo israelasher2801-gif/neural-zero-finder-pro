@@ -1,3 +1,5 @@
+> **RÈGLE MÉTHODOLOGIQUE ABSOLUE (GRAVÉE) :** Tout benchmark avec référence littérature doit être exécuté avec **les conditions, équations et paramètres exacts publiés par les auteurs** — jamais modifiés ni adoucis. C’est un pilier fondamental de la méthodologie **NZF PRO**.
+
 # Passation & Feuille de Route — NZF PRO (Lundi 28 Décembre 2026)
 
 ## 1. Priorité Absolue Ce Matin (Lundi 28 Décembre 2026 — 08h00 IST)
