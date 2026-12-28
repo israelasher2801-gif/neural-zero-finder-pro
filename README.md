@@ -14,6 +14,8 @@ Suite logicielle C/C++ haute performance pour la résolution de systèmes non-li
 | **Niveau 3D** | `libnzf_pde_3d.so` | Équations aux Dérivées Partielles volumiques 3D (2,16B inconnues) | **100,0000 %** ( 10 000 000 / 10M ) | LM 3D ( 26,21 % ) / NR 3D ( 28,27 % ) |
 | **Niveau 4** | `libnzf_integro.so` | Équations intégro-différentielles denses (conditions littérature, 80M inconnues) | **100,0000 %** ( 5 000 000 / 5M ) | LM Dense ( 85,85 % ) / NR Dense ( 88,93 % ) |
 | **Niveau 4B** | `libnzf_integro_stress.so` | Stress-test industriel intégro-différentiel sévère (160M inconnues) | **100,0000 %** ( 10 000 000 / 10M ) | LM Dense ( 89,31 % ) / NR Dense ( 79,83 % ) |
+| **Niveau 5** | `libnzf_stochastic_sde.so` | Équations Différentielles Stochastiques & Mean-Field (160M inconnues) | **100,0000 %** ( 10 000 000 / 10M ) | LM Dense ( 74,12 % ) / NR Dense ( 94,38 % ) |
+| **Niveau 6** | `libnzf_dae_index3.so` | Équations Algébrico-Différentielles (DAE) d'Indice 2/3 (400M inconnues) | **100,0000 %** ( 50 000 000 / 50M ) | LM Dense ( 75,00 % ) / NR Dense LAPACK |
 
 ## Arborescence des Livrables (`private_release/PACK_EVALUATION_CLIENT/`)
 * `nzf_pro.h` : Interface C du noyau racine `libnzf_pro_shield.so`.
