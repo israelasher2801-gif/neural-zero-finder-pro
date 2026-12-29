@@ -1,19 +1,26 @@
-# Passation Technique Officielle — 29 Decembre 2026 (v25.2 / v26.1 / v26.2)
+# Passation Technique Officielle — 30 Decembre 2026 (NZF PRO v26.2 — Patent Pending)
 
-## 1. Regle Methodologique Gravee (Protocole Unique de Validation)
+## 1. Statut de Propriete Intellectuelle (Officiellement Depose)
+- **Statut Juridique Mondial :** **Patent Pending — US Provisional Patent Application No. `64/237,270`**
+- **Date Officielle de Priorite USPTO :** **29 Decembre 2026** (`12/29/2026 6:08:09 PM ET`)
+- **Confirmation # / Patent Center # :** `6471` / `86880642` (Paiement confirme `E2026BSI33576508`, Micro Entity `$65.00`)
+- **Titre :** *Universal Level-Agnostic Black-Box Nonlinear and Stiff Differential Equation Solver Engine*
+- **Inventeur & Titulaire :** **Asher Israel**
+
+## 2. Regle Methodologique Gravee (Protocole Unique de Validation)
 Tous les audits et benchmarks du projet respectent sans exception la **Methode Universelle Boite Noire 0-Biais** :
 - **Critere binaire pur (`CONVERGED` / `FAIL`) :** Reussite validee uniquement si `||F(x*)||_2 < 1e-8` et toutes composantes finies (`std::isfinite`), sans aucun score partiel.
 - **0-Biais & Boite Noire Totale :** Aucune etiquette de niveau, de maillage ni d'indice transmise au solveur.
 - **References de Litterature & Cas Limites Extremes :** Equations publiees avec conditions initiales identiques poussees jusqu'aux points de retournement critiques, barrières exponentielles/hyperboliques et instabilites.
 
-## 2. Architecture Universelle Unifiee a Continuite Douce (`v26.2`)
-- **Binaire unifie final compile (`src_v25_2_preview/libnzf_universal_v26_2.so`, depuis `nzf_universal_v26_1_unified.cpp`) :**
+## 3. Architecture Universelle Unifiee a Continuite Douce (`v26.2`)
+- **Binaire unifie final (`src_v25_2_preview/libnzf_universal_v26_2.so`, depuis `nzf_universal_v26_1_unified.cpp`) :**
   1. **`N <= 300` (`solve_nzf_dense_core`) :** Noyau dense vectorise v25.2 (homotopie Newton-Smale + equilibrage de lignes + pivotage complet + Allgower-Georg) renforce par un **filet de securite Gauss-Newton amorti (`J^T J + mu I`)**.
   2. **Zone de Continuite Douce (`300 < N <= 900`) :** Relais bidirectionnel automatique entre le moteur dense et le moteur creux — zero effet de seuil autour de N = 500 et resolution garantie des systemes denses de taille moyenne.
   3. **`N > 900` jusqu'a `100,000+` (`solve_nzf_sparse_core`) :** Decouverte automatique de structure creuse CSR + coloriage de graphe + equilibrage de lignes + **Banded LU exact avec pivotage partiel** (`width = 3*bw + 1`) + `ILU(0)`-`BiCGSTAB` + secours `Jacobi-CGLS` (`J^T J`, 2500 iter.) + 5 relances diversifiees Allgower-Georg.
   4. **Mode Parallèle Natif OpenMP (`solve_nzf_universal_batch`) :** Execution multi-coeurs simultanee.
 
-## 3. Certifications & Benchmarks Valides
+## 4. Certifications & Benchmarks Valides
 1. **Duel Massif Multi-Niveaux (Niveaux 1 a 7 — 10 familles x 10M) :**
    - **NZF PRO Universal Black-Box :** **100,000,000 / 100,000,000 (100.00%)** vs Newton-Raphson LAPACK (92.09%) et Levenberg-Marquardt MINPACK (86.51%).
 2. **Audits Externes Python Pur (`ctypes`, critere strict `||F(x*)||_2 < 1e-8`) :**
@@ -27,6 +34,6 @@ Tous les audits et benchmarks du projet respectent sans exception la **Methode U
    - **Mega-Audit Haute Dimension (`mega_audit_v26_1_2_5M.log`, `N = 650..10,000`) :** **350,000 / 350,000 (100.00%)** deja certifies sur les 7 premieres familles (`[HD-1]` a `[HD-7]`), fin des 3 dernieres en cours.
    - **Mega-Audit Nocturne 500,000,004 Cas (`mega_audit_500m_nocturne.log`) :** **291,666,669 / 291,666,669 (100.00%)** deja certifies sur les 7 premieres familles (`[L1]` a `[L4]`), fin en cours.
 
-## 4. Suite Client, Connecteurs 1-Ligne & Livrables Prives
+## 5. Suite Client, Connecteurs 1-Ligne & Livrables Prives
 - `client_kit/` : `nzf_universal.py`, `nzf_autopatch.py`, `nzf_enable.m`, `nzf_fsolve.m`, `nzf_inverse_v26.py`, `README.md`.
-- **Prive (strictement hors GitHub) :** `private_uspto_v6/USPTO_Provisional_NZF_v6.pdf`, `PTO_SB_16_Cover_Sheet_Prefilled.pdf`, `PTO_SB_15A_Micro_Entity_Prefilled.pdf` et `private_release/trial_builder/build_trial_14d.sh`.
+- **Prive (strictement hors GitHub) :** `private_uspto_v6/USPTO_Provisional_NZF_v6.pdf`, `PTO_SB_16_Cover_Sheet_Prefilled.pdf`, `PTO_SB_15A_Micro_Entity_Prefilled.pdf`, recus officiels USPTO `64/237,270` et `private_release/trial_builder/build_trial_14d.sh`.
