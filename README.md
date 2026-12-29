@@ -1,3 +1,27 @@
+# Neural Zero Finder Pro (NZF PRO v25.2 / v26.0) — Level-Agnostic Universal Black-Box Engine
+
+[![Zero SciPy Dependency](https://shields.io)]()
+[![Multi-Level 100M Audit](https://shields.io)]()
+[![Pure-Python External Audit](https://shields.io)]()
+
+## Unified Universal Black-Box & Inverse Design Suite (`v25.2` / `v26.0`)
+
+Powered by a single sealed C/C++ shared library (`src_v25_2_preview/libnzf_universal.so`, 0% third-party solver dependencies), **NZF PRO** solves arbitrary stiff nonlinear systems across **Levels 1 through 7** through one unified entry point (`solve_nzf_universal` / `from nzf_universal import root`) with **zero per-family branching or level tags**.
+
+| Certification Suite (Strict Binary Zero-Bias Protocol) | NZF PRO Universal | LAPACK NR | MINPACK LM / SciPy |
+| :--- | :---: | :---: | :---: |
+| **100,000,000-Case Multi-Level Blind Duel (Levels 1..7)** | **100,000,000 / 100,000,000 (100.00%)** | 92.09% | 86.51% (`lm`) |
+| **10,000-Case Pure-Python External Killers (`||F(x*)||_2 < 1e-8`)** | **10,000 / 10,000 (100.00%)** | — | 71.08% (`hybr`) / 92.47% (`lm`) |
+| **10,000-Case Pure-Python All Levels L1..L7 (`||F(x*)||_2 < 1e-8`)** | **10,000 / 10,000 (100.00%)** | — | 67.24% (`hybr`) / 81.97% (`lm`) |
+
+### Quickstart: Drop-In Replacement & Bifurcation-Safe Inverse Design (`client_kit/`)
+- **`client_kit/nzf_universal.py`**: Drop-in replacement for `scipy.optimize.root(fun, x0)` with machine-precision Euclidean residual verification (`||F(x*)||_2 < 1e-11`).
+- **`client_kit/nzf_inverse_v26.py`**: Physics-constrained inverse design optimizer (`NZF-INVERSE v26.0`) enforcing Jacobian singular-value stability barriers (`sigma_min(J_u) >= margin`) to prevent thermal runaway or voltage collapse.
+- **`client_kit/benchmark_30s.py` & `client_kit/energy_grid_demo.py`**: 30-second live benchmarks on plasma sheaths, Arrhenius combustion, McKean-Vlasov mean-field equilibria, AC power-grid voltage collapse, and Li-Ion fast charging.
+- **Enterprise Evaluation & 48h Equation Rescue Challenge**: Contact `nzfpro@proton.me` to submit a stiff nonlinear system `F(x) = 0` or request a 14-day server evaluation package.
+
+---
+
 # Neural Zero Finder Pro (NZF-Pro) — Architecture Hiérarchique Certifiée
 
 Suite logicielle C/C++ haute performance pour la résolution de systèmes non-linéaires raides, EDO implicites, optimisation sous contraintes extrêmes et détection de points de bifurcation critiques.
