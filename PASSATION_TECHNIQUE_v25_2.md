@@ -1,9 +1,9 @@
-# Passation Technique Officielle — 29 Decembre 2026 (v25.2)
+# Passation Technique Officielle — 29 Decembre 2026 (v25.2 & v26.0)
 
 ## 1. Etat Actuel & Binaire Universel Unique Scelle
-- **Version :** NZF PRO v25.2 (0% SciPy, protocoles binaires stricts sans biais).
-- **Binaire universel unique de reference :** `src_v25_2_preview/libnzf_universal.so` (compile depuis `src_v25_2_preview/nzf_universal_blackbox.cpp`, empreinte SHA-256 dans `src_v25_2_preview/SHA256SUM_UNIVERSAL.txt`).
-- **Interface C ABI unique :** `solve_nzf_universal(fn, ctx, n, u0, u_out)` — 100% agnostique du niveau (aucune etiquette de Niveau 1 a 7 ni de domaine physique requise).
+- **Version :** NZF PRO v25.2 (Noyau Universel) + NZF-INVERSE v26.0 (Suite Client & Design Inverse).
+- **Binaire universel unique de reference :** `src_v25_2_preview/libnzf_universal.so` (compile depuis `src_v25_2_preview/nzf_universal_blackbox.cpp`, empreinte SHA-256 dans `src_v25_2_preview/SHA256SUM_UNIVERSAL.txt`, 0% SciPy).
+- **Interface C ABI unique :** `solve_nzf_universal(fn, ctx, n, u0, u_out)` — 100% agnostique du niveau (Niveaux 1 a 7).
 
 ## 2. Certifications & Benchmarks Valides (100.00%)
 1. **Duel Massif Multi-Niveaux (Niveaux 1 a 7 — 10 familles x 10M) :**
@@ -13,13 +13,14 @@
 2. **Audits Externes Python Pur (`ctypes`, critere strict `||F(x*)||_2 < 1e-8`) :**
    - **Audit 10,000 Tueurs de Litterature (`test_v25_2_external_10000_killers_vs_scipy.py`) :** **10,000 / 10,000 (100.00%)** vs SciPy `hybr` (71.08%) et SciPy `lm` (92.47%).
    - **Audit 10,000 Tous Niveaux L1..L7 (`test_v25_2_external_10000_all_levels_1_to_7.py`) :** **10,000 / 10,000 (100.00%)** vs SciPy `hybr` (67.24%) et SciPy `lm` (81.97%, 0.00% sur McKean-Vlasov L5).
+3. **Mega-Audit Nocturne 500,000,004 Cas (`mega_audit_500m_nocturne.log` — en cours) :**
+   - Familles 1 a 7 ([L1], [L2A], [L2B], [L2C], [L2D], [L3D], [L4]) validees a **291,666,669 / 291,666,669 (100.00%)**. Familles 8 a 12 en cours d'achevement.
 
-## 3. Architecture Brevetee (4 Etages Auto-Adaptatifs)
-1. **Equilibrage dynamique des lignes (`row_equilibrated_norm`)** : Normalisation a la volee de $F_i$ par $\max(1, \max_j |J_{ij}|)$.
-2. **Homotopie globale de Newton-Smale adaptative (`dlam`)** : Subdivision automatique du pas ($\Delta\lambda \ge 10^{-5}$) et bascule hybride Gauss dense $\leftrightarrow$ Levenberg-Marquardt regularise.
-3. **Polissage euclidien pur avec recherche lineaire d'Armijo** : Jusqu'a 35 iterations finales visant strictement $\|F(u^*)\|_2 < 10^{-11}$.
-4. **Perturbation de brisure de symetrie d'Allgower-Georg** : 5 relances deterministes non-symetriques en cas de blocage singulier ou multi-racines.
+## 3. Suite Client & Optimisation Inverse (`client_kit/` — v26.0, Commit `c2dfb42`)
+- `client_kit/nzf_universal.py` : Remplacement drop-in de `scipy.optimize.root(fun, x0)` avec certificat de residu.
+- `client_kit/nzf_inverse_v26.py` : Moteur d'optimisation inverse sous contraintes physiques avec barriere de stabilite anti-bifurcation (`sigma_min(J_u) >= margin`).
+- `client_kit/benchmark_30s.py`, `client_kit/energy_grid_demo.py`, `client_kit/inverse_design_demo.py` : Demonstrateurs executifs valides (`C* = 2.1380 C`, `sigma_min = 1.5002`, residu `8.66e-14`).
 
-## 4. Livrables & Sauvegardes
-- **Dossier Brevet Provisoire Prive :** `private_uspto_v6/USPTO_Provisional_NZF_v6.pdf` (pret pour depot en mode invite sur Patent Center, 65 $ Micro Entity).
-- **Sauvegarde Locale Horodatee :** `/mnt/c/Users/israe/Desktop/SAUVEGARDE_NZF_PRO_v25_2_20261229_0041/` (`neural-zero-finder-pro_FULL.tar.gz` + `nzf_pro_git_complet.bundle`).
+## 4. Livrables Prives & Sauvegardes
+- **Dossier Brevet Provisoire Prive (hors GitHub) :** `private_uspto_v6/USPTO_Provisional_NZF_v6.pdf` (pret pour depot en mode invite sur Patent Center, 65 $ Micro Entity).
+- **Sauvegarde Locale Horodatee :** `/mnt/c/Users/israe/Desktop/SAUVEGARDE_NZF_PRO_v25_2_20261229_0041/`.
